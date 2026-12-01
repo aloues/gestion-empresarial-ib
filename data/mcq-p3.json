@@ -1,0 +1,2177 @@
+[
+ {
+  "id": "Q-P301-001",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "La empresa ficticia Lumbre Andina fabrica cocinas mejoradas para familias rurales que cocinan con leña dentro de casas sin ventilación; muchas sufren problemas respiratorios. ¿Cuál es la necesidad humana que atiende la iniciativa?",
+  "options": [
+   "Poder respirar aire limpio y no enfermar en casa (fisiológica y de seguridad).",
+   "Disponer de una cocina mejorada que consuma menos leña en el hogar.",
+   "Vender 5 000 cocinas durante el próximo año de operaciones.",
+   "Reducir el costo de producción de cada cocina en un 10 %."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: describe la carencia de las personas, no lo que vende la empresa.",
+   "Incorrecta: es el producto, la solución, no la carencia.",
+   "Incorrecta: es un objetivo de ventas de la empresa.",
+   "Incorrecta: es un objetivo interno de costos, no una necesidad de las familias."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-002",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "Según Maslow, ¿cuáles son los dos niveles de necesidades situados en la base de la pirámide, de abajo hacia arriba?",
+  "options": [
+   "Seguridad y sociales.",
+   "Sociales y de estima.",
+   "Fisiológicas y de seguridad.",
+   "Estima y autorrealización."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: omite el nivel fisiológico, que es la base.",
+   "Incorrecta: son niveles intermedios y superiores, no la base.",
+   "Correcta: la base es fisiológica (alimento, agua, abrigo) y sobre ella la seguridad.",
+   "Incorrecta: son los niveles más altos de la pirámide."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-003",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "Según Herzberg, ¿qué son los factores de higiene?",
+  "options": [
+   "Factores como el reconocimiento y el logro, que generan motivación real y duradera.",
+   "Normas de limpieza e higiene obligatorias en el lugar de trabajo.",
+   "Factores como salario, condiciones o supervisión que evitan la insatisfacción pero no motivan por sí solos.",
+   "Necesidades de pertenencia y afecto de los empleados dentro del equipo."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: describe los motivadores.",
+   "Incorrecta: confunde el término literal con la teoría.",
+   "Correcta: previenen la insatisfacción sin crear motivación duradera.",
+   "Incorrecta: eso corresponde al nivel social de Maslow."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-004",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "¿Cuál de las siguientes ideas resume mejor el enfoque de Taylor (administración científica)?",
+  "options": [
+   "Aumentar la productividad con estudio de tiempos y movimientos, especialización e incentivos económicos.",
+   "Motivar mediante el reconocimiento, la responsabilidad y el crecimiento del trabajador.",
+   "Satisfacer primero las necesidades fisiológicas y luego las sociales.",
+   "Dar total libertad a los empleados para organizar su trabajo como prefieran."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: Taylor se centra en eficiencia y pago como motor.",
+   "Incorrecta: es más cercano a Herzberg.",
+   "Incorrecta: es la lógica de Maslow.",
+   "Incorrecta: Taylor supervisa y estandariza los métodos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-005",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "El taller ficticio Hilos del Sur paga S/ 2 por cada prenda terminada, sin importar las horas trabajadas. ¿Qué método de pago utiliza?",
+  "options": [
+   "Salario fijo mensual.",
+   "Pago a destajo (por pieza).",
+   "Pago por hora.",
+   "Participación en beneficios."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: el pago no es fijo, varía con la producción.",
+   "Correcta: el ingreso depende de las unidades producidas.",
+   "Incorrecta: el pago no depende de las horas.",
+   "Incorrecta: no se reparte el beneficio de la empresa, se paga por unidad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-006",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "En un programa de la ONG ficticia Puente Joven, jóvenes migrantes recién llegados a la ciudad dicen sentirse excluidos y sin amigos. Según Maslow, ¿qué nivel de necesidad se atiende principalmente si el programa crea grupos de apoyo y actividades comunes?",
+  "options": [
+   "Necesidades fisiológicas (alimento y abrigo).",
+   "Necesidades de seguridad (estabilidad y protección).",
+   "Autorrealización (desarrollo del potencial).",
+   "Necesidades sociales (pertenencia y afecto)."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: el caso no habla de alimento, agua ni abrigo.",
+   "Incorrecta: no hay amenaza física ni económica descrita.",
+   "Incorrecta: esa necesidad aparece cuando las inferiores están razonablemente cubiertas; aquí lo central es pertenecer.",
+   "Correcta: la carencia descrita es aislamiento y falta de pertenencia."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-007",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "En la panadería ficticia Pan Tierno, ¿cuál de estos factores sería un motivador según Herzberg y no un factor de higiene?",
+  "options": [
+   "Un salario más competitivo que el del resto del sector panadero.",
+   "Hornos modernos y un taller limpio y bien ventilado.",
+   "Que la gerencia reconozca públicamente al equipo que creó una receta nueva.",
+   "Una supervisión respetuosa y un reglamento interno claro."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: el salario es factor de higiene.",
+   "Incorrecta: son condiciones de trabajo, factor de higiene.",
+   "Correcta: el reconocimiento y el logro son motivadores.",
+   "Incorrecta: supervisión y políticas son factores de higiene."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-008",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "Una empresa social afirma: «Nuestra necesidad humana es que 300 escuelas compren nuestro desayuno fortificado». ¿Qué error comete?",
+  "options": [
+   "Usa una teoría de Maslow en vez de Herzberg.",
+   "Presenta un objetivo de ventas como si fuera la carencia de las personas.",
+   "Habla de escuelas, que no pueden ser partes interesadas.",
+   "Menciona una cantidad, y las necesidades no se pueden cuantificar."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: el problema no es la teoría elegida.",
+   "Correcta: la necesidad es, por ejemplo, que los niños lleguen sin hambre a clases, no la venta.",
+   "Incorrecta: las escuelas sí son partes interesadas.",
+   "Incorrecta: usar datos como evidencia es positivo; el error es de enfoque."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-009",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "La cooperativa ficticia Manos Tejidas valora la calidad artesanal y paga por pieza. Las socias dicen que se apuran y descuidan los acabados. ¿Qué limitación del enfoque de Taylor ilustra el caso?",
+  "options": [
+   "Un incentivo puramente económico puede subir la cantidad a costa de la calidad.",
+   "El estudio de tiempos siempre reduce la productividad de los trabajadores.",
+   "El enfoque de Taylor solo funciona con trabajadores muy profesionales.",
+   "El pago por pieza elimina la insatisfacción, pero no motiva a las socias."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: pagar solo por cantidad ignora otras necesidades y puede perjudicar la calidad.",
+   "Incorrecta: no hay evidencia de eso en el caso.",
+   "Incorrecta: no es una limitación planteada por la teoría.",
+   "Incorrecta: mezcla la lógica de Herzberg y no explica la caída de calidad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-010",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "El enunciado de una pregunta dice: «Utilizando una teoría de gestión adecuada, describa una necesidad humana…». ¿Qué respuesta es más sólida?",
+  "options": [
+   "Enumerar los cinco niveles de Maslow sin relacionarlos con el caso.",
+   "Describir el producto y su precio como necesidad.",
+   "Elegir Maslow, nombrar el nivel pertinente y describir la carencia de las personas con datos del recurso.",
+   "Usar Taylor, porque explica qué necesitan los beneficiarios."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: es memorización, no aplicación.",
+   "Incorrecta: confunde producto con necesidad.",
+   "Correcta: teoría adecuada más descripción apoyada en evidencia.",
+   "Incorrecta: Taylor trata la eficiencia laboral, no las necesidades de los beneficiarios."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-011",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "Los operarios temporales de la planta ficticia Sembrar Luz temen que no se les renueve el contrato cada tres meses. Según Maslow, ¿qué necesidad insatisfecha predomina en ellos?",
+  "options": [
+   "Autorrealización (desarrollo del potencial).",
+   "Estima (reconocimiento y estatus).",
+   "Pertenencia (vínculos y compañerismo).",
+   "Seguridad (estabilidad laboral)."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: es un nivel superior; con inestabilidad no es la prioridad.",
+   "Incorrecta: el caso habla de estabilidad, no de reconocimiento.",
+   "Incorrecta: no se menciona aislamiento ni falta de vínculos.",
+   "Correcta: el temor a perder el empleo es una necesidad de seguridad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-012",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "En Hilos del Sur, el destajo subió la producción un 25 %, pero la rotación llegó al 30 % anual y aumentaron las prendas defectuosas. ¿Qué conclusión está mejor sustentada?",
+  "options": [
+   "El pago por pieza (Taylor) elevó la cantidad, pero no cubre motivadores ni seguridad, lo que explica rotación y defectos.",
+   "El destajo fracasó porque ningún incentivo económico puede elevar la producción.",
+   "La rotación se debe solo a que la tarifa por prenda es baja, así que basta subirla.",
+   "Los defectos demuestran que los trabajadores tienen sin cubrir sus necesidades fisiológicas."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: vincula cada dato con la teoría pertinente.",
+   "Incorrecta: la evidencia muestra que sí subió.",
+   "Incorrecta: el caso no prueba que el salario sea la causa única.",
+   "Incorrecta: no hay evidencia de carencias fisiológicas."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-013",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "La empresa social ficticia Rueda Libre ensambla bicicletas para estudiantes rurales que caminan 2 horas hasta el colegio. Sus ensambladores están desmotivados. ¿Qué par distingue correctamente los dos conceptos?",
+  "options": [
+   "Necesidad humana: ensamblar más bicicletas por día; problema de motivación: que los estudiantes lleguen tarde al colegio.",
+   "Necesidad: acceso a la educación y traslado seguro de los estudiantes; motivación: falta de reconocimiento o crecimiento de los ensambladores.",
+   "Necesidad humana: vender más bicicletas al año; problema de motivación: precios altos para los clientes.",
+   "Ambos son lo mismo, porque en los dos casos se trata de personas afectadas."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: invierte los conceptos.",
+   "Correcta: separa la carencia de los beneficiarios de la motivación de los trabajadores.",
+   "Incorrecta: ambos son temas comerciales, no humanos.",
+   "Incorrecta: son sujetos distintos y se analizan con enfoques diferentes."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-014",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "Una comunidad sin servicio de agua constante compra libros para sus hijos antes de reparar los tanques. ¿Qué limitación de Maslow ilustra el caso?",
+  "options": [
+   "Maslow solo aplica a trabajadores, no a comunidades.",
+   "Demuestra que las necesidades fisiológicas ya estaban cubiertas.",
+   "Demuestra que Herzberg es una teoría más válida.",
+   "La jerarquía no es rígida: las prioridades varían según personas y contextos culturales."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: se usa para describir necesidades de beneficiarios también.",
+   "Incorrecta: el caso dice que el agua es insuficiente.",
+   "Incorrecta: no compara teorías ni aporta evidencia a favor de Herzberg.",
+   "Correcta: se atiende una necesidad superior sin tener cubierta una inferior."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P301-015",
+  "block": "P3-01",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 35–38",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "stem": "La directora de Pan Tierno propone subir el salario un 10 % para reducir la rotación; los empleados dicen que su trabajo es monótono y que no tienen autonomía. ¿Qué anticipa Herzberg?",
+  "options": [
+   "Eliminará por completo la rotación, ya que el dinero es el único motivador que importa.",
+   "Reducirá la insatisfacción, pero la motivación duradera exige enriquecer los puestos (autonomía, logro, reconocimiento).",
+   "No tendrá ningún efecto, ya que el salario no importa.",
+   "Hará que los empleados pasen directamente al nivel de autorrealización de Maslow."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: eso es una visión taylorista, no la de Herzberg.",
+   "Correcta: el salario es higiene y no sustituye a los motivadores.",
+   "Incorrecta: el salario evita insatisfacción, aunque no motive.",
+   "Incorrecta: mezcla teorías y no hay base para esa conclusión."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-001",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Recurso R2 de la empresa ficticia Tintes Quillay: «En seis meses renunciaron 9 de las 15 tejedoras». ¿Qué desafío de recursos humanos sustenta esta evidencia?",
+  "options": [
+   "Bajo conocimiento de marca.",
+   "Alta rotación de personal.",
+   "Saldo de caja negativo.",
+   "Maquinaria obsoleta."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: es un desafío de marketing sin evidencia aquí.",
+   "Correcta: la evidencia mide salidas de empleados.",
+   "Incorrecta: es de finanzas y el dato no habla de dinero.",
+   "Incorrecta: es de operaciones y no aparece en la evidencia."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-002",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Una empresa ficticia observa: «las ventas cayeron 20 % este año». ¿Cómo se clasifica mejor este dato en una cadena causal?",
+  "options": [
+   "Como la causa raíz del problema que enfrenta la empresa.",
+   "Como la solución más adecuada para el desafío detectado.",
+   "Como una fortaleza de la empresa frente a sus rivales.",
+   "Como síntoma o consecuencia visible, que debe explicarse con una causa."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: la caída es el efecto observable.",
+   "Incorrecta: una caída de ventas no resuelve nada.",
+   "Incorrecta: es un resultado negativo.",
+   "Correcta: describe un resultado, no por qué ocurrió."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-003",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "En la Pregunta 2, para cada desafío se otorga 1 punto por identificar, 1 por explicar y 1 por aplicar al caso. Un alumno identifica un desafío de marketing y explica causa y consecuencia, pero no usa ningún dato del caso. ¿Cuántos puntos puede obtener por ese desafío?",
+  "options": [
+   "3 de 3.",
+   "1 de 3.",
+   "0 de 3.",
+   "2 de 3."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: falta el punto de aplicación con evidencia.",
+   "Incorrecta: la explicación sí está presente.",
+   "Incorrecta: identificar y explicar sí puntúan.",
+   "Correcta: gana identificación y explicación, pero no la aplicación."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-004",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "La pregunta pide «un desafío de recursos humanos y otro de marketing». Un alumno responde con «alta rotación» y «falta de capacitación». ¿Qué problema tiene su respuesta?",
+  "options": [
+   "Ambos son de RR. HH.; el segundo no responde al área de marketing pedida.",
+   "Los desafíos de RR. HH. nunca puntúan en este tipo de pregunta.",
+   "Debió elegir tres desafíos en lugar de dos para obtener la nota máxima.",
+   "La rotación no se considera un desafío empresarial válido en ningún caso."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: se pide un desafío por área.",
+   "Incorrecta: sí puntúan cuando el área es la pedida.",
+   "Incorrecta: se piden exactamente dos.",
+   "Incorrecta: es un desafío de RR. HH. válido."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-005",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "El desafío propuesto es «los precios son demasiado altos para el segmento objetivo». ¿Qué evidencia lo sustenta mejor?",
+  "options": [
+   "La fundadora asegura que el producto es el mejor del mercado y de mayor calidad.",
+   "La empresa fue fundada hace cuatro años y tiene buena reputación.",
+   "El logotipo fue rediseñado el año pasado por una agencia local.",
+   "Una encuesta del recurso indica que el 70 % del segmento no puede pagar el precio."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: es una opinión sobre calidad, no sobre capacidad de pago.",
+   "Incorrecta: no se relaciona con el precio.",
+   "Incorrecta: no tiene relación con el precio.",
+   "Correcta: es un dato concreto relacionado con precio y segmento."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-006",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "¿Qué cadena causal es la más coherente para un desafío de recursos humanos en la tintorería ficticia Quillay?",
+  "options": [
+   "Sueldos inferiores a los del mercado, salida de personal experimentado, más errores de teñido y más reclamos de clientes.",
+   "Más reclamos de clientes, que provocan sueldos inferiores y salidas de personal.",
+   "Sueldos inferiores, mayor cuota de mercado y menos errores.",
+   "Salida de personal, aumento del precio de la lana y reclamos."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: cada paso se deriva del anterior.",
+   "Incorrecta: invierte el orden causal.",
+   "Incorrecta: las consecuencias no se siguen de la causa.",
+   "Incorrecta: introduce un factor sin vínculo causal."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-007",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Panes Quillay (ficticia) vende en 2 de los 7 barrios de la ciudad; sus competidores llegan a 6 (R3). Las ventas caen. ¿Cuál es la causa más sustentada por la evidencia?",
+  "options": [
+   "Una distribución limitada, que reduce el acceso de los clientes al producto.",
+   "Que las ventas están bajando de forma continua en toda la ciudad.",
+   "Que el producto no se anuncia en televisión ni en radio.",
+   "Que los clientes prefieren productos más caros que los suyos."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: se apoya en el dato de cobertura de barrios.",
+   "Incorrecta: es el síntoma.",
+   "Incorrecta: no hay evidencia sobre eso.",
+   "Incorrecta: el caso no habla de preferencia de precio."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-008",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Un recurso indica que la cadena ficticia Ferretería Andina cobra a sus clientes a 90 días, pero debe pagar a proveedores a 30. ¿Qué desafío financiero y consecuencia describe mejor la situación?",
+  "options": [
+   "Exceso de beneficios, que obliga a pagar más impuestos al Estado.",
+   "Bajo conocimiento de marca, que reduce el número de clientes.",
+   "Falta de capacitación del personal, que baja la calidad del servicio.",
+   "Desajuste del flujo de caja: paga antes de cobrar y puede quedarse sin liquidez."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: no hay evidencia de beneficios excesivos.",
+   "Incorrecta: es un desafío de marketing.",
+   "Incorrecta: es de RR. HH. y no aparece en los datos.",
+   "Correcta: identifica el desajuste de plazos y su efecto."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-009",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "La demanda de la empresa ficticia Dulces Altura es de 12 000 unidades al mes, pero la planta produce como máximo 8 000. ¿Qué respuesta explica correctamente un desafío de operaciones?",
+  "options": [
+   "Capacidad insuficiente, pero sin consecuencias porque la demanda no importa.",
+   "Capacidad insuficiente: no atiende 4 000 unidades de demanda, con ventas perdidas y retrasos.",
+   "Exceso de capacidad: la planta produce menos de lo que podría.",
+   "Demanda inexistente en el mercado."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: ignora el efecto en ventas y clientes.",
+   "Correcta: identifica el desafío, aplica los datos y señala la consecuencia.",
+   "Incorrecta: la capacidad es menor que la demanda.",
+   "Incorrecta: contradice el dato de 12 000 unidades."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-010",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "¿Cuál de estas respuestas es la mejor para «Explique un desafío de marketing» en un caso donde la tostaduría ficticia Brisa Norte no logra captar jóvenes (R4: el 80 % de sus clientes tiene más de 45 años)?",
+  "options": [
+   "Su público es mayoritariamente mayor de 45 años; si no atrae a jóvenes limita su crecimiento (R4).",
+   "El marketing es importante para cualquier empresa que quiera crecer.",
+   "Los jóvenes son un público difícil de atraer para una tostaduría.",
+   "Tiene problemas porque sus empleados renuncian con frecuencia."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: identifica, explica la consecuencia y aplica el dato.",
+   "Incorrecta: es genérica.",
+   "Incorrecta: no explica consecuencias ni usa datos del caso.",
+   "Incorrecta: pertenece a otra área y no está sustentada."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-011",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "La pregunta pide «un desafío de finanzas y otro de operaciones». ¿Qué par de respuestas cumple la consigna?",
+  "options": [
+   "Flujo de caja negativo; y préstamos bancarios con intereses altos.",
+   "Falta de publicidad; y precios altos para el segmento objetivo.",
+   "Deuda a corto plazo sin financiar; retrasos de producción por falta de repuestos.",
+   "Alta rotación de personal; y conflictos entre los gerentes."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: ambos son financieros.",
+   "Incorrecta: ambos son de marketing.",
+   "Correcta: uno es financiero y el otro operativo.",
+   "Incorrecta: ambos son de recursos humanos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-012",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "En el recurso R2 la gerente afirma «nuestro equipo es el mejor del país», pero la tabla de R3 muestra una rotación del 35 %. ¿Qué evidencia sustenta mejor un desafío de RR. HH.?",
+  "options": [
+   "La afirmación de la gerente, porque proviene de la directiva de la empresa.",
+   "La tabla de rotación del 35 %, porque es un dato objetivo y lo otro es una opinión.",
+   "Ninguna de las dos, porque la rotación no refleja ningún problema real.",
+   "Ambas por igual, porque las dos provienen de recursos del caso."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: una opinión interesada no prueba el desafío.",
+   "Correcta: distingue hecho de opinión.",
+   "Incorrecta: una rotación alta es evidencia de un problema.",
+   "Incorrecta: los datos suelen ser más sólidos que las opiniones."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-013",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "La empresa ficticia Solar Pampa lanzó una campaña que subió los pedidos un 40 %, pero su taller no puede producir ese volumen. ¿Qué encadenamiento entre áreas está mejor construido?",
+  "options": [
+   "La campaña reduce la demanda, por lo que sobran existencias en la bodega.",
+   "Marketing sube la demanda; operaciones no puede cumplir; hay retrasos y devoluciones que dañan la liquidez.",
+   "Operaciones sube los precios, por lo que marketing deja de tener efecto.",
+   "Finanzas decide la campaña, y como consecuencia la demanda baja."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: contradice el aumento de pedidos.",
+   "Correcta: conecta marketing, operaciones y finanzas.",
+   "Incorrecta: no hay relación con los datos.",
+   "Incorrecta: no se deriva del caso."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-014",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Un alumno escribe como desafío «falta de dinero» y nada más. ¿Cuál es la principal debilidad de esa respuesta?",
+  "options": [
+   "Es demasiado larga y repite ideas innecesarias.",
+   "Solo se pueden usar desafíos de marketing en esta pregunta.",
+   "Es vaga: no precisa el desafío ni da causa, consecuencia o evidencia.",
+   "No incluye una recomendación final sobre qué hacer."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: justamente es muy corta.",
+   "Incorrecta: el área depende del enunciado.",
+   "Correcta: sin precisión no puntúa en identificación, explicación ni aplicación.",
+   "Incorrecta: la pregunta 2 pide explicar, no recomendar."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P302-015",
+  "block": "P3-02",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 2"
+  ],
+  "stem": "Evidencias en un caso: R1, 6 de 8 nuevos empleados no recibieron capacitación; R3, clientes reciben información equivocada; R4, la gerente dice que los salarios son competitivos. ¿Qué desafío de RR. HH. está mejor respaldado?",
+  "options": [
+   "Bajos salarios.",
+   "Exceso de personal.",
+   "Falta de capacitación del personal nuevo.",
+   "Conflictos de liderazgo entre gerentes."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: R4 indica lo contrario.",
+   "Incorrecta: ninguna evidencia lo respalda.",
+   "Correcta: R1 y R3 se apoyan mutuamente.",
+   "Incorrecta: no se menciona en los recursos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-001",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "En un análisis FODA de la empresa ficticia Cacao del Valle, ¿cuál de los siguientes elementos es una amenaza?",
+  "options": [
+   "Un equipo de diseño con gran experiencia.",
+   "Falta de capital para ampliar la planta.",
+   "La entrada al país de un competidor internacional con precios muy bajos.",
+   "Un subsidio estatal para exportadores de cacao."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: es una fortaleza (interna).",
+   "Incorrecta: es una debilidad (interna).",
+   "Correcta: es un factor externo desfavorable.",
+   "Incorrecta: es una oportunidad (externa favorable)."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-002",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Una nueva norma obliga a las empresas a usar envases reciclables. ¿Qué factor del análisis STEEPLE representa?",
+  "options": [
+   "Legal.",
+   "Social.",
+   "Económico.",
+   "Tecnológico."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: es una regulación jurídica.",
+   "Incorrecta: se refiere a cambios en la población, estilos de vida o valores.",
+   "Incorrecta: se refiere a inflación, tipos de cambio o crecimiento.",
+   "Incorrecta: se refiere a innovaciones técnicas."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-003",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "La empresa ficticia Brisa Textil vende sus camisas actuales en un país donde aún no opera. Según la matriz de Ansoff, ¿qué estrategia aplica?",
+  "options": [
+   "Penetración de mercado.",
+   "Desarrollo de productos.",
+   "Diversificación.",
+   "Desarrollo de mercados."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: sería producto existente en mercado existente.",
+   "Incorrecta: sería un producto nuevo en el mercado actual.",
+   "Incorrecta: exigiría producto y mercado nuevos.",
+   "Correcta: producto existente en mercado nuevo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-004",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Las ventas anuales de la empresa ficticia Dulce Pampa son de US$ 2,4 millones en un mercado total de US$ 16 millones. ¿Cuál es su cuota de mercado?",
+  "options": [
+   "6,7 %.",
+   "10 %.",
+   "24 %.",
+   "15 %."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: resulta de dividir 16 entre 2,4 al revés (≈ 6,7).",
+   "Incorrecta: no resulta de 2,4 ÷ 16; es un cálculo erróneo.",
+   "Incorrecta: ignora el tamaño total del mercado.",
+   "Correcta: 2,4 ÷ 16 × 100 = 15 %."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-005",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "La compañía ficticia Hierro Fino fabrica componentes con el menor costo del sector y los vende a precios bajos para un público amplio. Según Porter, ¿qué estrategia genérica sigue?",
+  "options": [
+   "Diferenciación.",
+   "Enfoque de diferenciación.",
+   "Liderazgo en costos.",
+   "Atrapado en el medio."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: se apoyaría en atributos exclusivos y no en el precio.",
+   "Incorrecta: se dirigiría a un nicho con producto único.",
+   "Correcta: busca precio bajo basándose en costos mínimos.",
+   "Incorrecta: no hay indicio de estrategia indefinida."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-006",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Las ventas de la empresa ficticia Telas Norte pasaron de S/ 450 000 en 2024 a S/ 531 000 en 2025. ¿Cuál fue el crecimiento de ventas?",
+  "options": [
+   "15,3 %.",
+   "18 %.",
+   "81 %.",
+   "118 %."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: divide la variación entre el valor final y no entre el inicial.",
+   "Correcta: (531 000 − 450 000) ÷ 450 000 × 100 = 18 %.",
+   "Incorrecta: confunde miles de soles de variación con porcentaje.",
+   "Incorrecta: suma el 100 % del año base al cambio."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-007",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "La gerente de la empresa ficticia Mar Azul debe decidir si crece lanzando una línea nueva de productos o entrando a otro país con los actuales. ¿Qué herramienta responde mejor a esa decisión?",
+  "options": [
+   "La pirámide de Maslow.",
+   "La matriz de Ansoff.",
+   "Un flujo de caja de un mes.",
+   "La segmentación por edad."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: analiza necesidades humanas, no direcciones de crecimiento.",
+   "Correcta: compara direcciones de crecimiento por producto y mercado.",
+   "Incorrecta: informa liquidez, no la dirección estratégica.",
+   "Incorrecta: es útil en marketing, pero no compara alternativas de crecimiento."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-008",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "El flujo de caja mensual de la empresa ficticia Luz del Sur: saldo inicial S/ 8 000; entradas S/ 120 000; salidas S/ 135 500. ¿Cuál es el saldo final?",
+  "options": [
+   "−S/ 7 500.",
+   "−S/ 15 500.",
+   "S/ 23 500.",
+   "S/ 7 500."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: 8 000 + 120 000 − 135 500 = −7 500.",
+   "Incorrecta: es el flujo neto y no incluye el saldo inicial.",
+   "Incorrecta: suma el flujo neto con el signo equivocado al saldo inicial.",
+   "Incorrecta: el signo es negativo porque las salidas superan los recursos disponibles."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-009",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Una empresa ficticia es rentable en su estado de resultados, pero su pronóstico de flujo de caja muestra saldo negativo en el mes 3. ¿Qué implicación se deriva?",
+  "options": [
+   "No debe hacer nada, porque si es rentable no habrá problemas de caja.",
+   "Debe cerrar la empresa de inmediato.",
+   "Debe buscar financiación a corto plazo o ajustar cobros y pagos, pues rentabilidad y liquidez difieren.",
+   "Debe subir los precios, porque el saldo negativo prueba que son bajos."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: confunde beneficio con liquidez.",
+   "Incorrecta: es un déficit temporal que puede gestionarse.",
+   "Correcta: el flujo negativo puede impedir pagar obligaciones aunque haya beneficios.",
+   "Incorrecta: el caso no relaciona el saldo con el precio."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-010",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "La empresa ficticia Jabones Prisma ofrece productos de calidad media a precio medio, sin ser la más barata ni destacar por rasgos únicos, y pierde clientes frente a rivales de ambos extremos. Según Porter, ¿qué riesgo ilustra?",
+  "options": [
+   "Aplicar con éxito un liderazgo en costos en todo el mercado.",
+   "Quedar atrapada en el medio, sin ventaja en costos ni en diferenciación.",
+   "Aplicar con éxito una diferenciación basada en rasgos únicos.",
+   "Aplicar un enfoque en un nicho específico de consumidores."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no tiene los costos más bajos.",
+   "Correcta: no hay posicionamiento claro.",
+   "Incorrecta: no se distingue por rasgos únicos.",
+   "Incorrecta: no se dirige a un segmento específico."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-011",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "La ONG-empresa ficticia Ruta Verde evalúa si abrir operaciones en un país vecino y quiere analizar leyes, economía, valores sociales y tecnología del lugar. ¿Qué herramienta es la más adecuada?",
+  "options": [
+   "Árbol de decisiones de un solo producto.",
+   "Taylor.",
+   "STEEPLE.",
+   "Flujo de caja."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: ayuda a elegir entre opciones con probabilidades, no a revisar el entorno.",
+   "Incorrecta: se refiere a la gestión de la productividad.",
+   "Correcta: examina factores externos del entorno.",
+   "Incorrecta: no analiza el entorno legal y social."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-012",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Un alumno resume así el FODA de Mermeladas Sol: «Fortaleza: red de 40 cooperativas. Oportunidad: demanda creciente de productos orgánicos». ¿Qué frase extrae la implicación estratégica adecuada?",
+  "options": [
+   "La demanda orgánica es una amenaza, porque atrae a más competidores.",
+   "El FODA muestra fortalezas y oportunidades, lo que es positivo para la empresa.",
+   "La empresa cuenta con una red de 40 cooperativas distribuidas por el país.",
+   "La red de 40 cooperativas permite atender la demanda orgánica; conviene priorizar una línea orgánica."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: contradice la clasificación del propio FODA.",
+   "Incorrecta: describe sin decidir.",
+   "Incorrecta: repite un dato sin implicación.",
+   "Correcta: cruza fortaleza con oportunidad y deriva una decisión."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-013",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "El mercado de snacks andinos creció de US$ 8,0 millones a US$ 8,6 millones, mientras que las ventas de la empresa ficticia Nuez Alta crecieron un 18 %. ¿Cuál es el crecimiento del mercado y qué implica?",
+  "options": [
+   "7,5 %; la empresa crece más rápido que el mercado, por lo que probablemente gana cuota.",
+   "7,5 %; la empresa pierde cuota porque el mercado crece menos.",
+   "6,0 %; la empresa mantiene exactamente su cuota.",
+   "0,6 %; el mercado no crece de forma relevante."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: (8,6 − 8,0) ÷ 8,0 = 7,5 %, menor que 18 %.",
+   "Incorrecta: crecer más que el mercado implica ganar cuota.",
+   "Incorrecta: el cálculo es erróneo y la conclusión no se sigue.",
+   "Incorrecta: confunde millones de variación con porcentaje."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-014",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "El fabricante ficticio Miel Etérea produce chocolates sin azúcar de gran calidad dirigidos solo a consumidores con diabetes, con precios superiores a la media. ¿Qué estrategia genérica de Porter sigue?",
+  "options": [
+   "Liderazgo en costos.",
+   "Enfoque de diferenciación.",
+   "Diferenciación (mercado amplio).",
+   "Enfoque en costos."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: su precio es alto, no bajo.",
+   "Correcta: se dirige a un nicho con un producto distintivo.",
+   "Incorrecta: no apunta a todo el mercado.",
+   "Incorrecta: sirve a un nicho pero con precios bajos, lo que no ocurre aquí."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P303-015",
+  "block": "P3-03",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Herramientas, pp. 2–6",
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "¿Qué pareja herramienta–decisión es la más adecuada?",
+  "options": [
+   "Flujo de caja: elegir el nombre comercial de una marca nueva.",
+   "Ansoff: calcular el saldo de efectivo del trimestre de la empresa.",
+   "STEEPLE: medir el nivel de motivación de cada empleado del equipo.",
+   "Partes interesadas (interés e influencia): decidir a quién priorizar al comunicar un cambio."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: el flujo informa de liquidez, no del nombre.",
+   "Incorrecta: Ansoff compara estrategias de crecimiento.",
+   "Incorrecta: STEEPLE estudia el entorno externo.",
+   "Correcta: la matriz ordena a los actores según su peso."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-001",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "¿Cuál de estas acciones de un plan a cinco años es la más específica y realista para una pequeña iniciativa social con fondos limitados?",
+  "options": [
+   "Ser líder mundial del sector ya durante el primer año del plan.",
+   "Mejorar todo lo que sea posible en toda la organización.",
+   "Capacitar a 20 promotores en el año 1 con fondos de una donación ya confirmada.",
+   "Abrir 50 sucursales nuevas durante el primer trimestre del plan."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: es inalcanzable para la escala descrita.",
+   "Incorrecta: es vaga y no indica qué ni cómo.",
+   "Correcta: es concreta, medible y financiada.",
+   "Incorrecta: no es viable con fondos limitados."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-002",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "¿Cuál de los siguientes es un indicador (KPI) medible para un plan de acción?",
+  "options": [
+   "Que la gente conozca más la marca.",
+   "Sentirse satisfechos con el avance.",
+   "Pasar de 400 a 650 familias atendidas al final del año 2.",
+   "Mejorar la reputación en general."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: no tiene cifra ni plazo.",
+   "Incorrecta: es subjetivo.",
+   "Correcta: tiene cifra de partida, meta y plazo.",
+   "Incorrecta: no se puede comprobar con un dato."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-003",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Una empresa social ficticia quiere abrir un segundo taller. ¿Qué secuencia es la más lógica?",
+  "options": [
+   "Obtener financiación, construir y equipar el taller, contratar y capacitar al personal, iniciar la producción.",
+   "Iniciar la producción, contratar al personal, construir el taller y buscar financiación.",
+   "Contratar al personal, buscar financiación y luego decidir si se necesita un taller.",
+   "Construir el taller sin financiación y después solicitar un crédito."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: cada paso depende del anterior.",
+   "Incorrecta: invierte las dependencias.",
+   "Incorrecta: se compromete gasto sin recursos ni espacio.",
+   "Incorrecta: no se puede construir sin recursos asegurados."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-004",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Un plan enumera acciones para cinco años, pero no menciona qué podría salir mal ni cómo reaccionar. ¿Qué elemento le falta?",
+  "options": [
+   "El nombre de la empresa.",
+   "Riesgos y un plan de contingencia.",
+   "Una descripción del producto.",
+   "La fecha de fundación."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no es lo que falta.",
+   "Correcta: son la parte que prevé obstáculos.",
+   "Incorrecta: el plan ya presupone el producto.",
+   "Incorrecta: no mejora el plan."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-005",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Un plan propone «contratar 10 vendedores en el año 2» sin ninguna referencia a su costo. ¿Qué elemento falta principalmente?",
+  "options": [
+   "Una descripción del perfil de los futuros vendedores.",
+   "Una teoría de liderazgo aplicable al equipo de ventas.",
+   "La historia de la organización desde su fundación.",
+   "El presupuesto o la fuente de fondos que sostiene la acción."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: describe a las personas, pero no resuelve la falta de financiación de la acción.",
+   "Incorrecta: no es lo que falta para que la acción sea viable.",
+   "Incorrecta: la historia no afecta la viabilidad de la acción.",
+   "Correcta: sin recurso, la acción no es verificable."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-006",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "El recurso R3 de la empresa ficticia Aguja Norte muestra un saldo de caja negativo y dependencia de un único cliente. ¿Qué prioridad es más coherente para el año 1?",
+  "options": [
+   "Abrir tres sedes nuevas cuanto antes para aumentar las ventas.",
+   "Estabilizar la caja y diversificar clientes antes de invertir en expansión.",
+   "Lanzar una campaña masiva de publicidad en televisión nacional.",
+   "Esperar al año 4 para ocuparse del problema de liquidez."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: agravaría el déficit de caja.",
+   "Correcta: prioriza lo urgente y aplica los datos.",
+   "Incorrecta: consume efectivo que no hay.",
+   "Incorrecta: pospone un problema urgente."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-007",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Un plan ficticio propone una campaña masiva de ventas en el año 1 y ampliar la capacidad de producción en el año 3. ¿Cuál es la falla de secuenciación?",
+  "options": [
+   "La demanda generada no podrá atenderse en los años 1 y 2, con retrasos e insatisfacción.",
+   "La campaña debió hacerse en el año 5, al final del plan.",
+   "Ampliar la capacidad de producción nunca es necesario en un plan.",
+   "El plan no tiene ninguna falla, porque ambas acciones aparecen en él."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: la acción de marketing depende de la capacidad.",
+   "Incorrecta: no hay razón para esa fecha.",
+   "Incorrecta: el caso muestra lo contrario.",
+   "Incorrecta: el orden importa tanto como incluir las acciones."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-008",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Una organización ficticia dispone de un presupuesto de US$ 25 000 por año. ¿Cuál de estas acciones es la más realista?",
+  "options": [
+   "Una campaña nacional en televisión.",
+   "Construir una fábrica con maquinaria importada.",
+   "Contratar a 40 empleados con sueldo fijo.",
+   "Un piloto en dos comunidades con voluntarios y materiales de bajo costo."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: supera el presupuesto.",
+   "Incorrecta: requiere inversión mucho mayor.",
+   "Incorrecta: no se podría pagar con ese presupuesto.",
+   "Correcta: es proporcional al presupuesto."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-009",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "El objetivo de una acción del plan es reducir la rotación de personal. ¿Qué KPI es el más adecuado?",
+  "options": [
+   "El número de seguidores en redes sociales.",
+   "La tasa de rotación anual, de 35 % a 20 % en dos años.",
+   "Las ventas anuales en unidades.",
+   "El precio medio del producto."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: mide alcance de marketing.",
+   "Correcta: mide exactamente el objetivo.",
+   "Incorrecta: no mide la rotación.",
+   "Incorrecta: no está relacionado con el objetivo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-010",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Justificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "¿Qué justificación de una acción del plan es la más sólida?",
+  "options": [
+   "Se capacitará a los vendedores en el año 1 porque capacitar siempre mejora los resultados.",
+   "Se capacitará a los vendedores porque los competidores de la empresa también lo hacen.",
+   "Se capacitará a los vendedores en el año 1 porque R3 muestra que el 60 % de las quejas se debe a información equivocada.",
+   "Se capacitará a los vendedores porque el gerente general lo prefiere así."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: no ofrece razones ni evidencia.",
+   "Incorrecta: justificación débil sin datos del caso.",
+   "Correcta: usa evidencia, causa y teoría.",
+   "Incorrecta: es una preferencia personal."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-011",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Sugerir",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "El plan depende de un único proveedor de arcilla para la cerámica social ficticia Barro Vivo. ¿Qué contingencia es razonable?",
+  "options": [
+   "Calificar a un segundo proveedor en el año 1 y mantener una reserva de arcilla.",
+   "No hacer nada, porque el proveedor actual siempre cumplirá sus entregas.",
+   "Cerrar el taller si el proveedor llega a fallar en una entrega.",
+   "Subir el precio al cliente final en cualquier circunstancia."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: reduce la dependencia antes de que ocurra el problema.",
+   "Incorrecta: ignora el riesgo.",
+   "Incorrecta: no es una contingencia, es una renuncia.",
+   "Incorrecta: no resuelve la falta de materia prima."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-012",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Un plan ficticio presenta una acción por año sin relacionarlas entre sí. ¿Qué mejora elevaría más el criterio D (secuenciación)?",
+  "options": [
+   "Incluir más acciones en cada año, sin explicar cómo se relacionan.",
+   "Eliminar el año 5 del plan para que resulte más breve y ordenado.",
+   "Copiar fragmentos de los recursos para dar más contexto.",
+   "Explicar las dependencias entre acciones y por qué cada una va antes o después."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: más acciones no mejoran la secuencia.",
+   "Incorrecta: el enunciado pide cinco años.",
+   "Incorrecta: no mejora el orden y afecta el criterio A.",
+   "Correcta: el criterio D valora un orden coherente justificado."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-013",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "Un plan propone, en el año 1, abrir tres sucursales y bajar los precios un 30 %, aunque el caso muestra flujo de caja negativo. ¿Cuál es la principal incoherencia?",
+  "options": [
+   "Bajar precios nunca influye en los ingresos.",
+   "Abrir sucursales es siempre una mala estrategia.",
+   "El plan es coherente, porque más sucursales siempre equilibran la caja.",
+   "Las acciones simultáneas y costosas contradicen la restricción de caja descrita en el caso."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: sí influye, y de forma negativa en este caso.",
+   "Incorrecta: puede ser útil, pero no sin financiación.",
+   "Incorrecta: aumentan los costos y el déficit.",
+   "Correcta: no es viable con la liquidez presentada."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-014",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Justificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "¿Qué decisión demuestra mejor que una acción depende de aprendizajes previos del plan?",
+  "options": [
+   "Ampliar a todas las comunidades del país en el año 1 sin piloto.",
+   "Ampliar a una tercera comunidad en el año 3 solo si el piloto del año 2 cumple los KPI definidos.",
+   "Mantener el plan sin revisarlo aunque los resultados sean malos.",
+   "Cambiar el producto cada año sin medir resultados."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no usa información previa.",
+   "Correcta: establece una condición basada en resultados.",
+   "Incorrecta: ignora el aprendizaje.",
+   "Incorrecta: no hay evaluación previa."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P304-015",
+  "block": "P3-04",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, pregunta 3"
+  ],
+  "stem": "¿Cuál es la mejor estructura para una respuesta de 17 puntos?",
+  "options": [
+   "Diagnóstico con evidencia, acciones anuales justificadas con herramientas, indicadores, riesgos y evaluación de impactos.",
+   "Una tabla de años con acciones y fechas, sin justificar ninguna de ellas.",
+   "Una lista de teorías y herramientas sin conexión con el caso concreto.",
+   "Una copia resumida de todos los recursos del caso en el mismo orden."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: cubre A, B, C y D.",
+   "Incorrecta: no argumenta ni evalúa.",
+   "Incorrecta: afecta A y B.",
+   "Incorrecta: no aporta decisiones propias."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-001",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Cuál de las siguientes frases es una evaluación y no una simple descripción?",
+  "options": [
+   "Abrir otra sede podría elevar las ventas un 30 %, pero el préstamo comprometería la liquidez; conviene esperar a la fase 2.",
+   "La empresa tiene tres talleres, 40 empleados y presencia en dos regiones del país.",
+   "La sede nueva abriría en el año 3 y tendría veinte empleados nuevos.",
+   "Las ventas fueron de S/ 500 000 el año pasado, un 8 % más que antes."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: pondera ventajas y riesgos y llega a una decisión.",
+   "Incorrecta: describe hechos.",
+   "Incorrecta: describe una acción sin valorarla.",
+   "Incorrecta: solo reporta un dato."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-002",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "En la Pregunta 3, ¿qué criterio premia valorar el impacto esperado en las distintas áreas y las relaciones entre ellas?",
+  "options": [
+   "Criterio C (Evaluación).",
+   "Criterio A (Uso del material).",
+   "Criterio B (Herramientas y teorías).",
+   "Criterio D (Secuenciación)."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: evalúa impactos, interrelaciones, riesgos y viabilidad.",
+   "Incorrecta: valora cómo se usan los recursos.",
+   "Incorrecta: valora la selección y aplicación de herramientas.",
+   "Incorrecta: valora el orden y la coherencia del plan."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-003",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "Un alumno cita «(R3)» después de cada frase sin explicar qué dice el recurso ni cómo apoya su decisión. ¿Qué criterio se ve más afectado?",
+  "options": [
+   "Criterio B (Herramientas y teorías).",
+   "Criterio C (Evaluación).",
+   "Criterio D (Secuenciación).",
+   "Criterio A (Uso del material)."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: no se trata de la herramienta.",
+   "Incorrecta: afecta menos directamente que el uso del material.",
+   "Incorrecta: el orden de las acciones no se ve alterado por las citas.",
+   "Correcta: mencionar recursos sin explicarlos no es usarlos eficazmente."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-004",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "En la Pregunta 3 (17 puntos), ¿qué criterio tiene la puntuación máxima más alta?",
+  "options": [
+   "Criterio C (Evaluación), con 6 puntos.",
+   "Criterio A, con 6 puntos.",
+   "Criterio B, con 6 puntos.",
+   "Criterio D, con 6 puntos."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: A vale 4, B vale 4, C vale 6 y D vale 3.",
+   "Incorrecta: A vale 4.",
+   "Incorrecta: B vale 4.",
+   "Incorrecta: D vale 3."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-005",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE2",
+  "term": "Sugerir",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué acción ayuda más a sostener el impacto social de una empresa social a largo plazo?",
+  "options": [
+   "Depender únicamente de las donaciones de un solo benefactor privado.",
+   "Diseñar un modelo de ingresos que cubra los costos y reinvierta parte del beneficio, midiendo un indicador social.",
+   "Maximizar el beneficio y eliminar los precios accesibles para los usuarios.",
+   "Crecer lo más rápido posible sin medir los resultados sociales."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: si se retira, el servicio se detiene.",
+   "Correcta: combina viabilidad económica y seguimiento del impacto.",
+   "Incorrecta: se pierde el objetivo social.",
+   "Incorrecta: no hay forma de saber si se mantiene el impacto."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-006",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué frase reconoce mejor las relaciones entre áreas al evaluar una rebaja de precios?",
+  "options": [
+   "Atrae clientes (marketing), reduce el margen (finanzas) y exige producir más (operaciones).",
+   "La rebaja es solo una decisión de marketing, sin consecuencias para otras áreas.",
+   "La rebaja no afecta a ninguna otra área de la empresa.",
+   "La rebaja afecta únicamente a finanzas, por la caída del margen."
+  ],
+  "answer": 0,
+  "explain": [
+   "Correcta: vincula tres áreas.",
+   "Incorrecta: ignora otras áreas.",
+   "Incorrecta: afecta a margen y producción.",
+   "Incorrecta: omite el efecto sobre clientes y operaciones."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-007",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Cuál es una limitación legítima de una propuesta?",
+  "options": [
+   "El plan es tan sólido que no tiene ninguna limitación.",
+   "El documento del plan es largo y ocupa varias páginas.",
+   "El plan abarca un horizonte de cinco años, como pide el enunciado.",
+   "La estimación de demanda se basa en una sola encuesta de 60 personas y puede no ser representativa."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: no reconoce límites.",
+   "Incorrecta: la extensión no es una limitación del contenido.",
+   "Incorrecta: eso es requisito, no limitación.",
+   "Correcta: es una restricción concreta de los datos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-008",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Recomendar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "Un recurso presenta dos opciones: A (expandirse a otra región con préstamo) y B (consolidar la región actual). ¿Qué método es el mejor para recomendar una de ellas?",
+  "options": [
+   "Elegir la que suene más ambiciosa y atractiva para los inversores.",
+   "Enumerar solo las ventajas de ambas opciones y elegir la mayor lista.",
+   "Elegir siempre la opción más barata sin analizar sus efectos.",
+   "Comparar las consecuencias en varias áreas, valorar riesgos y justificar la elección."
+  ],
+  "answer": 3,
+  "explain": [
+   "Incorrecta: no hay justificación.",
+   "Incorrecta: falta valorar costos y riesgos.",
+   "Incorrecta: el costo no es el único criterio.",
+   "Correcta: es una evaluación argumentada."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-009",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué enunciado evalúa mejor el impacto sobre partes interesadas?",
+  "options": [
+   "Los agricultores y los transportistas son partes interesadas del proyecto.",
+   "Todos los grupos saldrán beneficiados por igual con el proyecto.",
+   "Los agricultores ganarían ingresos estables, pero los transportistas podrían perder rutas.",
+   "Los transportistas no importan para decidir sobre el proyecto."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: se limita a nombrarlos.",
+   "Incorrecta: no es realista ni se justifica.",
+   "Correcta: valora efectos positivos y negativos en grupos distintos.",
+   "Incorrecta: ignora a un grupo afectado."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-010",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué frase aplica eficazmente una herramienta para sustentar una decisión (criterio B)?",
+  "options": [
+   "Se presenta la matriz de Ansoff en el anexo del documento.",
+   "Con 12 % de cuota en un mercado que crece, Ansoff sugiere penetración, que exige menos inversión.",
+   "Ansoff es una herramienta que tiene cuatro cuadrantes de crecimiento.",
+   "Se usará Ansoff porque es una herramienta muy conocida en clase."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no la usa.",
+   "Correcta: selecciona la herramienta, usa datos y deriva una decisión.",
+   "Incorrecta: solo la define.",
+   "Incorrecta: no justifica el uso."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-011",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE3",
+  "term": "Recomendar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué conclusión es más sólida?",
+  "options": [
+   "Se recomienda cualquiera de las dos opciones, ambas son buenas.",
+   "Se recomienda B: protege la liquidez, mantiene la calidad actual y permite expandirse en el año 4 si se cumplen los KPI.",
+   "Se recomienda la opción B porque resulta más conveniente para todos.",
+   "Se repite el resumen de los recursos sin tomar ninguna decisión."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no toma una decisión.",
+   "Correcta: recomienda, justifica y deja condiciones.",
+   "Incorrecta: no hay justificación.",
+   "Incorrecta: no concluye."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-012",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "Un alumno ordena perfectamente cinco años de acciones, pero nunca evalúa su impacto, ventajas ni riesgos. ¿Qué resultado es más probable?",
+  "options": [
+   "Alta en C (evaluación) y baja en D (secuenciación).",
+   "Alta en todos los criterios, porque el plan está ordenado.",
+   "Relativamente alta en D (secuenciación) y baja en C (evaluación).",
+   "Baja solo en el criterio B, por no usar herramientas."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: se invierte la situación.",
+   "Incorrecta: falta evaluación.",
+   "Correcta: el orden es bueno, pero faltan valoraciones.",
+   "Incorrecta: el caso no habla de herramientas."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-013",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "Subsidiar el precio del producto atrae más usuarios vulnerables, pero reduce el margen y amenaza la sostenibilidad. ¿Cuál es la mejor evaluación?",
+  "options": [
+   "Dice que el subsidio es bueno porque ayuda a los más vulnerables.",
+   "Pondera el alcance social frente a la presión sobre el margen y propone un subsidio parcial.",
+   "Dice que el subsidio es malo porque reduce el margen de la empresa.",
+   "Describe el subsidio y sus cifras sin dar ninguna opinión sobre él."
+  ],
+  "answer": 1,
+  "explain": [
+   "Incorrecta: no considera el costo.",
+   "Correcta: pondera la compensación y propone una salida.",
+   "Incorrecta: no valora el beneficio social.",
+   "Incorrecta: no evalúa."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-014",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Evaluar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué tratamiento de un riesgo es evaluativo?",
+  "options": [
+   "Hay riesgos en el plan, pero se resolverán con el tiempo y esfuerzo.",
+   "Ningún plan bien hecho tiene riesgos que valga la pena mencionar.",
+   "Si el donante principal se retira, se pierde el 40 % del presupuesto; se mitigaría con otros financiadores.",
+   "Se enumeran los riesgos del plan sin explicar cuál sería su efecto."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: es una afirmación sin análisis.",
+   "Incorrecta: es irreal.",
+   "Correcta: cuantifica el impacto y propone una mitigación.",
+   "Incorrecta: no valora las consecuencias."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P305-015",
+  "block": "P3-05",
+  "paper": "P3",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE3",
+  "term": "Recomendar",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3, criterios A–D"
+  ],
+  "stem": "¿Qué recomendación final equilibra mejor los límites del plan y la sostenibilidad del impacto social?",
+  "options": [
+   "Aprobar el plan completo sin revisiones, porque la demanda está garantizada.",
+   "Rechazar el plan completo por tener algún riesgo, aunque sea manejable.",
+   "Aprobar la fase 1 con indicadores sociales y financieros, revisar antes de ampliar y reconocer que la demanda es incierta.",
+   "Aprobar el plan y olvidarse del impacto social para priorizar utilidades."
+  ],
+  "answer": 2,
+  "explain": [
+   "Incorrecta: afirma certezas que no existen.",
+   "Incorrecta: todo plan tiene riesgos que pueden gestionarse.",
+   "Correcta: es condicionada, mide y reconoce límites.",
+   "Incorrecta: desvirtúa la misión."
+  ],
+  "school": false
+ }
+]

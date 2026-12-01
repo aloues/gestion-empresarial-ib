@@ -1,0 +1,2364 @@
+[
+ {
+  "id": "P1-01",
+  "paper": "P1",
+  "title": "Fuentes de financiación y flujo de caja",
+  "icon": "coins",
+  "thirty": "Toda empresa necesita dinero para comprar activos (CAPEX) y para operar cada día (OPEX). Ese dinero puede venir de dentro (fondos personales, beneficio retenido, venta de activos) o de fuera (capital social, préstamos, sobregiros, crédito comercial, leasing, crowdfunding, ángeles, microfinanzas, hipotecas). El flujo de caja muestra mes a mes si habrá efectivo suficiente: una empresa puede ser rentable y aun así quedarse sin liquidez.",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 1–3",
+   "Unidad 3 (diapositivas de clase: CAPEX y OPEX), pp. 5–7",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)",
+   "ext: Guía IB de Gestión Empresarial, 3.1–3.2 fuentes de financiación (no verificado en línea)"
+  ],
+  "lessons": [
+   {
+    "id": "P1-01-L1",
+    "title": "Para qué necesita dinero una empresa: CAPEX y OPEX",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "Toda empresa necesita **capital** (*capital*): dinero que se invierte para comprar activos, pagar las cuentas del día a día y asumir el riesgo de crecer. Las **finanzas** son el proceso mediante el cual una persona o una organización capta y usa esos fondos. Antes de preguntar «¿de dónde saco el dinero?», conviene preguntar «¿para qué lo quiero?»."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Poner en marcha o ampliar** el negocio (local, maquinaria, nueva sucursal).",
+       "**Pagar los gastos cotidianos**: salarios, materias primas, combustible, alquiler.",
+       "**Recompensar a los propietarios** por el riesgo asumido (dividendos).",
+       "**Pagar impuestos** y cumplir obligaciones con terceros."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Los gastos se dividen en dos grandes familias. El **gasto de capital** o CAPEX (*capital expenditure*) es dinero invertido en activos no corrientes que durarán varios años: un horno industrial, un camión, un local. Trae beneficios a largo plazo y aparece en el balance. El **gasto de ingresos** u OPEX (*revenue expenditure*, también llamado gasto operativo) es el dinero que mantiene el negocio funcionando hoy: harina, sueldos, electricidad, mantenimiento. Es recurrente y aparece en el estado de resultados."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Gasto de capital (CAPEX)",
+       "Gasto de ingresos (OPEX)"
+      ],
+      "rows": [
+       [
+        "Qué compra",
+        "Activos no corrientes que se usarán durante años",
+        "Recursos que se consumen en el día a día"
+       ],
+       [
+        "Horizonte",
+        "Largo plazo",
+        "Corto plazo, se repite"
+       ],
+       [
+        "Dónde se registra",
+        "Balance (activo no corriente)",
+        "Estado de resultados (gasto)"
+       ],
+       [
+        "Ejemplos",
+        "Horno nuevo, camioneta de reparto, remodelar el local",
+        "Harina, sueldos, luz, mantenimiento del horno, alquiler"
+       ],
+       [
+        "Motivos típicos",
+        "Aumentar capacidad, reemplazar un activo, cumplir una norma ambiental",
+        "Mantener la operación diaria"
+       ]
+      ],
+      "caption": "Dos formas de gastar: no se mezclan en el examen."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Panadería Quillay",
+      "x": "Panadería Quillay compra un horno de convección por S/ 18 000 (CAPEX: durará unos diez años) y ese mismo mes paga S/ 3 200 de harina y levadura (OPEX: se consume y hay que repetirlo). Si además paga S/ 150 por reparar una pieza del horno viejo, eso es OPEX porque solo lo mantiene en uso; no aumenta su vida ni su capacidad."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Truco de clasificación",
+      "x": "Pregúntate: «¿esto aumenta o renueva un activo que usaré varios años, o se gasta en la operación de este período?». Reparar o mantener = OPEX. Comprar o ampliar = CAPEX."
+     }
+    ],
+    "limits": "Hay casos frontera: un gasto de investigación y desarrollo o una gran campaña de publicidad se pagan una vez pero no siempre se registran como activo. En el examen, justifica la clasificación con una frase y evita afirmaciones absolutas.",
+    "check": [
+     {
+      "q": "Una empresa de transporte paga el cambio de neumáticos de sus camiones (mantenimiento). ¿Qué tipo de gasto es?",
+      "options": [
+       "Gasto de capital, porque los camiones son activos",
+       "Gasto de ingresos, porque mantiene el activo funcionando",
+       "Gasto de capital, porque el monto es grande",
+       "Fuente de financiación a largo plazo"
+      ],
+      "answer": 1,
+      "why": "Mantener un activo sin ampliarlo ni sustituirlo es gasto de ingresos (OPEX)."
+     },
+     {
+      "q": "¿Cuál de estas es una razón típica para un gasto de capital?",
+      "options": [
+       "Pagar los salarios del mes",
+       "Comprar suministros de oficina",
+       "Aumentar la capacidad de producción comprando maquinaria",
+       "Pagar la factura telefónica"
+      ],
+      "answer": 2,
+      "why": "Ampliar la capacidad con maquinaria es inversión en activos no corrientes: CAPEX. Las demás son gastos operativos."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L2",
+    "title": "Fuentes internas y externas de financiación",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Una **fuente de financiación** (*source of finance*) es el origen del dinero que usa la empresa. Se clasifican según vengan de dentro o de fuera de ella. Las **fuentes internas** se generan dentro de la propia empresa o de su dueño; las **fuentes externas** provienen de personas u organizaciones ajenas."
+     },
+     {
+      "t": "diagram",
+      "id": "finance-sources"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Fuente",
+       "Tipo",
+       "Qué es",
+       "Idea clave"
+      ],
+      "rows": [
+       [
+        "Fondos personales",
+        "Interna",
+        "Ahorros del propietario",
+        "Sin deuda, pero el riesgo personal es total y el monto suele ser pequeño"
+       ],
+       [
+        "Beneficio retenido",
+        "Interna",
+        "Utilidad no repartida que se reinvierte",
+        "Sin intereses; solo existe si la empresa ya gana dinero"
+       ],
+       [
+        "Venta de activos",
+        "Interna",
+        "Vender maquinaria o terrenos que no se usan",
+        "Rápida, pero se pierde el activo; sirve una sola vez"
+       ],
+       [
+        "Capital social",
+        "Externa",
+        "Dinero de socios o accionistas a cambio de propiedad",
+        "No se devuelve, pero el dueño pierde control y reparte beneficios"
+       ],
+       [
+        "Capital de préstamo (préstamo bancario)",
+        "Externa",
+        "Dinero prestado que se devuelve con intereses",
+        "Mantiene el control; obliga a pagar cuotas aunque no haya beneficios"
+       ],
+       [
+        "Sobregiro",
+        "Externa",
+        "Gastar más de lo que hay en la cuenta, con límite pactado",
+        "Inmediato y flexible, con intereses altos"
+       ],
+       [
+        "Crédito comercial",
+        "Externa",
+        "Pagar al proveedor después (por ejemplo, a 30 días)",
+        "Sin intereses directos, pero depende de la confianza del proveedor"
+       ],
+       [
+        "Arrendamiento (leasing)",
+        "Externa",
+        "Usar un activo pagando cuotas, sin comprarlo de golpe",
+        "Evita un gran desembolso inicial; el costo total suele ser mayor"
+       ],
+       [
+        "Crowdfunding (financiamiento colectivo)",
+        "Externa",
+        "Muchas personas aportan montos pequeños, vía plataformas",
+        "Valida la idea y no exige garantías; no asegura llegar a la meta"
+       ],
+       [
+        "Inversionistas ángeles",
+        "Externa",
+        "Personas con capital y experiencia que invierten en empresas jóvenes",
+        "Aportan dinero y consejos, pero piden participación"
+       ],
+       [
+        "Microfinanzas",
+        "Externa",
+        "Préstamos pequeños a emprendedores sin acceso al banco",
+        "Accesibles; las tasas pueden ser altas"
+       ],
+       [
+        "Hipoteca",
+        "Externa",
+        "Préstamo a largo plazo con un inmueble como garantía",
+        "Cuotas más bajas por plazo largo; si no se paga, se pierde el inmueble"
+       ]
+      ],
+      "caption": "Las doce fuentes que debes dominar."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Taller Inti",
+      "x": "El Taller Inti, de bicicletas eléctricas, necesita S/ 40 000 para una soldadora robótica. Tiene S/ 12 000 de beneficio retenido (interna), vende un torno antiguo por S/ 5 000 (interna) y pide un préstamo de S/ 23 000 (externa). Suma exactamente S/ 40 000: 12 000 + 5 000 + 23 000."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Define bien",
+      "x": "Fuente interna: dinero generado dentro de la empresa o aportado por su propietario. Fuente externa: dinero que proviene de fuera de la empresa. Para dos puntos, añade un ejemplo de cada una."
+     }
+    ],
+    "limits": "Ninguna fuente es la mejor en abstracto. Las internas están limitadas por lo que la empresa ya tiene; las externas tienen costos y condiciones. Una empresa recién creada casi no tiene beneficio retenido.",
+    "check": [
+     {
+      "q": "¿Cuál es una fuente INTERNA de financiación?",
+      "options": [
+       "Sobregiro",
+       "Crédito comercial",
+       "Beneficio retenido",
+       "Inversionistas ángeles"
+      ],
+      "answer": 2,
+      "why": "El beneficio retenido se genera dentro de la empresa. Las demás vienen de terceros."
+     },
+     {
+      "q": "Una empresa consigue pequeños aportes de cientos de personas mediante una plataforma en línea. Esto se llama…",
+      "options": [
+       "Microfinanzas",
+       "Crowdfunding",
+       "Arrendamiento",
+       "Hipoteca"
+      ],
+      "answer": 1,
+      "why": "Muchas personas aportan montos pequeños: financiamiento colectivo."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L3",
+    "title": "Corto vs largo plazo y cómo elegir la fuente adecuada",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Además de interna o externa, importa el **plazo**. Las fuentes de **corto plazo** se devuelven en menos de un año (aprox.) y sirven para necesidades temporales de caja, como pagar a proveedores. Las de **largo plazo** se mantienen años y financian inversiones grandes. Regla de oro: **financia activos de larga vida con fuentes de largo plazo** y necesidades temporales con corto plazo. Las listas siguientes son orientativas: fuentes como los fondos personales, la venta de activos, las microfinanzas, el crowdfunding o el leasing pueden ser de corto o de largo plazo según las condiciones concretas del caso."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Típicamente corto plazo",
+       "items": [
+        "Sobregiro",
+        "Crédito comercial"
+       ]
+      },
+      "b": {
+       "title": "Típicamente largo plazo",
+       "items": [
+        "Capital social",
+        "Beneficio retenido",
+        "Préstamo bancario a varios años",
+        "Hipoteca",
+        "Arrendamiento (leasing) a varios años",
+        "Inversionistas ángeles"
+       ]
+      }
+     },
+     {
+      "t": "p",
+      "x": "Para recomendar una fuente en el examen, compara siempre con **criterios** y conecta cada uno con el caso:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Pregunta que debes hacerte"
+      ],
+      "rows": [
+       [
+        "Costo",
+        "¿Cuántos intereses, comisiones o beneficios cedidos implica?"
+       ],
+       [
+        "Rapidez",
+        "¿Cuánto tarda en llegar el dinero? ¿Es una urgencia?"
+       ],
+       [
+        "Control",
+        "¿El propietario debe ceder parte de la propiedad o de las decisiones?"
+       ],
+       [
+        "Riesgo",
+        "¿Hay garantías? ¿Qué pasa si el negocio no genera lo previsto?"
+       ],
+       [
+        "Disponibilidad",
+        "¿La empresa puede acceder a ella (historial, edad, garantías)?"
+       ],
+       [
+        "Tamaño y forma jurídica",
+        "¿Es una empresa unipersonal, una sociedad o una empresa que cotiza en bolsa? El capital social (acciones) exige una sociedad; vender acciones al público general solo lo hacen las que cotizan en bolsa."
+       ]
+      ]
+     },
+     {
+      "t": "proscons",
+      "title": "Préstamo bancario para comprar maquinaria",
+      "pros": [
+       "El propietario conserva el control de la empresa",
+       "Intereses y plazos conocidos: fácil de planificar",
+       "Plazo largo acorde con la vida de la máquina"
+      ],
+      "cons": [
+       "Hay que pagar cuotas aunque las ventas bajen",
+       "Exige garantías e historial",
+       "Los intereses encarecen la inversión"
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Dulces Aymara",
+      "x": "Dulces Aymara es un negocio familiar con tres años de vida, sin socios. Necesita S/ 6 000 en dos semanas para materia prima antes de una temporada alta. Un préstamo bancario tarda seis semanas; un sobregiro es inmediato aunque más caro; el crédito comercial a 30 días con su proveedor no cuesta intereses. Recomendación razonada: pedir crédito comercial y, si no basta, usar el sobregiro por unos días. Es rápido, de corto plazo y evita ceder control. Un socio inversionista sería excesivo para una necesidad temporal."
+     }
+    ],
+    "limits": "Los límites entre corto y largo plazo dependen del contrato concreto: un leasing puede durar meses o años. Léelo del caso y no lo asumas. Tampoco hay una opción siempre correcta: una fuente barata pero lenta no sirve si la necesidad es urgente.",
+    "check": [
+     {
+      "q": "Una tienda necesita cubrir un déficit temporal de caja durante una semana. ¿Cuál es la fuente más adecuada?",
+      "options": [
+       "Emitir capital social",
+       "Hipoteca a 20 años",
+       "Sobregiro",
+       "Venta del local"
+      ],
+      "answer": 2,
+      "why": "El sobregiro es rápido y de corto plazo, ideal para un déficit puntual. Las otras opciones son pesadas o definitivas."
+     },
+     {
+      "q": "¿Qué criterio destaca más al comparar capital social con un préstamo bancario?",
+      "options": [
+       "Que el préstamo no devuelve nada",
+       "Que el capital social implica ceder control y beneficios, el préstamo no",
+       "Que el capital social siempre es más rápido",
+       "Que ambos son fuentes internas"
+      ],
+      "answer": 1,
+      "why": "Con capital social entran nuevos propietarios que comparten decisiones y beneficios; con préstamo el control se mantiene pero hay deuda."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L4",
+    "title": "Flujo de caja: entradas, salidas y saldos",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "El **flujo de caja** (*cash flow*) es el movimiento de dinero que entra y sale de la empresa en un período. Un **pronóstico de flujo de caja** (*cash-flow forecast*) estima ese movimiento a futuro, normalmente mes a mes, para anticipar si habrá dinero suficiente. Se trabaja con **dinero que realmente se cobra o se paga**, no con ventas hechas ni facturas pendientes."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Entradas de efectivo** (*cash inflows*): ventas al contado, cobros a clientes, préstamos recibidos, aportes de capital, venta de activos.",
+       "**Salidas de efectivo** (*cash outflows*): compra de materiales, sueldos, alquiler, pago de préstamos, compra de maquinaria, impuestos.",
+       "**Saldo inicial** (*opening balance*): el efectivo con que comienza el mes.",
+       "**Saldo final** (*closing balance*): el efectivo con que termina el mes."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Las tres fórmulas que debes saber",
+      "x": "**Flujo neto** (*net cash flow*) = entradas − salidas. **Saldo final** = saldo inicial + flujo neto. **Saldo inicial del mes siguiente** = saldo final del mes anterior."
+     },
+     {
+      "t": "diagram",
+      "id": "cashflow"
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: enero en Panadería Quillay",
+      "x": "Quillay empieza enero con S/ 8 000. Ese mes entran S/ 30 000 y salen S/ 34 000. Flujo neto = 30 000 − 34 000 = −4 000. Saldo final = 8 000 + (−4 000) = 4 000. El saldo final de enero (S/ 4 000) es el saldo inicial de febrero."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Error muy común",
+      "x": "El flujo neto no es el saldo. El flujo neto mide solo lo que pasó **en el mes**; el saldo acumula lo que había antes. Un mes con flujo neto positivo puede terminar con saldo negativo si arrastraba un gran déficit."
+     }
+    ],
+    "limits": "El flujo de caja solo muestra dinero en movimiento. No dice si la empresa es rentable ni cuánto vale, y no incluye costos que no son salidas de efectivo (como la depreciación) ni ventas todavía no cobradas.",
+    "check": [
+     {
+      "q": "Una empresa inicia el mes con S/ 5 000, recibe S/ 12 000 y paga S/ 14 500. ¿Cuál es su saldo final?",
+      "options": [
+       "S/ 2 500",
+       "−S/ 2 500",
+       "S/ 2 000",
+       "S/ 31 500"
+      ],
+      "answer": 0,
+      "why": "Flujo neto = 12 000 − 14 500 = −2 500. Saldo final = 5 000 + (−2 500) = 2 500."
+     },
+     {
+      "q": "El saldo inicial de marzo es igual a…",
+      "options": [
+       "Las entradas de marzo",
+       "El flujo neto de febrero",
+       "El saldo final de febrero",
+       "El beneficio de febrero"
+      ],
+      "answer": 2,
+      "why": "El saldo final de un mes pasa a ser el saldo inicial del siguiente."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L5",
+    "title": "Tabla de varios períodos, déficit y cómo corregirlo",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Un flujo de caja real se presenta como una tabla de varios meses. Fíjate en el patrón: cada columna es un mes y la última fila de uno alimenta la primera del siguiente. Aquí la tabla de Panadería Quillay (S/):"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Mes",
+       "Saldo inicial",
+       "Entradas",
+       "Salidas",
+       "Flujo neto",
+       "Saldo final"
+      ],
+      "rows": [
+       [
+        "Enero",
+        "8 000",
+        "30 000",
+        "34 000",
+        "−4 000",
+        "4 000"
+       ],
+       [
+        "Febrero",
+        "4 000",
+        "28 000",
+        "36 000",
+        "−8 000",
+        "−4 000"
+       ],
+       [
+        "Marzo",
+        "−4 000",
+        "40 000",
+        "30 000",
+        "10 000",
+        "6 000"
+       ],
+       [
+        "Abril",
+        "6 000",
+        "35 000",
+        "31 000",
+        "4 000",
+        "10 000"
+       ]
+      ],
+      "caption": "Febrero termina con saldo negativo: un déficit de caja."
+     },
+     {
+      "t": "p",
+      "x": "Lectura: aunque febrero es el mes con mayor salida de efectivo, el problema no es solo de febrero. En enero ya se había gastado más de lo recibido, y en febrero el déficit se profundiza hasta −S/ 4 000. Un **déficit de caja** (*cash deficit*) significa que la empresa no tendría dinero para pagar sus obligaciones inmediatas."
+     },
+     {
+      "t": "p",
+      "x": "¿Qué se puede hacer? Hay dos grandes caminos: **conseguir más entradas o anticiparlas**, y **reducir o retrasar salidas**. Cada acción tiene un costo:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Acción",
+       "Cómo ayuda",
+       "Costo o riesgo"
+      ],
+      "rows": [
+       [
+        "Pedir un sobregiro o un préstamo a corto plazo",
+        "Cubre el hueco de inmediato",
+        "Intereses; hay que devolverlo"
+       ],
+       [
+        "Negociar más plazo con proveedores (crédito comercial)",
+        "Retrasa las salidas",
+        "Pérdida de descuentos; riesgo de mala relación"
+       ],
+       [
+        "Cobrar antes a los clientes o pedir pago al contado",
+        "Adelanta las entradas",
+        "Puede perder clientes que quieren plazo"
+       ],
+       [
+        "Aplazar compras de capital",
+        "Evita una gran salida",
+        "Pospone mejoras o el crecimiento"
+       ],
+       [
+        "Vender activos que no se usan",
+        "Entrada inmediata",
+        "Se pierde el activo; solo sirve una vez"
+       ],
+       [
+        "Recortar gastos no esenciales",
+        "Reduce salidas",
+        "Puede afectar calidad o clima laboral"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Aplicando al caso Quillay",
+      "x": "Para evitar el déficit de −S/ 4 000 en febrero, Quillay negocia con su proveedor de harina pagar S/ 2 000 de las compras a 30 días (salidas de febrero: 34 000 en vez de 36 000) y pide un sobregiro de S/ 5 000 por unos días, que además devolvería en marzo. Febrero cerraría en −4 000 + 2 000 = −2 000 antes del sobregiro, y en 3 000 con el sobregiro. El problema desaparece, pero el sobregiro tiene intereses y los S/ 2 000 aplazados son una salida que aparecerá en marzo."
+     }
+    ],
+    "limits": "Corregir un déficit mueve el problema en el tiempo si no se ataca su causa. Aplazar pagos solo funciona mientras el proveedor acepte, y el sobregiro encarece. Además, la tabla es una previsión: si las ventas reales son menores, el déficit será mayor.",
+    "check": [
+     {
+      "q": "Una empresa tiene saldo inicial de S/ 3 000, entradas de S/ 9 000 y salidas de S/ 15 000. ¿Qué ocurre?",
+      "options": [
+       "Saldo final de S/ 3 000",
+       "Saldo final de −S/ 3 000: déficit de caja",
+       "Saldo final de S/ 9 000",
+       "Beneficio de S/ 6 000"
+      ],
+      "answer": 1,
+      "why": "Flujo neto = 9 000 − 15 000 = −6 000. Saldo final = 3 000 − 6 000 = −3 000: hay déficit."
+     },
+     {
+      "q": "¿Cuál de estas medidas ayuda a corregir un déficit adelantando entradas?",
+      "options": [
+       "Pedir a los clientes que paguen al contado",
+       "Comprar maquinaria con el sobregiro",
+       "Pagar antes a los proveedores",
+       "Contratar más personal"
+      ],
+      "answer": 0,
+      "why": "Cobrar al contado o antes adelanta el dinero que entra. Las otras acciones aumentan salidas."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L6",
+    "title": "Liquidez vs beneficio: por qué una empresa rentable puede quebrar",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "**Liquidez** (*liquidity*) es la capacidad de pagar las deudas a corto plazo con el efectivo disponible. **Beneficio** (*profit*) es la diferencia entre ingresos y costos. No son lo mismo, porque el beneficio se reconoce cuando se **vende**, mientras que la caja se mueve cuando se **cobra y se paga**."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Muebles Quillay",
+      "x": "En el mes 1, Muebles Quillay entrega pedidos por S/ 60 000 a una cadena de tiendas que pagará a 60 días. Ese mismo mes ya pagó S/ 45 000 en madera, sueldos y alquiler y empezó con S/ 10 000 en caja. Beneficio del mes = 60 000 − 45 000 = S/ 15 000 (la empresa es rentable). Pero la caja del mes 1 es: entradas 0, salidas 45 000, flujo neto −45 000, saldo final = 10 000 + (−45 000) = −35 000. Hay un déficit de S/ 35 000 aunque el negocio gane dinero. Si no consigue financiación a corto plazo para sueldos y proveedores, podría tener que cerrar. Cuando la cadena pague en el mes 3, entrarán S/ 60 000."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Beneficio",
+       "items": [
+        "Ingresos por ventas − costos",
+        "Se registra al vender, cobre o no",
+        "Mide la rentabilidad",
+        "Aparece en el estado de resultados"
+       ]
+      },
+      "b": {
+       "title": "Liquidez / flujo de caja",
+       "items": [
+        "Dinero que realmente entra y sale",
+        "Se registra al cobrar o pagar",
+        "Mide si se puede pagar a tiempo",
+        "Se prevé en el flujo de caja"
+       ]
+      }
+     },
+     {
+      "t": "p",
+      "x": "También ocurre lo inverso: una empresa con **pérdida** puede tener buena caja temporalmente. Imagina que otra firma pide un préstamo de S/ 100 000 y ese mes vende S/ 30 000 con costos de S/ 38 000. Tiene una pérdida de S/ 8 000, pero con S/ 5 000 iniciales cierra el mes con S/ 97 000 en caja. Esa caja es deuda, no ganancia."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Frase útil para el examen",
+      "x": "«La empresa es rentable pero tiene problemas de liquidez porque vende a crédito y paga sus costos al contado, por lo que sus salidas de efectivo se anticipan a sus entradas.»"
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Causas habituales de problemas de liquidez",
+      "x": "Vender a crédito con plazos largos, tener demasiadas existencias, comprar un activo grande de golpe, crecer demasiado rápido (necesitas pagar insumos antes de cobrar) o una caída estacional de ventas."
+     }
+    ],
+    "limits": "El ejemplo supone que los costos son salidas de efectivo inmediatas. En la práctica, parte de los costos se pagan después y algunos costos (como la depreciación) no son salidas de efectivo, por lo que las diferencias son más matizadas.",
+    "check": [
+     {
+      "q": "Una empresa vende por S/ 80 000 a crédito y no cobra nada este mes; paga S/ 50 000 de costos. ¿Cuál es el beneficio y cuál el flujo neto del mes?",
+      "options": [
+       "Beneficio 30 000 y flujo neto 30 000",
+       "Beneficio 30 000 y flujo neto −50 000",
+       "Beneficio −50 000 y flujo neto 30 000",
+       "Beneficio 80 000 y flujo neto 0"
+      ],
+      "answer": 1,
+      "why": "Beneficio = 80 000 − 50 000 = 30 000. Flujo neto = 0 − 50 000 = −50 000."
+     },
+     {
+      "q": "¿Por qué una empresa rentable puede tener problemas de liquidez?",
+      "options": [
+       "Porque sus ventas son altas",
+       "Porque cobra más tarde de lo que paga",
+       "Porque tiene beneficios",
+       "Porque no usa sobregiro"
+      ],
+      "answer": 1,
+      "why": "El desfase entre cobros y pagos puede dejar la caja sin dinero aunque haya beneficio."
+     }
+    ]
+   },
+   {
+    "id": "P1-01-L7",
+    "title": "Cómo leer y usar un flujo de caja en examen",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "En Prueba 1 verás una tabla de flujo de caja dentro del caso y deberás **calcular, interpretar y recomendar**. Sigue siempre este procedimiento de cinco pasos:"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Identifica las filas**: entradas, salidas, flujo neto, saldo inicial y saldo final. Comprueba qué falta (el caso suele ocultar una celda).",
+       "**Calcula con la fórmula**: escribe la fórmula y sustituye. Muestra el cálculo aunque solo pidan el número; así ganas el punto del método.",
+       "**Comprueba la continuidad**: el saldo final de un mes debe ser el saldo inicial del siguiente.",
+       "**Interpreta**: ¿en qué meses hay déficit? ¿Es temporal o estructural? ¿Qué lo causa (estacionalidad, compra de activo, cobros lentos)?",
+       "**Recomienda y justifica**: elige una fuente o medida (a corto o largo plazo) y apóyala con criterios y datos del caso."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo de interpretación (con la tabla de Quillay)",
+      "x": "«Panadería Quillay tendría un saldo final de −S/ 4 000 en febrero porque sus salidas (S/ 36 000) superan a sus entradas (S/ 28 000) en S/ 8 000, además de arrastrar un saldo bajo de enero. Como el déficit es temporal y en marzo el flujo neto vuelve a ser positivo (+S/ 10 000), un sobregiro a corto plazo sería más adecuado que un préstamo a largo plazo, que implicaría intereses durante años para un problema de un mes.»"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cuándo piden «justificar» o «recomendar»",
+      "x": "No basta con decir «pedir un préstamo». Debes indicar **por qué esa opción encaja** (plazo, costo, rapidez, control) y **qué sacrificas** respecto a la alternativa."
+     },
+     {
+      "t": "proscons",
+      "title": "Utilidad de un pronóstico de flujo de caja",
+      "pros": [
+       "Anticipa déficits y da tiempo para negociar con el banco",
+       "Ayuda a planificar compras y pagos",
+       "Los bancos suelen pedirlo para conceder créditos",
+       "Permite medir si las decisiones propuestas son viables"
+      ],
+      "cons": [
+       "Se basa en estimaciones que pueden fallar",
+       "Las ventas dependen de factores externos (competencia, clima, economía)",
+       "Es fácil subestimar costos o sobrestimar ventas",
+       "Los plazos de cobro de clientes pueden retrasarse",
+       "Si es poco realista, da una falsa sensación de seguridad"
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Limitaciones: úsalas con datos",
+      "x": "Si el caso dice que las ventas dependen de la temporada de lluvias o de un solo cliente, cita eso como razón por la que el pronóstico puede equivocarse. Una limitación genérica gana menos que una limitación anclada en el caso."
+     }
+    ],
+    "limits": "Un flujo de caja no mide la rentabilidad ni el valor de la empresa, y un solo mes de déficit no siempre es grave. Examina siempre el patrón de varios meses antes de recomendar.",
+    "check": [
+     {
+      "q": "¿Qué debes hacer al ver un saldo negativo en una tabla de flujo de caja?",
+      "options": [
+       "Ignorarlo porque es un pronóstico",
+       "Calcular el beneficio de la empresa",
+       "Identificar la causa y recomendar una medida justificada",
+       "Aumentar el capital social sin analizar"
+      ],
+      "answer": 2,
+      "why": "Hay que interpretar la causa y proponer una solución coherente con el plazo y el costo."
+     },
+     {
+      "q": "¿Cuál es una limitación válida de un pronóstico de flujo de caja?",
+      "options": [
+       "Que siempre es exacto",
+       "Que depende de estimaciones de ventas que pueden fallar",
+       "Que muestra el beneficio contable",
+       "Que no incluye salidas"
+      ],
+      "answer": 1,
+      "why": "Las estimaciones pueden ser erróneas por factores externos como cambios de demanda o competencia."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Panadería Quillay prevé un saldo final de −S/ 4 000 en febrero. Explique dos medidas que podría adoptar para corregir ese déficit. [4]",
+   "weak": "Quillay podría pedir un préstamo y vender más para tener más dinero. Así tendría menos problemas de caja.",
+   "strong": "Una medida es negociar con su proveedor de harina pagar S/ 2 000 de las compras a 30 días. Esto retrasa una salida de efectivo y reduce el déficit de febrero a −S/ 2 000, aunque el pago reaparecerá en marzo. Otra medida es pedir un sobregiro de S/ 5 000 por unos días, que es rápido y de corto plazo, adecuado porque el déficit es temporal y en marzo el flujo neto vuelve a ser positivo (+S/ 10 000); su desventaja es que genera intereses.",
+   "why": [
+    "La débil nombra medidas vagas («un préstamo», «vender más») sin explicar cómo afectan la caja.",
+    "La mejorada explica el mecanismo (retrasa una salida; cubre el hueco) y usa cifras del caso.",
+    "Gana puntos porque cada medida se identifica, se explica y se aplica a Quillay (patrón 2+2)."
+   ]
+  },
+  "typical2": {
+   "question": "Distinga entre beneficio y flujo de caja. Ilustre con un ejemplo. [4]",
+   "weak": "El beneficio es el dinero que gana una empresa y el flujo de caja es el dinero que tiene.",
+   "strong": "El beneficio es la diferencia entre ingresos por ventas y costos, y se registra cuando se vende, aunque el cliente no haya pagado. El flujo de caja registra el dinero que realmente entra y sale en el mes. Ejemplo: Muebles Quillay vendió S/ 60 000 a crédito a 60 días y pagó S/ 45 000 de costos; su beneficio es S/ 15 000, pero su flujo neto es −S/ 45 000 ese mes, por lo que puede tener problemas de liquidez aunque sea rentable.",
+   "why": [
+    "La débil mezcla los conceptos y no menciona el momento en que se registran.",
+    "La mejorada contrasta el criterio de registro (venta vs cobro) y lo demuestra con cifras.",
+    "El ejemplo numérico verifica que se comprende la diferencia y gana el punto de aplicación."
+   ]
+  },
+  "memo": [
+   "CAPEX = activos no corrientes, largo plazo, balance",
+   "OPEX = gasto operativo recurrente, estado de resultados",
+   "Internas: fondos personales, beneficio retenido, venta de activos",
+   "Externas: capital social, préstamos, sobregiro, crédito comercial, leasing, crowdfunding, ángeles, microfinanzas, hipoteca",
+   "Corto plazo: sobregiro y crédito comercial",
+   "Criterios: costo, rapidez, control, riesgo, disponibilidad, tamaño/forma jurídica",
+   "Flujo neto = entradas − salidas",
+   "Saldo final = saldo inicial + flujo neto",
+   "Saldo inicial siguiente = saldo final anterior",
+   "Déficit → sobregiro, cobrar antes, retrasar pagos, vender activos",
+   "Beneficio ≠ liquidez: venta a crédito sin cobrar",
+   "Limitación del pronóstico: estimaciones y factores externos"
+  ],
+  "mistakes": [
+   "Confundir CAPEX con OPEX: reparar no es comprar un activo.",
+   "Decir que «préstamo» y «capital social» son lo mismo: el préstamo es deuda, el capital es propiedad.",
+   "Tratar el flujo neto como saldo final.",
+   "Olvidar que el saldo final de un mes es el saldo inicial del siguiente.",
+   "Confundir beneficio con caja y escribir «tiene beneficio, entonces tiene efectivo».",
+   "Recomendar una fuente sin comparar con alternativas ni usar datos del caso.",
+   "Proponer un préstamo a largo plazo para un déficit temporal de un mes.",
+   "Escribir limitaciones genéricas («puede fallar») sin anclarlas al caso."
+  ],
+  "links": [
+   {
+    "to": "P1-03",
+    "why": "Las ventas previstas del marketing alimentan las entradas del flujo de caja."
+   },
+   {
+    "to": "P1-05",
+    "why": "El crecimiento (adquisiciones, nuevas plantas) exige financiación y presiona la liquidez."
+   },
+   {
+    "to": "P1-04",
+    "why": "FODA: la liquidez es una debilidad interna; la tasa de interés, una amenaza externa."
+   }
+  ],
+  "formulas": [
+   {
+    "name": "Flujo neto",
+    "f": "Entradas − Salidas",
+    "note": "Mide lo ocurrido solo en el período."
+   },
+   {
+    "name": "Saldo final",
+    "f": "Saldo inicial + Flujo neto",
+    "note": "Es el efectivo con que termina el mes."
+   },
+   {
+    "name": "Saldo inicial del mes siguiente",
+    "f": "Saldo final del mes anterior",
+    "note": "Cadena de continuidad de la tabla."
+   },
+   {
+    "name": "Beneficio (simplificado)",
+    "f": "Ingresos por ventas − Costos",
+    "note": "No equivale al flujo de caja."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Gasto de capital (CAPEX)",
+    "b": "Dinero invertido en activos no corrientes que durarán años."
+   },
+   {
+    "f": "Gasto de ingresos (OPEX)",
+    "b": "Gasto operativo recurrente para el día a día."
+   },
+   {
+    "f": "Dos ejemplos de fuentes internas",
+    "b": "Fondos personales, beneficio retenido (o venta de activos)."
+   },
+   {
+    "f": "Fuente externa: capital social",
+    "b": "Dinero de socios o accionistas a cambio de propiedad."
+   },
+   {
+    "f": "Sobregiro",
+    "b": "Gastar más de lo que hay en la cuenta; corto plazo, intereses altos."
+   },
+   {
+    "f": "Crédito comercial",
+    "b": "Pagar al proveedor más tarde, sin intereses directos."
+   },
+   {
+    "f": "Leasing (arrendamiento)",
+    "b": "Usar un activo pagando cuotas sin comprarlo."
+   },
+   {
+    "f": "Criterios para elegir una fuente",
+    "b": "Costo, rapidez, control, riesgo, disponibilidad, tamaño/forma jurídica."
+   },
+   {
+    "f": "Flujo neto",
+    "b": "Entradas − salidas."
+   },
+   {
+    "f": "Saldo final",
+    "b": "Saldo inicial + flujo neto."
+   },
+   {
+    "f": "Déficit de caja",
+    "b": "Saldo final negativo: no hay efectivo para pagar."
+   },
+   {
+    "f": "Liquidez vs beneficio",
+    "b": "Liquidez = efectivo para pagar; beneficio = ingresos − costos. Una empresa rentable puede no tener caja."
+   },
+   {
+    "f": "Limitación de un pronóstico de caja",
+    "b": "Se basa en estimaciones que pueden fallar por factores externos."
+   },
+   {
+    "f": "Hipoteca",
+    "b": "Préstamo a largo plazo con un inmueble como garantía."
+   }
+  ]
+ },
+ {
+  "id": "P1-02",
+  "paper": "P1",
+  "title": "Liderazgo y teorías de motivación",
+  "icon": "users",
+  "thirty": "La gestión organiza recursos; el liderazgo inspira personas. Los estilos (autocrático, paternalista, democrático y laissez-faire) cambian la productividad, la rotación y el clima laboral. Para entender qué motiva a la gente, Taylor propone el dinero y la eficiencia, Maslow una jerarquía de necesidades y Herzberg separa higiene y motivadores.",
+  "refs": [
+   "Unidad 2, pp. 25–33 (liderazgo)",
+   "Unidad 2, pp. 35–38 (Taylor, Maslow, Herzberg)",
+   "Unidad 2, pp. 38–40 (McClelland, Deci y Ryan: NS)",
+   "Unidad 2, pp. 41–42 (rotación: NS)",
+   "Clase RR. HH. (liderazgo y teorías de motivación)"
+  ],
+  "lessons": [
+   {
+    "id": "P1-02-L1",
+    "title": "Gestión y liderazgo: ¿es lo mismo?",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "En una empresa hay personas que **gestionan** y personas que **lideran**. A veces es la misma persona, pero son funciones distintas. La **gestión** (*management*) se ocupa de planificar, organizar, coordinar y controlar recursos para alcanzar objetivos concretos hoy. El **liderazgo** (*leadership*) consiste en inspirar y dirigir a las personas hacia una visión, ganando su compromiso, no solo su obediencia."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Gestión",
+       "items": [
+        "Organiza recursos y procesos",
+        "Se centra en el corto y medio plazo",
+        "Controla resultados y cumplimiento",
+        "Administra lo que ya existe",
+        "Autoridad que viene del cargo"
+       ]
+      },
+      "b": {
+       "title": "Liderazgo",
+       "items": [
+        "Inspira y orienta a las personas",
+        "Mira hacia el futuro y el cambio",
+        "Motiva y moviliza",
+        "Construye una visión compartida",
+        "Influencia que viene de la confianza"
+       ]
+      }
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Textiles Wayra",
+      "x": "Marisol, jefa de producción de Textiles Wayra, elabora turnos, revisa inventario de hilos y comprueba que se cumpla la meta diaria: eso es gestión. Cuando la empresa decide cambiar a algodón orgánico, Marisol reúne a su equipo, explica por qué el cambio importa, escucha sus dudas y logra que lo apoyen: eso es liderazgo."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Idea para examen",
+      "x": "Un buen directivo necesita ambas cosas. La gestión sin liderazgo produce orden pero poca motivación; el liderazgo sin gestión produce entusiasmo pero poca ejecución."
+     },
+     {
+      "t": "p",
+      "x": "El **estilo de liderazgo** (*leadership style*) es la forma habitual de un líder de tomar decisiones y relacionarse con su equipo. Veremos cuatro estilos y cómo afectan a la productividad, la rotación del personal y el clima laboral."
+     }
+    ],
+    "limits": "Esta distinción es un modelo didáctico: en empresas pequeñas, una sola persona suele hacer ambas cosas, y la frontera entre gestión y liderazgo no siempre es nítida.",
+    "check": [
+     {
+      "q": "¿Cuál describe mejor el liderazgo (frente a la gestión)?",
+      "options": [
+       "Controlar que se cumpla un presupuesto",
+       "Inspirar a los empleados hacia una visión compartida",
+       "Elaborar un horario de turnos",
+       "Revisar inventarios"
+      ],
+      "answer": 1,
+      "why": "El liderazgo se centra en inspirar y movilizar personas; las otras son tareas de gestión."
+     },
+     {
+      "q": "Un jefe elabora los turnos y controla los costos de cada semana. Esto es principalmente…",
+      "options": [
+       "Liderazgo carismático",
+       "Gestión",
+       "Delegación total",
+       "Motivación intrínseca"
+      ],
+      "answer": 1,
+      "why": "Planificar y controlar recursos para cumplir objetivos es gestión."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L2",
+    "title": "Los cuatro estilos de liderazgo",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Los estilos se ordenan en un espectro según cuánta participación tienen los empleados en las decisiones: desde el control total del líder hasta la libertad total del equipo."
+     },
+     {
+      "t": "diagram",
+      "id": "leadership"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estilo",
+       "Cómo decide",
+       "Comunicación",
+       "Ventajas",
+       "Desventajas"
+      ],
+      "rows": [
+       [
+        "Autocrático",
+        "El líder decide solo y ordena",
+        "Descendente (de arriba hacia abajo)",
+        "Decisiones rápidas, control claro, útil en crisis o con personal sin experiencia",
+        "Desmotiva, genera miedo, poca iniciativa, mayor riesgo de rotación"
+       ],
+       [
+        "Paternalista",
+        "El líder decide «por el bien» del equipo, explica sus razones y se interesa por el personal",
+        "Descendente, con trato cercano",
+        "Genera lealtad y seguridad; buen clima si se confía en el líder",
+        "Dependencia del líder; el personal puede sentirse tratado como niño; favoritismos"
+       ],
+       [
+        "Democrático",
+        "Consulta al equipo y decide con su participación",
+        "Bidireccional",
+        "Mayor motivación y creatividad; sentido de pertenencia",
+        "Decisiones más lentas; riesgo de desacuerdos"
+       ],
+       [
+        "Laissez-faire («dejar hacer»)",
+        "El líder delega casi todo y interviene poco",
+        "Libre, horizontal",
+        "Autonomía; muy bueno con equipos expertos y creativos",
+        "Falta de dirección, objetivos poco claros, riesgo de caos"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Estudio Chasqui",
+      "x": "En el estudio de diseño Chasqui, el director Álex diseñó una regla: ninguna idea se presenta al cliente sin su aprobación (autocrático). Su colega Rita pide la opinión de todo el equipo antes de definir una paleta de colores y, si hay acuerdo, la adopta (democrático). Carmen, directora de otra área con ilustradores muy experimentados, solo marca el plazo y los deja trabajar a su manera (laissez-faire). Don Julio, el fundador, felicita personalmente a los empleados en sus cumpleaños y decide los horarios «para que todos estén tranquilos» (paternalista)."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Cuidado con las etiquetas",
+      "x": "En el examen no basta nombrar el estilo. Debes citar una **evidencia del caso** («el director aprueba todas las decisiones él solo») y explicar su **efecto** («los empleados dejan de proponer ideas»)."
+     }
+    ],
+    "limits": "Los estilos son tipos ideales: casi nadie aplica uno solo. Un líder puede ser autocrático en una emergencia y democrático en la planificación. No existe un estilo mejor en todas las situaciones.",
+    "check": [
+     {
+      "q": "Un gerente reúne a su equipo, escucha propuestas y luego decide con ellos. ¿Qué estilo usa?",
+      "options": [
+       "Autocrático",
+       "Paternalista",
+       "Democrático",
+       "Laissez-faire"
+      ],
+      "answer": 2,
+      "why": "Consultar y decidir con participación del equipo es liderazgo democrático."
+     },
+     {
+      "q": "¿Qué estilo se caracteriza por delegar casi todas las decisiones y supervisar poco?",
+      "options": [
+       "Laissez-faire",
+       "Autocrático",
+       "Paternalista",
+       "Democrático"
+      ],
+      "answer": 0,
+      "why": "Laissez-faire significa «dejar hacer»: el equipo trabaja con alta autonomía."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L3",
+    "title": "Elegir el estilo y sus efectos: productividad, rotación y clima laboral",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "No existe un estilo «correcto» en abstracto. El estilo más adecuado depende de la **situación**, del **tipo de trabajo**, de la **experiencia del personal**, de la **urgencia** y de la **cultura de la empresa**. Para evaluar un estilo, analiza sus efectos en tres indicadores:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Productividad** (*productivity*): cuánto se produce por empleado o por hora. Un estilo puede aumentarla a corto plazo y dañarla a largo plazo.",
+       "**Rotación del personal** (*staff turnover*): proporción de empleados que abandonan la empresa. Una rotación alta aumenta los costos de selección y capacitación.",
+       "**Clima laboral** (*work climate*): percepción de los empleados sobre el ambiente, la confianza y el trato."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estilo",
+       "Productividad",
+       "Rotación",
+       "Clima laboral"
+      ],
+      "rows": [
+       [
+        "Autocrático",
+        "Alta a corto plazo si hay supervisión; baja si falta iniciativa",
+        "Tiende a ser alta (desmotivación)",
+        "Tenso; poca confianza"
+       ],
+       [
+        "Paternalista",
+        "Estable si hay confianza",
+        "Tiende a ser baja (lealtad)",
+        "Cálido, pero con dependencia"
+       ],
+       [
+        "Democrático",
+        "Alta a medio plazo por compromiso e ideas",
+        "Tiende a ser baja",
+        "Participativo y motivador"
+       ],
+       [
+        "Laissez-faire",
+        "Alta con expertos; baja si falta dirección",
+        "Variable",
+        "Libre; puede ser desorganizado"
+       ]
+      ],
+      "caption": "Tendencias, no leyes: siempre dependen del caso."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Centro de llamadas Lumen",
+      "x": "El Centro Lumen, con cien operadores nuevos, tenía un jefe autocrático que fijaba guiones y metas diarias. Al principio las llamadas por hora subieron, pero tras seis meses la rotación pasó de 10 % a 30 %. Cuando la empresa cambió a un liderazgo democrático (reuniones semanales para decidir mejoras), las ventas por llamada subieron, la rotación bajó y el clima mejoró. El estilo autocrático era razonable al inicio (poca experiencia) pero se volvió contraproducente."
+     },
+     {
+      "t": "callout",
+      "kind": "ns",
+      "title": "Apoyo NS: cálculo de la rotación",
+      "x": "En el material, la rotación laboral (concepto y fórmula) aparece marcada «solo NS»; aquí se usa como indicador de los efectos del liderazgo porque el temario de la evaluación la menciona. Fórmula NS: rotación (%) = empleados que se retiran en el período ÷ plantilla media × 100. Ejemplo: 12 salidas con una plantilla media de 48 → 12 ÷ 48 × 100 = 25 %. Para la Prueba 1 estándar basta con comprender qué significa una rotación alta y por qué es costosa."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Evalúa, no solo describas",
+      "x": "Una respuesta fuerte reconoce que el mismo estilo puede ser bueno en una situación y malo en otra, y lo conecta con el personal y el tipo de tarea del caso."
+     }
+    ],
+    "limits": "Los efectos son tendencias basadas en evidencia general. En un caso concreto, otros factores (salario, mercado de trabajo, seguridad laboral) también influyen en la rotación y el clima, por lo que no se puede atribuir todo al estilo.",
+    "check": [
+     {
+      "q": "Un estudio de diseño con un equipo muy experto y creativo, y metas claras. ¿Qué estilo probablemente funcione mejor?",
+      "options": [
+       "Autocrático estricto",
+       "Laissez-faire o democrático",
+       "Paternalista sin consulta",
+       "Ninguno, el estilo no influye"
+      ],
+      "answer": 1,
+      "why": "Con expertos, la autonomía y la participación aprovechan sus conocimientos."
+     },
+     {
+      "q": "Una rotación del personal alta suele implicar…",
+      "options": [
+       "Menores costos de contratación",
+       "Mayores costos de selección y capacitación",
+       "Mejor clima laboral",
+       "Mayor lealtad"
+      ],
+      "answer": 1,
+      "why": "Reemplazar empleados cuesta tiempo y dinero y afecta la continuidad del trabajo."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L4",
+    "title": "Taylor: la gestión científica y el dinero como motivador",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Frederick W. Taylor (a comienzos del siglo XX) propuso la **gestión científica** (*scientific management*). Su idea: la productividad aumenta si se estudia cada tarea, se encuentra el método más eficiente y se paga según el rendimiento. Para Taylor, los trabajadores se motivan principalmente por el **dinero**."
+     },
+     {
+      "t": "diagram",
+      "id": "taylor"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Estudio de tiempos y movimientos**: se mide cada tarea para eliminar movimientos innecesarios.",
+       "**Especialización y división del trabajo**: cada obrero repite una tarea simple.",
+       "**Supervisión estricta**: la dirección decide el cómo; el trabajador ejecuta.",
+       "**Pago por pieza** (*piece rate*): se paga por unidad producida."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Fábrica de mochilas Andes",
+      "x": "La fábrica Andes paga S/ 0.80 por cada mochila cosida. Una operaria que cose 450 mochilas en la semana gana 450 × 0.80 = S/ 360.00. Si cose más, gana más: ese incentivo sigue la idea de Taylor. Pero si la meta es tan alta que obliga a descuidar la calidad, aparecerán errores y devoluciones."
+     },
+     {
+      "t": "proscons",
+      "title": "Valoración del enfoque de Taylor",
+      "pros": [
+       "Aumenta la productividad en trabajos repetitivos",
+       "Reglas claras y recompensas fáciles de entender",
+       "Reduce el desperdicio de tiempo"
+      ],
+      "cons": [
+       "Ignora necesidades sociales y de realización",
+       "Trabajo monótono: aburrimiento y rotación",
+       "Calidad puede bajar si solo se premia la cantidad",
+       "Poca participación del trabajador"
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Conexión con Maslow",
+      "x": "Taylor apela a las necesidades fisiológicas y de seguridad (salario). Maslow y Herzberg explican por qué esto no siempre basta para sostener la motivación."
+     }
+    ],
+    "limits": "El pago por pieza solo sirve cuando el trabajo es medible y repetitivo. En trabajos creativos, de atención al cliente o en equipo, premiar la cantidad puede perjudicar la calidad y la cooperación.",
+    "check": [
+     {
+      "q": "Según Taylor, ¿qué motiva principalmente a los trabajadores?",
+      "options": [
+       "El reconocimiento personal",
+       "El dinero",
+       "La autorrealización",
+       "La participación en decisiones"
+      ],
+      "answer": 1,
+      "why": "Taylor sostenía que el incentivo económico es el motivador clave."
+     },
+     {
+      "q": "¿Cuál es un método asociado a Taylor?",
+      "options": [
+       "Laissez-faire",
+       "Estudio de tiempos y movimientos",
+       "Enriquecimiento de puestos",
+       "Círculos de calidad"
+      ],
+      "answer": 1,
+      "why": "Medir y optimizar cada tarea es la base de la gestión científica."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L5",
+    "title": "Maslow: la jerarquía de necesidades",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Abraham Maslow propuso que las personas satisfacen sus necesidades en un **orden jerárquico**: una necesidad satisfecha deja de motivar y entra en juego la siguiente. Una empresa motiva si ofrece lo que el empleado necesita **en ese momento**."
+     },
+     {
+      "t": "diagram",
+      "id": "maslow"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nivel",
+       "Necesidad",
+       "Ejemplo en el trabajo"
+      ],
+      "rows": [
+       [
+        "1",
+        "Fisiológicas",
+        "Salario suficiente, descansos, buena alimentación y temperatura"
+       ],
+       [
+        "2",
+        "Seguridad",
+        "Contrato estable, seguro de salud, instalaciones seguras"
+       ],
+       [
+        "3",
+        "Sociales (pertenencia)",
+        "Trabajo en equipo, actividades de integración, buena relación con colegas"
+       ],
+       [
+        "4",
+        "Estima",
+        "Reconocimiento, ascensos, títulos, ser valorado"
+       ],
+       [
+        "5",
+        "Autorrealización",
+        "Desarrollar el potencial, retos creativos, propósito"
+       ]
+      ],
+      "caption": "Pirámide de Maslow aplicada a la empresa."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Tienda de bicicletas Cóndor",
+      "x": "Tienda Cóndor ofrece contratos estables y un salario superior al mercado (niveles 1 y 2). Aun así, los mecánicos se van porque nadie reconoce su pericia ni les permite proponer mejoras (niveles 4 y 5). Cóndor lanza el «Mecánico del Mes» y un programa de capacitación con ascensos. Los empleados sienten que su trabajo es valorado y la rotación baja."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo aplicar Maslow",
+      "x": "Identifica en qué nivel está el problema, cita la evidencia («los empleados cobran poco y temen perder el empleo») y propone una acción que corresponda a ese nivel."
+     },
+     {
+      "t": "proscons",
+      "title": "Valoración de Maslow",
+      "pros": [
+       "Es intuitiva y fácil de aplicar a casos",
+       "Muestra que el dinero no es el único motivador",
+       "Orienta qué tipo de incentivo ofrecer"
+      ],
+      "cons": [
+       "La jerarquía no es rígida; personas distintas priorizan distinto",
+       "Es difícil medir en qué nivel está cada persona",
+       "No considera diferencias culturales",
+       "Se basa en observaciones, no en evidencia sistemática"
+      ]
+     }
+    ],
+    "limits": "Las necesidades no se satisfacen siempre en orden estricto, y el nivel de cada persona cambia con el tiempo y la cultura. Es una guía, no una ley.",
+    "check": [
+     {
+      "q": "Un empleado teme perder su trabajo en cualquier momento. ¿Qué nivel de Maslow no está cubierto?",
+      "options": [
+       "Autorrealización",
+       "Seguridad",
+       "Estima",
+       "Sociales"
+      ],
+      "answer": 1,
+      "why": "El temor a la inestabilidad laboral corresponde a necesidades de seguridad."
+     },
+     {
+      "q": "Una empresa ofrece reconocimiento público y ascensos a sus mejores empleados. ¿Qué nivel atiende?",
+      "options": [
+       "Estima",
+       "Fisiológicas",
+       "Seguridad",
+       "Sociales"
+      ],
+      "answer": 0,
+      "why": "Reconocimiento y estatus pertenecen al nivel de estima."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L6",
+    "title": "Herzberg: factores de higiene y motivadores",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Frederick Herzberg propuso la **teoría de los dos factores**. Separó lo que **evita la insatisfacción** (factores de higiene) de lo que **genera motivación real** (motivadores). Son dos escalas distintas, no los extremos de una sola."
+     },
+     {
+      "t": "diagram",
+      "id": "herzberg"
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Factores de higiene (evitan insatisfacción)",
+       "items": [
+        "Salario",
+        "Condiciones de trabajo",
+        "Políticas de la empresa y administración",
+        "Relaciones con el supervisor y colegas",
+        "Seguridad laboral y estatus"
+       ]
+      },
+      "b": {
+       "title": "Motivadores (generan motivación)",
+       "items": [
+        "Logro",
+        "Reconocimiento",
+        "El trabajo mismo",
+        "Responsabilidad",
+        "Desarrollo y ascensos"
+       ]
+      }
+     },
+     {
+      "t": "p",
+      "x": "Idea central: si faltan los factores de higiene, los empleados están insatisfechos; si están presentes, **no necesariamente se motivan**, solo no están descontentos. Para motivar hay que actuar sobre los motivadores: enriquecimiento del puesto, delegación, reconocimiento, oportunidades de desarrollo."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Hotel Marejada",
+      "x": "En el Hotel Marejada, el personal de limpieza se queja de que los vestuarios están sucios y el salario es bajo (higiene). La dirección arregla los vestuarios y sube el sueldo un 5 %: las quejas bajan, pero el rendimiento no sube. Luego asigna a cada camarera la responsabilidad de una planta, con un bono por reseñas positivas y rutas de ascenso a supervisora (motivadores). La calidad mejora y baja el ausentismo."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Aspecto",
+       "Taylor",
+       "Maslow",
+       "Herzberg"
+      ],
+      "rows": [
+       [
+        "Qué motiva",
+        "Dinero",
+        "Necesidades jerárquicas",
+        "Motivadores (logro, responsabilidad, reconocimiento)"
+       ],
+       [
+        "Rol del dinero",
+        "Central",
+        "Fisiológica / seguridad",
+        "Higiene: evita insatisfacción, pero no motiva por sí solo"
+       ],
+       [
+        "Aplicación típica",
+        "Pago por pieza, supervisión",
+        "Cubrir el nivel pendiente",
+        "Enriquecer el puesto, dar responsabilidad"
+       ]
+      ],
+      "caption": "Tres teorías que debes contrastar."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo gana puntos",
+      "x": "Identifica qué factores están presentes o ausentes en el caso, clasifícalos como higiene o motivadores y explica la consecuencia: «aunque el salario es alto (higiene), la falta de responsabilidad mantiene al personal desmotivado»."
+     }
+    ],
+    "limits": "Herzberg se basó en entrevistas con profesionales de oficinas, y puede no aplicarse igual en todos los trabajos. Algunos factores (como el salario) pueden actuar a veces como motivadores. Aun así, es útil para analizar casos.",
+    "check": [
+     {
+      "q": "Un salario justo y buenas instalaciones son, para Herzberg, factores…",
+      "options": [
+       "Motivadores",
+       "De higiene",
+       "De autorrealización",
+       "Intrínsecos"
+      ],
+      "answer": 1,
+      "why": "Salario y condiciones de trabajo son higiene: evitan insatisfacción, pero no motivan por sí solos."
+     },
+     {
+      "q": "¿Qué acción corresponde a un motivador?",
+      "options": [
+       "Mejorar el estacionamiento",
+       "Dar más responsabilidad y reconocimiento",
+       "Subir la calefacción",
+       "Aclarar el reglamento"
+      ],
+      "answer": 1,
+      "why": "Responsabilidad y reconocimiento son motivadores de Herzberg."
+     }
+    ]
+   },
+   {
+    "id": "P1-02-L7",
+    "title": "Apoyo contextual (NS): McClelland, Deci y Ryan, y Adams",
+    "level": "ns",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "callout",
+      "kind": "ns",
+      "title": "Contenido de ampliación NS",
+      "x": "Esta lección es apoyo contextual. En la Prueba 1 estándar y en cualquier prueba, Maslow, Herzberg y Taylor son la base. Estas teorías aportan matices, pero nunca las sustituyen."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Teoría",
+       "Idea central",
+       "Aplicación breve"
+      ],
+      "rows": [
+       [
+        "McClelland: necesidades adquiridas",
+        "Las personas se motivan por tres necesidades: logro, afiliación y poder",
+        "Un vendedor con alta necesidad de logro prefiere metas desafiantes y retroalimentación"
+       ],
+       [
+        "Deci y Ryan: autodeterminación",
+        "La motivación es más fuerte si se satisfacen autonomía, competencia y relación con los demás",
+        "Dar autonomía en cómo cumplir objetivos y oportunidades de aprender"
+       ],
+       [
+        "Adams: equidad",
+        "Las personas comparan lo que aportan y lo que reciben con otros; si perciben injusticia, se desmotivan",
+        "Si dos empleados con el mismo trabajo cobran distinto, el peor pagado reduce su esfuerzo"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Agencia de viajes Brújula",
+      "x": "En Brújula, Daniela y Mateo hacen el mismo trabajo, pero Mateo cobra más por una negociación individual. Daniela se entera y baja su esfuerzo (equidad de Adams). El gerente da más autonomía a Daniela para diseñar paquetes (Deci y Ryan) y reconoce públicamente sus logros (McClelland, logro). Su motivación se recupera."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Prioridad en el examen",
+      "x": "Si la pregunta pide una teoría de gestión, usa primero Maslow, Herzberg o Taylor. Emplea las NS solo como complemento y nunca si el enunciado las excluye."
+     }
+    ],
+    "limits": "Son modelos complementarios con menos peso en este curso que las tres teorías centrales. No sustituyen a Maslow, Herzberg ni Taylor en las respuestas básicas.",
+    "check": [
+     {
+      "q": "¿Qué tres necesidades propone McClelland?",
+      "options": [
+       "Fisiológicas, seguridad y estima",
+       "Logro, afiliación y poder",
+       "Higiene, motivación y estatus",
+       "Autonomía, competencia y relación"
+      ],
+      "answer": 1,
+      "why": "McClelland: logro, afiliación y poder."
+     },
+     {
+      "q": "La teoría de la equidad de Adams se centra en…",
+      "options": [
+       "La comparación entre lo aportado y lo recibido respecto a otros",
+       "El pago por pieza",
+       "Factores de higiene",
+       "Jerarquía de necesidades"
+      ],
+      "answer": 0,
+      "why": "Los empleados evalúan si el trato es justo comparándose con otros."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Explique dos efectos de un estilo de liderazgo autocrático en una empresa con personal creativo. [4]",
+   "weak": "El líder autocrático decide solo y los empleados no están contentos. Esto es malo para la empresa.",
+   "strong": "Un efecto es que la creatividad disminuye: si el jefe decide todo, los diseñadores no se sienten libres de proponer ideas y la empresa pierde innovación, lo que es grave en un sector creativo. Otro efecto es una mayor rotación: al sentirse poco valorados y sin participación, los empleados buscan otros empleos, lo que aumenta los costos de selección y capacitación.",
+   "why": [
+    "La débil solo repite la definición y emite un juicio vago.",
+    "La mejorada identifica dos efectos y explica la cadena causa → consecuencia.",
+    "Aplica el estilo al contexto de personal creativo, que es lo que gana el punto de aplicación."
+   ]
+  },
+  "typical2": {
+   "question": "Distinga entre factores de higiene y motivadores según Herzberg. [4]",
+   "weak": "Los factores de higiene son cosas como el sueldo y los motivadores son cosas que motivan.",
+   "strong": "Los factores de higiene (salario, condiciones de trabajo, relaciones con el supervisor) evitan la insatisfacción cuando están presentes, pero no generan motivación por sí solos. Los motivadores (logro, reconocimiento, responsabilidad, desarrollo) sí generan motivación real. Por ejemplo, subir el sueldo puede reducir quejas, pero no aumentará el esfuerzo si el trabajo no ofrece reconocimiento ni responsabilidad.",
+   "why": [
+    "La débil define circularmente («motivadores motivan») y no explica el efecto.",
+    "La mejorada contrasta qué evita cada tipo (insatisfacción frente a motivación).",
+    "El ejemplo muestra comprensión de la teoría y no solo memoria."
+   ]
+  },
+  "memo": [
+   "Gestión = organizar y controlar; liderazgo = inspirar y orientar",
+   "Autocrático: decide el líder, comunicación descendente",
+   "Paternalista: decide el líder pensando en el bienestar, genera lealtad",
+   "Democrático: consulta y decide con el equipo",
+   "Laissez-faire: delega casi todo",
+   "El mejor estilo depende de la situación y del personal",
+   "Efectos: productividad, rotación, clima laboral",
+   "Taylor: dinero, pago por pieza, tiempos y movimientos",
+   "Maslow: fisiológicas, seguridad, sociales, estima, autorrealización",
+   "Herzberg: higiene evita insatisfacción; motivadores generan motivación",
+   "NS: McClelland (logro, afiliación, poder), Deci y Ryan, Adams (equidad)"
+  ],
+  "mistakes": [
+   "Confundir gestión con liderazgo como si fueran sinónimos.",
+   "Nombrar un estilo sin citar evidencia del caso.",
+   "Decir que un estilo es siempre bueno o siempre malo.",
+   "Confundir paternalista (decide el líder, con cuidado) con democrático (el equipo participa).",
+   "Afirmar que el salario siempre motiva (Herzberg lo clasifica como higiene).",
+   "Aplicar Maslow sin indicar qué nivel está sin cubrir.",
+   "Usar teorías NS cuando el enunciado pide Maslow, Herzberg o Taylor.",
+   "Describir la teoría sin conectarla con productividad, rotación o clima."
+  ],
+  "links": [
+   {
+    "to": "P1-01",
+    "why": "Bonos, salarios y pagos por pieza son salidas de efectivo y afectan los costos y el flujo de caja."
+   },
+   {
+    "to": "P1-03",
+    "why": "Un personal motivado mejora el servicio, parte de las 7P (personas)."
+   },
+   {
+    "to": "P1-06",
+    "why": "Los empleados son partes interesadas internas; sus intereses pueden chocar con los de los propietarios."
+   }
+  ],
+  "formulas": [
+   {
+    "name": "Tasa de rotación (NS)",
+    "f": "Empleados que se retiran ÷ plantilla media × 100",
+    "note": "Fórmula del material marcada como NS; en la Prueba 1 estándar basta con interpretar qué implica una rotación alta."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Gestión (management)",
+    "b": "Planificar, organizar y controlar recursos para lograr objetivos."
+   },
+   {
+    "f": "Liderazgo (leadership)",
+    "b": "Inspirar y orientar a las personas hacia una visión."
+   },
+   {
+    "f": "Estilo autocrático",
+    "b": "El líder decide solo y comunica de arriba hacia abajo."
+   },
+   {
+    "f": "Estilo paternalista",
+    "b": "El líder decide pensando en el bienestar del equipo; genera lealtad y dependencia."
+   },
+   {
+    "f": "Estilo democrático",
+    "b": "Consulta y decide con participación del equipo."
+   },
+   {
+    "f": "Estilo laissez-faire",
+    "b": "El líder delega casi todo; el equipo es autónomo."
+   },
+   {
+    "f": "Efectos de un estilo",
+    "b": "Productividad, rotación del personal y clima laboral."
+   },
+   {
+    "f": "Taylor: motivador clave",
+    "b": "El dinero (pago por pieza y eficiencia)."
+   },
+   {
+    "f": "Maslow: orden de la pirámide",
+    "b": "Fisiológicas, seguridad, sociales, estima, autorrealización."
+   },
+   {
+    "f": "Herzberg: factores de higiene",
+    "b": "Evitan insatisfacción (salario, condiciones, políticas)."
+   },
+   {
+    "f": "Herzberg: motivadores",
+    "b": "Logro, reconocimiento, responsabilidad, desarrollo."
+   },
+   {
+    "f": "Rotación alta, ¿por qué es costosa?",
+    "b": "Aumenta costos de selección y capacitación y baja la productividad."
+   },
+   {
+    "f": "NS: McClelland",
+    "b": "Necesidades de logro, afiliación y poder."
+   },
+   {
+    "f": "NS: equidad de Adams",
+    "b": "Motivación según la comparación justa de aportes y recompensas."
+   }
+  ]
+ },
+ {
+  "id": "P1-03",
+  "paper": "P1",
+  "title": "Marketing: 4P y segmentación",
+  "icon": "megaphone",
+  "thirty": "El marketing busca satisfacer necesidades de clientes de forma rentable. Se divide el mercado en segmentos, se elige el mercado objetivo y se diseña una mezcla de marketing (4P: producto, precio, plaza y promoción; la guía y el profesor también trabajan las 7P) coherente con su propuesta de valor única. La cuota y el crecimiento del mercado miden dónde está la empresa y hacia dónde va su sector.",
+  "refs": [
+   "Unidad 4, pp. 2–7 (cuota y crecimiento del mercado)",
+   "Unidad 4, pp. 8–13 y 19 (segmentación y mercado objetivo)",
+   "Unidad 4, pp. 14, 39 y 45–54 (mezcla de marketing y 7P)",
+   "Plan de marketing",
+   "Presentación de marketing 7P (clase)"
+  ],
+  "lessons": [
+   {
+    "id": "P1-03-L1",
+    "title": "¿Qué es el marketing y qué es la mezcla de marketing?",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "El **marketing** es el conjunto de actividades con las que una empresa identifica, anticipa y satisface las necesidades de sus clientes de forma rentable. No se reduce a la publicidad: empieza en comprender al cliente y termina en entregarle algo que valore a un precio que acepte."
+     },
+     {
+      "t": "p",
+      "x": "La **mezcla de marketing** (*marketing mix*) es la combinación de decisiones que la empresa toma para llegar a su mercado objetivo. La versión clásica son las **4P**: **producto**, **precio**, **plaza** (distribución) y **promoción**. Muchos materiales de la asignatura y de la guía trabajan además las **7P**, que añaden **personas**, **procesos** y **evidencia física**, útiles sobre todo en servicios."
+     },
+     {
+      "t": "diagram",
+      "id": "mix4p"
+     },
+     {
+      "t": "table",
+      "head": [
+       "P",
+       "Pregunta que responde",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Producto",
+        "¿Qué ofrecemos y qué necesidad cubre?",
+        "Una botella reutilizable de acero con tapa antiderrame"
+       ],
+       [
+        "Precio",
+        "¿Cuánto cobramos y por qué?",
+        "S/ 59, un poco por encima de plástico pero por debajo de marcas importadas"
+       ],
+       [
+        "Plaza",
+        "¿Dónde y cómo llega el producto al cliente?",
+        "Tiendas de deporte, web propia y quioscos en gimnasios"
+       ],
+       [
+        "Promoción",
+        "¿Cómo comunicamos y persuadimos?",
+        "Influencers de vida sana, descuentos de lanzamiento, anuncios en redes"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Botellas Tuki",
+      "x": "La empresa ficticia Tuki observa que los estudiantes universitarios quieren reducir el plástico, pero no quieren gastar mucho. Su **propuesta de valor única (PVU)** —lo que la diferencia y la hace deseable— es una botella de acero resistente, con diseños personalizables, a un precio accesible. Las 4P se diseñan para sostener esa PVU: producto resistente y personalizable, precio accesible, plaza en campus y web, promoción en redes."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Idea que se premia",
+      "x": "Una mezcla de marketing eficaz es **coherente**: cada P refuerza a las demás y a la necesidad del cliente. Un producto de lujo con precio bajo y promoción en liquidaciones manda mensajes contradictorios."
+     }
+    ],
+    "limits": "Las 4P son un marco para ordenar decisiones; no garantizan el éxito. Una buena mezcla de marketing puede fracasar si la investigación del cliente fue pobre o si el entorno cambia.",
+    "check": [
+     {
+      "q": "¿Qué significan las 4P de la mezcla de marketing?",
+      "options": [
+       "Producto, precio, plaza, promoción",
+       "Personas, procesos, precio, plaza",
+       "Planificación, producción, publicidad, personal",
+       "Producto, patrimonio, precio, pago"
+      ],
+      "answer": 0,
+      "why": "Las 4P son producto, precio, plaza (distribución) y promoción."
+     },
+     {
+      "q": "¿Cuál de estas P se añade en el modelo de 7P?",
+      "options": [
+       "Promoción",
+       "Procesos",
+       "Plaza",
+       "Producto"
+      ],
+      "answer": 1,
+      "why": "Las 7P añaden personas, procesos y evidencia física; promoción, plaza y producto ya están en las 4P."
+     }
+    ]
+   },
+   {
+    "id": "P1-03-L2",
+    "title": "Producto y precio",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "**Producto** es lo que la empresa ofrece al cliente: bienes o servicios, junto con sus atributos (calidad, diseño, marca, envase, garantía, servicio posventa). Para decidir bien, se parte de las **necesidades del cliente**, no de lo que a la empresa le gusta fabricar."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Gama de productos**: cuántas variantes ofrece (una gama amplia atrae a más segmentos pero eleva costos).",
+       "**Diferenciación**: elementos que distinguen al producto de la competencia (diseño, calidad, marca, servicio).",
+       "**Ciclo de vida del producto**: introducción, crecimiento, madurez y declive; condiciona las decisiones de precio y promoción."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "**Precio** es lo que paga el cliente. Influye en el volumen de ventas, en el ingreso, en el margen y en la imagen del producto. Estrategias de precios frecuentes:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estrategia",
+       "Qué hace",
+       "Cuándo sirve",
+       "Riesgo"
+      ],
+      "rows": [
+       [
+        "Costo más margen (*cost-plus*)",
+        "Se suma un porcentaje al costo unitario (p. ej. costo S/ 12 + 50 % = S/ 18)",
+        "Cuando se conoce bien el costo y hay poca competencia directa",
+        "Ignora lo que el cliente está dispuesto a pagar"
+       ],
+       [
+        "Penetración",
+        "Precio bajo al inicio para ganar cuota rápido",
+        "Mercados sensibles al precio, lanzamientos",
+        "Márgenes bajos; difícil subir después"
+       ],
+       [
+        "Descremado (*skimming*)",
+        "Precio alto al principio para el segmento que paga más",
+        "Producto innovador o exclusivo",
+        "Atrae competidores; ventas iniciales bajas"
+       ],
+       [
+        "Precio psicológico",
+        "Terminar en 9 (S/ 19,90) o precio «redondo» de prestigio",
+        "Venta minorista",
+        "Puede parecer manipulador"
+       ],
+       [
+        "Precio competitivo",
+        "Fijar según los precios de la competencia",
+        "Productos similares",
+        "Guerra de precios"
+       ]
+      ],
+      "caption": "Elige la estrategia según el mercado, el producto y el objetivo."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Smartwatch Naya",
+      "x": "Naya lanza un reloj inteligente con sensores novedosos. Como no tiene competidor directo y su público tecnológico paga más por lo nuevo, aplica descremado: S/ 899 los primeros seis meses. Cuando aparece competencia y se llega a la madurez, baja a S/ 599. Si en cambio lanzara una versión sencilla para ganar cuota en un mercado ya saturado, la penetración sería más lógica."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo justificar el precio",
+      "x": "Relaciona la estrategia con la **demanda**, la **competencia**, los **costos** y el **objetivo** (ganar cuota, maximizar margen). Evita decir solo «precio bajo para vender más»."
+     }
+    ],
+    "limits": "Una estrategia de precios depende de la elasticidad de la demanda, que puede ser difícil de estimar. Si los costos suben, un precio de penetración puede volverse inviable. Ni el producto ni el precio sirven por separado: se evalúan con la plaza y la promoción.",
+    "check": [
+     {
+      "q": "Una empresa fija un precio alto al lanzar un producto innovador y lo baja después. ¿Qué estrategia aplica?",
+      "options": [
+       "Penetración",
+       "Descremado",
+       "Costo más margen",
+       "Precio competitivo"
+      ],
+      "answer": 1,
+      "why": "Descremado: precio alto al inicio para segmentos dispuestos a pagar más, luego se reduce."
+     },
+     {
+      "q": "Con un costo unitario de S/ 12 y un margen del 50 % sobre el costo, ¿cuál es el precio con la estrategia costo más margen?",
+      "options": [
+       "S/ 18",
+       "S/ 6",
+       "S/ 24",
+       "S/ 62"
+      ],
+      "answer": 0,
+      "why": "12 × 1,5 = 18. El margen se suma al costo: 12 + 6 = 18."
+     }
+    ]
+   },
+   {
+    "id": "P1-03-L3",
+    "title": "Plaza y promoción (y un vistazo a las 7P)",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "**Plaza** (*place*) se refiere a cómo y dónde llega el producto al cliente: los **canales de distribución** (*distribution channels*) y la logística. Un buen producto que no se encuentra donde el cliente compra, se pierde."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Canal",
+       "Camino",
+       "Ventajas",
+       "Desventajas"
+      ],
+      "rows": [
+       [
+        "Directo",
+        "Fabricante → consumidor (tienda propia, web, ventas puerta a puerta)",
+        "Control total y mayor margen; relación con el cliente",
+        "Requiere inversión y logística propias"
+       ],
+       [
+        "Con minorista",
+        "Fabricante → minorista → consumidor",
+        "Mayor alcance y exhibición",
+        "El minorista se queda con un margen"
+       ],
+       [
+        "Con mayorista y minorista",
+        "Fabricante → mayorista → minorista → consumidor",
+        "Llega a muchos puntos de venta; ahorra logística",
+        "Pierde control y margen; precios más altos"
+       ],
+       [
+        "En línea (comercio electrónico)",
+        "Plataformas y tienda web",
+        "Alcance amplio, 24 horas",
+        "Competencia global, costos de envío y de logística"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "**Promoción** (*promotion*) agrupa las formas en que la empresa se comunica para informar, persuadir y recordar. Se organiza en la **mezcla promocional**:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Publicidad**: mensajes pagados en medios (TV, radio, redes, vallas).",
+       "**Promoción de ventas**: incentivos de corto plazo (descuentos, muestras, 2×1, cupones).",
+       "**Relaciones públicas**: imagen positiva ante la sociedad (patrocinios, notas de prensa, acciones solidarias).",
+       "**Venta personal**: contacto directo del vendedor, esencial en productos complejos.",
+       "**Marketing digital y de contenidos**: redes sociales, correo, influenciadores."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Un vistazo a las 7P (servicios)",
+      "x": "**Personas**: quienes atienden al cliente (formación, actitud). **Procesos**: cómo se presta el servicio (reservas, esperas, pagos). **Evidencia física**: lo tangible que rodea al servicio (local, uniforme, sitio web). El profesor y la guía de la asignatura trabajan las 7P; en este bloque de Prueba 1 basta con dominar bien las 4P y mencionar las otras tres cuando el caso es de servicios."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Heladería Polar",
+      "x": "Polar vende helados artesanales. Producto: sabores con frutas locales (diseño por temporada). Precio: S/ 8 la bola, algo por encima de la competencia por su calidad. Plaza: carritos en parques y entrega a domicilio vía apps. Promoción: muestras gratis en el verano, publicidad en redes y alianzas con colegios. Personas: heladeros uniformados y amables. Procesos: pedido y pago por QR en segundos. Evidencia física: carritos de diseño uniforme y colores de marca."
+     }
+    ],
+    "limits": "La plaza y la promoción deben respetar el presupuesto. Una campaña masiva puede ser demasiado cara para una pyme, y un canal indirecto reduce el control sobre el precio final y la experiencia. Medir los resultados de la promoción (ventas, alcance) es complejo.",
+    "check": [
+     {
+      "q": "Un fabricante vende solo en su propia tienda en línea. ¿Qué canal de distribución es?",
+      "options": [
+       "Mayorista",
+       "Directo",
+       "Con minorista",
+       "Franquicia"
+      ],
+      "answer": 1,
+      "why": "Vender sin intermediarios es un canal directo."
+     },
+     {
+      "q": "Entregar cupones de descuento por tiempo limitado es un ejemplo de…",
+      "options": [
+       "Relaciones públicas",
+       "Promoción de ventas",
+       "Venta personal",
+       "Plaza"
+      ],
+      "answer": 1,
+      "why": "Los cupones y descuentos de corto plazo son promoción de ventas."
+     }
+    ]
+   },
+   {
+    "id": "P1-03-L4",
+    "title": "Segmentación, mercado objetivo, posicionamiento y nicho",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "No se puede satisfacer a todos con una sola oferta. La **segmentación del mercado** (*market segmentation*) divide el mercado en grupos de clientes con necesidades o características parecidas. Después se elige a cuáles dirigirse y se define cómo se quiere ser percibido."
+     },
+     {
+      "t": "diagram",
+      "id": "segmentation"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Segmentar**: dividir el mercado en grupos homogéneos.",
+       "**Elegir el mercado objetivo** (*target market*): el segmento o segmentos al que se dirige la empresa.",
+       "**Posicionar**: lograr un lugar claro en la mente del cliente frente a la competencia."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Base de segmentación",
+       "Se divide por…",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "Geográfica",
+        "Región, clima, urbano o rural",
+        "Chaquetas de lana en zonas altas, ropa ligera en la costa"
+       ],
+       [
+        "Demográfica",
+        "Edad, género, ingresos, ocupación, familia",
+        "Planes familiares de telefonía"
+       ],
+       [
+        "Psicográfica",
+        "Estilo de vida, valores, personalidad",
+        "Productos veganos para consumidores ecológicos"
+       ],
+       [
+        "Conductual",
+        "Frecuencia y motivos de compra, lealtad",
+        "Programa de puntos para clientes habituales"
+       ]
+      ]
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Mercado masivo",
+       "items": [
+        "Mismo producto para todos",
+        "Gran volumen, bajo margen unitario",
+        "Más competencia",
+        "Ejemplo: gaseosas comunes"
+       ]
+      },
+      "b": {
+       "title": "Mercado de nicho",
+       "items": [
+        "Segmento pequeño y específico",
+        "Menor volumen, margen alto",
+        "Menos competencia directa",
+        "Ejemplo: café de especialidad para baristas"
+       ]
+      }
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Tostadores Alba",
+      "x": "El mercado de café de la ciudad vale S/ 18 000 000 al año. Alba lo segmenta así: oficinistas (S/ 7 200 000, 40 %), hogares (S/ 5 400 000, 30 %), estudiantes (S/ 3 600 000, 20 %) y gourmet (S/ 1 800 000, 10 %). Alba es pequeña: decide dirigirse al nicho gourmet con granos de origen único, precio alto y venta en tiendas especializadas. Su posicionamiento: «el café para quien disfruta cada taza»."
+     },
+     {
+      "t": "proscons",
+      "title": "Segmentar el mercado",
+      "pros": [
+       "Permite adaptar el producto a necesidades concretas",
+       "Evita gastar recursos en clientes poco interesados",
+       "Revela oportunidades y vacíos de mercado",
+       "Mejora el posicionamiento"
+      ],
+      "cons": [
+       "La investigación de mercado es costosa",
+       "Más variantes de producto elevan los costos",
+       "Un segmento puede quedar pequeño o cambiar",
+       "Se corre el riesgo de ignorar clientes potenciales"
+      ]
+     }
+    ],
+    "limits": "La segmentación asume que los grupos son estables y diferenciables, algo que puede cambiar rápidamente. Un nicho es vulnerable si un gran competidor entra o si el gusto del segmento cambia.",
+    "check": [
+     {
+      "q": "Dividir el mercado por edad, ingresos y ocupación es segmentación…",
+      "options": [
+       "Geográfica",
+       "Demográfica",
+       "Psicográfica",
+       "Conductual"
+      ],
+      "answer": 1,
+      "why": "Edad, ingresos y ocupación son variables demográficas."
+     },
+     {
+      "q": "Una empresa pequeña se dirige solo a un grupo reducido y específico. Esto es…",
+      "options": [
+       "Marketing de masas",
+       "Marketing de nicho",
+       "Penetración de mercado",
+       "Diversificación"
+      ],
+      "answer": 1,
+      "why": "Dirigirse a un segmento reducido con necesidades específicas es marketing de nicho."
+     }
+    ]
+   },
+   {
+    "id": "P1-03-L5",
+    "title": "Cuota de mercado y crecimiento del mercado: fórmulas y cálculos",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Dos medidas que debes calcular con precisión. La **cuota de mercado** (*market share*) es el porcentaje de las ventas totales del mercado que corresponde a una empresa. El **crecimiento del mercado** (*market growth*) mide cuánto aumentan (o disminuyen) las ventas totales del mercado entre dos períodos."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Fórmulas",
+      "x": "**Cuota de mercado (%) = ventas de la empresa ÷ ventas totales del mercado × 100.** **Crecimiento del mercado (%) = (ventas totales año 2 − ventas totales año 1) ÷ ventas totales año 1 × 100.**"
+     },
+     {
+      "t": "example",
+      "title": "Cálculo guiado con Tostadores Alba",
+      "x": "Mercado: año 1 = S/ 18 000 000; año 2 = S/ 19 800 000. Ventas de Alba: año 1 = S/ 1 980 000; año 2 = S/ 2 376 000. Cuota año 1 = 1 980 000 ÷ 18 000 000 × 100 = 11 %. Cuota año 2 = 2 376 000 ÷ 19 800 000 × 100 = 12 %. Crecimiento del mercado = (19 800 000 − 18 000 000) ÷ 18 000 000 × 100 = 10 %. Las ventas de Alba crecieron 20 % (el doble que el mercado), por eso su cuota subió de 11 % a 12 %."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Escribe la fórmula.",
+       "Sustituye con los datos de la tabla del caso (comprueba que sean del mismo período y de la misma unidad: valor o volumen).",
+       "Calcula y redondea según lo pedido.",
+       "Añade el símbolo %, y si te lo piden, interpreta."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Indicador",
+       "Resultado de Alba",
+       "Interpretación"
+      ],
+      "rows": [
+       [
+        "Cuota año 1",
+        "11 %",
+        "Casi una de cada nueve ventas del mercado"
+       ],
+       [
+        "Cuota año 2",
+        "12 %",
+        "Más cuota que el año anterior"
+       ],
+       [
+        "Crecimiento del mercado",
+        "10 %",
+        "Mercado en expansión: hay espacio para crecer sin quitar clientes a otros"
+       ]
+      ],
+      "caption": "Calcular es solo la mitad: interpretar da los puntos de análisis."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Errores frecuentes",
+      "x": "Confundir cuota con crecimiento; dividir entre el año 2 en lugar del año 1 en el crecimiento; usar las ventas de la empresa en vez del mercado total; olvidar multiplicar por 100."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Para qué sirve",
+      "x": "Una alta cuota puede indicar liderazgo de mercado y economías de escala. Un mercado en crecimiento ofrece oportunidades; uno en declive obliga a diversificar o buscar mercados nuevos. La cuota no mide la rentabilidad."
+     }
+    ],
+    "limits": "La cuota de mercado puede medirse por valor o por volumen y varía según cómo se defina el mercado. Una cuota alta no garantiza beneficios y un crecimiento de mercado alto puede atraer competidores.",
+    "check": [
+     {
+      "q": "Una empresa vende S/ 900 000 en un mercado de S/ 7 500 000. ¿Cuál es su cuota de mercado?",
+      "options": [
+       "8 %",
+       "12 %",
+       "15 %",
+       "83 %"
+      ],
+      "answer": 1,
+      "why": "900 000 ÷ 7 500 000 × 100 = 12 %."
+     },
+     {
+      "q": "Un mercado pasa de S/ 40 millones a S/ 46 millones. ¿Cuál es el crecimiento del mercado?",
+      "options": [
+       "6 %",
+       "13 %",
+       "15 %",
+       "86 %"
+      ],
+      "answer": 2,
+      "why": "(46 − 40) ÷ 40 × 100 = 15 %. Se divide entre el año 1."
+     }
+    ]
+   },
+   {
+    "id": "P1-03-L6",
+    "title": "Una mezcla coherente con el cliente: cómo responder en el examen",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "En Prueba 1 las preguntas de marketing piden, por ejemplo, **explicar** cómo un elemento de la mezcla responde a las necesidades del mercado objetivo, **describir** una estrategia de segmentación o **discutir** si una mezcla es adecuada. En todas, la clave es **conectar cada P con un segmento y con evidencia**."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Identifica el mercado objetivo** del caso (¿quién es el cliente?).",
+       "**Detecta sus necesidades y su sensibilidad al precio.**",
+       "**Evalúa cada P**: ¿responde a esas necesidades y es coherente con las demás?",
+       "**Detecta incoherencias** (producto premium con promoción de descuentos continuos).",
+       "**Concluye**: qué P es más importante en este caso y qué ajuste propondrías."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Mini diagnóstico: Mochilas Qori",
+      "x": "Qori fabrica mochilas ecológicas para estudiantes con bajo presupuesto. Su producto es de lona reciclada (valor ambiental) pero su precio es el más alto del mercado (S/ 220) y solo se vende en una tienda de lujo. La promoción es en revistas de moda. Conclusión: producto y mercado objetivo (sensible al precio) no coinciden con el precio, la plaza ni la promoción. Una mejor mezcla: precio de S/ 90–110 con estrategia de penetración, venta en campus y en línea, y promoción en redes con estudiantes."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Señal en el caso",
+       "Qué indica",
+       "Qué pregunta responder"
+      ],
+      "rows": [
+       [
+        "Clientes jóvenes y de bajo ingreso",
+        "Sensibilidad al precio",
+        "¿El precio y la plaza son accesibles?"
+       ],
+       [
+        "Producto de lujo con ventas en ferias",
+        "Posible falta de coherencia",
+        "¿Se llega al segmento adecuado?"
+       ],
+       [
+        "Mercado en crecimiento y cuota baja",
+        "Oportunidad de ganar cuota",
+        "¿Qué P aceleraría el crecimiento?"
+       ],
+       [
+        "Servicio con quejas por esperas",
+        "Problema de procesos o personas (7P)",
+        "¿Qué falla: personas, procesos o evidencia física?"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "No memorices frases",
+      "x": "Evita copiar una lista genérica de las 4P. Los puntos se obtienen cuando cada afirmación usa un dato del estímulo («el 70 % de los clientes tiene menos de 25 años»)."
+     }
+    ],
+    "limits": "Una mezcla perfecta en teoría puede fallar por factores externos (recesión, cambios en el gusto, nueva competencia). Al evaluar, reconoce qué información falta y qué supuestos haces.",
+    "check": [
+     {
+      "q": "Una cadena de ropa económica para jóvenes decide subir el precio y vender solo en boutiques exclusivas. ¿Qué problema aparece?",
+      "options": [
+       "Falta de coherencia entre las P y el mercado objetivo",
+       "Exceso de segmentación",
+       "Cuota de mercado negativa",
+       "Mala fórmula de flujo de caja"
+      ],
+      "answer": 0,
+      "why": "El precio y la plaza no encajan con el segmento joven y sensible al precio."
+     },
+     {
+      "q": "En un examen, una respuesta de marketing gana más puntos si…",
+      "options": [
+       "Lista las 4P sin contexto",
+       "Usa datos concretos del caso para justificar cada decisión",
+       "Define la mezcla con palabras muy técnicas",
+       "Evita mencionar al cliente"
+      ],
+      "answer": 1,
+      "why": "Aplicar con evidencia del estímulo es lo que se premia."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Tostadores Alba vende café en un mercado que creció de S/ 18 millones a S/ 19,8 millones. Explique una razón por la que la empresa podría dirigirse a un nicho de mercado. [2]",
+   "weak": "Porque así puede vender más café y ganar más dinero.",
+   "strong": "Alba es una empresa pequeña, con menos recursos que los grandes tostadores. Al dirigirse al nicho gourmet puede ofrecer granos de origen único a un precio alto y enfrentar menos competencia directa; con un mercado que crece un 10 % hay espacio para clientes dispuestos a pagar más por calidad.",
+   "why": [
+    "La débil es una afirmación genérica sin explicación.",
+    "La mejorada identifica la razón (recursos limitados, menos competencia) y la aplica al caso (mercado en crecimiento).",
+    "Con [2] bastan dos elementos: razón + aplicación."
+   ]
+  },
+  "typical2": {
+   "question": "Calcule la cuota de mercado de Tostadores Alba en el año 2: ventas de la empresa S/ 2 376 000; ventas totales del mercado S/ 19 800 000. [2]",
+   "weak": "2 376 000 − 19 800 000 = −17 424 000",
+   "strong": "Cuota de mercado = ventas de la empresa ÷ ventas totales del mercado × 100 = 2 376 000 ÷ 19 800 000 × 100 = 12 %.",
+   "why": [
+    "La débil resta en vez de dividir: la fórmula es incorrecta y el resultado carece de sentido.",
+    "La mejorada escribe la fórmula, sustituye y da el resultado con %.",
+    "El método correcto gana el primer punto aunque el resultado final falle, por lo que conviene mostrar el cálculo."
+   ]
+  },
+  "memo": [
+   "Marketing = identificar y satisfacer necesidades de forma rentable",
+   "4P: producto, precio, plaza, promoción",
+   "7P añaden: personas, procesos, evidencia física",
+   "PVU: lo que diferencia a la oferta",
+   "Precio: costo más margen, penetración, descremado, psicológico, competitivo",
+   "Canales: directo, minorista, mayorista, en línea",
+   "Promoción: publicidad, promoción de ventas, relaciones públicas, venta personal, digital",
+   "Segmentar → mercado objetivo → posicionamiento",
+   "Bases: geográfica, demográfica, psicográfica, conductual",
+   "Nicho vs mercado masivo",
+   "Cuota (%) = ventas empresa ÷ ventas del mercado × 100",
+   "Crecimiento (%) = (año 2 − año 1) ÷ año 1 × 100"
+  ],
+  "mistakes": [
+   "Listar las 4P sin relacionarlas con el cliente o el caso.",
+   "Confundir segmentación con mercado objetivo.",
+   "Dividir entre el año 2 al calcular el crecimiento del mercado.",
+   "Confundir cuota de mercado con crecimiento del mercado.",
+   "Pensar que promoción = publicidad solamente.",
+   "Afirmar que nicho siempre es mejor o peor, sin considerar los recursos.",
+   "Proponer un precio sin justificar con costos, competencia o demanda.",
+   "Ignorar las incoherencias entre P (precio de lujo con promoción de liquidación)."
+  ],
+  "links": [
+   {
+    "to": "P1-01",
+    "why": "Las ventas previstas y los plazos de cobro alimentan el flujo de caja; las campañas son salidas de efectivo."
+   },
+   {
+    "to": "P1-04",
+    "why": "Ansoff (penetración, desarrollo de producto o de mercado) se apoya en el análisis del mercado y la mezcla."
+   },
+   {
+    "to": "P1-02",
+    "why": "Las personas (7P) dependen del liderazgo y la motivación del equipo que atiende al cliente."
+   }
+  ],
+  "formulas": [
+   {
+    "name": "Cuota de mercado (%)",
+    "f": "Ventas de la empresa ÷ Ventas totales del mercado × 100",
+    "note": "Puede medirse por valor (ingresos) o por volumen (unidades)."
+   },
+   {
+    "name": "Crecimiento del mercado (%)",
+    "f": "(Ventas totales año 2 − Ventas totales año 1) ÷ Ventas totales año 1 × 100",
+    "note": "Se divide entre el año 1. Un resultado negativo indica declive."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Marketing",
+    "b": "Identificar, anticipar y satisfacer necesidades del cliente de forma rentable."
+   },
+   {
+    "f": "Mezcla de marketing (4P)",
+    "b": "Producto, precio, plaza y promoción."
+   },
+   {
+    "f": "Las 7P añaden…",
+    "b": "Personas, procesos y evidencia física."
+   },
+   {
+    "f": "Propuesta de valor única (PVU)",
+    "b": "Lo que hace distinta y deseable a la oferta."
+   },
+   {
+    "f": "Precio de penetración",
+    "b": "Precio bajo al inicio para ganar cuota rápido."
+   },
+   {
+    "f": "Precio de descremado",
+    "b": "Precio alto al inicio para quienes pagan más; luego baja."
+   },
+   {
+    "f": "Canal directo",
+    "b": "Del fabricante al consumidor, sin intermediarios."
+   },
+   {
+    "f": "Promoción de ventas",
+    "b": "Incentivos de corto plazo: descuentos, cupones, muestras."
+   },
+   {
+    "f": "Segmentación de mercado",
+    "b": "Dividir el mercado en grupos con necesidades similares."
+   },
+   {
+    "f": "Mercado objetivo",
+    "b": "Segmento o segmentos a los que se dirige la empresa."
+   },
+   {
+    "f": "Nicho de mercado",
+    "b": "Segmento pequeño y específico con necesidades concretas."
+   },
+   {
+    "f": "Cuota de mercado",
+    "b": "Ventas de la empresa ÷ ventas del mercado × 100."
+   },
+   {
+    "f": "Crecimiento del mercado",
+    "b": "(Año 2 − año 1) ÷ año 1 × 100."
+   },
+   {
+    "f": "Mezcla coherente",
+    "b": "Cada P refuerza a las demás y al segmento objetivo."
+   }
+  ]
+ }
+]

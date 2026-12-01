@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestión Empresarial IB | Pruebas 1 y 3</title>
+<meta name="description" content="Plataforma de estudio no oficial para las Pruebas 1 y 3 de Gestión Empresarial IB (Nivel Superior): teoría, términos de instrucción, práctica y simulacros.">
+<meta name="theme-color" content="#16335f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gestión IB">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  // Aplica el tema antes de pintar para evitar parpadeo
+  try { var s = JSON.parse(localStorage.getItem('geib.state') || '{}'); if (s.theme === 'dark' || s.theme === 'light') document.documentElement.dataset.theme = s.theme; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="app" id="app">
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="sidenav">☰</button>
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">GE</span><span class="brand-text"><strong>Gestión Empresarial IB</strong><small>Pruebas 1 y 3 · NS</small></span></a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Buscar en toda la plataforma" title="Buscar (/)">🔍</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Cambiar tema" title="Tema claro / oscuro">🌓</button>
+    </div>
+  </header>
+  <nav class="sidenav" id="sidenav" aria-label="Principal"></nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <main id="main" tabindex="-1"><div class="loading" role="status">Cargando plataforma…</div></main>
+</div>
+<dialog id="dlg" class="dlg"></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p style="padding:2rem">Esta plataforma necesita JavaScript para funcionar.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

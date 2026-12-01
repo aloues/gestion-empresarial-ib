@@ -1,0 +1,2097 @@
+[
+ {
+  "id": "TL-001",
+  "block": "P1-04",
+  "tool": "swot",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "FODA de una panadería artesanal",
+  "scenario": [
+   "Dulce Altura S.A.C. es una panadería artesanal de Arequipa con un solo local y doce empleados. Su pan de masa madre tiene clientela fiel y una valoración media de 4,6 sobre 5 en las reseñas en línea. El horno industrial del local está totalmente pagado y trabaja al 60 % de su capacidad.",
+   "La dueña, Marisol Cáceres, quiere decidir si invierte en ampliar el negocio. Antes de hacerlo, pide a su asistente que ordene la información disponible. Parte de ella describe a la empresa por dentro; otra parte describe lo que ocurre fuera de ella y que no puede controlar."
+  ],
+  "task": "Clasifique cada afirmación como Fortaleza, Debilidad, Oportunidad o Amenaza. Recuerde: F y D son internas (dependen de la empresa); O y A son externas (vienen del entorno).",
+  "categories": [
+   {
+    "id": "S",
+    "label": "Fortaleza"
+   },
+   {
+    "id": "W",
+    "label": "Debilidad"
+   },
+   {
+    "id": "O",
+    "label": "Oportunidad"
+   },
+   {
+    "id": "T",
+    "label": "Amenaza"
+   }
+  ],
+  "items": [
+   {
+    "text": "Su pan de masa madre tiene clientela fiel y 4,6 de valoración en reseñas.",
+    "answer": "S",
+    "why": "Es un rasgo propio de la empresa (producto y reputación) que la favorece: interno y positivo."
+   },
+   {
+    "text": "Es dueña de un horno industrial ya pagado, que le permite producir más sin nueva inversión.",
+    "answer": "S",
+    "why": "Es un recurso interno que le permite producir más sin nueva inversión."
+   },
+   {
+    "text": "Todas las recetas dependen de un único maestro panadero.",
+    "answer": "W",
+    "why": "Es una limitación interna: si él falta, la producción se resiente."
+   },
+   {
+    "text": "No tiene sistema de pedidos en línea ni reparto propio.",
+    "answer": "W",
+    "why": "Es una carencia interna que la empresa puede corregir."
+   },
+   {
+    "text": "El municipio abrirá una feria gastronómica semanal frente al local.",
+    "answer": "O",
+    "why": "Es un hecho externo, que la empresa no controla, y que puede traer clientes."
+   },
+   {
+    "text": "Crece en la ciudad la demanda de panes integrales y sin gluten.",
+    "answer": "O",
+    "why": "Es una tendencia del mercado (externa) que se puede aprovechar."
+   },
+   {
+    "text": "Un supermercado abrirá una panadería industrial a dos cuadras.",
+    "answer": "T",
+    "why": "Es un cambio externo que puede quitarle clientes."
+   },
+   {
+    "text": "El precio de la harina subió 18 % por escasez internacional.",
+    "answer": "T",
+    "why": "Es un factor externo que eleva sus costos y no puede controlar."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue claramente lo interno de lo externo",
+    "Menciona al menos una fortaleza y una oportunidad concretas del caso",
+    "Propone una decisión (p. ej. ampliar o no) apoyada en datos",
+    "Señala una debilidad o amenaza que condiciona la decisión"
+   ],
+   "model": "El FODA muestra que Dulce Altura tiene un producto querido y un horno propio con capacidad libre (hoy al 60 %), pero depende de un solo maestro panadero y no vende en línea. Fuera, la feria y la demanda de panes integrales son oportunidades, mientras que el supermercado cercano y la harina más cara amenazan su margen. Esto fundamenta una decisión: aprovechar primero la capacidad libre del horno lanzando panes integrales para la feria, antes de abrir un segundo local. Así gana ventas sin gran inversión y a la vez documenta las recetas para reducir su dependencia del maestro."
+  },
+  "refs": [
+   "Herramientas, p. 2",
+   "Herramientas, p. 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "TL-002",
+  "block": "P1-04",
+  "tool": "swot",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "FODA de una clínica veterinaria",
+  "scenario": [
+   "VetNorte es una clínica veterinaria de Trujillo con tres médicos y un laboratorio propio, algo poco común en la zona. En 2025 vendió S/ 640 000 y retuvo al 85 % de sus clientes. Sin embargo, sus turnos de atención son rígidos y la sala de espera es pequeña, por lo que en horas punta los clientes esperan más de una hora.",
+   "El gerente, Álvaro Quispe, estudia abrir un servicio de urgencias nocturnas. Revisa un informe de la cámara de comercio: la tenencia de mascotas crece cada año en la región, pero también se ha anunciado una nueva ley que exigirá microchip y registro de todos los perros, y una cadena nacional de clínicas planea llegar a Trujillo el próximo año."
+  ],
+  "task": "Ordene la información de VetNorte en un FODA. Cada afirmación debe ir en una sola casilla: interna (F/D) o externa (O/A).",
+  "categories": [
+   {
+    "id": "S",
+    "label": "Fortaleza"
+   },
+   {
+    "id": "W",
+    "label": "Debilidad"
+   },
+   {
+    "id": "O",
+    "label": "Oportunidad"
+   },
+   {
+    "id": "T",
+    "label": "Amenaza"
+   }
+  ],
+  "items": [
+   {
+    "text": "Posee un laboratorio propio de análisis, poco común en la zona.",
+    "answer": "S",
+    "why": "Recurso interno diferenciador."
+   },
+   {
+    "text": "Retiene al 85 % de sus clientes.",
+    "answer": "S",
+    "why": "Indicador interno de satisfacción y fidelidad."
+   },
+   {
+    "text": "Los turnos son rígidos y la sala de espera es pequeña (esperas de más de una hora).",
+    "answer": "W",
+    "why": "Limitación interna de servicio e instalaciones."
+   },
+   {
+    "text": "Solo dispone de tres médicos para toda la clínica.",
+    "answer": "W",
+    "why": "Capacidad limitada de personal, un factor interno."
+   },
+   {
+    "text": "La tenencia de mascotas crece cada año en la región.",
+    "answer": "O",
+    "why": "Tendencia del mercado, externa, que amplía la demanda."
+   },
+   {
+    "text": "La nueva ley exigirá microchip y registro de todos los perros, lo que generará demanda de ese servicio.",
+    "answer": "O",
+    "why": "Cambio externo (legal) que crea un servicio nuevo para ofrecer."
+   },
+   {
+    "text": "Una cadena nacional de clínicas planea llegar a Trujillo el próximo año.",
+    "answer": "T",
+    "why": "Competidor externo con más recursos."
+   },
+   {
+    "text": "La cámara de comercio advierte que subirán los precios de los medicamentos importados.",
+    "answer": "T",
+    "why": "Factor externo que eleva costos y no controla."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Separa interno y externo con precisión",
+    "Relaciona al menos una fortaleza con una oportunidad (o una debilidad con una amenaza)",
+    "Fundamenta una decisión sobre las urgencias nocturnas",
+    "Reconoce un riesgo o limitación de la decisión"
+   ],
+   "model": "El FODA indica que VetNorte tiene el laboratorio y una clientela fiel (85 %), pero su capacidad está saturada: tres médicos y esperas de más de una hora. La oportunidad del crecimiento de mascotas y del microchip obligatorio choca con la amenaza de la cadena nacional. Por ello, abrir urgencias nocturnas solo se justifica si primero contrata personal y mejora la atención; de lo contrario, ampliaría la debilidad. Una decisión coherente es contratar un cuarto médico y ofrecer microchip con cita, antes de la llegada del competidor."
+  },
+  "refs": [
+   "Herramientas, p. 2",
+   "Herramientas, p. 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "TL-003",
+  "block": "P1-04",
+  "tool": "swot",
+  "level": 3,
+  "paper": "both",
+  "school": false,
+  "title": "De la matriz FODA a una decisión",
+  "scenario": [
+   "Lácteos Pampa Alta es una empresa familiar de Cajamarca que produce quesos madurados. Su FODA es: Fortalezas: queso con premios regionales y proveedores de leche leales. Debilidades: una sola planta que ya trabaja casi al 95 % de su capacidad y poca presencia en Lima. Oportunidades: auge del turismo gastronómico y apertura de tiendas gourmet en Lima. Amenazas: sequías que reducen la leche disponible y precios bajos de queso industrial.",
+   "La gerente Rocío Mendizábal dispone de capital limitado y debe elegir una sola línea de acción para el próximo año."
+  ],
+  "task": "Elija la decisión que mejor aprovecha una fortaleza para captar una oportunidad sin agravar una debilidad evidente.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Cuál es la decisión más coherente con el FODA?",
+   "options": [
+    "Construir de inmediato una segunda planta y vender en todo el país para enfrentar al queso industrial.",
+    "Vender sus quesos premiados a tiendas gourmet de Lima mediante un distribuidor y acordar con sus proveedores un plan de reserva de leche para épocas de sequía.",
+    "Bajar los precios para competir con el queso industrial.",
+    "Dejar de producir queso madurado y pasar a leche fresca, que tiene menos competencia."
+   ],
+   "answer": 1,
+   "explain": [
+    "Una segunda planta exige mucha inversión y la empresa tiene capital limitado; además ignora la amenaza de la sequía. Soluciona la debilidad de capacidad, pero con un riesgo financiero alto.",
+    "Correcta: combina una fortaleza (queso premiado) con una oportunidad (tiendas gourmet) usando un distribuidor, que no exige una gran inversión, y atiende la amenaza de la sequía con un plan de reserva.",
+    "Competir en precio contra el queso industrial desaprovecha la fortaleza de calidad y no resuelve la capacidad al 95 %.",
+    "Abandona su fortaleza principal sin que el FODA lo sugiera; la leche fresca tampoco evita la amenaza de la sequía."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Identifica la fortaleza y la oportunidad que se combinan",
+    "Explica por qué la opción elegida respeta la debilidad de capacidad",
+    "Menciona cómo trata la amenaza",
+    "Señala un límite del FODA (no cuantifica ni prioriza)"
+   ],
+   "model": "El FODA revela que Lácteos Pampa Alta tiene un producto premiado pero está casi al límite de su capacidad (95 %). Por eso la decisión más lógica es crecer sin construir: usar un distribuidor para llegar a las tiendas gourmet y asegurar la leche con un acuerdo de reserva. El FODA no dice cuánto venderá ni cuánto costará, así que la gerente debería complementarlo con cifras antes de comprometerse."
+  },
+  "refs": [
+   "Herramientas, p. 2",
+   "Herramientas, p. 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "TL-004",
+  "block": "P1-04",
+  "tool": "steeple",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "STEEPLE para una cadena de heladerías",
+  "scenario": [
+   "Polar Sur es una cadena de ocho heladerías artesanales en Concepción (Chile). Quiere abrir tres locales más en el norte del país y, antes de decidirlo, su analista recopiló noticias del entorno.",
+   "Algunas noticias hablan de cómo cambian las costumbres y la población; otras, de dinero, leyes, gobierno, tecnología o medio ambiente. El gerente, Tomás Ibáñez, quiere saber en qué categoría del análisis STEEPLE cae cada una antes de valorar su impacto en el negocio. Cada noticia afecta a la cadena desde fuera: ninguna depende de decisiones internas de la empresa."
+  ],
+  "task": "Ubique cada factor externo en una sola categoría STEEPLE. Si dudara, piense en el origen del factor: costumbres (social), dispositivos o técnicas (tecnológico), dinero o mercados (económico), clima o recursos naturales (ecológico), decisiones del gobierno (político), normas obligatorias (legal), valores sobre lo que es correcto (ético).",
+  "categories": [
+   {
+    "id": "SO",
+    "label": "Social"
+   },
+   {
+    "id": "TE",
+    "label": "Tecnológico"
+   },
+   {
+    "id": "EC",
+    "label": "Económico"
+   },
+   {
+    "id": "EN",
+    "label": "Ecológico (medioambiental)"
+   },
+   {
+    "id": "PO",
+    "label": "Político"
+   },
+   {
+    "id": "LE",
+    "label": "Legal"
+   },
+   {
+    "id": "ET",
+    "label": "Ético"
+   }
+  ],
+  "items": [
+   {
+    "text": "Cada vez más jóvenes prefieren postres con menos azúcar y de origen vegetal.",
+    "answer": "SO",
+    "why": "Es un cambio en gustos y estilo de vida de la población."
+   },
+   {
+    "text": "Los quioscos de pago con QR reducen el tiempo de cobro en un 40 %.",
+    "answer": "TE",
+    "why": "Es una innovación tecnológica aplicable al negocio."
+   },
+   {
+    "text": "El banco central subió la tasa de interés y los préstamos son más caros.",
+    "answer": "EC",
+    "why": "Se refiere a condiciones monetarias y financieras."
+   },
+   {
+    "text": "Una ola de calor aumenta el consumo de helados, pero escasea el agua en el norte.",
+    "answer": "EN",
+    "why": "Es un factor del clima y los recursos naturales."
+   },
+   {
+    "text": "El gobierno regional anunció un plan de incentivos para el comercio en zonas turísticas.",
+    "answer": "PO",
+    "why": "Es una decisión de política pública."
+   },
+   {
+    "text": "Desde el próximo año, una ley obligará a mostrar el etiquetado de nutrientes en todos los postres.",
+    "answer": "LE",
+    "why": "Es una norma de cumplimiento obligatorio."
+   },
+   {
+    "text": "Los consumidores esperan que las empresas no usen mano de obra infantil en sus proveedores de cacao.",
+    "answer": "ET",
+    "why": "Es un valor moral que condiciona la reputación, no una norma legal."
+   },
+   {
+    "text": "Los hogares del norte reducirán su gasto en ocio por la inflación.",
+    "answer": "EC",
+    "why": "Efecto de la inflación sobre los ingresos y el gasto, un tema económico."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica el significado de, al menos, dos factores concretos",
+    "Distingue factores que ayudan (oportunidades) de los que dañan (amenazas)",
+    "Prioriza el factor de mayor impacto",
+    "Propone una decisión sobre la expansión al norte"
+   ],
+   "model": "El STEEPLE muestra que el norte ofrece demanda (calor) y apoyo político (incentivos), pero también riesgos: agua escasa, tasas altas y una ley que exigirá etiquetado. Para Polar Sur, el factor más urgente es el legal, porque obliga a rediseñar los envases con costo y plazo. La decisión que fundamenta es expandirse solo si financia con recursos propios mientras las tasas sean altas, y lanzar primero opciones con menos azúcar, que coinciden con el cambio social."
+  },
+  "refs": [
+   "Herramientas, p. 3",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "TL-005",
+  "block": "P1-04",
+  "tool": "steeple",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "STEEPLE para una empresa de entregas con motos",
+  "scenario": [
+   "Rutas Veloces es una empresa boliviana de entregas urbanas con 120 repartidores en motocicleta. Planea sustituir parte de su flota por motos eléctricas y expandirse a una segunda ciudad.",
+   "Su equipo de estrategia reunió una lista de novedades, algunas de ellas muy parecidas a primera vista. Para no confundirlas, el director, Fabricio Salazar, pide una clasificación rigurosa: un anuncio del gobierno no siempre es una ley, y una práctica que el público rechaza no siempre es ilegal. La empresa opera con márgenes ajustados, de modo que cada cambio del entorno debe valorarse con cuidado antes de comprometer dinero."
+  ],
+  "task": "Clasifique cada novedad en una sola categoría STEEPLE. Atención a la diferencia entre político (decisiones o planes del gobierno), legal (norma aprobada y obligatoria) y ético (expectativas morales de la sociedad).",
+  "categories": [
+   {
+    "id": "SO",
+    "label": "Social"
+   },
+   {
+    "id": "TE",
+    "label": "Tecnológico"
+   },
+   {
+    "id": "EC",
+    "label": "Económico"
+   },
+   {
+    "id": "EN",
+    "label": "Ecológico (medioambiental)"
+   },
+   {
+    "id": "PO",
+    "label": "Político"
+   },
+   {
+    "id": "LE",
+    "label": "Legal"
+   },
+   {
+    "id": "ET",
+    "label": "Ético"
+   }
+  ],
+  "items": [
+   {
+    "text": "Las aplicaciones de seguimiento por GPS permiten medir el tiempo de cada entrega.",
+    "answer": "TE",
+    "why": "Es tecnología disponible para operar."
+   },
+   {
+    "text": "El gobierno anunció que estudia reducir aranceles a vehículos eléctricos.",
+    "answer": "PO",
+    "why": "Es un plan o decisión de política gubernamental todavía no convertido en norma."
+   },
+   {
+    "text": "La ley aprobada obliga a toda empresa de reparto a asegurar a sus repartidores contra accidentes.",
+    "answer": "LE",
+    "why": "Es una norma aprobada y obligatoria."
+   },
+   {
+    "text": "El dólar subió y las motos eléctricas importadas cuestan 15 % más.",
+    "answer": "EC",
+    "why": "Efecto del tipo de cambio, un factor económico."
+   },
+   {
+    "text": "La opinión pública rechaza que los repartidores trabajen largas jornadas sin descansos, aunque no hay ley que lo prohíba.",
+    "answer": "ET",
+    "why": "Es una expectativa moral, no una norma."
+   },
+   {
+    "text": "Los niveles de contaminación del aire en la ciudad aumentan cada año por el tráfico.",
+    "answer": "EN",
+    "why": "Se relaciona con el entorno natural."
+   },
+   {
+    "text": "Las familias jóvenes de la ciudad compran cada vez más por entrega a domicilio.",
+    "answer": "SO",
+    "why": "Es un cambio en hábitos de la población."
+   },
+   {
+    "text": "Se espera una nueva red de estaciones públicas de carga para motos eléctricas.",
+    "answer": "TE",
+    "why": "Es infraestructura tecnológica, no una norma ni un tema de dinero."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue político, legal y ético con ejemplos del caso",
+    "Valora el efecto de al menos dos factores en la decisión de electrificar la flota",
+    "Indica qué factores aún son inciertos (planes sin ley)",
+    "Concluye con una recomendación condicionada"
+   ],
+   "model": "El STEEPLE muestra que Rutas Veloces enfrenta una norma ya obligatoria (el seguro) que subirá sus costos, mientras la reducción de aranceles es solo un plan y no debe darse por segura. Las expectativas éticas sobre las jornadas y la contaminación creciente favorecen una imagen de empresa responsable, pero el dólar encarece las motos. La decisión que fundamenta es electrificar la flota por etapas: comprar pocas unidades ahora y ampliar si se aprueban los aranceles y existen estaciones de carga."
+  },
+  "refs": [
+   "Herramientas, p. 3",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "TL-006",
+  "block": "P1-04",
+  "tool": "ansoff",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Ansoff: ¿producto y mercado nuevos o actuales?",
+  "scenario": [
+   "Café Kuntur es una marca peruana de café molido que hoy vende solo en supermercados de Lima, bajo su marca actual, a familias. La empresa quiere crecer y examina distintas ideas del equipo comercial. Cada idea combina un producto (actual o nuevo) con un mercado (actual o nuevo).",
+   "Para ordenarlas, la gerente Elena Barrantes utilizará la matriz de Ansoff: vender más de lo mismo a los mismos clientes, llevar lo mismo a clientes nuevos, crear productos nuevos para los clientes actuales, o producto y mercado nuevos a la vez."
+  ],
+  "task": "Clasifique cada idea en la estrategia de Ansoff que le corresponde.",
+  "categories": [
+   {
+    "id": "PM",
+    "label": "Penetración de mercado"
+   },
+   {
+    "id": "MD",
+    "label": "Desarrollo de mercado"
+   },
+   {
+    "id": "PD",
+    "label": "Desarrollo de producto"
+   },
+   {
+    "id": "DV",
+    "label": "Diversificación"
+   }
+  ],
+  "items": [
+   {
+    "text": "Hacer una promoción 2×1 para que las familias de Lima compren más café molido.",
+    "answer": "PM",
+    "why": "Mismo producto, mismo mercado: más ventas a los clientes actuales."
+   },
+   {
+    "text": "Vender el mismo café molido en supermercados de Arequipa y Cusco.",
+    "answer": "MD",
+    "why": "Mismo producto, mercado geográfico nuevo."
+   },
+   {
+    "text": "Lanzar una línea de café en cápsulas para las familias de Lima que ya les compran.",
+    "answer": "PD",
+    "why": "Producto nuevo para el mercado actual."
+   },
+   {
+    "text": "Ofrecer el mismo café a oficinas y restaurantes de Lima, un segmento al que no vende.",
+    "answer": "MD",
+    "why": "Mismo producto, segmento nuevo."
+   },
+   {
+    "text": "Abrir una cadena de lavanderías, un negocio sin relación con el café.",
+    "answer": "DV",
+    "why": "Producto y mercado nuevos a la vez."
+   },
+   {
+    "text": "Aumentar la publicidad del café molido en Lima para quitarle clientes a otras marcas.",
+    "answer": "PM",
+    "why": "Mismo producto, mismo mercado."
+   },
+   {
+    "text": "Crear una bebida energética con extracto de café y venderla a deportistas.",
+    "answer": "DV",
+    "why": "Producto nuevo y mercado (deportistas) nuevo."
+   },
+   {
+    "text": "Añadir un café descafeinado a la gama que compran las familias de Lima.",
+    "answer": "PD",
+    "why": "Producto nuevo para clientes actuales."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Identifica el nivel de riesgo de cada cuadrante",
+    "Relaciona estrategia y recursos de la empresa",
+    "Elige una estrategia concreta y la justifica",
+    "Menciona un límite (la matriz no mide costos ni retorno)"
+   ],
+   "model": "La matriz de Ansoff muestra que las ideas de Café Kuntur van de bajo riesgo (promociones en Lima) a muy alto riesgo (lavanderías o bebidas energéticas). Como la empresa solo tiene experiencia con café para familias, la decisión más prudente es combinar penetración de mercado y un desarrollo de producto cercano, como el café descafeinado. La diversificación exigiría capacidades que hoy no posee. La matriz, sin embargo, no calcula costos ni retornos, así que debe complementarse con un análisis financiero."
+  },
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "TL-007",
+  "block": "P1-04",
+  "tool": "ansoff",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "Ansoff para una app de gimnasios",
+  "scenario": [
+   "FitCerca es una aplicación chilena que reserva clases de gimnasio para adultos de entre 25 y 45 años en Santiago. Tiene 30 000 usuarios y quiere duplicar sus ingresos en dos años con un equipo pequeño y poco capital.",
+   "El director, Matías Orellana, recibió ocho propuestas del equipo. Antes de decidir debe identificar qué tipo de estrategia propone cada una y, con ello, qué nivel de riesgo asumiría. La empresa no tiene más de seis meses de caja disponibles, por lo que cada propuesta debe ser realista y escalonada."
+  ],
+  "task": "Asigne cada propuesta a un cuadrante de Ansoff. Fíjese bien en si cambia el producto, el mercado o ambos.",
+  "categories": [
+   {
+    "id": "PM",
+    "label": "Penetración de mercado"
+   },
+   {
+    "id": "MD",
+    "label": "Desarrollo de mercado"
+   },
+   {
+    "id": "PD",
+    "label": "Desarrollo de producto"
+   },
+   {
+    "id": "DV",
+    "label": "Diversificación"
+   }
+  ],
+  "items": [
+   {
+    "text": "Enviar recordatorios y descuentos a los usuarios inactivos de Santiago para que reserven más clases.",
+    "answer": "PM",
+    "why": "Mismo servicio, mismo mercado."
+   },
+   {
+    "text": "Lanzar la aplicación en Valparaíso con el mismo servicio de reservas.",
+    "answer": "MD",
+    "why": "Mismo servicio, nueva zona geográfica."
+   },
+   {
+    "text": "Añadir a la aplicación planes de nutrición personalizados para los usuarios actuales.",
+    "answer": "PD",
+    "why": "Servicio nuevo para clientes actuales."
+   },
+   {
+    "text": "Adaptar la aplicación para que escuelas de primaria reserven actividades deportivas de niños.",
+    "answer": "DV",
+    "why": "Nuevo servicio y nuevo mercado (colegios)."
+   },
+   {
+    "text": "Ofrecer a empresas planes corporativos de bienestar usando el mismo servicio de reservas.",
+    "answer": "MD",
+    "why": "Mismo servicio, segmento nuevo (empresas)."
+   },
+   {
+    "text": "Ofrecer a los usuarios actuales de Santiago un mes gratis por cada amigo de Santiago que traigan.",
+    "answer": "PM",
+    "why": "Busca más uso del servicio actual en el mismo mercado."
+   },
+   {
+    "text": "Sumar clases en línea en vivo, que antes no existían, para los usuarios de Santiago.",
+    "answer": "PD",
+    "why": "Servicio nuevo para el mercado actual."
+   },
+   {
+    "text": "Crear una tienda de ropa deportiva dirigida a un nuevo mercado: adolescentes.",
+    "answer": "DV",
+    "why": "Producto y mercado nuevos."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Clasifica con criterio (producto/mercado)",
+    "Relaciona riesgo con capital y capacidades de FitCerca",
+    "Recomienda una o dos estrategias priorizadas",
+    "Indica qué información adicional necesitaría"
+   ],
+   "model": "El análisis revela que FitCerca puede crecer con bajo riesgo de dos modos: más uso en Santiago (penetración) o nuevos servicios para sus 30 000 usuarios (desarrollo de producto). Con poco capital, las propuestas de diversificación, como colegios o ropa, son demasiado riesgosas. La decisión que fundamenta es priorizar las clases en línea y los recordatorios, y estudiar Valparaíso solo cuando haya caja suficiente."
+  },
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "TL-008",
+  "block": "P1-04",
+  "tool": "ansoff",
+  "level": 3,
+  "paper": "both",
+  "school": false,
+  "title": "Elegir una estrategia de Ansoff con un riesgo aceptable",
+  "scenario": [
+   "Calzados Riobamba fabrica zapatos escolares de cuero que vende en tiendas de Ecuador. Tiene una cuota del 14 % en un mercado que crece solo el 1 % anual, utiliza el 70 % de su planta y dispone de ahorros para una sola inversión moderada de US$ 40 000.",
+   "La directiva barajó cuatro opciones. La presidenta, Gladys Moreno, exige una estrategia con riesgo bajo o medio, porque un fracaso pondría en peligro la liquidez de la empresa. Los competidores locales son pocos, pero tienen precios agresivos y llevan años en el sector."
+  ],
+  "task": "Elija la opción que mejor se ajusta al tamaño de la inversión y a la tolerancia al riesgo.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Qué estrategia debería recomendarse?",
+   "options": [
+    "Diversificación: construir una cadena de hoteles para aprovechar un mercado turístico en auge.",
+    "Desarrollo de producto: lanzar una línea de zapatillas deportivas escolares usando la planta ociosa y los canales actuales.",
+    "Penetración de mercado: duplicar la cuota con una guerra de precios en un mercado que casi no crece.",
+    "Desarrollo de mercado: exportar a cinco países a la vez con oficinas propias en cada uno."
+   ],
+   "answer": 1,
+   "explain": [
+    "Es la estrategia de mayor riesgo y no guarda relación con la experiencia de la empresa; la inversión de US$ 40 000 sería insuficiente.",
+    "Correcta: producto nuevo cercano para clientes que ya conoce, con el 30 % de planta libre y canales existentes. Riesgo medio y cabe en la inversión.",
+    "Con un mercado casi estancado (1 %), ganar cuota solo es posible quitando clientes a rivales con rebajas, lo que destruye margen y agota la liquidez.",
+    "La entrada a cinco mercados a la vez con oficinas propias supera la inversión disponible y concentra el riesgo."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica por qué descarta las opciones de mayor riesgo",
+    "Usa datos del caso (cuota 14 %, mercado 1 %, planta al 70 %, inversión)",
+    "Justifica la opción elegida",
+    "Menciona un riesgo de la opción recomendada"
+   ],
+   "model": "La matriz de Ansoff permite comparar riesgos y mostrar que la penetración está limitada por un mercado que crece apenas el 1 %, mientras que la diversificación excede los recursos. El desarrollo de producto aprovecha el 30 % de capacidad libre y la marca ya conocida, por lo que fundamenta la decisión de invertir en zapatillas escolares. Aun así hay un riesgo: que el nuevo producto no sea aceptado, por lo que conviene probarlo con una serie pequeña."
+  },
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "TL-009",
+  "block": "P1-04",
+  "tool": "porter",
+  "level": 2,
+  "paper": "both",
+  "school": true,
+  "title": "Estrategias genéricas de Porter: ¿cuál sigue cada empresa?",
+  "scenario": [
+   "Un analista compara ocho negocios ficticios de distintos sectores. Algunos compiten en un mercado amplio y otros en un nicho pequeño; unos buscan el precio más bajo y otros ofrecer algo exclusivo por lo que el cliente paga más.",
+   "Debe asignar a cada empresa una de las estrategias genéricas de Porter (el material del curso las marca como contenido de nivel superior): liderazgo en costos, diferenciación, enfoque en costos, enfoque de diferenciación o atrapado en el medio. Todos los datos de las empresas son ficticios y solo sirven para practicar la identificación de la estrategia."
+  ],
+  "task": "Según la descripción, ¿qué estrategia genérica sigue cada empresa? Observe dos preguntas: ¿mercado amplio o nicho?, ¿ventaja en costo o en singularidad?",
+  "categories": [
+   {
+    "id": "CL",
+    "label": "Liderazgo en costos"
+   },
+   {
+    "id": "DF",
+    "label": "Diferenciación"
+   },
+   {
+    "id": "EC",
+    "label": "Enfoque en costos"
+   },
+   {
+    "id": "ED",
+    "label": "Enfoque de diferenciación"
+   },
+   {
+    "id": "AT",
+    "label": "Atrapado en el medio"
+   }
+  ],
+  "items": [
+   {
+    "text": "Superbarato S.A. vende alimentos básicos en todo el país, con enormes volúmenes y los precios más bajos del sector gracias a sus costos reducidos.",
+    "answer": "CL",
+    "why": "Mercado amplio y ventaja en costos."
+   },
+   {
+    "text": "Lumina Móviles vende teléfonos de diseño y cámara únicos, a todo el público, con un precio mayor por su marca.",
+    "answer": "DF",
+    "why": "Mercado amplio y singularidad."
+   },
+   {
+    "text": "Viaja Fácil ofrece solo viajes económicos de mochilero a universitarios de una región, con costos mínimos.",
+    "answer": "EC",
+    "why": "Nicho concreto y bajo costo."
+   },
+   {
+    "text": "Casa Almendra fabrica relojes de lujo hechos a mano solo para coleccionistas.",
+    "answer": "ED",
+    "why": "Nicho reducido y producto exclusivo."
+   },
+   {
+    "text": "Textil Medio vende ropa corriente a todo público: no es más barata que la competencia ni se distingue por diseño o calidad, y su margen es mínimo.",
+    "answer": "AT",
+    "why": "No logra ni costo bajo ni diferenciación y obtiene bajos beneficios."
+   },
+   {
+    "text": "MiniTaxis Rápidos opera una flota de autos mínimos de bajo costo solo en un barrio turístico.",
+    "answer": "EC",
+    "why": "Segmento muy delimitado, competencia por costo."
+   },
+   {
+    "text": "Aurum Salud ofrece clínicas de alta especialidad con atención muy personalizada en un barrio de alto poder adquisitivo.",
+    "answer": "ED",
+    "why": "Segmento reducido, servicio diferenciado."
+   },
+   {
+    "text": "Compumás vende computadores con la política de «mínimo precio» a cualquier cliente, gracias a compras masivas.",
+    "answer": "CL",
+    "why": "Mercado amplio y liderazgo en costos."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue amplio frente a nicho",
+    "Distingue costo frente a diferenciación",
+    "Explica por qué «atrapado en el medio» es riesgoso",
+    "Propone cambiar o reforzar la estrategia de una empresa"
+   ],
+   "model": "Las estrategias genéricas muestran en qué se apoya cada empresa para competir: Superbarato y Compumás, en el costo; Lumina, en la diferenciación; Viaja Fácil y Casa Almendra, en un nicho. Textil Medio es la que corre peligro, pues no destaca ni en precio ni en singularidad y sus beneficios son bajos. La decisión que fundamenta es que Textil Medio elija una dirección: reducir costos con compras masivas o crear una línea de diseño propia."
+  },
+  "refs": [
+   "Herramientas, pp. 26–27",
+   "Unidad 4, p. 20"
+  ]
+ },
+ {
+  "id": "TL-010",
+  "block": "P1-04",
+  "tool": "porter",
+  "level": 3,
+  "paper": "both",
+  "school": true,
+  "title": "Porter: cómo salir de «atrapado en el medio»",
+  "scenario": [
+   "Mueblería Hogar Central, de Quito, fabrica muebles de sala para todo público. Sus precios son similares a los de las grandes tiendas, que compran por volumen y venden más barato. Sus diseños son parecidos a los de sus rivales y no destacan por calidad. Sus costos de producción son altos y su beneficio apenas llega al 2 % de las ventas.",
+   "La gerente Paola Villacís estudia cuatro caminos para cambiar la situación. Cuenta con un taller de carpintería de buena reputación y un equipo de seis artesanos expertos."
+  ],
+  "task": "Elija la estrategia genérica que mejor resolvería el problema a partir de los recursos de la empresa.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Qué cambio de estrategia es más coherente?",
+   "options": [
+    "Seguir como está y rebajar los precios un 5 % para atraer más clientes.",
+    "Pasar a un enfoque de diferenciación: muebles de madera maciza hechos a medida para clientes que valoran lo artesanal, con precios más altos.",
+    "Pasar a liderazgo en costos: competir con las grandes tiendas de volumen, con la misma maquinaria actual.",
+    "Ampliar la gama a todo tipo de muebles, con y sin diseño propio, para llegar a todo el mercado."
+   ],
+   "answer": 1,
+   "explain": [
+    "Rebajar sin reducir costos hunde un beneficio ya mínimo (2 %) y mantiene a la empresa en el medio.",
+    "Correcta: aprovecha el taller y los artesanos (un recurso difícil de copiar), apunta a un nicho y permite un precio mayor. Sale del medio por la diferenciación.",
+    "No tiene la escala ni los costos para liderar por precio frente a cadenas grandes.",
+    "Ampliar la gama sin definir una ventaja repite el problema: seguiría sin ser ni barata ni diferente."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Identifica por qué la empresa está atrapada en el medio",
+    "Usa un recurso concreto del caso",
+    "Explica la nueva estrategia genérica",
+    "Indica un riesgo de la decisión"
+   ],
+   "model": "La herramienta revela que Hogar Central no domina ni el costo ni la diferenciación, lo que explica su beneficio del 2 %. Su recurso más valioso es el taller de artesanos, que apoya un enfoque de diferenciación con muebles a medida. La decisión que fundamenta es reducir la gama masiva y vender a un nicho que pague más. El riesgo es que el nicho sea pequeño, por lo que conviene probar la demanda con un catálogo corto."
+  },
+  "refs": [
+   "Herramientas, pp. 26–27",
+   "Unidad 4, p. 20"
+  ]
+ },
+ {
+  "id": "TL-011",
+  "block": "P1-03",
+  "tool": "mix4p",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Las 4P de una marca de cosmética natural",
+  "scenario": [
+   "Tintes Lunares es una pequeña marca colombiana de cosméticos naturales de Medellín. Hasta ahora ha vendido poco y su fundadora, Valentina Rojas, quiere ordenar su plan de marketing. Su equipo escribió una lista de acciones, pero mezcladas: algunas hablan del producto en sí, otras del precio, otras de dónde se vende y otras de cómo se da a conocer.",
+   "Antes de analizar si el conjunto es coherente con las clientas objetivo (mujeres de 25 a 40 años, interesadas en lo natural), Valentina necesita ordenar cada acción en la P que le corresponde."
+  ],
+  "task": "Clasifique cada acción en una sola P del marketing mix.",
+  "categories": [
+   {
+    "id": "PR",
+    "label": "Producto"
+   },
+   {
+    "id": "PC",
+    "label": "Precio"
+   },
+   {
+    "id": "PL",
+    "label": "Plaza (distribución)"
+   },
+   {
+    "id": "PM",
+    "label": "Promoción"
+   }
+  ],
+  "items": [
+   {
+    "text": "Lanzar un frasco de vidrio reutilizable de 250 ml con fórmula sin parabenos.",
+    "answer": "PR",
+    "why": "Describe características del bien: envase y composición."
+   },
+   {
+    "text": "Fijar tres precios según el tamaño del frasco: S/ 25, S/ 39 y S/ 59.",
+    "answer": "PC",
+    "why": "Es una decisión sobre el precio y sus descuentos."
+   },
+   {
+    "text": "Vender en ferias de productos naturales y en tiendas especializadas.",
+    "answer": "PL",
+    "why": "Define los puntos de venta, es decir, dónde llega el producto."
+   },
+   {
+    "text": "Contratar microinfluencers para mostrar los productos en redes sociales.",
+    "answer": "PM",
+    "why": "Es comunicación para dar a conocer y persuadir."
+   },
+   {
+    "text": "Fijar un precio de lanzamiento de S/ 39, menor que el de marcas importadas.",
+    "answer": "PC",
+    "why": "Es la fijación del precio en relación con la competencia."
+   },
+   {
+    "text": "Hacer envíos a domicilio en 48 horas con una empresa de mensajería.",
+    "answer": "PL",
+    "why": "Es el canal y la logística para que el producto llegue al cliente."
+   },
+   {
+    "text": "Regalar muestras de 5 ml a quienes se inscriban en el boletín.",
+    "answer": "PM",
+    "why": "Es una acción promocional para incentivar la prueba."
+   },
+   {
+    "text": "Incorporar un nuevo aroma de lavanda a la línea de cremas.",
+    "answer": "PR",
+    "why": "Es una ampliación de la gama, o sea, del producto."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica qué demuestra la clasificación (equilibrio entre las cuatro P)",
+    "Evalúa si las acciones son coherentes con el público objetivo (mujeres de 25 a 40 años)",
+    "Propone una mejora concreta en alguna P",
+    "Relaciona la mezcla con la necesidad del cliente"
+   ],
+   "model": "La clasificación muestra que Tintes Lunares ya trabaja las cuatro P, pero con dos acciones en cada una. Como su público es de mujeres de 25 a 40 años interesadas en lo natural, el frasco reutilizable, las ferias y los microinfluencers son coherentes. Sin embargo, el precio de S/ 39 inferior al de importadas puede transmitir poca calidad en un producto «premium natural». La decisión que fundamenta es revisar el precio antes de gastar más en promoción."
+  },
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "TL-012",
+  "block": "P1-03",
+  "tool": "segmentation",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "Criterios de segmentación para una marca de bicicletas",
+  "scenario": [
+   "Rodar Fácil es una empresa uruguaya que vende bicicletas urbanas. Su gerente, Nicolás Pereira, quiere dejar de vender «a todos» y definir segmentos de mercado para dirigir mejor su publicidad y su diseño de producto.",
+   "El equipo de marketing propone siete formas de dividir el mercado. Cada una usa un único criterio de segmentación: dónde viven las personas (geográfico), quiénes son por datos objetivos como edad o ingresos (demográfico), cómo piensan o viven (psicográfico) o cómo compran y usan el producto (conductual)."
+  ],
+  "task": "Clasifique cada propuesta según el criterio de segmentación que utiliza.",
+  "categories": [
+   {
+    "id": "GE",
+    "label": "Geográfica"
+   },
+   {
+    "id": "DE",
+    "label": "Demográfica"
+   },
+   {
+    "id": "PS",
+    "label": "Psicográfica (estilo de vida)"
+   },
+   {
+    "id": "CO",
+    "label": "Conductual"
+   }
+  ],
+  "items": [
+   {
+    "text": "Residentes de ciudades de más de 500 000 habitantes con ciclovías.",
+    "answer": "GE",
+    "why": "Divide por lugar de residencia y su entorno urbano."
+   },
+   {
+    "text": "Personas que viven en barrios cercanos a las zonas de trabajo del centro.",
+    "answer": "GE",
+    "why": "Se define por ubicación."
+   },
+   {
+    "text": "Adultos de 30 a 45 años con ingresos medios.",
+    "answer": "DE",
+    "why": "Edad e ingresos son datos objetivos."
+   },
+   {
+    "text": "Estudiantes universitarios de entre 18 y 24 años.",
+    "answer": "DE",
+    "why": "Edad y ocupación son variables demográficas."
+   },
+   {
+    "text": "Personas que se identifican con un estilo de vida ecológico y buscan reducir su huella de carbono.",
+    "answer": "PS",
+    "why": "Se basa en valores y estilo de vida."
+   },
+   {
+    "text": "Personas que se ven como aventureras y consideran la bicicleta parte de su identidad.",
+    "answer": "PS",
+    "why": "Se basa en la personalidad y las actitudes."
+   },
+   {
+    "text": "Clientes que compran repuestos todos los meses y siempre buscan ofertas.",
+    "answer": "CO",
+    "why": "Se define por el comportamiento de compra."
+   },
+   {
+    "text": "Usuarios que usan la bicicleta a diario para ir a trabajar.",
+    "answer": "CO",
+    "why": "Se basa en la frecuencia y ocasión de uso."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica qué criterio usa cada segmento",
+    "Elige un segmento objetivo con razones",
+    "Relaciona el segmento con una decisión de marketing mix",
+    "Reconoce que se pueden combinar criterios"
+   ],
+   "model": "La segmentación muestra que Rodar Fácil puede dividir su mercado de formas muy distintas. Para decidir, el criterio con más utilidad es el conductual combinado con el geográfico: quienes usan la bicicleta a diario en ciudades con ciclovías necesitan fiabilidad y repuestos. Esto fundamenta una decisión: diseñar un modelo resistente con servicio de repuestos y comunicarlo en esas ciudades, en lugar de una publicidad general."
+  },
+  "refs": [
+   "Unidad 4, pp. 8–13, 19"
+  ]
+ },
+ {
+  "id": "TL-013",
+  "block": "P1-03",
+  "tool": "mix4p",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "Coherencia entre el segmento objetivo y la mezcla de marketing",
+  "scenario": [
+   "Zumo Fresco es una startup mexicana de jugos prensados en frío. Su mercado objetivo, definido tras una investigación de mercado, son oficinistas de 25 a 40 años de Ciudad de México que cuidan su salud, tienen ingresos medio-altos, trabajan en zonas de oficinas y compran de forma rápida a la hora del almuerzo.",
+   "La fundadora, Camila Beltrán, debe elegir una de cuatro combinaciones de producto, precio, plaza y promoción. Su prioridad es que las cuatro P sean coherentes entre sí y con el segmento elegido."
+  ],
+  "task": "Elija la mezcla de marketing más coherente con el mercado objetivo descrito.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Cuál de las siguientes combinaciones es la más coherente?",
+   "options": [
+    "Botellas individuales de 330 ml con ingredientes naturales, precio medio-alto, venta en refrigeradores de edificios de oficinas y publicidad en redes y por correo corporativo.",
+    "Garrafas familiares de 5 litros, precio bajo, venta en mercados populares de barrio y publicidad en radio local.",
+    "Botellas individuales de lujo, precio muy alto, venta solo por encargo en tiendas exclusivas de una zona residencial y publicidad en revistas de moda.",
+    "Jugo en polvo con aditivos, precio bajo, venta en tiendas de barrio y anuncios en televisión abierta."
+   ],
+   "answer": 0,
+   "explain": [
+    "Correcta: formato individual (producto) acorde con compra rápida, precio coherente con ingresos medio-altos, plaza en oficinas y promoción en canales que ellos usan.",
+    "El formato familiar, el precio bajo y los mercados de barrio no coinciden con oficinistas que compran en el almuerzo y buscan salud.",
+    "Un precio muy alto y la venta por encargo contradicen la compra rápida y la ubicación en zonas de oficinas.",
+    "Un producto con aditivos contradice el interés por la salud, y los canales elegidos no llegan al segmento."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica la coherencia entre las cuatro P y el segmento",
+    "Usa datos del segmento (edad, ingresos, ubicación, hábito)",
+    "Justifica por qué descarta alguna P incoherente",
+    "Menciona un riesgo (p. ej. dependencia de pocos edificios)"
+   ],
+   "model": "La herramienta revela que no basta con tener buenas P por separado: deben encajar con el segmento. En Zumo Fresco, el formato individual, el precio medio-alto, los refrigeradores en oficinas y la promoción digital responden a un oficinista de 25 a 40 años que compra rápido y cuida su salud. La decisión que fundamenta es lanzar esa mezcla en pocos edificios como piloto y medir ventas antes de ampliar, porque depender de pocos edificios es un riesgo."
+  },
+  "refs": [
+   "Unidad 4, pp. 8–14, 39, 45–54"
+  ]
+ },
+ {
+  "id": "TL-014",
+  "block": "P1-06",
+  "tool": "stakeholders",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Partes interesadas internas y externas",
+  "scenario": [
+   "Aguas Claras es una embotelladora de agua mineral de Paraguay, instalada junto a un pueblo de 3 000 habitantes. Un nuevo proyecto de ampliación de la planta generará más ruido y consumirá más agua del acuífero local, aunque también creará empleo.",
+   "Antes de decidir, el gerente, Rodrigo Báez, mapea a todas las personas y grupos que se ven afectados o pueden afectar el proyecto. Primero debe separarlos entre quienes forman parte de la organización y quienes están fuera de ella."
+  ],
+  "task": "Clasifique cada parte interesada como interna (pertenece a la organización) o externa (está fuera de ella).",
+  "categories": [
+   {
+    "id": "IN",
+    "label": "Parte interesada interna"
+   },
+   {
+    "id": "EX",
+    "label": "Parte interesada externa"
+   }
+  ],
+  "items": [
+   {
+    "text": "Los operarios de la línea de envasado.",
+    "answer": "IN",
+    "why": "Trabajan en la empresa."
+   },
+   {
+    "text": "Los gerentes de producción y de finanzas.",
+    "answer": "IN",
+    "why": "Dirigen la organización desde dentro."
+   },
+   {
+    "text": "Los vecinos del pueblo cercano a la planta.",
+    "answer": "EX",
+    "why": "No pertenecen a la empresa, aunque se ven afectados por su actividad."
+   },
+   {
+    "text": "Los supermercados que compran el agua embotellada.",
+    "answer": "EX",
+    "why": "Clientes: están fuera de la organización."
+   },
+   {
+    "text": "El proveedor de botellas plásticas.",
+    "answer": "EX",
+    "why": "Es una empresa ajena que abastece insumos."
+   },
+   {
+    "text": "El ministerio de ambiente que otorga el permiso de uso del acuífero.",
+    "answer": "EX",
+    "why": "Es una autoridad externa."
+   },
+   {
+    "text": "El banco que financió la última ampliación.",
+    "answer": "EX",
+    "why": "Es un prestamista, externo a la organización."
+   },
+   {
+    "text": "El personal administrativo y de ventas.",
+    "answer": "IN",
+    "why": "Es parte del equipo de trabajo de la empresa."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica por qué conviene distinguir internas y externas",
+    "Identifica una parte interesada con intereses contrapuestos a otra",
+    "Valora cómo afecta la decisión a dos partes",
+    "Propone una decisión o medida de compensación"
+   ],
+   "model": "El mapa de partes interesadas muestra que la ampliación beneficia a los operarios y gerentes (empleo y ventas), pero perjudica a los vecinos por el ruido y el uso de agua. Además, el ministerio de ambiente puede detener el proyecto si el impacto es alto. La decisión que fundamenta es continuar solo si Aguas Claras negocia con el pueblo medidas de compensación, como limitar horarios y reponer agua, para evitar un conflicto que paralice la planta."
+  },
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "TL-015",
+  "block": "P1-06",
+  "tool": "stakeholders",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "Mapa de poder e interés de las partes interesadas",
+  "scenario": [
+   "Textiles del Sur proyecta cerrar su planta antigua de Cochabamba y trasladar la producción a una nueva fábrica automatizada. La medida eliminará 80 empleos de un total de 300 y reducirá los costos.",
+   "El comité de dirección, presidido por Beatriz Camacho, elabora un mapa en el que sitúa a cada parte interesada según su poder (capacidad de influir en la decisión) y su interés (cuánto le afecta). Las descripciones de cada grupo ya indican ambos niveles. La decisión aún no se ha comunicado al personal y circulan rumores en la ciudad, lo que aumenta la tensión entre los grupos afectados."
+  ],
+  "task": "Ubique a cada parte interesada en el cuadrante que corresponde según el poder y el interés descritos.",
+  "categories": [
+   {
+    "id": "HH",
+    "label": "Alto poder, alto interés: gestionar de cerca"
+   },
+   {
+    "id": "HL",
+    "label": "Alto poder, bajo interés: mantener satisfecho"
+   },
+   {
+    "id": "LH",
+    "label": "Bajo poder, alto interés: mantener informado"
+   },
+   {
+    "id": "LL",
+    "label": "Bajo poder, bajo interés: observar"
+   }
+  ],
+  "items": [
+   {
+    "text": "Los propietarios que deciden el cierre y dependen de su rentabilidad.",
+    "answer": "HH",
+    "why": "Deciden y les interesa mucho el resultado."
+   },
+   {
+    "text": "El sindicato de la planta, que puede convocar una huelga y defiende los 80 empleos.",
+    "answer": "HH",
+    "why": "Tiene capacidad de presión y un interés directo."
+   },
+   {
+    "text": "El banco que ha prestado a la empresa, que puede exigir garantías pero no se ocupa del traslado en el día a día.",
+    "answer": "HL",
+    "why": "Influye por el crédito, pero su interés por el traslado es bajo."
+   },
+   {
+    "text": "La autoridad tributaria, que puede sancionar si hay incumplimientos, pero no sigue este proceso.",
+    "answer": "HL",
+    "why": "Tiene poder legal, interés bajo."
+   },
+   {
+    "text": "Los trabajadores afectados que no están sindicalizados y no tienen capacidad de organizarse.",
+    "answer": "LH",
+    "why": "Interés muy alto, poder bajo."
+   },
+   {
+    "text": "Los vecinos del barrio que dependen del consumo de los trabajadores de la planta.",
+    "answer": "LH",
+    "why": "Muy interesados, con poca influencia."
+   },
+   {
+    "text": "Un proveedor menor de hilo que representa el 1 % de sus compras y tiene muchos otros clientes.",
+    "answer": "LL",
+    "why": "Ni influye ni le afecta mucho."
+   },
+   {
+    "text": "Una asociación cultural de otra ciudad que no tiene vínculos con la empresa.",
+    "answer": "LL",
+    "why": "Bajo poder y bajo interés."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica qué grupos requieren más atención y por qué",
+    "Distingue entre poder e interés",
+    "Identifica un conflicto de intereses entre dos grupos",
+    "Propone una acción concreta de comunicación o negociación"
+   ],
+   "model": "El mapa revela que dos grupos concentran el riesgo: los propietarios y el sindicato, con alto poder e interés. El sindicato puede paralizar la producción con una huelga, lo que contradice el objetivo de ahorrar costos. Los trabajadores afectados no sindicalizados tienen interés alto pero poco poder, y merecen información clara. La decisión que fundamenta es negociar con el sindicato un plan de reubicación e indemnizaciones y comunicar el calendario a los 80 trabajadores antes del cierre."
+  },
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66",
+   "Unidad 1, pp. 51–52"
+  ]
+ },
+ {
+  "id": "TL-016",
+  "block": "P1-01",
+  "tool": "financing",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Financiación interna y externa",
+  "scenario": [
+   "Cerámicas Andamar es una fábrica de cerámica de Guayaquil con 40 empleados. Para modernizar sus hornos necesita reunir fondos. Su contadora, Lorena Intriago, enumera las vías posibles y le pide a la gerencia que las ordene según su origen.",
+   "La clave para clasificar está en preguntar de dónde provienen los fondos: si surgen del propio negocio, de su actividad y de sus activos, la fuente es interna; si es dinero que llega de personas o entidades ajenas a la empresa, es externa."
+  ],
+  "task": "Clasifique cada fuente de financiación como interna o externa.",
+  "categories": [
+   {
+    "id": "IN",
+    "label": "Fuente interna"
+   },
+   {
+    "id": "EX",
+    "label": "Fuente externa"
+   }
+  ],
+  "items": [
+   {
+    "text": "Reinvertir los beneficios retenidos del año anterior.",
+    "answer": "IN",
+    "why": "Son fondos generados por la propia empresa."
+   },
+   {
+    "text": "Vender un terreno que ya no utiliza.",
+    "answer": "IN",
+    "why": "La venta de activos es una fuente interna."
+   },
+   {
+    "text": "Reducir el inventario de baldosas sin vender para liberar efectivo.",
+    "answer": "IN",
+    "why": "Convierte activos de la empresa en efectivo."
+   },
+   {
+    "text": "Pedir un préstamo a cinco años a un banco.",
+    "answer": "EX",
+    "why": "El dinero proviene de una entidad ajena."
+   },
+   {
+    "text": "Emitir nuevas acciones y venderlas a inversionistas.",
+    "answer": "EX",
+    "why": "El capital viene de nuevos accionistas."
+   },
+   {
+    "text": "Utilizar un descubierto bancario autorizado.",
+    "answer": "EX",
+    "why": "Es financiación de un banco."
+   },
+   {
+    "text": "Negociar con el proveedor un plazo de pago de 60 días.",
+    "answer": "EX",
+    "why": "El crédito comercial lo otorga un tercero."
+   },
+   {
+    "text": "Obtener una subvención del gobierno para modernizar hornos.",
+    "answer": "EX",
+    "why": "Proviene de una entidad pública externa."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica por qué conviene combinar fuentes",
+    "Compara una interna y una externa en costo y riesgo",
+    "Elige una fuente para modernizar hornos y justifica",
+    "Considera el control de la empresa o el endeudamiento"
+   ],
+   "model": "La clasificación muestra que Andamar puede usar fondos propios, como beneficios retenidos o la venta del terreno, o recurrir a terceros. Las fuentes internas no generan intereses ni pérdida de control, pero son limitadas. Para hornos de larga vida, la decisión que fundamenta es combinar la venta del terreno con una subvención o préstamo a largo plazo, y evitar el descubierto, que es caro y de corto plazo."
+  },
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, fuentes de financiación (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "TL-017",
+  "block": "P1-01",
+  "tool": "financing",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "Financiación a corto y largo plazo",
+  "scenario": [
+   "Ferretería Cóndor, de Lima, cuenta con 12 sucursales. Este año tiene dos necesidades distintas: cubrir unos pagos a proveedores que vencen en tres semanas, y comprar un local propio para su nueva sucursal en un barrio en crecimiento.",
+   "El gerente financiero, Eduardo Linares, sabe que no conviene usar la misma fuente para todo. Como regla, las necesidades temporales de efectivo se cubren con fuentes de corto plazo (menos de un año) y las inversiones duraderas, con fuentes de largo plazo (más de un año)."
+  ],
+  "task": "Clasifique cada fuente según su plazo habitual.",
+  "categories": [
+   {
+    "id": "CP",
+    "label": "Corto plazo (hasta un año)"
+   },
+   {
+    "id": "LP",
+    "label": "Largo plazo (más de un año)"
+   }
+  ],
+  "items": [
+   {
+    "text": "Descubierto bancario.",
+    "answer": "CP",
+    "why": "Se usa de forma temporal para cubrir faltas de caja."
+   },
+   {
+    "text": "Crédito de proveedores a 45 días.",
+    "answer": "CP",
+    "why": "Aplaza el pago por semanas."
+   },
+   {
+    "text": "Descuento de facturas por cobrar con un banco.",
+    "answer": "CP",
+    "why": "Adelanta efectivo de ventas ya hechas."
+   },
+   {
+    "text": "Préstamo hipotecario a 20 años con garantía del local.",
+    "answer": "LP",
+    "why": "Se devuelve a lo largo de décadas."
+   },
+   {
+    "text": "Emisión de acciones a nuevos inversionistas.",
+    "answer": "LP",
+    "why": "El capital no se devuelve en un plazo fijo."
+   },
+   {
+    "text": "Arrendamiento financiero de camiones por seis años.",
+    "answer": "LP",
+    "why": "Es un contrato de varios años."
+   },
+   {
+    "text": "Emisión de bonos a diez años.",
+    "answer": "LP",
+    "why": "Es deuda a largo plazo."
+   },
+   {
+    "text": "Línea de crédito rotativa de 90 días.",
+    "answer": "CP",
+    "why": "Plazo menor a un año."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Relaciona el tipo de necesidad con el plazo de la fuente",
+    "Indica el riesgo de financiar un activo duradero con deuda a corto plazo",
+    "Elige una fuente para cada necesidad de Ferretería Cóndor",
+    "Menciona el costo o el control como criterio"
+   ],
+   "model": "La herramienta muestra que Ferretería Cóndor tiene dos necesidades de distinto plazo. Los pagos a proveedores en tres semanas se cubren mejor con descuento de facturas o crédito de proveedores. El local se financia con un préstamo hipotecario, que se paga con los ingresos que genere durante años. Usar un descubierto para el local sería un error: tendría que devolverlo pronto y se encarecería el costo, con riesgo de falta de liquidez."
+  },
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, fuentes de financiación (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "TL-018",
+  "block": "P1-01",
+  "tool": "financing",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "Elegir la fuente de financiación adecuada",
+  "scenario": [
+   "Frutas del Valle, una empresa agroexportadora de Piura, necesita comprar un camión frigorífico por S/ 380 000 para ampliar su red de reparto. El camión durará unos diez años. La empresa tiene S/ 60 000 de ahorros, ya debe a los bancos una cantidad importante y sus socios no quieren perder el control de la compañía.",
+   "El director financiero, Sergio Palomino, descarta las fuentes que no encajan por plazo, costo o control. Debe recomendar una combinación realista. Las tasas de interés bancarias están altas este año, y la empresa no quiere comprometer en exceso su liquidez mensual."
+  ],
+  "task": "Elija la alternativa que mejor se ajusta a las necesidades y restricciones descritas.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Qué opción de financiación es la más adecuada?",
+   "options": [
+    "Un descubierto bancario por S/ 380 000, que se podría devolver en pocos meses.",
+    "Un arrendamiento financiero (leasing) a cinco años, combinado con los S/ 60 000 propios como adelanto.",
+    "Emitir acciones por S/ 380 000 y vender el 40 % de la empresa a nuevos inversionistas.",
+    "Pedir a los proveedores del camión un plazo de pago de 30 días."
+   ],
+   "answer": 1,
+   "explain": [
+    "Un descubierto es de corto plazo y caro; no coincide con la vida útil de diez años y aumenta el riesgo de liquidez.",
+    "Correcta: el leasing reparte el costo en varios años, usa parte de los ahorros y no cede el control ni exige un gran préstamo bancario adicional.",
+    "Perdería el 40 % del control, algo que los socios no aceptan.",
+    "Un plazo de 30 días no financia una compra de S/ 380 000 con vida de diez años."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Relaciona la vida útil del activo con el plazo de la fuente",
+    "Considera control, costo y nivel de endeudamiento",
+    "Justifica por qué descarta al menos dos opciones",
+    "Menciona un riesgo de la fuente elegida"
+   ],
+   "model": "La herramienta revela que financiar un activo de diez años exige una fuente de largo plazo. El leasing reparte el desembolso en cuotas, no diluye el control de los socios y respeta la restricción de endeudamiento. La decisión que fundamenta es firmar un arrendamiento financiero a cinco años con un adelanto de S/ 60 000. Su riesgo es que las cuotas fijas presionan el flujo de caja si bajan las ventas."
+  },
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, fuentes de financiación (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "TL-019",
+  "block": "P1-01",
+  "tool": "cashflow",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "Interpretar un déficit de caja y proponer financiación",
+  "scenario": [
+   "Uniformes Brío es un taller de Huancayo que confecciona uniformes escolares. Vende sobre todo entre diciembre y febrero; en otros meses sus ventas caen, pero debe pagar sueldos, alquiler y tela. Su dueña, Isabel Torres, preparó el flujo de caja de seis meses (cifras en soles) que aparece en la tabla.",
+   "Observe que el negocio ha sido rentable en el año: el problema no es la rentabilidad, sino el momento en que entra y sale el dinero. Isabel quiere saber si necesita financiación y de qué tipo.",
+   "Los datos de la tabla son suficientes: no hace falta inventar ninguna cifra adicional."
+  ],
+  "task": "Lea la tabla: identifique los meses con saldo final negativo, el déficit máximo y su causa; luego elija la fuente de financiación más adecuada.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Qué financiación es más adecuada para cubrir el déficit máximo de caja?",
+   "options": [
+    "Solicitar un préstamo a diez años con garantía hipotecaria del taller.",
+    "Negociar un descubierto bancario o una línea de crédito a corto plazo por unos S/ 35 000 durante marzo a mayo, y pedir a los proveedores de tela 30 días más de plazo.",
+    "Emitir nuevas acciones para incorporar un socio con el 30 % del taller.",
+    "Despedir a la mitad del personal permanentemente para reducir las salidas."
+   ],
+   "answer": 1,
+   "explain": [
+    "El déficit es temporal y de unos tres meses; un préstamo a diez años pagaría intereses durante mucho más tiempo del necesario.",
+    "Correcta: el saldo es negativo de marzo a mayo (máximo de S/ -32 000 en abril) y se recupera en junio con las ventas de temporada; una fuente de corto plazo se ajusta a un desfase temporal.",
+    "Ceder el 30 % de la propiedad por un problema transitorio de caja es desproporcionado.",
+    "Despedir de forma permanente resuelve un problema temporal con un costo alto y afectaría la capacidad de producción de la próxima temporada."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Identifica los meses con saldo negativo y el déficit máximo con cifras",
+    "Explica la causa (estacionalidad: las salidas son más estables que las entradas)",
+    "Distingue liquidez de rentabilidad",
+    "Elige una fuente de corto plazo y explica el riesgo o costo"
+   ],
+   "model": "El flujo de caja muestra que Uniformes Brío entra en déficit de marzo a mayo, con un saldo mínimo de S/ -32 000 en abril, aunque se recupera en junio con S/ 33 000. El problema es de liquidez y no de rentabilidad: las salidas son estables (S/ 44 000 a 55 000), pero las entradas se concentran en la temporada. La decisión que fundamenta es una línea de crédito de corto plazo y un mayor plazo con proveedores, con un colchón de seguridad. El costo de los intereses debe incluirse en las proyecciones."
+  },
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)",
+   "Hoja de actividad de financiación"
+  ],
+  "table": {
+   "head": [
+    "Mes (S/)",
+    "Saldo inicial",
+    "Entradas",
+    "Salidas",
+    "Flujo neto",
+    "Saldo final"
+   ],
+   "rows": [
+    [
+     "Enero",
+     "20 000",
+     "60 000",
+     "48 000",
+     "12 000",
+     "32 000"
+    ],
+    [
+     "Febrero",
+     "32 000",
+     "35 000",
+     "52 000",
+     "-17 000",
+     "15 000"
+    ],
+    [
+     "Marzo",
+     "15 000",
+     "28 000",
+     "55 000",
+     "-27 000",
+     "-12 000"
+    ],
+    [
+     "Abril",
+     "-12 000",
+     "30 000",
+     "50 000",
+     "-20 000",
+     "-32 000"
+    ],
+    [
+     "Mayo",
+     "-32 000",
+     "70 000",
+     "46 000",
+     "24 000",
+     "-8 000"
+    ],
+    [
+     "Junio",
+     "-8 000",
+     "85 000",
+     "44 000",
+     "41 000",
+     "33 000"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "TL-020",
+  "block": "P1-02",
+  "tool": "leadership",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Estilos de liderazgo en cuatro equipos",
+  "scenario": [
+   "La consultora Ruta Humana observa a cuatro jefes de una empresa de logística de Panamá. Cada uno dirige a un grupo de unos quince empleados y se comporta de forma muy distinta ante las decisiones, el control y la relación con el equipo.",
+   "El análisis se centra en quién decide, cuánto participa el equipo y qué tipo de relación hay entre el jefe y su personal. La consultora usará cuatro estilos: autocrático, paternalista, democrático y laissez-faire (dejar hacer). Todos los equipos tienen objetivos similares y niveles de experiencia parecidos, de modo que las diferencias se deben al estilo del jefe."
+  ],
+  "task": "Identifique el estilo de liderazgo que muestra cada conducta.",
+  "categories": [
+   {
+    "id": "AU",
+    "label": "Autocrático"
+   },
+   {
+    "id": "PA",
+    "label": "Paternalista"
+   },
+   {
+    "id": "DE",
+    "label": "Democrático"
+   },
+   {
+    "id": "LF",
+    "label": "Laissez-faire"
+   }
+  ],
+  "items": [
+   {
+    "text": "Roberto decide solo, comunica las órdenes y no admite sugerencias; quien discute es amonestado.",
+    "answer": "AU",
+    "why": "Decisión centralizada y comunicación en un solo sentido."
+   },
+   {
+    "text": "Lucía decide por su cuenta, pero explica que lo hace por el bien de todos, se interesa por la vida personal del equipo y espera lealtad a cambio.",
+    "answer": "PA",
+    "why": "Decide sola, pero con actitud protectora."
+   },
+   {
+    "text": "Mateo convoca al equipo, escucha propuestas y las decisiones se toman por consenso.",
+    "answer": "DE",
+    "why": "Participación del equipo en las decisiones."
+   },
+   {
+    "text": "Carla fija el objetivo trimestral y deja que cada empleado elija cómo trabajar, sin supervisar.",
+    "answer": "LF",
+    "why": "Delega por completo y controla poco."
+   },
+   {
+    "text": "Hugo da órdenes precisas y revisa cada tarea; el equipo no puede cambiar los procedimientos.",
+    "answer": "AU",
+    "why": "Control estricto y poder concentrado en el jefe."
+   },
+   {
+    "text": "Teresa explica las razones de sus decisiones, organiza celebraciones y busca que el personal «se sienta en familia», pero las decisiones finales son suyas.",
+    "answer": "PA",
+    "why": "Cuida el bienestar y decide ella."
+   },
+   {
+    "text": "Andrés pide votar entre dos horarios de turno y aplica el que gana.",
+    "answer": "DE",
+    "why": "Decisión compartida con el equipo."
+   },
+   {
+    "text": "Ximena se limita a poner a disposición los recursos y no interviene aunque el equipo se desorganice.",
+    "answer": "LF",
+    "why": "Mínima dirección e intervención."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Relaciona el estilo con la forma de decidir y comunicar",
+    "Explica una ventaja y un límite de un estilo",
+    "Señala cuándo conviene cada estilo (urgencia, experiencia del equipo)",
+    "Relaciona el estilo con motivación o rotación"
+   ],
+   "model": "La herramienta muestra que el estilo cambia según quién decide y cuánto participa el equipo. El estilo autocrático da rapidez, pero puede desmotivar y aumentar la rotación; el democrático mejora el compromiso, aunque tarda más; el laissez-faire solo funciona con personas expertas y autónomas. La decisión que fundamenta es que Ruta Humana recomiende estilos distintos según el equipo: más participación para personal experimentado, y más guía para nuevos."
+  },
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH., liderazgo y gestión"
+  ]
+ },
+ {
+  "id": "TL-021",
+  "block": "P1-02",
+  "tool": "motivation",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "Herzberg: factores de higiene y motivadores",
+  "scenario": [
+   "Contactel es un centro de atención telefónica de Medellín con 220 empleados y una rotación anual del 48 %. La directora de personas, Natalia Ospina, hizo una encuesta para entender por qué se van los empleados. Los resultados mencionan salarios aceptables, buenas instalaciones y una política de horarios clara, pero los empleados dicen que su trabajo es repetitivo y que nadie reconoce sus logros.",
+   "Natalia quiere usar la teoría de los dos factores de Herzberg: los factores de higiene evitan la insatisfacción, pero no motivan; los motivadores producen satisfacción y compromiso."
+  ],
+  "task": "Clasifique cada elemento como factor de higiene o factor motivador.",
+  "categories": [
+   {
+    "id": "H",
+    "label": "Factor de higiene"
+   },
+   {
+    "id": "M",
+    "label": "Factor motivador"
+   }
+  ],
+  "items": [
+   {
+    "text": "Un salario fijo competitivo frente a otras empresas del sector.",
+    "answer": "H",
+    "why": "Evita la insatisfacción, pero no genera motivación duradera."
+   },
+   {
+    "text": "Instalaciones limpias, iluminadas y con aire acondicionado.",
+    "answer": "H",
+    "why": "Es una condición de trabajo."
+   },
+   {
+    "text": "Políticas de la empresa claras y justas, como las de horarios.",
+    "answer": "H",
+    "why": "Pertenece a la política de la empresa."
+   },
+   {
+    "text": "Un contrato fijo que da seguridad en el empleo.",
+    "answer": "H",
+    "why": "Seguridad laboral: factor higiénico."
+   },
+   {
+    "text": "Reconocimiento público al empleado que logra la mejor evaluación del mes.",
+    "answer": "M",
+    "why": "El reconocimiento es un motivador."
+   },
+   {
+    "text": "Asumir la responsabilidad de coordinar un equipo pequeño.",
+    "answer": "M",
+    "why": "Mayor responsabilidad: motivador."
+   },
+   {
+    "text": "Oportunidades de ascenso a supervisor según el desempeño.",
+    "answer": "M",
+    "why": "El avance profesional es un motivador."
+   },
+   {
+    "text": "Un trabajo con tareas variadas que permiten sentir el logro de resolver casos complejos.",
+    "answer": "M",
+    "why": "El contenido del trabajo y el logro son motivadores."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue higiene (evita insatisfacción) y motivadores (generan satisfacción)",
+    "Explica por qué subir el salario no basta",
+    "Propone dos medidas concretas basadas en motivadores",
+    "Relaciona la medida con la rotación del 48 %"
+   ],
+   "model": "La clasificación revela que Contactel ya cubre bien los factores de higiene (salario, instalaciones, políticas), por eso mejorar solo el sueldo no resolvería la rotación del 48 %. La falta de reconocimiento y de variedad en las tareas apunta a que faltan motivadores. La decisión que fundamenta es enriquecer el puesto: rotar tareas, dar responsabilidad sobre casos complejos y crear un sistema de reconocimiento y ascenso, midiendo si baja la rotación."
+  },
+  "refs": [
+   "Unidad 2, pp. 37–38",
+   "Clase RR. HH., teorías de motivación"
+  ]
+ },
+ {
+  "id": "TL-022",
+  "block": "P1-02",
+  "tool": "motivation",
+  "level": 3,
+  "paper": "P1",
+  "school": false,
+  "title": "¿Qué teoría explica y resuelve el problema?",
+  "scenario": [
+   "Envasados Pacífico, una fábrica de conservas de Chimbote, paga a sus 90 operarios por pieza envasada («destajo»). Los directivos la han aplicado durante años para elevar la productividad. Sin embargo, la calidad ha caído, hay muchos accidentes por la prisa y la rotación llega al 40 %.",
+   "En entrevistas, varios operarios dicen que no se sienten valorados ni tienen contacto con sus compañeros de otras líneas, a quienes casi no conocen. La nueva gerente, Úrsula Cárdenas, quiere un diagnóstico según una teoría de motivación del curso."
+  ],
+  "task": "Elija el diagnóstico que mejor explica el problema usando teorías de Taylor, Maslow o Herzberg.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Cuál es el diagnóstico más coherente?",
+   "options": [
+    "Taylor demuestra que el pago por pieza es el único motivador: el problema solo se resuelve subiendo el precio por pieza.",
+    "Según Maslow, el sistema atiende las necesidades fisiológicas y de seguridad básica, pero no las sociales y de estima; por ello se necesitan trabajo en equipo y reconocimiento, y cuidar la calidad y la seguridad.",
+    "Según Herzberg, los accidentes son un motivador negativo y la solución es despedir a quienes los provocan.",
+    "Ninguna teoría explica el problema, porque la rotación depende solo del mercado laboral."
+   ],
+   "answer": 1,
+   "explain": [
+    "Taylor sostiene que el dinero motiva, pero la evidencia del caso (calidad y accidentes) muestra los límites del destajo. Subir el pago por pieza aumentaría la prisa.",
+    "Correcta: el pago atiende necesidades básicas, mientras que la falta de contacto con compañeros y la sensación de no ser valorados indican necesidades sociales y de estima sin cubrir.",
+    "Las condiciones de seguridad son factores de higiene en Herzberg, no motivadores; despedir no resuelve la causa.",
+    "Atribuir todo al mercado laboral ignora las evidencias de las entrevistas."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica el límite del pago por pieza",
+    "Usa evidencias del caso (calidad, accidentes, rotación, entrevistas)",
+    "Relaciona el problema con una teoría concreta",
+    "Propone una medida coherente y sus riesgos"
+   ],
+   "model": "La herramienta teórica revela que el destajo, inspirado en Taylor, eleva la cantidad pero no cubre necesidades sociales ni de estima, como muestra la rotación del 40 %. La decisión que fundamenta es combinar un pago base con un bono por calidad, formar equipos con reconocimiento y reforzar la seguridad. El riesgo es que el bono por calidad sea difícil de medir, por lo que debe definirse con claridad."
+  },
+  "refs": [
+   "Unidad 2, pp. 35–38, 41–42, 49–50, 54"
+  ]
+ },
+ {
+  "id": "TL-023",
+  "block": "P1-05",
+  "tool": "growth",
+  "level": 1,
+  "paper": "P1",
+  "school": false,
+  "title": "Crecimiento interno y externo",
+  "scenario": [
+   "Pastas Nonna es una fábrica de pastas de Rosario (Argentina) que quiere duplicar su tamaño en cinco años. Su directorio analiza distintas vías de crecimiento. Algunas consisten en expandirse con los propios recursos de la empresa; otras implican unirse o comprar a otra empresa.",
+   "El presidente, Franco Ledesma, necesita separar las ideas para analizar por separado el riesgo, el costo y el tiempo de cada vía. La empresa cuenta con una posición financiera sana, pero prefiere medir bien los riesgos antes de comprometer grandes sumas."
+  ],
+  "task": "Clasifique cada vía de crecimiento como interna (orgánica) o externa.",
+  "categories": [
+   {
+    "id": "IN",
+    "label": "Crecimiento interno"
+   },
+   {
+    "id": "EX",
+    "label": "Crecimiento externo"
+   }
+  ],
+  "items": [
+   {
+    "text": "Abrir una nueva línea de producción en la misma planta con beneficios retenidos.",
+    "answer": "IN",
+    "why": "Se expande con recursos propios."
+   },
+   {
+    "text": "Lanzar una pasta rellena desarrollada por el equipo de producto de la empresa.",
+    "answer": "IN",
+    "why": "El crecimiento surge de su propia actividad."
+   },
+   {
+    "text": "Abrir dos tiendas propias en otras ciudades.",
+    "answer": "IN",
+    "why": "La empresa crece por sus propios medios."
+   },
+   {
+    "text": "Comprar la mayoría de las acciones de un competidor.",
+    "answer": "EX",
+    "why": "Es una adquisición."
+   },
+   {
+    "text": "Fusionarse con otra fábrica de pastas de Córdoba para formar una sola empresa.",
+    "answer": "EX",
+    "why": "Es una fusión."
+   },
+   {
+    "text": "Adquirir un molino que le suministra la harina.",
+    "answer": "EX",
+    "why": "Es una adquisición de otra empresa."
+   },
+   {
+    "text": "Ampliar la fábrica con una inversión propia en nuevas máquinas.",
+    "answer": "IN",
+    "why": "El crecimiento es orgánico."
+   },
+   {
+    "text": "Comprar una marca de salsas con su fábrica y su cartera de clientes.",
+    "answer": "EX",
+    "why": "Adquisición de una empresa existente."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue crecimiento orgánico y externo",
+    "Compara riesgo, costo y rapidez de una vía interna y una externa",
+    "Elige una vía y la justifica",
+    "Menciona un riesgo (p. ej. choque de culturas, endeudamiento)"
+   ],
+   "model": "La clasificación muestra que el crecimiento interno es más lento pero menos riesgoso y mantiene el control, mientras que las adquisiciones y fusiones dan rapidez, pero exigen más dinero y pueden provocar choques de cultura. Para Pastas Nonna, adquirir el molino reduciría la dependencia de proveedores, mientras que abrir tiendas es más prudente si el capital es limitado. La decisión que fundamenta es empezar con crecimiento interno y evaluar una adquisición solo si dispone de financiación suficiente."
+  },
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ]
+ },
+ {
+  "id": "TL-024",
+  "block": "P1-05",
+  "tool": "scale",
+  "level": 2,
+  "paper": "P1",
+  "school": false,
+  "title": "Economías y deseconomías de escala",
+  "scenario": [
+   "Agroandina ha crecido de 40 a 600 trabajadores y de una a cuatro plantas procesadoras de quinua en Puno. Su gerente general, Alejandro Mamani, observa que algunos costos por unidad bajaron con el crecimiento, mientras que otros efectos negativos aparecieron al aumentar el tamaño.",
+   "Para decidir si abre una quinta planta, ordena sus observaciones: las economías de escala reducen el costo medio por unidad al aumentar la producción; las deseconomías, por el contrario, lo elevan cuando la empresa es demasiado grande y difícil de coordinar."
+  ],
+  "task": "Clasifique cada observación como economía de escala o deseconomía de escala.",
+  "categories": [
+   {
+    "id": "EE",
+    "label": "Economía de escala"
+   },
+   {
+    "id": "DE",
+    "label": "Deseconomía de escala"
+   }
+  ],
+  "items": [
+   {
+    "text": "Al comprar más sacos de quinua, el proveedor le da un descuento por volumen.",
+    "answer": "EE",
+    "why": "Compras al por mayor reducen el costo unitario."
+   },
+   {
+    "text": "Los costos fijos de publicidad se reparten entre muchas más unidades vendidas.",
+    "answer": "EE",
+    "why": "Costos fijos se diluyen con mayor producción."
+   },
+   {
+    "text": "Los bancos le ofrecen intereses más bajos por ser una empresa grande.",
+    "answer": "EE",
+    "why": "Financiación más barata por tamaño."
+   },
+   {
+    "text": "Los operarios se han especializado en tareas concretas y trabajan más rápido.",
+    "answer": "EE",
+    "why": "La especialización aumenta la eficiencia."
+   },
+   {
+    "text": "Las decisiones tardan semanas en pasar por varios niveles jerárquicos.",
+    "answer": "DE",
+    "why": "Comunicación lenta por exceso de tamaño."
+   },
+   {
+    "text": "Muchos empleados sienten que son «un número» y trabajan con menos interés.",
+    "answer": "DE",
+    "why": "Pérdida de motivación por el tamaño."
+   },
+   {
+    "text": "Las cuatro plantas duplican funciones y hacen la burocracia más pesada.",
+    "answer": "DE",
+    "why": "Duplicidades y costos de coordinación."
+   },
+   {
+    "text": "Los conflictos entre plantas dificultan coordinar la producción y los pedidos.",
+    "answer": "DE",
+    "why": "Problemas de coordinación entre unidades."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Explica por qué el costo medio baja o sube con el tamaño",
+    "Relaciona al menos una deseconomía con una medida correctiva",
+    "Valora si conviene una quinta planta",
+    "Considera un límite (no hay un tamaño óptimo universal)"
+   ],
+   "model": "La herramienta revela que Agroandina ha obtenido ahorros por compras y especialización, pero ya aparecen deseconomías: decisiones lentas, desmotivación y duplicación de tareas. Abrir una quinta planta, sin corregirlas, podría aumentar el costo medio. La decisión que fundamenta es postergar la expansión, reorganizar la estructura (menos niveles, más autonomía a cada planta) y medir el costo por unidad antes de crecer."
+  },
+  "refs": [
+   "Unidad 1, pp. 65, 69–73, 76–78, 81, 85"
+  ]
+ },
+ {
+  "id": "TL-025",
+  "block": "P3-04",
+  "tool": "actionplan",
+  "level": 1,
+  "paper": "P3",
+  "school": false,
+  "title": "Plan de acción: ¿a qué área pertenece cada acción?",
+  "scenario": [
+   "Mercado Mujer es una iniciativa social con fines de lucro en Cusco que vende hilados y tejidos hechos por 60 artesanas rurales a turistas y tiendas de diseño. La ganancia debe mejorar los ingresos de las artesanas.",
+   "Para el plan a cinco años, el director, Jorge Huamán, enumeró acciones sueltas. Antes de secuenciarlas debe asignar cada una al área funcional responsable: recursos humanos, marketing, finanzas u operaciones. Un plan sólido toca varias áreas y las vincula. Los recursos son limitados, por lo que el plan debe ser realista y no puede hacerlo todo en el primer año."
+  ],
+  "task": "Asigne cada acción al área funcional que la lidera.",
+  "categories": [
+   {
+    "id": "RH",
+    "label": "Recursos humanos"
+   },
+   {
+    "id": "MK",
+    "label": "Marketing"
+   },
+   {
+    "id": "FI",
+    "label": "Finanzas"
+   },
+   {
+    "id": "OP",
+    "label": "Operaciones"
+   }
+  ],
+  "items": [
+   {
+    "text": "Capacitar a 30 artesanas en técnicas de tinte natural y control de calidad.",
+    "answer": "RH",
+    "why": "Formación del personal."
+   },
+   {
+    "text": "Crear una tienda en línea para vender a turistas de otros países.",
+    "answer": "MK",
+    "why": "Canal de venta y distribución."
+   },
+   {
+    "text": "Pedir un préstamo para comprar un telar semiautomático.",
+    "answer": "FI",
+    "why": "Obtención de fondos."
+   },
+   {
+    "text": "Establecer un sistema de reconocimiento y bono por calidad para las artesanas.",
+    "answer": "RH",
+    "why": "Motivación y recompensas."
+   },
+   {
+    "text": "Reorganizar el almacén y los pedidos para reducir el tiempo de entrega de 25 a 10 días.",
+    "answer": "OP",
+    "why": "Gestión de producción y logística."
+   },
+   {
+    "text": "Lanzar una campaña de promoción en redes sobre la historia de las artesanas.",
+    "answer": "MK",
+    "why": "Promoción."
+   },
+   {
+    "text": "Elaborar un flujo de caja trimestral para anticipar meses con déficit.",
+    "answer": "FI",
+    "why": "Gestión del dinero y la liquidez."
+   },
+   {
+    "text": "Comprar la lana directamente a los criadores para reducir el costo de materia prima.",
+    "answer": "OP",
+    "why": "Abastecimiento: gestión de operaciones."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Asigna cada acción a un área con criterio",
+    "Muestra una cadena causa–efecto entre dos áreas",
+    "Elige una acción prioritaria y la justifica",
+    "Considera un indicador para medir el resultado"
+   ],
+   "model": "Clasificar las acciones por áreas muestra que el plan de Mercado Mujer es equilibrado, pero depende de vínculos: la tienda en línea (marketing) exige reducir el plazo de entrega (operaciones), y ambos requieren financiación. La decisión que fundamenta es secuenciar primero la capacitación y la logística, luego la tienda en línea, y medir el avance con indicadores como el plazo de entrega y el ingreso medio por artesana."
+  },
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Unidad 1, pp. 59–66"
+  ]
+ },
+ {
+  "id": "TL-026",
+  "block": "P3-04",
+  "tool": "actionplan",
+  "level": 2,
+  "paper": "P3",
+  "school": false,
+  "title": "Secuenciar un plan: dependencias entre acciones",
+  "scenario": [
+   "Ecoestufas Andinas es una empresa social que fabrica estufas eficientes de leña para familias rurales de Ayacucho, de modo que se reduzca el humo en las cocinas. Hoy produce 300 estufas al año en un taller pequeño y sus ventas dependen de una sola ONG.",
+   "El director, Cristian Ayala, quiere duplicar su producción en cinco años. Entre las acciones previstas figuran: ampliar el taller, formar y contratar a más técnicos, conseguir un préstamo, abrir ventas directas a familias y a otras ONG. Algunas acciones dependen de otras."
+  ],
+  "task": "Elija la secuencia más lógica según las dependencias entre acciones.",
+  "categories": [],
+  "items": [],
+  "choice": {
+   "question": "¿Qué orden del plan es más coherente?",
+   "options": [
+    "Año 1: ampliar el taller; Año 2: conseguir el préstamo; Año 3: formar técnicos; Año 4: abrir ventas directas; Año 5: estudiar el mercado.",
+    "Año 1: estudiar el mercado y conseguir el préstamo; Año 2: ampliar el taller y formar técnicos; Año 3: abrir ventas directas a familias y a otras ONG; Años 4–5: consolidar y evaluar resultados.",
+    "Año 1: abrir ventas directas con el mismo taller; Año 2: ampliar el taller con ingresos propios; Años 3–5: sin acciones.",
+    "Año 1: contratar a 20 técnicos; Año 2: ampliar el taller; Año 3: estudiar el mercado; Años 4–5: conseguir el préstamo."
+   ],
+   "answer": 1,
+   "explain": [
+    "Ampliar el taller antes de conseguir el préstamo ignora la financiación, y estudiar el mercado en el último año invierte el orden lógico.",
+    "Correcta: conocer la demanda y asegurar la financiación precede a la inversión en taller y personal; luego se amplía la venta y se evalúa. Respeta las dependencias financiación → capacidad → ventas.",
+    "Abre ventas sin capacidad suficiente y deja tres años sin acciones: el plan no cubre el horizonte.",
+    "Contratar personal antes de tener financiación y capacidad genera costos sin ingresos."
+   ]
+  },
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Identifica al menos una dependencia entre acciones",
+    "Justifica el orden con una cadena causa–efecto",
+    "Menciona un indicador o hito",
+    "Considera un riesgo y una medida de contingencia"
+   ],
+   "model": "La secuenciación revela que el plan es una cadena: sin financiación no hay ampliación, y sin capacidad y técnicos no se pueden atender ventas nuevas. El orden recomendado fundamenta una decisión de inversión escalonada: estudiar la demanda, financiar, ampliar y luego vender. Como riesgo, si la ONG deja de comprar, la empresa necesita ventas directas cuanto antes; por eso conviene iniciar un piloto en el año 2."
+  },
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Unidad 1, pp. 74–81"
+  ]
+ },
+ {
+  "id": "TL-027",
+  "block": "P3-04",
+  "tool": "actionplan",
+  "level": 3,
+  "paper": "P3",
+  "school": false,
+  "title": "Acciones, indicadores y riesgos en un plan",
+  "scenario": [
+   "Agua Segura Norte es una empresa social de Piura que instala filtros de agua de bajo costo en comunidades rurales. Su director, Eduardo Vallejos, prepara el plan de cinco años y quiere presentar un documento claro a sus inversionistas.",
+   "Un buen plan distingue entre acciones (lo que se hará), indicadores clave de desempeño o KPI (cómo se medirá si funciona) y riesgos (lo que puede salir mal y afectar el plan). Las tres cosas son distintas aunque se relacionen entre sí."
+  ],
+  "task": "Clasifique cada elemento como acción, indicador (KPI) o riesgo.",
+  "categories": [
+   {
+    "id": "A",
+    "label": "Acción"
+   },
+   {
+    "id": "K",
+    "label": "Indicador (KPI)"
+   },
+   {
+    "id": "R",
+    "label": "Riesgo"
+   }
+  ],
+  "items": [
+   {
+    "text": "Capacitar a 40 promotores locales para instalar y dar mantenimiento a los filtros.",
+    "answer": "A",
+    "why": "Es algo que la empresa hará."
+   },
+   {
+    "text": "Porcentaje de hogares con filtro en funcionamiento después de 12 meses.",
+    "answer": "K",
+    "why": "Mide el resultado de la acción."
+   },
+   {
+    "text": "Que el único proveedor de membranas suba los precios un 30 %.",
+    "answer": "R",
+    "why": "Es un hecho que podría ocurrir y dañaría el plan."
+   },
+   {
+    "text": "Negociar un contrato con un segundo proveedor de membranas.",
+    "answer": "A",
+    "why": "Medida concreta que la empresa ejecuta."
+   },
+   {
+    "text": "Costo por filtro instalado, en soles.",
+    "answer": "K",
+    "why": "Es una medida de desempeño."
+   },
+   {
+    "text": "Que una sequía prolongada obligue a las familias a migrar y abandonar los filtros.",
+    "answer": "R",
+    "why": "Evento externo que podría ocurrir."
+   },
+   {
+    "text": "Tasa de rotación de los promotores locales (%).",
+    "answer": "K",
+    "why": "Se usa para medir un resultado de personal."
+   },
+   {
+    "text": "Lanzar una campaña de pago en cuotas para las familias de menores ingresos.",
+    "answer": "A",
+    "why": "Es una decisión que se ejecutará."
+   }
+  ],
+  "choice": null,
+  "reflect": {
+   "prompt": "¿Qué revela esta herramienta sobre la empresa y qué decisión concreta fundamenta?",
+   "checklist": [
+    "Distingue acción, indicador y riesgo",
+    "Relaciona un riesgo con una acción de contingencia",
+    "Indica un indicador que permita evaluar un objetivo del plan",
+    "Explica por qué medir y prever riesgos aumenta la calidad del plan"
+   ],
+   "model": "La clasificación revela que un plan completo necesita las tres piezas: acciones para avanzar, indicadores para saber si funcionan y riesgos con respuesta preparada. En Agua Segura Norte, el riesgo del proveedor único se atiende con la acción de contratar un segundo proveedor, y el éxito se mide con el porcentaje de hogares con filtro activo. La decisión que fundamenta es incluir en el plan metas numéricas por año y un plan de contingencia, para que los inversionistas puedan evaluar los avances."
+  },
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Unidad 1, pp. 59–66"
+  ]
+ }
+]

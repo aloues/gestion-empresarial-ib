@@ -1,0 +1,2350 @@
+[
+ {
+  "id": "P1-04",
+  "paper": "P1",
+  "title": "FODA, STEEPLE, Ansoff y Porter",
+  "icon": "compass",
+  "thirty": "Son herramientas para **diagnosticar y decidir**. El FODA ordena lo interno y lo externo; STEEPLE mira el entorno con siete factores; Ansoff clasifica las rutas de crecimiento según producto y mercado; y, solo en NS o modo escolar, las estrategias genéricas de Porter describen cómo competir por costo o diferenciación. Valen puntos cuando conectas factores con datos y extraes una decisión.",
+  "refs": [
+   "Herramientas, pp. 2–3, 6, 26–27",
+   "Unidad 1, pp. 54–58, 65–68",
+   "Plan de marketing, apartado 4.2.5 (Porter, solo NS)",
+   "ext: Ansoff (1957) como origen histórico de la matriz, citado en el material"
+  ],
+  "school": "Modo escolar: el profesor incluyó las estrategias genéricas de Porter (marcadas solo NS) en el temario. Úsalas en el modo escolar de Prueba 1 y en Prueba 3. En simulacros estándar de Prueba 1 no se exigen; FODA, STEEPLE y Ansoff sí son contenido común.",
+  "lessons": [
+   {
+    "id": "P1-04-L1",
+    "title": "FODA desde cero: qué mira y qué no controla",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "El **análisis FODA** (en inglés *SWOT*: strengths, weaknesses, opportunities, threats) es una herramienta de diagnóstico. Ordena lo que sabes de una empresa en cuatro cuadrantes. Los dos primeros miran **hacia adentro** (factores internos) y los dos últimos miran **hacia afuera** (factores externos)."
+     },
+     {
+      "t": "diagram",
+      "id": "swot"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Cuadrante",
+       "Origen",
+       "Pregunta que responde",
+       "Ejemplo (jugos artesanales)"
+      ],
+      "rows": [
+       [
+        "**Fortaleza (S)**",
+        "Interno",
+        "¿Qué hacemos mejor que otros y podemos controlar?",
+        "Marca conocida en el barrio, recetas propias"
+       ],
+       [
+        "**Debilidad (W)**",
+        "Interno",
+        "¿Qué hacemos peor o nos falta y podemos corregir?",
+        "Una sola máquina exprimidora, sin tienda en línea"
+       ],
+       [
+        "**Oportunidad (O)**",
+        "Externo",
+        "¿Qué tendencia o condición favorable nos puede beneficiar?",
+        "Más personas buscan bebidas sin azúcar añadida"
+       ],
+       [
+        "**Amenaza (T)**",
+        "Externo",
+        "¿Qué tendencia o condición desfavorable nos puede perjudicar?",
+        "Sube el precio de la fruta por una mala cosecha"
+       ]
+      ],
+      "caption": "La clave es el origen: lo interno se puede cambiar; lo externo solo se puede anticipar o aprovechar."
+     },
+     {
+      "t": "p",
+      "x": "Una forma ordenada de buscar fortalezas y debilidades es recorrer las **áreas funcionales**: recursos humanos, finanzas, marketing y operaciones. Para lo externo, la herramienta siguiente (STEEPLE) te da una lista de dónde buscar."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Elige el área funcional y pregúntate qué hace bien o mal la empresa **comparada con sus competidores**.",
+       "Escribe cada punto con un dato del caso (una cifra, una cita), no con una palabra suelta.",
+       "Clasifica: ¿puede la empresa controlarlo? Si sí, es interno; si no, es externo.",
+       "Marca solo lo relevante: 3 a 4 puntos bien elegidos valen más que 20 genéricos."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Error muy común",
+      "x": "Poner «la crisis económica» como debilidad. Es externa y la empresa no la controla: es una **amenaza**. Y «nuestra falta de caja» es una debilidad, no una amenaza."
+     },
+     {
+      "t": "callout",
+      "kind": "source",
+      "title": "Terminología del curso",
+      "x": "Según el material del profesor, la matriz FODA se basa en **percepciones**: cuanto más variadas y fiables sean las fuentes de datos, más sólido es el análisis (Unidad 1, pp. 54–55; Herramientas, p. 2)."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: pastelería «Dulce Horno»",
+      "x": "La pastelería vende por encargo y tiene 4 empleados. **Fortaleza:** el 70 % de sus clientes repite pedido. **Debilidad:** hornea en un solo horno, por lo que no acepta más de 40 tortas por semana. **Oportunidad:** una universidad cercana abrió una carrera de gastronomía y organiza ferias. **Amenaza:** un supermercado empezó a vender tortas congeladas a la mitad del precio. Cada punto lleva un dato, y el origen (dentro o fuera) es claro."
+     }
+    ],
+    "limits": "El FODA es una **foto** de un momento y depende de la opinión de quien lo hace: dos personas pueden clasificar distinto el mismo hecho. Por sí solo no dice qué hacer ni cuál factor pesa más; solo es el primer paso del diagnóstico.",
+    "check": [
+     {
+      "q": "Una empresa de calzado tiene maquinaria antigua que se descompone seguido. ¿En qué cuadrante del FODA va?",
+      "options": [
+       "Debilidad",
+       "Fortaleza",
+       "Oportunidad",
+       "Amenaza"
+      ],
+      "answer": 0,
+      "why": "Es un factor **interno** y desfavorable que la empresa puede corregir: debilidad (operaciones). Oportunidad y amenaza son externas."
+     },
+     {
+      "q": "¿Cuál de estos hechos es una amenaza para una cafetería de barrio?",
+      "options": [
+       "Su barista ganó un concurso regional",
+       "Se aprobó una ordenanza que sube el alquiler comercial de la zona",
+       "Tiene lealtad de clientes",
+       "Tiene un horno propio"
+      ],
+      "answer": 1,
+      "why": "El cambio del alquiler por una ordenanza es externo y desfavorable: amenaza. Los otros tres son internos y favorables (fortalezas)."
+     }
+    ]
+   },
+   {
+    "id": "P1-04-L2",
+    "title": "Del FODA a la decisión: cruzar los cuadrantes",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Una lista de cuatro cuadrantes **no es una respuesta**. Los puntos se ganan cuando **conectas** factores y extraes una decisión. El material del profesor lo plantea así: se «conectan» los factores clave de cada cuadrante y se adopta la estrategia que corresponde (Unidad 1, p. 56)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Combinación",
+       "Nombre de la estrategia",
+       "Cuándo conviene",
+       "Plazo típico"
+      ],
+      "rows": [
+       [
+        "Fortaleza + Oportunidad",
+        "**Crecimiento / ofensiva**",
+        "La empresa está sana y el mercado ayuda",
+        "Corto plazo, positiva"
+       ],
+       [
+        "Debilidad + Oportunidad",
+        "**Reorientación**",
+        "Hay una oportunidad, pero primero hay que corregir una debilidad",
+        "Largo plazo, positiva"
+       ],
+       [
+        "Fortaleza + Amenaza",
+        "**Contención**",
+        "Se usa una fortaleza para neutralizar una amenaza",
+        "Corto a mediano plazo, neutral"
+       ],
+       [
+        "Debilidad + Amenaza",
+        "**Defensiva**",
+        "Punto más vulnerable: hay que reaccionar rápido para sobrevivir",
+        "Corto plazo, la más «negativa»"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Cada cruce produce una **implicación** (qué significa) y una **decisión** (qué hacer). Fíjate en el patrón: *Como [factor], entonces [implicación], por lo tanto [decisión] y [riesgo]*."
+     },
+     {
+      "t": "example",
+      "title": "Caso original: «Chakana Frutal S.A.C.»",
+      "x": "Chakana produce mermeladas artesanales de frutas andinas en Perú. Ventas anuales: **S/ 1 800 000**. Una sola cadena de supermercados concentra el **55 %** de las ventas (S/ 990 000). Su planta trabaja al **95 %** de su capacidad. El **62 %** de sus clientes repite compra y su aguaymanto tiene certificación orgánica. Un tratado comercial dejó en cero el arancel de entrada a Chile. Al mismo tiempo, el precio del frasco de vidrio subió y una marca grande lanzó una línea «superfruta»."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Cuadrante",
+       "Factor de Chakana (con dato)"
+      ],
+      "rows": [
+       [
+        "Fortalezas",
+        "Certificación orgánica del aguaymanto; 62 % de recompra"
+       ],
+       [
+        "Debilidades",
+        "55 % de ventas en un cliente; planta al 95 % de capacidad"
+       ],
+       [
+        "Oportunidades",
+        "Arancel cero hacia Chile; interés por alimentos saludables"
+       ],
+       [
+        "Amenazas",
+        "Frasco de vidrio más caro; marca grande con línea «superfruta»"
+       ]
+      ]
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**F + O:** la certificación orgánica (F) abre Chile (O) porque allí se paga más por lo orgánico. *Implicación:* hay un nicho posible. *Decisión:* probar un envío piloto.",
+       "**D + O:** quiere exportar (O), pero la planta al 95 % (D) no lo permite. *Implicación:* sin más capacidad no puede crecer. *Decisión:* primero invertir o alquilar capacidad, antes de prometer volumen.",
+       "**F + A:** la recompra del 62 % (F) protege frente a la marca grande (A). *Decisión:* reforzar fidelidad con suscripción o puntos.",
+       "**D + A:** depender de un cliente (D) y subir el costo del frasco (A) puede dejarla sin margen si el supermercado exige bajar precios. *Decisión defensiva:* diversificar clientes y renegociar proveedores."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo suena en examen",
+      "x": "«Chakana debería priorizar X **porque** su fortaleza Y encaja con la oportunidad Z; sin embargo, su debilidad W limita el ritmo, de modo que primero debe…». Esa frase de conexión (porque / sin embargo / de modo que) es la que convierte una lista en análisis."
+     }
+    ],
+    "limits": "El cruce de cuadrantes sigue siendo juicio humano: la matriz no calcula cuál combinación es mejor ni cuánto cuesta. No incluye cifras de rentabilidad, así que una estrategia «lógica» puede no ser viable financieramente. Conviene revisarla con datos de flujo de caja.",
+    "check": [
+     {
+      "q": "Una empresa tiene una oportunidad clara de mercado pero una debilidad grave de calidad. Según el cruce FODA, ¿qué estrategia encaja?",
+      "options": [
+       "Crecimiento inmediato",
+       "Contención",
+       "Reorientación: corregir primero la debilidad y luego aprovechar",
+       "Ninguna: se ignora la oportunidad"
+      ],
+      "answer": 2,
+      "why": "Debilidad + oportunidad pide reorientación: corregir lo interno para poder usar la oportunidad. Crecer de inmediato con una debilidad grave arriesga la reputación."
+     },
+     {
+      "q": "¿Qué convierte una lista FODA en una respuesta que gana puntos?",
+      "options": [
+       "Escribir más factores",
+       "Usar colores",
+       "Poner la definición del FODA al inicio y nada más",
+       "Conectar factores y justificar una decisión con datos del caso"
+      ],
+      "answer": 3,
+      "why": "El análisis exige relacionar factores, extraer implicaciones y decidir. Más factores o una definición sola no demuestran análisis."
+     }
+    ]
+   },
+   {
+    "id": "P1-04-L3",
+    "title": "STEEPLE: leer el entorno externo",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "**STEEPLE** (en tu material aparece también como *PESTELE*) es una lista de siete factores del entorno externo que ayuda a no olvidar nada. Sirve para encontrar **oportunidades y amenazas** del FODA con más orden. La herramienta evolucionó: *PEST* (político, económico, social, tecnológico) → *PESTLE* (+ legal, ecológico) → **STEEPLE** (+ ético) (Unidad 1, p. 66; Herramientas, p. 3)."
+     },
+     {
+      "t": "diagram",
+      "id": "steeple"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Factor",
+       "Qué mira",
+       "Pregunta guía",
+       "Ejemplo original"
+      ],
+      "rows": [
+       [
+        "**S**ociocultural",
+        "Demografía, estilos de vida, valores, educación",
+        "¿Cambian los gustos o la población?",
+        "Más hogares de una sola persona piden porciones pequeñas"
+       ],
+       [
+        "**T**ecnológico",
+        "Nuevas tecnologías de producto o de proceso",
+        "¿Hay una tecnología que nos favorece o nos deja atrás?",
+        "Los pagos por código QR reducen filas en caja"
+       ],
+       [
+        "**E**conómico",
+        "Ingresos, empleo, inflación, tipo de cambio, ciclo económico",
+        "¿Cuánto pueden gastar los clientes?",
+        "En una recesión baja la demanda de productos no esenciales"
+       ],
+       [
+        "**E**cológico / ambiental",
+        "Clima, recursos naturales, residuos, contaminación",
+        "¿Nos afectan el clima o las normas ambientales?",
+        "Una sequía encarece la fruta"
+       ],
+       [
+        "**P**olítico",
+        "Estabilidad de gobierno, políticas, impuestos",
+        "¿Pueden cambiar las reglas con poca antelación?",
+        "Un nuevo gobierno sube el arancel a insumos importados"
+       ],
+       [
+        "**L**egal",
+        "Leyes laborales, de consumo, de seguridad",
+        "¿Cumplimos? ¿Se aprueba alguna ley que nos afecte?",
+        "Nueva norma de etiquetado de alimentos"
+       ],
+       [
+        "**É**tico",
+        "Expectativas morales de la sociedad",
+        "¿Nuestra práctica sería criticada?",
+        "Rechazo a proveedores con trabajo infantil"
+       ]
+      ],
+      "caption": "Nota: la fuente usa «ecológico» en la Unidad 1 y «ambiental» en Herramientas; son el mismo factor."
+     },
+     {
+      "t": "p",
+      "x": "Un mismo cambio puede ser **oportunidad para unas empresas y amenaza para otras**. Una norma que prohíbe bolsas plásticas es amenaza para el fabricante de bolsas y oportunidad para el que vende empaques compostables. Por eso el análisis siempre se hace **desde la empresa del caso**."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Recorre los siete factores y anota los cambios que aparecen en el caso.",
+       "Pregunta para cada uno: ¿favorece o perjudica a ESTA empresa?",
+       "**Prioriza**: elige los dos o tres de mayor impacto (el material insiste en identificar los que más influyen).",
+       "Convierte cada uno en decisión: ¿adaptar producto, esperar, cambiar de proveedor, entrar a otro mercado?"
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Cuándo es más útil",
+      "x": "Antes de entrar a un mercado extranjero: cada factor cambia de un país a otro (leyes laborales, gustos, tecnología disponible). El material ilustra esto con preguntas STEEPLE para una aplicación de transporte que entra a un país nuevo (Unidad 1, pp. 67–68)."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "Una empresa de bicicletas eléctricas evalúa abrir en una ciudad andina. **Económico:** ingresos medios crecen 4 % anual. **Ecológico:** la ciudad restringe autos por contaminación. **Tecnológico:** hay pocos talleres de baterías. **Legal:** exigen casco y registro del vehículo. Conclusión útil: la demanda existe (E, ecológico), pero sin red de servicio técnico (T) el posventa será su mayor riesgo, así que debe firmar con talleres locales antes de abrir."
+     }
+    ],
+    "limits": "STEEPLE solo describe el entorno: no indica cuál factor es más probable ni cuándo ocurrirá. Los factores se solapan (una ley ambiental es a la vez legal y ecológica) y la información envejece rápido. No analiza a los competidores directos.",
+    "check": [
+     {
+      "q": "Una empresa de golosinas enfrenta un nuevo impuesto a las bebidas azucaradas. ¿Qué factor STEEPLE es el principal?",
+      "options": [
+       "Legal / político",
+       "Sociocultural",
+       "Tecnológico",
+       "Ecológico"
+      ],
+      "answer": 0,
+      "why": "Un impuesto lo crea una decisión del gobierno: es político y legal. Puede tener efecto sociocultural, pero el origen es la norma."
+     },
+     {
+      "q": "¿Para qué sirve priorizar los factores STEEPLE?",
+      "options": [
+       "Para tener una tabla más corta",
+       "Para decidir sobre los que más influyen en la empresa y no responder a todo por igual",
+       "Para eliminar los factores éticos",
+       "Para sustituir el FODA"
+      ],
+      "answer": 1,
+      "why": "No todos los factores afectan igual; la empresa responde según su relevancia para sus estrategias y objetivos. No sustituye al FODA: lo alimenta."
+     }
+    ]
+   },
+   {
+    "id": "P1-04-L4",
+    "title": "Matriz de Ansoff: cuatro rutas de crecimiento",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "La **matriz de Ansoff** (Igor Ansoff, 1957) clasifica las estrategias de crecimiento según dos preguntas: ¿el **producto** es existente o nuevo? ¿el **mercado** es existente o nuevo? Puede usarse con crecimiento interno o externo (Herramientas, p. 6)."
+     },
+     {
+      "t": "diagram",
+      "id": "ansoff"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estrategia",
+       "Producto / Mercado",
+       "Riesgo",
+       "Idea clave",
+       "Ejemplo (panadería de barrio)"
+      ],
+      "rows": [
+       [
+        "**Penetración de mercado**",
+        "Existente / Existente",
+        "Más bajo",
+        "Vender más de lo mismo a los mismos clientes",
+        "Ampliar el horario, tarjeta de fidelidad, promociones"
+       ],
+       [
+        "**Desarrollo de producto**",
+        "Nuevo / Existente",
+        "Medio",
+        "Nuevos productos para clientes actuales",
+        "Vender sándwiches y pasteles"
+       ],
+       [
+        "**Desarrollo de mercado**",
+        "Existente / Nuevo",
+        "Medio (mayor que penetración)",
+        "Mismo producto a nuevos clientes o zonas",
+        "Abrir una sucursal en otro barrio"
+       ],
+       [
+        "**Diversificación**",
+        "Nuevo / Nuevo",
+        "El más alto",
+        "Producto nuevo en mercado nuevo",
+        "Abrir una tienda de muebles en línea"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "La **diversificación** tiene dos versiones: **relacionada** (hay similitudes con el negocio actual, por ejemplo la panadera que abre una chocolatería) y **no relacionada** (el conocimiento actual sirve poco, por ejemplo vender muebles). La no relacionada suele ser la más arriesgada."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estrategia",
+       "Qué reduce el riesgo (según el material)"
+      ],
+      "rows": [
+       [
+        "Penetración",
+        "Mercado con potencial de crecimiento, clientes leales, competidores débiles"
+       ],
+       [
+        "Desarrollo de mercado",
+        "Buena investigación de mercado, conocimiento local, canales de distribución eficaces"
+       ],
+       [
+        "Desarrollo de producto",
+        "Investigación de mercado, un área sólida de I+D, ser el primero en moverse"
+       ],
+       [
+        "Diversificación",
+        "Investigación de mercado, experiencia en el sector nuevo, relación con el negocio actual"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Aplicación a Chakana (caso original)",
+      "x": "**Penetración:** más góndolas en tiendas de Lima. Riesgo bajo, pero la planta al 95 % ya casi no da más volumen. **Desarrollo de producto:** salsas de aguaymanto para el mismo cliente; requiere I+D y frascos nuevos. **Desarrollo de mercado:** vender a Chile; usa el producto actual, pero desconoce al consumidor chileno. **Diversificación:** cosmética de lúcuma; producto y mercado nuevos, riesgo máximo. Para elegir, se cruza con el FODA: la certificación orgánica (F) y el arancel cero (O) respaldan **desarrollo de mercado**, siempre que antes se resuelva la capacidad (D)."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Conecta Ansoff con otras herramientas",
+      "x": "Ansoff dice **qué ruta** de crecimiento; el FODA dice **si hay fortalezas para sostenerla**; la financiación y el flujo de caja dicen **si hay dinero**. Una buena respuesta usa dos o tres de estas piezas, no solo una."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Evita confundir",
+      "x": "«Desarrollo de mercado» no es «investigación de mercado». El primero es una estrategia de crecimiento; la segunda es una actividad que ayuda a reducir riesgos."
+     }
+    ],
+    "limits": "La matriz solo presenta cuatro caminos y su riesgo relativo; no dice cuál es **rentable** ni cuánto cuesta. El «riesgo» es una regla general: un desarrollo de mercado a otro país con aranceles altos puede ser más arriesgado que una diversificación relacionada cercana. No contempla la reacción de los competidores.",
+    "check": [
+     {
+      "q": "Una librería vende ahora también cuadernos de diseño propio a sus mismos clientes. ¿Qué estrategia de Ansoff es?",
+      "options": [
+       "Penetración de mercado",
+       "Desarrollo de mercado",
+       "Desarrollo de producto",
+       "Diversificación"
+      ],
+      "answer": 2,
+      "why": "Producto nuevo para el mercado actual: desarrollo de producto. No es diversificación porque el mercado sigue siendo el mismo."
+     },
+     {
+      "q": "¿Cuál se considera normalmente la estrategia más arriesgada?",
+      "options": [
+       "Penetración de mercado",
+       "Desarrollo de producto",
+       "Desarrollo de mercado",
+       "Diversificación no relacionada"
+      ],
+      "answer": 3,
+      "why": "Combina un producto no probado y un mercado desconocido, y la experiencia previa sirve poco. Es la ruta más arriesgada del cuadro."
+     }
+    ]
+   },
+   {
+    "id": "P1-04-L5",
+    "title": "Porter: estrategias genéricas (solo NS / modo escolar)",
+    "level": "ns",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "callout",
+      "kind": "ns",
+      "title": "Qué es estándar y qué es NS",
+      "x": "**Estándar (común NM y NS):** FODA, STEEPLE y Ansoff. **Solo NS / modo escolar:** las **estrategias genéricas de Porter**. En el material del profesor aparecen marcadas «solo NS». Las **«cinco fuerzas» de Porter NO se enseñan** en el material; no las estudies para este bloque ni las uses como si fueran el contenido del curso (Herramientas, pp. 26–27; Plan de marketing, apartado 4.2.5)."
+     },
+     {
+      "t": "p",
+      "x": "**Ventaja competitiva** es lo que permite a una empresa ofrecer mejores productos o productos de menor costo que sus competidores. Porter propone cuatro estrategias según dos decisiones: (1) competir con **menor costo** o con **diferenciación**; (2) dirigirse a un **mercado amplio** o a un **nicho**."
+     },
+     {
+      "t": "diagram",
+      "id": "porter"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estrategia",
+       "Qué hace",
+       "Ejemplo original",
+       "Cuándo funciona"
+      ],
+      "rows": [
+       [
+        "**Liderazgo en costos**",
+        "Ser el productor de menor costo del sector, mercado amplio",
+        "Fábrica de cuadernos escolares con grandes volúmenes y un solo modelo",
+        "Productos estandarizados y economías de escala"
+       ],
+       [
+        "**Diferenciación**",
+        "Producto distinto o mejor en algo valorado, mercado amplio",
+        "Una cadena de heladerías conocida por sabores de frutas amazónicas",
+        "El cliente paga un precio premium; los costos extra están controlados"
+       ],
+       [
+        "**Enfoque en costos**",
+        "Bajo costo en un nicho",
+        "Un coach que ofrece mentorías grabadas económicas para quienes inician en diseño",
+        "El nicho es sensible al precio"
+       ],
+       [
+        "**Enfoque de diferenciación**",
+        "Producto especializado para un nicho",
+        "Zapatero que fabrica calzado ortopédico a medida",
+        "Conoce a fondo al nicho y puede cobrar más"
+       ],
+       [
+        "**Atrapado en el medio**",
+        "No logra ni bajo costo ni diferenciación",
+        "Una tienda ni barata ni distintiva en un mercado saturado",
+        "Nunca es deseable: señal para cambiar de estrategia"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Elegir una estrategia genérica es una **decisión sobre la combinación 7P**. Una empresa diferenciadora puede destacarse en producto, personal, promoción u otra «P». Un líder en costos necesita procesos eficientes y escala. Por eso esta herramienta se conecta con economías de escala (bloque P1-05) y con marketing (P1-03)."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Identifica qué valoran los clientes: ¿precio bajo o algo distinto?",
+       "Define el alcance: ¿mercado amplio o nicho?",
+       "Ubica la estrategia en uno de los cuatro cuadrantes.",
+       "Pregunta: ¿qué cambios en las 7P y en los costos exige para sostenerla?",
+       "Evalúa el riesgo de quedar atrapado en el medio si mezcla ambas sin foco."
+      ]
+     }
+    ],
+    "limits": "Es un marco simple de **cuatro** posiciones; la realidad es más mezclada. Una estrategia puede dejar de funcionar si cambia el entorno o si los competidores la copian. No analiza por sí solo si la empresa tiene los recursos para ejecutarla. Recuerda: en simulacros **estándar** de Prueba 1 no se exige; en Prueba 3 y en el modo escolar sí puede aparecer.",
+    "check": [
+     {
+      "q": "Un taller que hace trajes de novia únicos para un grupo reducido de clientes de alto presupuesto sigue una estrategia de…",
+      "options": [
+       "Enfoque de diferenciación",
+       "Diferenciación en mercado amplio",
+       "Liderazgo en costos",
+       "Enfoque en costos"
+      ],
+      "answer": 0,
+      "why": "Producto especializado y exclusivo para un nicho: enfoque de diferenciación. Un mercado amplio sería diferenciación a secas."
+     },
+     {
+      "q": "¿Cuál afirmación es correcta sobre Porter en este material?",
+      "options": [
+       "Se enseñan las cinco fuerzas y las genéricas por igual",
+       "Se enseñan las estrategias genéricas, marcadas solo NS; las cinco fuerzas no se enseñan",
+       "Porter es contenido común y obligatorio para NM",
+       "Atrapado en el medio es la mejor posición"
+      ],
+      "answer": 1,
+      "why": "La fuente trabaja las estrategias genéricas y las marca como NS. Las cinco fuerzas no aparecen. Atrapado en el medio es una posición débil."
+     }
+    ]
+   },
+   {
+    "id": "P1-04-L6",
+    "title": "Usar las herramientas en una respuesta de 10 puntos",
+    "level": "core",
+    "minutes": 12,
+    "content": [
+     {
+      "t": "p",
+      "x": "En Sección B, la pregunta de 10 puntos (verbos como **discutir, evaluar, recomendar, ¿en qué medida…?**) premia el **juicio**: argumentos a favor y en contra, aplicados al caso, con una conclusión justificada y los límites de tu análisis. Las herramientas son los **instrumentos** de ese argumento, no la respuesta."
+     },
+     {
+      "t": "example",
+      "title": "Caso original (resumen): «Chakana Frutal S.A.C.»",
+      "x": "Pregunta: **Discuta** si Chakana debería crecer mediante desarrollo de mercado exportando a Chile. [10] Datos: ventas S/ 1 800 000; 55 % en una sola cadena; planta al 95 %; recompra 62 %; certificación orgánica; arancel cero con Chile; frasco de vidrio más caro; marca grande con línea «superfruta»."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Posiciona** la herramienta: «Según la matriz de Ansoff, exportar el producto actual a Chile es desarrollo de mercado.» (breve)",
+       "**A favor** (con FODA): la certificación orgánica y el arancel cero sugieren un nicho y reducen el costo de entrada.",
+       "**En contra** (con FODA / STEEPLE): la planta al 95 % impide cumplir pedidos; el consumidor chileno es desconocido (riesgo propio de esta ruta); el frasco más caro erosiona el margen.",
+       "**Compara** con otra opción de Ansoff: la penetración en Perú es más segura, pero la dependencia del 55 % en un cliente persiste.",
+       "**Juzga**: recomienda una decisión condicionada: «sí, pero en dos etapas».",
+       "**Límites**: faltan datos de demanda en Chile y de costos de capacidad; el FODA es una foto de hoy."
+      ]
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Respuesta que se queda en 3–4",
+       "items": [
+        "Define FODA y Ansoff con texto de manual",
+        "Lista fortalezas y oportunidades sin conectarlas",
+        "Concluye «sí, es bueno crecer» sin justificar",
+        "No menciona riesgos ni datos faltantes"
+       ]
+      },
+      "b": {
+       "title": "Respuesta de nivel 9–10",
+       "items": [
+        "Usa los datos exactos (55 %, 95 %, 62 %, arancel cero)",
+        "Conecta factores: «F + O apoya… pero D limita…»",
+        "Pondera: qué argumento pesa más y por qué",
+        "Concluye con condiciones y reconoce límites"
+       ]
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       "Pieza de la respuesta",
+       "Frase de arranque útil"
+      ],
+      "rows": [
+       [
+        "Aplicar la herramienta",
+        "«Este factor es una debilidad porque…»"
+       ],
+       [
+        "Conectar",
+        "«Como… , esto implica que… , lo que a su vez…»"
+       ],
+       [
+        "Contrastar",
+        "«Sin embargo… , aunque… , por otro lado…»"
+       ],
+       [
+        "Juzgar",
+        "«En conjunto, pesa más… porque… ; por tanto recomiendo…»"
+       ],
+       [
+        "Límites",
+        "«Esta conclusión depende de… ; sería útil conocer…»"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Regla práctica",
+      "x": "Usa **dos herramientas, no cuatro**, y aplícalas bien. Una respuesta de 10 puntos con pocos párrafos densos y datos del caso supera a otra con las cuatro herramientas recitadas."
+     }
+    ],
+    "limits": "No hay una combinación «correcta» de herramientas: depende del caso y de la pregunta. Usar una herramienta que la pregunta no pide no suma puntos y consume tiempo: en la Prueba 1 hay 90 minutos para 30 puntos (unos 3 minutos por punto), así que una pregunta de 10 puntos pide unos 30 minutos como máximo.",
+    "check": [
+     {
+      "q": "En una respuesta de 10 puntos, ¿qué conviene hacer con el FODA del caso?",
+      "options": [
+       "Copiar los cuatro cuadrantes completos",
+       "Evitar mencionarlo para no repetirse",
+       "Usar solo los factores relevantes para la decisión y conectarlos con datos",
+       "Definir cada término antes de empezar"
+      ],
+      "answer": 2,
+      "why": "El FODA es un instrumento: selecciona factores pertinentes, conéctalos y úsalos para argumentar. Copiar todo o solo definir no demuestra análisis."
+     },
+     {
+      "q": "¿Qué aporta el apartado de «límites» en una respuesta tipo discutir/evaluar?",
+      "options": [
+       "Solo sirve en Prueba 3",
+       "Alarga la respuesta",
+       "Reemplaza la conclusión",
+       "Muestra juicio crítico: señala qué datos faltan o qué podría cambiar la conclusión"
+      ],
+      "answer": 3,
+      "why": "Reconocer límites es parte de la evaluación: indica qué depende de supuestos o datos ausentes, y mejora la ponderación."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Utilizando el análisis FODA de Chakana y la matriz de Ansoff, discuta si la empresa debería exportar a Chile. [10]",
+   "weak": "El FODA tiene fortalezas, debilidades, oportunidades y amenazas. Chakana tiene fortalezas como su producto orgánico y oportunidades como Chile. La matriz de Ansoff tiene cuatro estrategias. Chakana debería exportar porque es una buena oportunidad y así crecerá más. En conclusión, es una buena decisión.",
+   "strong": "Exportar a Chile es **desarrollo de mercado** en Ansoff: el mismo producto, un mercado nuevo. A favor, la certificación orgánica (fortaleza) encaja con el arancel cero (oportunidad), lo que permite precios competitivos en un nicho que valora lo orgánico. Además, el 62 % de recompra sugiere que el producto convence cuando se prueba. En contra, la planta trabaja al 95 % (debilidad), de modo que un pedido grande obligaría a invertir o a incumplir, dañando la reputación. También es una ruta más arriesgada que la penetración porque Chakana no conoce al consumidor chileno, y el aumento del precio del frasco reduce el margen. La penetración en Perú es más segura, pero mantiene la dependencia del 55 % de ventas en un cliente. En conjunto, pesa más la limitación de capacidad: recomiendo una **entrada por etapas**, con un envío piloto y una inversión previa en capacidad. Esta conclusión depende de datos que faltan (demanda real en Chile, costo de ampliar la planta).",
+   "why": [
+    "La respuesta débil define y repite las herramientas sin usar cifras ni conectar factores.",
+    "La mejorada nombra la estrategia de Ansoff y la sostiene con factores del FODA y datos exactos (95 %, 62 %, 55 %).",
+    "Incluye argumentos a favor y en contra, compara con otra ruta, **pondera** y concluye con condiciones.",
+    "Termina con límites, lo que ayuda a pasar de la banda 5–6 a las bandas altas."
+   ]
+  },
+  "typical2": {
+   "question": "Explique una limitación del análisis FODA para una empresa que decide su estrategia. [2]",
+   "weak": "El FODA no es bueno porque a veces falla.",
+   "strong": "Una limitación es que el FODA se basa en **percepciones** y no mide el peso de cada factor (1). Por eso, una empresa como Chakana podría sobrevalorar su certificación orgánica y decidir exportar sin revisar si su planta al 95 % lo permite (1).",
+   "why": [
+    "La respuesta débil es vaga: no identifica una limitación concreta.",
+    "La mejorada identifica una limitación (1 punto) y la aplica al contexto (1 punto).",
+    "Patrón habitual: «explicar un elemento [2]» = identificar + aplicar o explicar."
+   ]
+  },
+  "memo": [
+   "FODA: F y D son **internas**; O y A son **externas**.",
+   "FODA es el primer paso del diagnóstico; no decide por sí solo.",
+   "Cruces: F+O crecimiento, D+O reorientación, F+A contención, D+A defensiva.",
+   "STEEPLE = Sociocultural, Tecnológico, Económico, Ecológico, Político, Legal, Ético.",
+   "PEST → PESTLE → STEEPLE: se añadieron legal, ecológico y ético.",
+   "Un mismo cambio puede ser oportunidad para unos y amenaza para otros.",
+   "Ansoff: producto (nuevo/existente) × mercado (nuevo/existente).",
+   "Riesgo de menor a mayor: penetración, desarrollo de producto o de mercado, diversificación.",
+   "Diversificación relacionada vs no relacionada.",
+   "Porter genéricas (solo NS): liderazgo en costos, diferenciación, enfoque en costos, enfoque de diferenciación, atrapado en el medio.",
+   "Las cinco fuerzas de Porter NO se enseñan en el material.",
+   "En 10 puntos: herramienta + dato + conexión + juicio + límites."
+  ],
+  "mistakes": [
+   "Clasificar un factor externo como fortaleza o debilidad (o al revés).",
+   "Entregar cuadrantes llenos de ideas genéricas sin datos del caso.",
+   "Listar STEEPLE sin priorizar ni decir qué decisión implica.",
+   "Confundir desarrollo de producto con desarrollo de mercado.",
+   "Decir que Ansoff indica la estrategia «correcta»: solo clasifica rutas y riesgos.",
+   "Exigirse Porter en una respuesta estándar o mezclar Porter con las cinco fuerzas.",
+   "Concluir sin ponderar ni mencionar los límites del análisis.",
+   "Definir las herramientas durante media página en lugar de aplicarlas."
+  ],
+  "links": [
+   {
+    "to": "P1-03",
+    "why": "Las 4P/7P concretan la estrategia elegida (por ejemplo, el precio premium de una diferenciación)."
+   },
+   {
+    "to": "P1-05",
+    "why": "Ansoff se puede realizar por crecimiento interno o externo; las economías de escala sostienen el liderazgo en costos."
+   },
+   {
+    "to": "P1-01",
+    "why": "Cada estrategia de crecimiento necesita financiación y se valida con el flujo de caja."
+   },
+   {
+    "to": "P1-06",
+    "why": "El factor ético de STEEPLE y los intereses de las partes interesadas condicionan las decisiones estratégicas."
+   }
+  ],
+  "flash": [
+   {
+    "f": "¿Qué factores del FODA son internos?",
+    "b": "Fortalezas y debilidades."
+   },
+   {
+    "f": "¿Qué factores del FODA son externos?",
+    "b": "Oportunidades y amenazas."
+   },
+   {
+    "f": "Estrategia de un cruce Debilidad + Amenaza",
+    "b": "Defensiva: reaccionar rápido para sobrevivir."
+   },
+   {
+    "f": "Estrategia de un cruce Fortaleza + Oportunidad",
+    "b": "Crecimiento / ofensiva."
+   },
+   {
+    "f": "Siete factores de STEEPLE",
+    "b": "Sociocultural, Tecnológico, Económico, Ecológico, Político, Legal, Ético."
+   },
+   {
+    "f": "¿Qué agrega STEEPLE respecto a PESTLE?",
+    "b": "El factor ético."
+   },
+   {
+    "f": "Penetración de mercado (Ansoff)",
+    "b": "Más ventas del producto actual en el mercado actual; el riesgo más bajo."
+   },
+   {
+    "f": "Desarrollo de producto (Ansoff)",
+    "b": "Productos nuevos para el mercado actual."
+   },
+   {
+    "f": "Desarrollo de mercado (Ansoff)",
+    "b": "Productos actuales en mercados o segmentos nuevos."
+   },
+   {
+    "f": "Diversificación relacionada vs no relacionada",
+    "b": "Relacionada: guarda similitudes con el negocio actual; no relacionada: casi ninguna, mayor riesgo."
+   },
+   {
+    "f": "Cuatro estrategias genéricas de Porter (solo NS)",
+    "b": "Liderazgo en costos, diferenciación, enfoque en costos, enfoque de diferenciación."
+   },
+   {
+    "f": "¿Qué es «atrapado en el medio»?",
+    "b": "Empresa sin bajo costo ni diferenciación suficiente: baja rentabilidad."
+   },
+   {
+    "f": "¿Se enseñan las cinco fuerzas de Porter en este material?",
+    "b": "No; solo las estrategias genéricas (NS)."
+   },
+   {
+    "f": "¿Cómo conviene usar el FODA en 10 puntos?",
+    "b": "Conectando factores con datos del caso para justificar una decisión y señalar límites."
+   }
+  ]
+ },
+ {
+  "id": "P1-05",
+  "paper": "P1",
+  "title": "Crecimiento, adquisiciones y economías de escala",
+  "icon": "trending-up",
+  "thirty": "Las empresas pueden crecer **por dentro** (con sus recursos) o **por fuera** (fusión, adquisición, joint venture, franquicia). Crecer cambia los **costos medios**: al principio bajan (economías de escala) y, si la empresa se vuelve demasiado grande o compleja, pueden subir (deseconomías). Evaluar una decisión de crecimiento exige ponderar beneficios, riesgos y objetivos.",
+  "refs": [
+   "Unidad 1, pp. 65, 69–81",
+   "Herramientas, p. 6 (Ansoff)",
+   "ext: Guía IB de Gestión Empresarial, tipos de economías y deseconomías de escala (no verificado en línea)"
+  ],
+  "lessons": [
+   {
+    "id": "P1-05-L1",
+    "title": "¿Por qué crecer? ¿Por qué quedarse pequeña?",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "Crecer no es obligatorio. Cada empresa decide el **tamaño** que le conviene según sus objetivos, su mercado y la voluntad de sus dueños. Esta lección te da los argumentos de ambos lados, que luego usarás para **evaluar** decisiones."
+     },
+     {
+      "t": "proscons",
+      "pros": [
+       "**Supervivencia:** las grandes tienen más probabilidad de sobrevivir y menos de ser adquiridas.",
+       "**Economías de escala:** costos unitarios más bajos, más margen y balance más sano.",
+       "**Cuota y liderazgo de mercado:** más poder para fijar precios o marcar estándares.",
+       "**Estatus y motivación:** trabajar en una empresa grande puede dar prestigio."
+      ],
+      "cons": [
+       "Más complejidad de gestión y comunicación.",
+       "Mayor necesidad de financiación.",
+       "Riesgo de deseconomías de escala.",
+       "Pérdida de cercanía con el cliente."
+      ],
+      "title": "Crecer: argumentos"
+     },
+     {
+      "t": "proscons",
+      "pros": [
+       "**Enfoque:** la pequeña concentra su inversión donde ve mayor rentabilidad.",
+       "**Prestigio y exclusividad:** puede cobrar más y tener mayores márgenes.",
+       "**Motivación:** los empleados sienten que son importantes.",
+       "**Ventaja competitiva:** servicio personalizado y flexible; **menos competencia** en un nicho."
+      ],
+      "cons": [
+       "Menos poder frente a proveedores y grandes competidores.",
+       "Mayor vulnerabilidad ante crisis.",
+       "Costos unitarios más altos si produce poco.",
+       "Pocas posibilidades de ahorrar por volumen."
+      ],
+      "title": "Permanecer pequeña: argumentos"
+     },
+     {
+      "t": "callout",
+      "kind": "source",
+      "title": "Terminología del curso",
+      "x": "La Unidad 1 trata estas razones en la sección «Razones para que una empresa crezca o permanezca pequeña» (pp. 73–74). Las empresas de servicios o de productos especializados, y los despachos profesionales, a menudo prefieren seguir siendo pequeños para mantener cerca a sus clientes."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "El taller «Luthier Andino» fabrica guitarras a mano; vende 60 al año a músicos que pagan por la calidad. Si construyera una fábrica y vendiera 6 000, perdería lo que más valoran sus clientes: la exclusividad. Permanecer pequeño es coherente con su **objetivo y su nicho**. En cambio, una embotelladora de agua que compite solo por precio necesita volumen para sobrevivir: crecer sí es coherente con su objetivo."
+     }
+    ],
+    "limits": "No existe un tamaño ideal universal. Que una empresa pueda crecer no significa que le convenga: depende de sus objetivos, de la competencia y de su capacidad de financiación y gestión.",
+    "check": [
+     {
+      "q": "¿Cuál es una razón válida para que una empresa permanezca pequeña?",
+      "options": [
+       "Puede ofrecer servicio personalizado y atender un nicho con menos competencia",
+       "Siempre obtiene menor rentabilidad",
+       "No necesita clientes",
+       "Evita todos los riesgos"
+      ],
+      "answer": 0,
+      "why": "La cercanía con el cliente y el nicho son razones del material. Las otras opciones son falsas o absolutas."
+     },
+     {
+      "q": "¿Qué ventaja suele asociarse con el mayor tamaño?",
+      "options": [
+       "Mayor flexibilidad que cualquier empresa pequeña",
+       "Economías de escala",
+       "Costos fijos más pequeños",
+       "Ausencia de competencia"
+      ],
+      "answer": 1,
+      "why": "Las grandes pueden diluir costos fijos en más unidades. La flexibilidad suele ser mayor en las pequeñas."
+     }
+    ]
+   },
+   {
+    "id": "P1-05-L2",
+    "title": "Crecimiento interno (orgánico) vs externo",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Una empresa puede crecer de dos formas. **Crecimiento interno (orgánico):** sigue con sus **propios recursos y capacidades**, por ejemplo vendiendo más, lanzando productos, abriendo más tiendas o canales. **Crecimiento externo (el camino rápido):** se expande **con recursos de otras empresas**, comprándolas o asociándose con ellas (Unidad 1, pp. 74–75)."
+     },
+     {
+      "t": "diagram",
+      "id": "growth"
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Crecimiento interno",
+       "items": [
+        "Lento y constante",
+        "Menor riesgo",
+        "Se financia sobre todo con **utilidades retenidas**, a veces con préstamos",
+        "La empresa mantiene el control y su cultura",
+        "Aprendizaje gradual"
+       ]
+      },
+      "b": {
+       "title": "Crecimiento externo",
+       "items": [
+        "Más rápido",
+        "Más riesgo",
+        "Suele requerir **financiación externa** significativa",
+        "Puede aumentar la cuota de mercado y reducir competencia rápidamente",
+        "Choque cultural y problemas de integración"
+       ]
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Interno",
+       "Externo"
+      ],
+      "rows": [
+       [
+        "Velocidad",
+        "Baja",
+        "Alta"
+       ],
+       [
+        "Riesgo",
+        "Menor",
+        "Mayor"
+       ],
+       [
+        "Financiación",
+        "Utilidades retenidas, algo de deuda",
+        "Capital propio nuevo, préstamos, emisión de acciones"
+       ],
+       [
+        "Control",
+        "Total",
+        "Compartido o con integración difícil"
+       ],
+       [
+        "Ejemplos",
+        "Lanzar un nuevo producto, abrir sucursal propia",
+        "Adquirir, fusionar, joint venture, franquicia"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "**Conexión con Ansoff.** La matriz de Ansoff se puede ejecutar por cualquiera de los dos caminos. Un desarrollo de mercado a otro país puede hacerse **abriendo una sucursal** (interno) o **comprando una empresa local** o **franquiciando** (externo). La pregunta «¿qué estrategia?» es distinta de «¿cómo la ejecuto?»."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Pregunta de examen típica",
+      "x": "«Distinga entre crecimiento interno y externo [4]». Estructura: dos diferencias claras, cada una con la comparación explícita («mientras que…»). No basta con describir cada tipo por separado."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "Una cadena de farmacias de provincia quiere duplicar su tamaño en tres años. **Vía interna:** abrir 10 locales propios, financiados con utilidades; tarda y exige personal capacitado. **Vía externa:** comprar otra cadena de 12 locales; en meses duplica su tamaño, pero necesita un préstamo y debe integrar dos sistemas y dos culturas laborales."
+     }
+    ],
+    "limits": "Ninguna vía es superior en abstracto. Una empresa con poco capital o poca experiencia en integraciones tiende a preferir el crecimiento interno; una con urgencia competitiva puede preferir el externo. La clasificación no siempre es nítida: una empresa puede combinar ambos.",
+    "check": [
+     {
+      "q": "Una empresa abre dos nuevas tiendas financiadas con sus utilidades retenidas. Es crecimiento…",
+      "options": [
+       "Externo, porque abre tiendas",
+       "Mediante joint venture",
+       "Interno u orgánico",
+       "Mediante adquisición"
+      ],
+      "answer": 2,
+      "why": "Usa sus propios recursos y capacidades, y no se asocia ni compra a otra empresa: crecimiento interno."
+     },
+     {
+      "q": "¿Cuál NO es característica típica del crecimiento externo?",
+      "options": [
+       "Mayor rapidez",
+       "Mayor riesgo",
+       "Posible choque cultural",
+       "Autofinanciación casi total"
+      ],
+      "answer": 3,
+      "why": "El externo suele necesitar financiación externa significativa; la autofinanciación es más propia del crecimiento interno."
+     }
+    ]
+   },
+   {
+    "id": "P1-05-L3",
+    "title": "Métodos de crecimiento externo: fusión, adquisición, joint venture y franquicia",
+    "level": "core",
+    "minutes": 12,
+    "content": [
+     {
+      "t": "p",
+      "x": "El material de la Unidad 1 (pp. 75–81) distingue estos métodos. Para el examen es clave saber **definirlos**, distinguirlos y evaluar cuándo conviene cada uno."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Método",
+       "Qué es",
+       "Nueva entidad",
+       "Idea clave"
+      ],
+      "rows": [
+       [
+        "**Fusión**",
+        "Dos empresas «iguales» se unen y pasan a ser **una sola**",
+        "Sí, una combinada",
+        "Acuerdo entre ambas; ambas pierden su identidad legal original"
+       ],
+       [
+        "**Adquisición**",
+        "Una empresa **compra la mayoría o todas las acciones** de otra",
+        "No (la adquirida se integra o pasa a ser filial)",
+        "Quien compra controla; suele haber una parte compradora y otra adquirida"
+       ],
+       [
+        "**Toma de control (hostil)**",
+        "Adquisición **no deseada** por la empresa objetivo",
+        "No",
+        "Solo las empresas que cotizan en bolsa pueden ser absorbidas así"
+       ],
+       [
+        "**Empresa conjunta (joint venture)**",
+        "Dos o más empresas crean y poseen una **empresa nueva** para un objetivo y un plazo",
+        "Sí, distinta de las matrices",
+        "Las matrices mantienen su existencia legal; se comparten riesgos y beneficios"
+       ],
+       [
+        "**Alianza estratégica**",
+        "Colaboración sin crear una nueva empresa; pueden ser varias",
+        "No",
+        "Más flexible, pero menos estable; no da economías de escala"
+       ],
+       [
+        "**Franquicia**",
+        "El franquiciante vende el derecho de usar su marca y concepto; el franquiciado paga y sigue sus reglas",
+        "No",
+        "Crecimiento rápido sin producir nada nuevo; el franquiciado conoce el mercado local"
+       ]
+      ],
+      "caption": "Basado en Unidad 1, pp. 75–81."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Adquisición vs fusión",
+      "x": "**Fusión:** dos empresas acuerdan unirse como iguales y forman una sola. **Adquisición:** una compra a la otra y la controla. El resultado es el mismo (una empresa más grande), pero el proceso y el poder son distintos. Si el control es hostil, se llama **toma de control**."
+     },
+     {
+      "t": "p",
+      "x": "**Tipos de integración (por qué se compra):**"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Horizontal:** misma actividad y misma etapa (dos aerolíneas). Aumenta cuota de mercado y facilita economías de escala.",
+       "**Vertical hacia atrás:** hacia el proveedor (un fabricante de muebles compra un aserradero). Asegura el suministro.",
+       "**Vertical hacia adelante:** hacia el cliente o la venta (una granja abre su restaurante). Asegura la salida del producto.",
+       "**Conglomerado (diversificación):** sectores no relacionados; reduce el riesgo global o equilibra la estacionalidad."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Método",
+       "Beneficios",
+       "Riesgos o desventajas"
+      ],
+      "rows": [
+       [
+        "Fusión / adquisición",
+        "Cuota, economías de escala, acceso rápido a mercados o capacidades",
+        "Costos altos (compra, abogados, consultores); choque cultural; integración difícil; puede haber deseconomías"
+       ],
+       [
+        "Joint venture",
+        "Se combinan especialidades; transferencia de habilidades; riesgo compartido",
+        "Desacuerdos entre socios; beneficios compartidos; carácter temporal"
+       ],
+       [
+        "Alianza estratégica",
+        "Flexibilidad; mantiene independencia",
+        "Débil y menos duradera; difícil coordinar a muchos; sin economías de escala"
+       ],
+       [
+        "Franquicia (para el franquiciante)",
+        "Expansión rápida con capital ajeno; marca presente en más lugares",
+        "Pierde control directo; una franquicia mala daña la imagen"
+       ],
+       [
+        "Franquicia (para el franquiciado)",
+        "Marca conocida, soporte, riesgo menor que partir de cero",
+        "Paga regalías, tiene poca libertad y asume responsabilidad por su local"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "«Lácteos Pampa» compra el 100 % de «Quesería Los Ríos», su competidor regional. Es una **adquisición con integración horizontal**: gana cuota de mercado y puede negociar mejor con los proveedores de leche. En cambio, «Lácteos Pampa» y una empresa de transporte frío crean una empresa nueva, «FríoPampa», con capital de ambas: es una **joint venture**."
+     },
+     {
+      "t": "callout",
+      "kind": "source",
+      "title": "Un dato del curso",
+      "x": "La franquicia tiene dos costos para el franquiciado: pagar por el derecho inicial y pagar **regalías** (porcentaje de ventas o tarifa fija) al franquiciante (Unidad 1, p. 78)."
+     }
+    ],
+    "limits": "En el material no hay una regla que diga qué método es «el mejor». La adquisición o fusión pueden fracasar por problemas culturales aunque parezcan buenas «en papel»; una joint venture depende de la relación entre socios. Los ejemplos reales del compendio sirven para entender, pero en examen debes usar el caso que te dan.",
+    "check": [
+     {
+      "q": "Dos empresas acuerdan crear una tercera, propiedad de ambas, para desarrollar un producto durante cinco años. ¿Qué método es?",
+      "options": [
+       "Joint venture",
+       "Toma de control",
+       "Fusión",
+       "Franquicia"
+      ],
+      "answer": 0,
+      "why": "Se crea una nueva empresa con capital de las matrices, que siguen existiendo: empresa conjunta (joint venture)."
+     },
+     {
+      "q": "Un fabricante de pan compra una cadena de tiendas donde se vende su producto. ¿Qué tipo de integración es?",
+      "options": [
+       "Horizontal",
+       "Vertical hacia adelante",
+       "Vertical hacia atrás",
+       "Conglomerado"
+      ],
+      "answer": 1,
+      "why": "La cadena de tiendas está más cerca del cliente que el fabricante: integración vertical hacia adelante."
+     }
+    ]
+   },
+   {
+    "id": "P1-05-L4",
+    "title": "Economías y deseconomías de escala",
+    "level": "core",
+    "minutes": 12,
+    "content": [
+     {
+      "t": "p",
+      "x": "**Escala de operaciones** es el volumen de producción. Cuando aumenta la escala y baja el **costo medio (unitario)**, la empresa logra **economías de escala**. Si el costo medio sube porque la empresa se vuelve ineficiente, hay **deseconomías de escala** (Unidad 1, pp. 69–71)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Concepto",
+       "Fórmula"
+      ],
+      "rows": [
+       [
+        "Costo total (CT)",
+        "CT = costos fijos (CF) + costos variables (CV)"
+       ],
+       [
+        "Costo medio (CM)",
+        "CM = CT ÷ unidades producidas (Q)"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Los **costos fijos** no cambian con la producción (alquiler, por ejemplo). Los **variables** sí (materias primas). Al producir más, los fijos se **diluyen** entre más unidades y el CM baja."
+     },
+     {
+      "t": "example",
+      "title": "Cálculo original: «Dulcería Quillay»",
+      "x": "Alquila una planta con **CF = S/ 12 000** al mes y el **CV es S/ 4 por unidad**. Con 2 000 unidades: CT = 12 000 + 8 000 = 20 000 → CM = **S/ 10**. Con 4 000: CT = 28 000 → CM = **S/ 7**. Con 6 000: CM = **S/ 6**. Con 8 000: CM = **S/ 5,50**. Con 10 000 (capacidad máxima): CT = 52 000 → CM = **S/ 5,20**. El CM baja porque los fijos se reparten: son **economías de escala**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Producción (unid.)",
+       "Costo fijo (S/)",
+       "Costo variable (S/)",
+       "Costo total (S/)",
+       "Costo medio (S/)"
+      ],
+      "rows": [
+       [
+        "2 000",
+        "12 000",
+        "8 000",
+        "20 000",
+        "10,00"
+       ],
+       [
+        "4 000",
+        "12 000",
+        "16 000",
+        "28 000",
+        "7,00"
+       ],
+       [
+        "6 000",
+        "12 000",
+        "24 000",
+        "36 000",
+        "6,00"
+       ],
+       [
+        "8 000",
+        "12 000",
+        "32 000",
+        "44 000",
+        "5,50"
+       ],
+       [
+        "10 000",
+        "12 000",
+        "40 000",
+        "52 000",
+        "5,20"
+       ]
+      ],
+      "caption": "Planta A (CF = S/ 12 000)."
+     },
+     {
+      "t": "p",
+      "x": "Ahora la empresa necesita crecer más. Se muda a una planta mayor con **CF = S/ 24 000**. Con los mismos 10 000 unid.: CT = 24 000 + 40 000 = 64 000 → CM = **S/ 6,40** (sube). Mientras no llene la nueva planta, aparecen **deseconomías de escala**. Con 14 000 unid.: CM ≈ S/ 5,71; con 18 000: CM ≈ S/ 5,33. Cuando la nueva planta se llena, el CM vuelve a bajar."
+     },
+     {
+      "t": "diagram",
+      "id": "scale"
+     },
+     {
+      "t": "p",
+      "x": "En la curva, el **punto más bajo** del costo medio es el **nivel óptimo de producción**: el CM es el menor posible. A la izquierda hay economías de escala; a la derecha, deseconomías (el material lo ilustra con la capacidad instalada: la utilización cae al 50 % si la fábrica se duplica y la producción no)."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Economías de escala",
+       "items": [
+        "**Internas** (la empresa las logra sola): comprar insumos en grandes cantidades con descuento, tecnología y maquinaria más eficientes, especialización de la gestión, financiación más barata, publicidad repartida entre más unidades.",
+        "**Externas** (por crecimiento del sector o zona): proveedores y mano de obra especializada cerca, mejor infraestructura (carreteras, energía)."
+       ]
+      },
+      "b": {
+       "title": "Deseconomías de escala",
+       "items": [
+        "**Internas:** comunicación lenta, coordinación difícil, motivación baja, más burocracia, errores de gestión.",
+        "**Externas:** congestión, escasez de mano de obra o de terrenos, alza de alquileres y salarios en la zona."
+       ]
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "source",
+      "title": "Nota de fuentes",
+      "x": "La definición, la fórmula del costo medio, el ejemplo de la capacidad instalada y la curva provienen de la Unidad 1 (pp. 69–73). En el material extraído las tablas de tipos internos y externos no aparecen completas; esos listados se complementan con la guía estándar del curso. ext: Guía IB de Gestión Empresarial, economías y deseconomías de escala (no verificado en línea)."
+     }
+    ],
+    "limits": "La curva en forma de «U» es un modelo: en la realidad la empresa puede tener un tramo plano o cambiar la curva con tecnología. El costo medio no incluye ingresos: una empresa con CM bajo puede no ser rentable si el precio es aún más bajo. Además, no todos los costos son claramente fijos o variables.",
+    "check": [
+     {
+      "q": "Una empresa pasa de producir 4 000 a 8 000 unidades con CF = S/ 12 000 y CV = S/ 4 por unidad. ¿Cuál es el nuevo costo medio?",
+      "options": [
+       "S/ 3,00",
+       "S/ 7,00",
+       "S/ 5,50",
+       "S/ 11,00"
+      ],
+      "answer": 2,
+      "why": "CT = 12 000 + 4 × 8 000 = 44 000; CM = 44 000 ÷ 8 000 = S/ 5,50. Bajó desde S/ 7,00: hay economías de escala."
+     },
+     {
+      "q": "¿Qué indica el punto más bajo de la curva de costo medio?",
+      "options": [
+       "El nivel de ventas máximo",
+       "El precio ideal",
+       "El inicio de las economías de escala",
+       "El nivel óptimo de producción (menor costo medio)"
+      ],
+      "answer": 3,
+      "why": "Es la escala más eficiente: a la izquierda hay economías y a la derecha deseconomías."
+     }
+    ]
+   },
+   {
+    "id": "P1-05-L5",
+    "title": "Evaluar una decisión de crecimiento (Ansoff + escala + riesgo)",
+    "level": "core",
+    "minutes": 12,
+    "content": [
+     {
+      "t": "p",
+      "x": "Una decisión de crecimiento se evalúa con tres preguntas: **¿qué ruta (Ansoff)?**, **¿cómo se ejecuta (interno o externo, y con qué método)?** y **¿qué pasa con los costos y la organización (escala)?** Esta lección te muestra cómo unirlas."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Pregunta",
+       "Herramienta",
+       "Qué debes concluir"
+      ],
+      "rows": [
+       [
+        "¿Hacia dónde?",
+        "Ansoff",
+        "Penetración, producto, mercado o diversificación; nivel de riesgo"
+       ],
+       [
+        "¿Cómo?",
+        "Interno vs externo",
+        "Velocidad, riesgo, financiación necesaria"
+       ],
+       [
+        "¿Con quién / qué método?",
+        "Fusión, adquisición, joint venture, franquicia",
+        "Qué se gana y qué se pierde (control, cultura, costos)"
+       ],
+       [
+        "¿Y los costos?",
+        "Economías y deseconomías de escala",
+        "¿Bajará el costo medio o aparecerán ineficiencias?"
+       ],
+       [
+        "¿Y el entorno?",
+        "FODA / STEEPLE",
+        "Fortalezas que respaldan la ruta; amenazas que la limitan"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Caso original: «Lácteos Pampa» adquiere «Quesería Los Ríos»",
+      "x": "Lácteos Pampa tiene **14 %** de cuota en su región; Quesería Los Ríos tiene **9 %**. Tras la adquisición, la cuota combinada sería de **23 %**. Cada empresa tiene una planta con costos fijos de S/ 12 000 y CV de S/ 4 por unidad; si produjera 5 000 unidades cada una, el CM sería de **S/ 6,40**. Si centralizara toda la producción en una planta con CF de S/ 12 000 y 10 000 unidades, el CM sería **S/ 5,20**: un ahorro de S/ 1,20 por unidad (18,75 %). Pero los trabajadores de Los Ríos temen despidos y su gerente ya anunció que renunciará."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**A favor:** cuota combinada de 23 %; ahorro en costo medio por centralizar producción (economías de escala); mayor poder de negociación con proveedores de leche.",
+       "**En contra:** desmotivación y salidas de talento (riesgo de rotación), posible choque cultural, costo de la compra y de la integración, y posibles deseconomías si la gestión se complica.",
+       "**Condiciones:** garantizar empleo o reubicación, comunicar el plan y medir el costo medio durante los primeros 12 meses."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo ponderar",
+      "x": "Las economías de escala son un beneficio **probable pero no automático**. En el caso, el ahorro depende de que la integración funcione. Una frase que gana puntos: «Aunque el costo medio podría bajar a S/ 5,20, el riesgo de perder personal clave podría anular ese ahorro si la calidad del queso empeora»."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Adquisición (Lácteos Pampa)",
+       "items": [
+        "Control total; decisión más rápida",
+        "Requiere pagar la compra y gestionar el cambio",
+        "Puede dar economías de escala y más cuota"
+       ]
+      },
+      "b": {
+       "title": "Joint venture (con la quesería)",
+       "items": [
+        "Menor inversión inicial; riesgo compartido",
+        "Beneficios compartidos y posibles desacuerdos",
+        "Menos economías de escala y menos control"
+       ]
+      }
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Define qué se pregunta (¿conviene? ¿en qué medida?).",
+       "Elige la ruta de Ansoff y el método de crecimiento.",
+       "Presenta beneficios y riesgos con datos del caso (cuota, costo medio, rotación).",
+       "Compara con una alternativa realista.",
+       "Concluye con una recomendación condicionada y reconoce los límites."
+      ]
+     }
+    ],
+    "limits": "Los beneficios de la integración (economías de escala, sinergias) son **estimaciones** y pueden no materializarse. El análisis cuantitativo del caso (cuota, CM) ignora variables como la reacción de competidores, cambios de demanda y costos de integración. Una conclusión sólida debe indicar qué datos faltan.",
+    "check": [
+     {
+      "q": "En el caso de Lácteos Pampa, ¿qué argumento debilita la idea de que la adquisición dará economías de escala?",
+      "options": [
+       "El riesgo de perder personal clave y de choque cultural",
+       "La cuota combinada subirá a 23 %",
+       "El costo medio de S/ 5,20 es menor que S/ 6,40",
+       "Aumenta el poder de negociación con proveedores"
+      ],
+      "answer": 0,
+      "why": "La integración puede generar problemas internos que anulen el ahorro. Las otras opciones son argumentos a favor."
+     },
+     {
+      "q": "¿Cuál es la secuencia correcta al evaluar un crecimiento?",
+      "options": [
+       "Concluir primero y luego buscar datos",
+       "Ruta (Ansoff) → método (interno/externo) → costos y escala → juicio con límites",
+       "Solo calcular el costo medio",
+       "Solo enumerar beneficios"
+      ],
+      "answer": 1,
+      "why": "Se sigue una lógica de decisión: dirección, método, efectos y juicio final con límites."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Explique **dos** riesgos para Lácteos Pampa de adquirir Quesería Los Ríos. [4]",
+   "weak": "Un riesgo es que sale caro. Otro riesgo es que puede salir mal. La adquisición es arriesgada porque las empresas son distintas.",
+   "strong": "Un riesgo es el **choque cultural** (1): los trabajadores de Los Ríos temen despidos y su gerente ya anunció que renunciará, por lo que la empresa podría perder personal clave y empeorar la calidad del queso (1). Otro riesgo es el **costo de la adquisición y de la integración** (1): pagar la compra y unificar plantas exige financiación externa; si el ahorro prometido (de S/ 6,40 a S/ 5,20 por unidad) no se logra, Lácteos Pampa quedará endeudada sin la reducción de costos esperada (1).",
+   "why": [
+    "La respuesta débil es genérica: no identifica riesgos concretos ni usa el caso.",
+    "La mejorada identifica cada riesgo (1 punto) y lo aplica con datos (1 punto).",
+    "Usa la lógica causa → efecto: choque cultural → rotación → calidad.",
+    "Muestra el patrón «dos elementos [4] = 2 + 2»."
+   ]
+  },
+  "typical2": {
+   "question": "Calcule el costo medio de producir 8 000 unidades si los costos fijos son S/ 12 000 y el costo variable por unidad es S/ 4. [2]",
+   "weak": "El costo medio es 12 000 más 4, es decir 12 004.",
+   "strong": "CM = CT ÷ Q. CT = CF + CV = 12 000 + (4 × 8 000) = 12 000 + 32 000 = S/ 44 000. CM = 44 000 ÷ 8 000 = **S/ 5,50**.",
+   "why": [
+    "La débil mezcla fijos con costo variable unitario y no divide por las unidades.",
+    "La mejorada muestra fórmula, sustitución y resultado.",
+    "En «calcular [2]» los pasos correctos permiten ganar puntos aun con error final; escribe siempre el procedimiento."
+   ]
+  },
+  "memo": [
+   "Crecimiento interno (orgánico): con recursos propios; lento y de menor riesgo.",
+   "Crecimiento externo: con otras empresas; rápido y más riesgoso; requiere financiación externa.",
+   "Fusión: dos empresas se unen en una sola.",
+   "Adquisición: una compra la mayoría o todas las acciones de otra.",
+   "Toma de control: adquisición hostil o no deseada.",
+   "Joint venture: nueva empresa creada y poseída por dos o más matrices.",
+   "Alianza estratégica: colaboración sin nueva empresa; más flexible, menos estable.",
+   "Franquicia: derecho de usar marca y concepto a cambio de pagos y regalías.",
+   "Integración horizontal, vertical hacia atrás, vertical hacia adelante, conglomerado.",
+   "CM = (CF + CV) ÷ Q.",
+   "Economías de escala: baja el CM al crecer; deseconomías: sube el CM.",
+   "El mínimo de la curva de CM es el nivel óptimo de producción."
+  ],
+  "mistakes": [
+   "Confundir fusión con adquisición (en una fusión hay una nueva empresa «de iguales»).",
+   "Decir que toda adquisición genera economías de escala automáticamente.",
+   "Olvidar el choque cultural, la rotación y los costos de integración como riesgos.",
+   "Confundir economías de escala con simplemente «ganar más dinero».",
+   "Calcular el costo medio sin dividir por las unidades o sumando mal fijos y variables.",
+   "Dar ventajas del crecimiento externo sin mencionar financiación y control.",
+   "Confundir alianza estratégica con joint venture (la alianza no crea una empresa nueva).",
+   "Concluir que «crecer siempre es bueno» sin considerar el objetivo de la empresa."
+  ],
+  "links": [
+   {
+    "to": "P1-04",
+    "why": "Ansoff define la dirección del crecimiento; este bloque trata cómo ejecutarlo (interno/externo) y su efecto en costos."
+   },
+   {
+    "to": "P1-01",
+    "why": "El crecimiento externo suele requerir financiación externa y afecta el flujo de caja."
+   },
+   {
+    "to": "P1-06",
+    "why": "Fusiones y cierres de plantas afectan a empleados, comunidad y accionistas con intereses contrapuestos."
+   },
+   {
+    "to": "P1-02",
+    "why": "La integración de dos empresas es un reto de liderazgo y de motivación del personal."
+   }
+  ],
+  "formulas": [
+   {
+    "name": "Costo total",
+    "f": "CT = CF + CV",
+    "note": "Costos fijos más costos variables totales."
+   },
+   {
+    "name": "Costo medio (unitario)",
+    "f": "CM = CT ÷ Q",
+    "note": "Costo total dividido entre las unidades producidas; baja con economías de escala y sube con deseconomías."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Crecimiento interno u orgánico",
+    "b": "Crecer con recursos y capacidades propios: más ventas, productos, tiendas."
+   },
+   {
+    "f": "Crecimiento externo",
+    "b": "Crecer mediante otras empresas: fusión, adquisición, joint venture, franquicia."
+   },
+   {
+    "f": "Diferencia entre fusión y adquisición",
+    "b": "Fusión: se unen en una; adquisición: una compra a la otra."
+   },
+   {
+    "f": "¿Qué es una toma de control?",
+    "b": "Adquisición no deseada por la empresa comprada (hostil)."
+   },
+   {
+    "f": "Joint venture",
+    "b": "Empresa nueva creada y poseída por dos o más empresas matrices."
+   },
+   {
+    "f": "Alianza estratégica vs joint venture",
+    "b": "La alianza no crea una empresa nueva y es más flexible."
+   },
+   {
+    "f": "Integración horizontal",
+    "b": "Con una empresa de la misma etapa y actividad."
+   },
+   {
+    "f": "Integración vertical hacia atrás",
+    "b": "Con un proveedor para asegurar el suministro."
+   },
+   {
+    "f": "Franquicia: ¿qué paga el franquiciado?",
+    "b": "Un derecho de entrada y regalías."
+   },
+   {
+    "f": "Fórmula del costo medio",
+    "b": "CM = (CF + CV) ÷ unidades."
+   },
+   {
+    "f": "Economías de escala",
+    "b": "Baja del costo medio al aumentar la producción."
+   },
+   {
+    "f": "Deseconomías de escala",
+    "b": "Aumento del costo medio al crecer demasiado."
+   },
+   {
+    "f": "Un riesgo común de fusiones y adquisiciones",
+    "b": "Choque cultural y costos de integración."
+   },
+   {
+    "f": "Una razón para permanecer pequeña",
+    "b": "Servicio personalizado y nicho con menos competencia."
+   }
+  ]
+ },
+ {
+  "id": "P1-06",
+  "paper": "P1",
+  "title": "Ética, partes interesadas y responsabilidad social",
+  "icon": "scale",
+  "thirty": "Las empresas afectan a muchas personas y grupos: las **partes interesadas**. Sus intereses chocan con frecuencia, y las **decisiones éticas** y la **RSE** buscan equilibrar rentabilidad con impacto social y ambiental. En examen, gana puntos quien identifica intereses contrapuestos con datos del caso y **pondera** el corto y el largo plazo y la viabilidad.",
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 45, 51–53, 58–64",
+   "Herramientas, p. 5 (factores éticos)",
+   "ext: Guía IB de Gestión Empresarial, triple resultado (no verificado en línea)"
+  ],
+  "lessons": [
+   {
+    "id": "P1-06-L1",
+    "title": "Partes interesadas: quiénes son y qué buscan",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Una **parte interesada** (*stakeholder*, también «grupo de interés») es una persona, grupo u organización que **afecta o es afectada** por las actividades de la empresa. Tiene un «interés» en lo que la empresa hace (Unidad 1, p. 59)."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Partes interesadas internas",
+       "items": [
+        "Están **dentro** de la empresa",
+        "Accionistas / propietarios",
+        "Directivos y gerentes",
+        "Empleados y sus sindicatos"
+       ]
+      },
+      "b": {
+       "title": "Partes interesadas externas",
+       "items": [
+        "Están **fuera** de la empresa",
+        "Clientes y consumidores",
+        "Proveedores, inversores y bancos",
+        "Gobierno, comunidad local, medios, grupos de presión, competidores"
+       ]
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       "Parte interesada",
+       "Interés principal (según el material)",
+       "Ejemplo en una fábrica de zapatos"
+      ],
+      "rows": [
+       [
+        "Accionistas",
+        "Retorno de su inversión",
+        "Quieren dividendos altos"
+       ],
+       [
+        "Alta gerencia / CEO",
+        "Objetivos estratégicos y utilidades que satisfagan a los accionistas",
+        "Cumplir metas de rentabilidad"
+       ],
+       [
+        "Empleados y sindicatos",
+        "Derechos y condiciones laborales, salario",
+        "Estabilidad del empleo"
+       ],
+       [
+        "Clientes",
+        "Buenos productos adecuados a sus necesidades",
+        "Calzado cómodo y a buen precio"
+       ],
+       [
+        "Proveedores",
+        "Relación estable con la empresa",
+        "Pedidos regulares y pago a tiempo"
+       ],
+       [
+        "Gobierno",
+        "Cómo opera, su desempeño y el entorno laboral",
+        "Cumplimiento de leyes e impuestos"
+       ],
+       [
+        "Comunidad local",
+        "Impacto de la empresa en la zona",
+        "Empleo, ruido, contaminación"
+       ],
+       [
+        "Medios de comunicación",
+        "Noticias sobre la empresa",
+        "Publicar un despido masivo"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Hay **otras formas de clasificarlas**: partes interesadas **del mercado** (con flujo de dinero: clientes, proveedores, instituciones financieras) y **no del mercado** (sin flujo de dinero, como la comunidad); y **primarias** (afectan o son afectadas directamente) y **secundarias** (relación indirecta: gobierno, ONG, medios) (Unidad 1, p. 59)."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Los límites no siempre son claros",
+      "x": "Un empleado (interno) puede vivir en la comunidad cercana (externa) y votar (externo). Un accionista pequeño de una empresa grande es interno pero casi no tiene influencia. Una consultora externa contratada pasa a tener un rol interno. En examen, **clasifica según el caso** y justifica brevemente."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Los competidores también cuentan",
+      "x": "Pueden afectar a la empresa; incluso la mala reputación de un competidor puede provocar regulaciones para todo el sector (Unidad 1, p. 60)."
+     }
+    ],
+    "limits": "Listar partes interesadas es solo el primer paso: no dice quién pesa más ni qué hacer. La clasificación puede variar con el criterio, y algunas personas pertenecen a varios grupos a la vez.",
+    "check": [
+     {
+      "q": "Una cooperativa de proveedores de cuero entrega materiales a una fábrica de zapatos. ¿Cómo se clasifica?",
+      "options": [
+       "Parte interesada interna",
+       "Parte interesada externa, no del mercado",
+       "Parte interesada externa, del mercado",
+       "No es parte interesada"
+      ],
+      "answer": 2,
+      "why": "Está fuera de la empresa y mantiene una relación comercial con flujo de dinero: externa y del mercado."
+     },
+     {
+      "q": "¿Cuál es el interés principal de los accionistas?",
+      "options": [
+       "Estabilidad del empleo",
+       "Precios más bajos",
+       "Menor impacto ambiental",
+       "Retorno de su inversión"
+      ],
+      "answer": 3,
+      "why": "Los accionistas se enfocan en el rendimiento de su inversión. Las otras opciones corresponden a empleados, comunidad o clientes."
+     }
+    ]
+   },
+   {
+    "id": "P1-06-L2",
+    "title": "Intereses contrapuestos: cuando no todos pueden ganar",
+    "level": "core",
+    "minutes": 10,
+    "content": [
+     {
+      "t": "p",
+      "x": "Las partes interesadas comparten un interés en la empresa, pero **no el mismo objetivo**. Una decisión importante casi siempre favorece a unas y perjudica a otras: eso es un **conflicto de intereses**."
+     },
+     {
+      "t": "example",
+      "title": "Caso original: «Pasos del Sur S.A.»",
+      "x": "Fábrica de calzado en un pueblo de 8 000 habitantes. Tiene **120 empleados** y es el mayor empleador de la zona. Por la caída de pedidos, la gerencia propone **cerrar el turno de noche y despedir a 30 trabajadores (25 %)**. Cada empleado cuesta S/ 1 200 al mes: el ahorro sería de **S/ 36 000 mensuales (S/ 432 000 al año)**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Parte interesada",
+       "¿Qué pensaría? ¿Por qué?"
+      ],
+      "rows": [
+       [
+        "Accionistas y gerencia",
+        "**A favor:** se reducen los costos y mejora la utilidad (interés financiero)."
+       ],
+       [
+        "Empleados despedidos",
+        "**En contra:** pierden su ingreso; difícil encontrar empleo en el pueblo."
+       ],
+       [
+        "Empleados que se quedan",
+        "**En contra / preocupados:** miedo, más carga de trabajo, desmotivación (se relaciona con rotación)."
+       ],
+       [
+        "Comunidad local",
+        "**En contra:** menos consumo en comercios, caída de alquileres y matrículas escolares."
+       ],
+       [
+        "Gobierno",
+        "**En contra:** mayor gasto en apoyo a desempleados y menos recaudación."
+       ],
+       [
+        "Proveedores y clientes",
+        "**Neutral o variable:** depende de si cambian los volúmenes y la calidad."
+       ]
+      ]
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Identifica** a las partes interesadas afectadas por esta decisión (no a todas las posibles).",
+       "**Describe** el interés de cada una (¿qué ganan o pierden?).",
+       "**Detecta** quién se opone a quién y por qué.",
+       "**Evalúa** el efecto a corto y largo plazo (un ahorro hoy puede costar reputación mañana).",
+       "**Decide** y propone compensaciones (reubicación, indemnización, comunicación)."
+      ]
+     },
+     {
+      "t": "p",
+      "x": "Las empresas con éxito logran que los intereses queden **suficientemente satisfechos** la mayor parte del tiempo. En una pequeña tienda con pocos interesados es sencillo; en una gran empresa, o una fábrica que es el principal empleador de un pueblo, es mucho más complejo (Unidad 1, pp. 61–62)."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Intereses contrapuestos: la fórmula",
+      "x": "Parte A quiere X porque…; parte B quiere Y porque…; por eso entran en conflicto cuando la empresa decide Z. Después, **pondera**: cuál es más importante para la empresa y por qué."
+     }
+    ],
+    "limits": "Los intereses no siempre están enfrentados: a veces una decisión (por ejemplo, mejor calidad) favorece a varios grupos. Además, los intereses cambian con el tiempo y entre personas del mismo grupo (no todos los empleados piensan igual).",
+    "check": [
+     {
+      "q": "En el caso de Pasos del Sur, ¿cuál es el principal conflicto de intereses?",
+      "options": [
+       "Accionistas que buscan ahorrar costos vs empleados y comunidad que quieren estabilidad",
+       "Clientes vs proveedores",
+       "Gobierno vs medios",
+       "Competidores vs sindicato"
+      ],
+      "answer": 0,
+      "why": "Despedir ahorra S/ 432 000 anuales (interés de accionistas) pero perjudica a empleados y a la comunidad local."
+     },
+     {
+      "q": "¿Por qué una decisión en una empresa grande genera más conflictos que en un negocio unipersonal?",
+      "options": [
+       "Porque los dueños no pueden decidir",
+       "Porque hay más partes interesadas con intereses distintos",
+       "Porque los clientes no existen",
+       "Porque la ley lo prohíbe"
+      ],
+      "answer": 1,
+      "why": "Hay más partes con distinto poder e interés; en un negocio unipersonal pocas y de baja influencia."
+     }
+    ]
+   },
+   {
+    "id": "P1-06-L3",
+    "title": "Mapa de partes interesadas: interés e influencia",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "No todas las partes interesadas merecen la misma atención. El material presenta dos formas de **priorizar**: (1) por **cercanía a la toma de decisiones** (propietarios y gerentes al centro; luego proveedores, empleados, financistas y consumidores; en el borde, gobierno, grupos de presión, medios y comunidad) y (2) el **mapa poder–interés** de Johnson y Scholes (Unidad 1, pp. 62–63)."
+     },
+     {
+      "t": "diagram",
+      "id": "stakeholders"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Grupo",
+       "Interés",
+       "Poder / influencia",
+       "Qué estrategia usar",
+       "Ejemplo (fábrica de zapatos)"
+      ],
+      "rows": [
+       [
+        "**A**",
+        "Bajo",
+        "Bajo",
+        "Esfuerzo mínimo; vigilar",
+        "Un proveedor ocasional de empaques"
+       ],
+       [
+        "**B**",
+        "Alto",
+        "Bajo",
+        "**Mantener informado** e incluido (boletines, eventos)",
+        "Empleados del turno de noche; vecinos"
+       ],
+       [
+        "**C**",
+        "Bajo",
+        "Alto",
+        "**Mantener satisfecho**: pueden influir en otros",
+        "Autoridad sanitaria local"
+       ],
+       [
+        "**D**",
+        "Alto",
+        "Alto",
+        "**Consultar** antes de decidir; prioridad máxima",
+        "Accionistas mayoritarios, sindicato fuerte, cliente principal"
+       ]
+      ],
+      "caption": "Basado en el modelo poder–interés (Unidad 1, p. 63). Algunas versiones nombran los cuadrantes de forma distinta."
+     },
+     {
+      "t": "p",
+      "x": "**Cómo se usa para decidir:** si el cierre del turno de noche afecta a empleados (alto interés, poder medio) y al gobierno local (alto poder), la empresa debe **consultar** al sindicato, **informar** a los empleados, **mantener satisfecha** a la autoridad y **monitorear** a los medios."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Haz una lista de las partes interesadas que aparecen en el caso.",
+       "Califica cada una: ¿interés alto o bajo? ¿influencia alta o baja? (usa evidencia del caso).",
+       "Ubícalas en el cuadrante.",
+       "Decide la acción de gestión (consultar, mantener satisfecho, informar, vigilar).",
+       "Comprueba que la decisión no ignore a un grupo en D."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "No es solo dibujar",
+      "x": "Si te piden «construir un mapa» (OE4), coloca cada parte en su cuadrante **y justifica**. Si te piden «explicar la importancia», conecta con la decisión: «porque ignorar a un grupo de alto poder y alto interés puede causar huelgas, sanciones o daño reputacional»."
+     }
+    ],
+    "limits": "El mapa es una foto del momento: el poder y el interés cambian (por ejemplo, un grupo de presión gana influencia en redes). Depende de juicios subjetivos y no incluye a las partes interesadas «ocultas» que aún no se han manifestado.",
+    "check": [
+     {
+      "q": "Una autoridad ambiental con mucho poder pero que de momento se interesa poco por la empresa pertenece al grupo…",
+      "options": [
+       "A (poder bajo, interés bajo)",
+       "B (interés alto, poder bajo)",
+       "C (poder alto, interés bajo)",
+       "D (poder alto, interés alto)"
+      ],
+      "answer": 2,
+      "why": "Poder alto e interés bajo: grupo C, que debe mantenerse satisfecho porque puede influir en otros."
+     },
+     {
+      "q": "¿Cómo debe tratar la empresa a las partes interesadas del grupo D?",
+      "options": [
+       "Ignorarlas",
+       "Solo informarlas por correo",
+       "Enviarles un boletín anual",
+       "Consultarlas antes de decisiones importantes y priorizar sus necesidades"
+      ],
+      "answer": 3,
+      "why": "Son las más importantes: no basta con comunicarse, hay que consultarlas, porque ignorarlas puede producir consecuencias negativas serias."
+     }
+    ]
+   },
+   {
+    "id": "P1-06-L4",
+    "title": "Objetivos éticos y decisiones éticas",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "La **ética** es el conjunto de principios morales que guían lo que es correcto o incorrecto. Los **objetivos éticos** son metas basadas en códigos de conducta que permiten que la empresa dé algún beneficio social o ambiental o, al menos, **no perjudique** a la sociedad o al ambiente mientras obtiene ganancias (Unidad 1, p. 45). Ejemplos: no discriminar a empleados, tratar a clientes con honestidad, comprar solo a proveedores con buenas prácticas."
+     },
+     {
+      "t": "p",
+      "x": "Una **decisión ética** es la que considera el impacto de la acción sobre las personas y el ambiente, más allá de lo que la ley exige. El conflicto surge cuando la opción más rentable es poco ética."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Razón para fijar objetivos éticos",
+       "Cómo ayuda a la empresa"
+      ],
+      "rows": [
+       [
+        "Construir lealtad de marca",
+        "Los clientes recompran donde sienten confianza y respeto"
+       ],
+       [
+        "Mejorar la imagen",
+        "Buena reputación atrae clientes"
+       ],
+       [
+        "Crear un buen clima laboral",
+        "Mayor motivación y atracción de talento"
+       ],
+       [
+        "Reducir riesgo legal",
+        "Evita demandas, multas y daño de reputación"
+       ],
+       [
+        "Cumplir expectativas de clientes",
+        "Con redes sociales, las decisiones son más visibles"
+       ],
+       [
+        "Aumentar ganancias",
+        "Muchos clientes prefieren empresas éticas"
+       ]
+      ],
+      "caption": "Basado en Unidad 1, p. 52."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Efectos positivos (largo plazo)",
+       "items": [
+        "Fidelidad de clientes y mejor reputación",
+        "Atracción y retención de empleados",
+        "Relaciones estables con comunidad y proveedores",
+        "Menos riesgo de sanciones"
+       ]
+      },
+      "b": {
+       "title": "Costos y dificultades (corto plazo)",
+       "items": [
+        "Aumento de costos (materiales, salarios, auditorías)",
+        "Resistencia al cambio de empleados",
+        "Posible pérdida de precio competitivo",
+        "Reacción de competidores"
+       ]
+      }
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: «Curtiembre Valle Claro»",
+      "x": "La empresa descarga residuos en el río porque tratarlos costaría S/ 600 000 en una planta nueva. Si cumple solo lo mínimo legal, ahorra hoy; pero un vecino grabó el vertido y los medios lo publicaron. **Impactos:** cae la venta a clientes europeos que exigen certificaciones; el gobierno amenaza con multas; los trabajadores se sienten avergonzados. Instalar la planta es una **decisión ética** que cuesta ahora, pero protege ventas y reputación a largo plazo."
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Ético no es lo mismo que legal",
+      "x": "Algo puede ser **legal pero poco ético** (pagar salarios mínimos legales que no alcanzan para vivir) o **cumplir la ley y aun así dañar a la comunidad**. En el material, cumplir la ley es una responsabilidad ética y legal mínima; la ética pide más."
+     }
+    ],
+    "limits": "Las ideas sobre qué es «ético» cambian entre culturas, países y personas, lo que complica a las empresas multinacionales. Los objetivos éticos pueden ser costosos y no siempre aumentan la rentabilidad a corto plazo. Además, hay empresas que declaran objetivos éticos solo para mejorar su imagen.",
+    "check": [
+     {
+      "q": "¿Cuál es un objetivo ético?",
+      "options": [
+       "Garantizar que ningún empleado sufra discriminación",
+       "Reducir el costo de insumos un 10 %",
+       "Aumentar la cuota de mercado",
+       "Comprar una empresa rival"
+      ],
+      "answer": 0,
+      "why": "Los objetivos éticos se basan en códigos de conducta y buscan evitar daño o dar beneficio social. Los demás son objetivos comerciales."
+     },
+     {
+      "q": "¿Qué efecto suele tener a corto plazo implementar objetivos éticos?",
+      "options": [
+       "Siempre aumentan las utilidades",
+       "Pueden aumentar los costos y generar resistencia al cambio",
+       "No cambia nada",
+       "Eliminan toda competencia"
+      ],
+      "answer": 1,
+      "why": "A corto plazo hay costos y resistencia; los beneficios aparecen sobre todo a largo plazo."
+     }
+    ]
+   },
+   {
+    "id": "P1-06-L5",
+    "title": "Responsabilidad social empresarial (RSE) y sostenibilidad",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "La **responsabilidad social empresarial (RSE)**, también «responsabilidad social corporativa», es la idea de que las empresas deben, además de **aumentar el valor para los accionistas**, contribuir al **bienestar económico, social y ambiental** de la comunidad (Unidad 1, p. 51). Una empresa con RSE no solo cumple la ley: procura actuar como un buen «ciudadano corporativo»."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Concepto",
+       "Alcance",
+       "Ejemplo"
+      ],
+      "rows": [
+       [
+        "**Objetivo ético**",
+        "Específico: una meta concreta basada en un código de conducta",
+        "Abrir una guardería para los empleados"
+       ],
+       [
+        "**RSE**",
+        "Amplio: una política general de contribución a la sociedad y el ambiente",
+        "Programa completo de empleo local, reciclaje y apoyo a escuelas"
+       ],
+       [
+        "**Cumplimiento legal**",
+        "Mínimo exigido por las leyes",
+        "Pagar el salario mínimo y los impuestos"
+       ]
+      ],
+      "caption": "La RSE es más amplia y menos específica que los objetivos éticos (Unidad 1, p. 53)."
+     },
+     {
+      "t": "p",
+      "x": "Ejemplos de prácticas de RSE: **filantropía**, buenos salarios y horarios flexibles, hacer más por el ambiente que lo que obliga la ley, y **publicar informes** con métricas de impacto. La transparencia es una señal contra el **greenwashing** (ecoblanqueo): aparentar ser «verde» sin serlo."
+     },
+     {
+      "t": "callout",
+      "kind": "source",
+      "title": "Triple resultado (complemento)",
+      "x": "Una forma de organizar la idea es el **triple resultado** (*triple bottom line*): medir el éxito en tres dimensiones, **económica, social y ambiental**. En el material extraído no aparece con ese nombre; la idea sí está en la definición de RSE (bienestar económico, social y ambiental). ext: Guía IB de Gestión Empresarial, sostenibilidad y triple resultado (no verificado en línea)."
+     },
+     {
+      "t": "proscons",
+      "pros": [
+       "Mejor reputación y lealtad de clientes",
+       "Mayor atracción y motivación del personal",
+       "Menos riesgo legal y de crisis",
+       "Posible acceso a nuevos mercados o financiación"
+      ],
+      "cons": [
+       "Costos iniciales altos",
+       "Conflicto con la presión de accionistas por utilidades",
+       "Riesgo de que se vea como greenwashing",
+       "Resultados lentos y difíciles de medir"
+      ],
+      "title": "RSE: ventajas y desventajas"
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: «Café Tinkuy»",
+      "x": "Una cooperativa de café paga un precio fijo por encima del mercado a 200 familias productoras, destina el 5 % de sus utilidades a una escuela rural y publica cada año cuántos kilos de residuos recicla. **Económico:** tiene clientes fieles que pagan más. **Social:** mejora la educación. **Ambiental:** reduce residuos. Los accionistas aceptan menos dividendo hoy a cambio de una marca sólida mañana."
+     }
+    ],
+    "limits": "La RSE puede ser **estratégica** (genera valor a la empresa) o **cosmética** (publicidad). Para evaluarla, busca evidencia y medición. También puede chocar con la rentabilidad de corto plazo, por lo que no todas las empresas pueden asumirla al mismo nivel. En el mercado local, el mismo gasto puede tener más impacto que en uno global.",
+    "check": [
+     {
+      "q": "¿Qué distingue a la RSE de un objetivo ético?",
+      "options": [
+       "El objetivo ético siempre es obligatorio",
+       "La RSE es solo cumplir la ley",
+       "La RSE es más amplia: una orientación general de contribuir a la sociedad y al ambiente",
+       "No hay diferencia"
+      ],
+      "answer": 2,
+      "why": "Los objetivos éticos son metas específicas; la RSE es el concepto amplio del que pueden derivar."
+     },
+     {
+      "q": "Una empresa afirma ser «100 % verde» pero no publica datos ni cambia procesos. Esto se llama…",
+      "options": [
+       "Filantropía",
+       "Triple resultado",
+       "Economía de escala",
+       "Greenwashing (ecoblanqueo)"
+      ],
+      "answer": 3,
+      "why": "Es aparentar compromiso ambiental sin hacerlo realmente; la transparencia y las métricas ayudan a detectarlo."
+     }
+    ]
+   },
+   {
+    "id": "P1-06-L6",
+    "title": "Evaluar: beneficio vs ética, impactos y viabilidad",
+    "level": "core",
+    "minutes": 12,
+    "content": [
+     {
+      "t": "p",
+      "x": "Las preguntas de 10 puntos sobre este bloque suelen pedir **discutir o evaluar** una decisión que enfrenta **rentabilidad y ética**. La respuesta fuerte pondera **impactos en varias partes interesadas, a corto y largo plazo**, y considera la **viabilidad** (¿puede la empresa permitírselo?)."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio de evaluación",
+       "Pregunta guía"
+      ],
+      "rows": [
+       [
+        "Partes interesadas",
+        "¿A quién beneficia y a quién perjudica? ¿Quién tiene más poder o interés?"
+       ],
+       [
+        "Plazo",
+        "¿Cuál es el efecto inmediato y cuál a largo plazo?"
+       ],
+       [
+        "Viabilidad financiera",
+        "¿Tiene la empresa recursos? ¿Cuál es el costo y qué pasa con el flujo de caja?"
+       ],
+       [
+        "Reputación y riesgo",
+        "¿Puede perder clientes, empleados o enfrentar sanciones?"
+       ],
+       [
+        "Coherencia",
+        "¿Es acorde con la misión y los objetivos de la empresa?"
+       ],
+       [
+        "Alternativas",
+        "¿Hay una solución intermedia?"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Caso original: «Pasos del Sur S.A.» (continuación)",
+      "x": "Alternativas: **(1)** despedir a 30 empleados (ahorro S/ 432 000/año); **(2)** reducir horas del turno de noche, sin despidos (ahorro estimado de S/ 180 000/año); **(3)** mantener todo y aceptar menos utilidad hoy. Pregunta: **Discuta** qué debería hacer la empresa. [10]"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Posiciona** la decisión: es un conflicto entre rentabilidad e intereses de empleados/comunidad.",
+       "**A favor del despido:** ahorro de S/ 432 000, supervivencia de la empresa si los pedidos siguen bajando (accionistas, gerencia).",
+       "**En contra:** pérdida de empleo en un pueblo dependiente, caída de motivación (riesgo de rotación y menor productividad de quienes quedan), imagen negativa en medios.",
+       "**Alternativa 2:** ahorra menos (S/ 180 000, el 42 % del ahorro del despido) pero preserva empleo y reputación.",
+       "**Pondera** con el contexto: si la empresa tiene riesgo de quiebra, el despido parcial puede ser inevitable; si la caída es temporal, la alternativa 2 es más sensata.",
+       "**Concluye y señala límites:** faltan datos (liquidez, probabilidad de recuperación de pedidos, costos de indemnización)."
+      ]
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Respuesta débil",
+       "items": [
+        "Solo enumera partes interesadas",
+        "Dice «es mejor ser ético» sin datos",
+        "No considera si la empresa puede pagarlo"
+       ]
+      },
+      "b": {
+       "title": "Respuesta fuerte",
+       "items": [
+        "Relaciona intereses opuestos con el caso",
+        "Compara alternativas con cifras",
+        "Pondera plazo y viabilidad; concluye con condiciones y límites"
+       ]
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Verbos y qué pedir",
+      "x": "**Discutir** = revisar varios argumentos (a favor y en contra) con una conclusión. **Evaluar** = pesar fortalezas y limitaciones y emitir un juicio. **Recomendar** = elegir una opción y justificarla. En todos, el juicio debe apoyarse en **datos** del texto."
+     }
+    ],
+    "limits": "No existe una respuesta ética «única». Distintas personas ponderan de forma diferente a las partes interesadas. Para evaluar con rigor se necesitan datos financieros que a veces el caso no ofrece; en ese caso, indica la limitación y haz supuestos explícitos.",
+    "check": [
+     {
+      "q": "En una pregunta de «discutir» sobre un despido masivo, ¿qué debe incluir una respuesta de nivel alto?",
+      "options": [
+       "Argumentos a favor y en contra, impactos en varias partes interesadas, ponderación y límites",
+       "Solo argumentos a favor",
+       "Una definición de RSE",
+       "Una lista de partes interesadas sin explicación"
+      ],
+      "answer": 0,
+      "why": "El nivel alto requiere equilibrio, uso de evidencia, ponderación y reconocimiento de límites."
+     },
+     {
+      "q": "¿Qué significa evaluar la «viabilidad» de una decisión ética?",
+      "options": [
+       "Verificar si es legal",
+       "Comprobar si la empresa puede permitírsela y sostenerla en el tiempo",
+       "Preguntar a los competidores",
+       "Medir el número de empleados"
+      ],
+      "answer": 1,
+      "why": "Viabilidad es capacidad financiera y operativa para llevar a cabo y mantener la decisión."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Explique **dos** intereses contrapuestos entre partes interesadas de Pasos del Sur ante la propuesta de despedir a 30 trabajadores. [4]",
+   "weak": "Los accionistas y los empleados tienen intereses distintos. Los accionistas quieren ganar y los empleados quieren trabajar. Por eso hay conflicto.",
+   "strong": "Un interés contrapuesto es el de los **accionistas** y los **empleados** (1): los accionistas buscan mayores utilidades y el despido ahorra S/ 432 000 al año, mientras que los empleados despedidos pierden su ingreso en un pueblo donde la fábrica es el principal empleador (1). Otro es el de la **gerencia** y la **comunidad local** (1): la gerencia quiere reducir costos para mantener la empresa, pero los comercios y las familias del pueblo perderían ventas y habría menos matrículas escolares (1).",
+   "why": [
+    "La débil menciona grupos y deseos muy generales, sin datos del caso.",
+    "La mejorada identifica cada conflicto y lo explica con cifras y consecuencias del caso.",
+    "Cada conflicto tiene 2 partes: identificar los intereses (1) y explicar por qué chocan en este caso (1).",
+    "Patrón «dos elementos [4] = 2 + 2»."
+   ]
+  },
+  "typical2": {
+   "question": "Discuta si Pasos del Sur debería despedir a 30 trabajadores o reducir las horas del turno de noche. [10]",
+   "weak": "Despedir ahorra dinero. Reducir horas no es tan bueno. La empresa debería despedir porque quiere ganar más. Aunque es injusto para los empleados, la empresa tiene que sobrevivir.",
+   "strong": "Despedir a 30 trabajadores ahorraría S/ 432 000 al año, lo que beneficia a accionistas y a la gerencia y podría ayudar a sobrevivir si los pedidos siguen cayendo. Sin embargo, la fábrica es el principal empleador de un pueblo de 8 000 habitantes, así que el despido afectaría a las familias, al comercio local y al gobierno (que pagaría más apoyo), y podría generar mala prensa y baja motivación en los trabajadores que quedan, con riesgo de mayor rotación. La alternativa de reducir horas ahorra S/ 180 000 al año (42 % del ahorro anterior), menos, pero conserva empleo y reputación. En mi opinión, si la caída de pedidos es temporal, conviene la reducción de horas: protege a los empleados y a la comunidad a largo plazo. Si la empresa corre riesgo de quiebra, el despido parcial puede ser inevitable. Faltan datos sobre la liquidez y el costo de indemnizaciones, así que esta conclusión depende de ellos.",
+   "why": [
+    "La débil da una opinión sin analizar partes interesadas ni usar datos.",
+    "La mejorada contrasta alternativas con cifras e incluye impactos a corto y largo plazo.",
+    "Pondera según el contexto (caída temporal vs riesgo de quiebra) y llega a una conclusión.",
+    "Reconoce límites: eso es lo que suele separar la banda 7–8 de la 9–10."
+   ]
+  },
+  "memo": [
+   "Parte interesada: afecta o es afectada por la empresa.",
+   "Internas: accionistas, directivos, empleados; externas: clientes, proveedores, gobierno, comunidad, medios.",
+   "Clasificaciones: internas/externas, del mercado/no mercado, primarias/secundarias.",
+   "Conflicto de intereses: una decisión favorece a unos y perjudica a otros.",
+   "Mapa poder–interés: A vigilar, B informar, C mantener satisfecho, D consultar.",
+   "Los grupos de alto poder y alto interés son la prioridad.",
+   "Objetivo ético: meta basada en un código de conducta que evita daño o aporta beneficio social.",
+   "Razones éticas: lealtad, imagen, clima laboral, riesgo legal, expectativas y ganancias.",
+   "Corto plazo: costos y resistencia; largo plazo: reputación y fidelidad.",
+   "RSE: contribuir al bienestar económico, social y ambiental, más allá del valor para accionistas.",
+   "RSE es más amplia que un objetivo ético.",
+   "Greenwashing: aparentar ser sostenible sin serlo; la transparencia ayuda."
+  ],
+  "mistakes": [
+   "Listar partes interesadas sin explicar su interés ni su relación con la decisión.",
+   "Confundir interno con externo (por ejemplo, tratar a los accionistas como externos sin justificar).",
+   "Decir que la ética siempre es lo mejor sin analizar costos y viabilidad.",
+   "Confundir RSE, objetivo ético y cumplimiento legal.",
+   "Ofrecer un conflicto de intereses sin explicar por qué chocan en el caso.",
+   "Argumentar solo a favor o solo en contra en preguntas de discutir/evaluar.",
+   "No distinguir impactos a corto y largo plazo.",
+   "Colocar partes interesadas en el mapa sin justificar el interés o el poder."
+  ],
+  "links": [
+   {
+    "to": "P1-02",
+    "why": "Las decisiones sobre despidos o salarios afectan motivación, productividad y rotación."
+   },
+   {
+    "to": "P1-04",
+    "why": "El factor ético y legal de STEEPLE y el análisis de amenazas dependen de las partes interesadas."
+   },
+   {
+    "to": "P1-05",
+    "why": "Fusiones, adquisiciones y cierres de plantas generan intereses contrapuestos."
+   },
+   {
+    "to": "P1-01",
+    "why": "Cumplir objetivos éticos y RSE requiere dinero: afecta el flujo de caja y la financiación."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Parte interesada (stakeholder)",
+    "b": "Persona o grupo que afecta o es afectado por las actividades de la empresa."
+   },
+   {
+    "f": "Dos ejemplos de partes interesadas internas",
+    "b": "Accionistas y empleados (también gerentes)."
+   },
+   {
+    "f": "Dos ejemplos de partes interesadas externas",
+    "b": "Clientes, proveedores, gobierno, comunidad, medios."
+   },
+   {
+    "f": "Parte interesada primaria vs secundaria",
+    "b": "Primaria: relación directa; secundaria: indirecta (gobierno, ONG, medios)."
+   },
+   {
+    "f": "¿Qué es un conflicto de intereses?",
+    "b": "Cuando una decisión favorece a unas partes interesadas y perjudica a otras."
+   },
+   {
+    "f": "Interés principal de los accionistas",
+    "b": "El retorno de su inversión."
+   },
+   {
+    "f": "Mapa poder–interés: grupo D",
+    "b": "Alto poder y alto interés: consultar antes de decidir."
+   },
+   {
+    "f": "Mapa poder–interés: grupo C",
+    "b": "Alto poder y bajo interés: mantener satisfecho."
+   },
+   {
+    "f": "Objetivo ético",
+    "b": "Meta basada en un código de conducta para no dañar o beneficiar a la sociedad o al ambiente."
+   },
+   {
+    "f": "Una razón para fijar objetivos éticos",
+    "b": "Construir lealtad de marca, mejorar imagen o reducir riesgo legal."
+   },
+   {
+    "f": "Efecto ético a corto plazo",
+    "b": "Aumento de costos y resistencia al cambio."
+   },
+   {
+    "f": "RSE",
+    "b": "Contribuir al bienestar económico, social y ambiental, además de crear valor para accionistas."
+   },
+   {
+    "f": "Diferencia entre RSE y objetivo ético",
+    "b": "La RSE es amplia; el objetivo ético es una meta concreta."
+   },
+   {
+    "f": "Greenwashing",
+    "b": "Aparentar ser sostenible sin serlo."
+   }
+  ]
+ }
+]

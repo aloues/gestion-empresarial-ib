@@ -1,0 +1,1944 @@
+[
+ {
+  "id": "definir",
+  "term": "Definir",
+  "oe": "OE1",
+  "official": "«Dar el significado exacto de una palabra, frase, concepto o magnitud física.»",
+  "plain": "Te piden decir qué quiere decir exactamente un término, como lo haría un diccionario del curso. Basta con el significado preciso; no hace falta contar por qué importa ni dar una historia.",
+  "asks": [
+   "Dar el significado exacto y completo del término",
+   "Usar vocabulario del curso, sin repetir la palabra que defines",
+   "Un ejemplo breve solo si ayuda a precisar"
+  ],
+  "doesnt": [
+   "No pide causas ni consecuencias",
+   "No pide comparar con otros conceptos",
+   "No pide opinar ni valorar"
+  ],
+  "structure": [
+   "Escribe la categoría a la que pertenece el término («es una cantidad de dinero…», «es un estilo de…»)",
+   "Añade lo que lo distingue de otros conceptos parecidos",
+   "Si hay un segundo punto, incluye el rasgo clave que completa la idea"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Defina el término «flujo de caja». [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Es el dinero que tiene la empresa.",
+   "note": "Es demasiado vago: no distingue el flujo del saldo ni del beneficio, y no menciona entradas, salidas ni período. Comprensión parcial como máximo."
+  },
+  "strong": {
+   "text": "El flujo de caja es el movimiento de dinero que entra a la empresa por cobros y sale por pagos durante un período determinado; su diferencia es el flujo neto.",
+   "annotations": [
+    {
+     "quote": "el movimiento de dinero que entra a la empresa por cobros",
+     "note": "Capta la idea central: entradas (cobros) y salidas (pagos) de efectivo."
+    },
+    {
+     "quote": "durante un período determinado",
+     "note": "Añade el elemento temporal que completa la definición."
+    }
+   ]
+  },
+  "mistakes": [
+   "Definir con una frase circular («flujo de caja es el flujo de dinero»)",
+   "Dar solo un ejemplo y creer que es una definición",
+   "Explicar para qué sirve en lugar de qué es",
+   "Confundir con beneficio o con saldo de caja"
+  ],
+  "pointsNote": "En las preguntas de definir de 2 puntos suele premiarse comprensión parcial (1) y completa (2). El verbo no pide más extensión: pide precisión. Un «definir» de 2 puntos no significa «dos frases»; significa una definición completa.",
+  "confusedWith": [
+   "describir",
+   "indicar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "describir",
+  "term": "Describir",
+  "oe": "OE1",
+  "official": "«Exponer detalladamente.»",
+  "plain": "Cuenta cómo es algo, con detalles. Responde a «¿cómo es?» o «¿qué características tiene?», no a «¿por qué?». En preguntas con contexto, los detalles deben venir del caso.",
+  "asks": [
+   "Exponer características, rasgos o pasos con detalle",
+   "Usar datos del caso cuando haya estímulo",
+   "Dar más de una idea cuando el puntaje lo permita"
+  ],
+  "doesnt": [
+   "No pide razones ni causas (eso es explicar)",
+   "No pide valorar si es bueno o malo",
+   "No pide comparar"
+  ],
+  "structure": [
+   "Nombra el elemento que describes",
+   "Añade sus rasgos principales, uno por idea",
+   "Conecta al menos un rasgo con el caso si hay contexto"
+  ],
+  "scope": [
+   "P1A",
+   "P3-1"
+  ],
+  "sample": {
+   "q": "Describa una característica del liderazgo paternalista. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Es un estilo de liderazgo muy bueno porque los trabajadores se sienten felices y trabajan más.",
+   "note": "Valora y explica sin describir el estilo. No dice cómo actúa el líder paternalista."
+  },
+  "strong": {
+   "text": "En el liderazgo paternalista el jefe toma las decisiones él solo, pero explica sus razones y se preocupa por el bienestar de los trabajadores, como cuando el gerente de la panadería decide los turnos pero pregunta cómo están las familias del personal.",
+   "annotations": [
+    {
+     "quote": "toma las decisiones él solo, pero explica sus razones",
+     "note": "Rasgo central: decisión centralizada con justificación."
+    },
+    {
+     "quote": "se preocupa por el bienestar de los trabajadores",
+     "note": "Segundo rasgo, que lo separa del autocrático."
+    }
+   ]
+  },
+  "mistakes": [
+   "Describir con un juicio («es mejor que…») en vez de rasgos",
+   "Dar una lista de palabras sueltas sin detalle",
+   "Explicar causas cuando solo se pedía cómo es",
+   "Ignorar el caso cuando la pregunta lo menciona"
+  ],
+  "pointsNote": "El número de puntos indica cuántos rasgos o ideas se esperan, no un número fijo de frases. En «describa un elemento [2]» suele valorarse identificar el rasgo y detallarlo o aplicarlo al contexto.",
+  "confusedWith": [
+   "explicar",
+   "resumir"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "enumerar",
+  "term": "Enumerar",
+  "oe": "OE1",
+  "official": "«Proporcionar una lista de respuestas cortas sin ningún tipo de explicación.»",
+  "plain": "Escribe una lista de respuestas cortas, una por elemento pedido. Cualquier explicación sobra y no da puntos extra.",
+  "asks": [
+   "Dar exactamente tantos elementos como se piden",
+   "Usar palabras o frases muy cortas",
+   "Elegir elementos del tipo correcto"
+  ],
+  "doesnt": [
+   "No pide explicar",
+   "No pide describir ni dar ejemplos",
+   "No pide justificar la elección"
+  ],
+  "structure": [
+   "Numera los elementos",
+   "Una respuesta breve por línea",
+   "No añadas explicaciones"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Enumere dos fuentes de financiación externa. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Los ahorros de los dueños y la reinversión de beneficios.",
+   "note": "Son fuentes internas, no externas. Cumple el formato pero no el contenido."
+  },
+  "strong": {
+   "text": "1. Préstamo bancario. 2. Emisión de acciones.",
+   "annotations": [
+    {
+     "quote": "Préstamo bancario",
+     "note": "Primera fuente externa, nombrada con precisión."
+    },
+    {
+     "quote": "Emisión de acciones",
+     "note": "Segunda fuente, distinta de la primera y también externa."
+    }
+   ]
+  },
+  "mistakes": [
+   "Añadir explicaciones largas y perder tiempo",
+   "Dar más elementos de los pedidos, con alguno incorrecto",
+   "Mezclar categorías (internas y externas)"
+  ],
+  "pointsNote": "Normalmente cada elemento correcto vale un punto. Escribir más no mejora la nota: la clave es acertar el tipo de elemento. El verbo pide brevedad aunque el puntaje sea alto.",
+  "confusedWith": [
+   "indicar",
+   "identificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "identificar",
+  "term": "Identificar",
+  "oe": "OE1",
+  "official": "«Dar una respuesta entre un número de posibilidades.»",
+  "plain": "Elige y nombra la opción correcta entre varias posibles, a menudo las que aparecen en el caso. Es reconocer, no argumentar.",
+  "asks": [
+   "Señalar la opción o elementos correctos",
+   "Nombrarlos con claridad",
+   "Vincularlos al caso si se pide"
+  ],
+  "doesnt": [
+   "No pide explicar por qué",
+   "No pide definir el concepto",
+   "No pide valorar"
+  ],
+  "structure": [
+   "Busca las posibilidades en el caso o en el modelo",
+   "Elige las que cumplen la condición",
+   "Escribe el nombre y, si hace falta, el dato del caso que lo muestra"
+  ],
+  "scope": [
+   "P1A",
+   "P3-1"
+  ],
+  "sample": {
+   "q": "Identifique dos partes interesadas externas de la panadería Inti Sabor. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Los trabajadores y los dueños.",
+   "note": "Son partes interesadas internas. No hay ningún elemento correcto."
+  },
+  "strong": {
+   "text": "Los proveedores de harina y las autoridades municipales que otorgan la licencia sanitaria.",
+   "annotations": [
+    {
+     "quote": "Los proveedores de harina",
+     "note": "Parte externa concreta y creíble en el contexto."
+    },
+    {
+     "quote": "las autoridades municipales que otorgan la licencia sanitaria",
+     "note": "Segunda parte externa, de otro tipo."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar partes que no cumplen la condición de la pregunta",
+   "Repetir la misma parte con otras palabras",
+   "Explicar sin nombrar claramente la respuesta"
+  ],
+  "pointsNote": "Cada elemento válido suele recibir un punto. Una explicación breve no suma salvo que el esquema pida identificar y describir en la misma pregunta.",
+  "confusedWith": [
+   "indicar",
+   "enumerar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "indicar",
+  "term": "Indicar",
+  "oe": "OE1",
+  "official": "«Especificar un nombre, un valor o cualquier otro tipo de respuesta corta sin aportar explicaciones ni cálculos.»",
+  "plain": "Da la respuesta puntual: un nombre, un valor, una etiqueta. Corta y directa.",
+  "asks": [
+   "Dar la respuesta puntual",
+   "Escribirla de forma directa",
+   "Incluir la unidad si es un valor"
+  ],
+  "doesnt": [
+   "No pide explicar",
+   "No pide mostrar operaciones",
+   "No pide justificar"
+  ],
+  "structure": [
+   "Localiza el dato o el nombre pedido",
+   "Escríbelo con su unidad",
+   "Detente ahí"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Indique el estilo de liderazgo del director descrito en el párrafo 3. [1]",
+   "points": 1
+  },
+  "weak": {
+   "text": "Hay un jefe que decide casi todo, pero a veces consulta a su equipo, así que podría ser autocrático o paternalista.",
+   "note": "No se compromete con una respuesta. Indicar exige una sola respuesta clara."
+  },
+  "strong": {
+   "text": "Autocrático.",
+   "annotations": [
+    {
+     "quote": "Autocrático",
+     "note": "Respuesta única, clara y breve."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dudar entre dos respuestas",
+   "Explicar cuando solo hay que dar el nombre",
+   "Olvidar la unidad en un valor"
+  ],
+  "pointsNote": "Suele valer un punto por respuesta. Escribir más no aporta nada; escribir dos opciones contradictorias puede anular el punto.",
+  "confusedWith": [
+   "identificar",
+   "enumerar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "resumir",
+  "term": "Resumir",
+  "oe": "OE1",
+  "official": "«Exponer brevemente o a grandes rasgos.»",
+  "plain": "Cuenta lo esencial en pocas palabras, con las ideas principales y sin detalles menores.",
+  "asks": [
+   "Condensar ideas principales",
+   "Mantener la estructura lógica del original",
+   "Ser breve"
+  ],
+  "doesnt": [
+   "No pide copiar el texto",
+   "No pide valorar ni explicar causas",
+   "No pide todos los detalles"
+  ],
+  "structure": [
+   "Identifica las ideas principales",
+   "Escríbelas con tus palabras y en orden",
+   "Elimina los detalles secundarios"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Resuma los cambios que realizó Textiles Qori en su estrategia de crecimiento entre 2020 y 2024. [3]",
+   "points": 3
+  },
+  "weak": {
+   "text": "En 2020 Textiles Qori tenía dos tiendas en Arequipa y un taller, en 2021 abrió una tienda en Cusco y luego otra en Puno, en 2022 compró máquinas nuevas y contrató 12 personas, y en 2023 firmó acuerdos con dos boutiques y en 2024 lanzó la tienda en línea.",
+   "note": "Copia el caso en lugar de resumir. No selecciona lo esencial ni lo agrupa."
+  },
+  "strong": {
+   "text": "Qori pasó de crecer abriendo tiendas propias en el sur del país a combinar tiendas, acuerdos con boutiques y venta en línea, apoyando esa expansión con inversión en maquinaria y personal.",
+   "annotations": [
+    {
+     "quote": "pasó de crecer abriendo tiendas propias en el sur del país",
+     "note": "Condensa dos años de aperturas en una idea."
+    },
+    {
+     "quote": "combinar tiendas, acuerdos con boutiques y venta en línea",
+     "note": "Agrupa los cambios posteriores sin detallarlos uno por uno."
+    }
+   ]
+  },
+  "mistakes": [
+   "Copiar fragmentos del caso",
+   "Resumir demasiado y perder ideas clave",
+   "Añadir opiniones"
+  ],
+  "pointsNote": "El puntaje indica cuántas ideas principales se esperan. Resumir exige selección: más palabras no significa más puntos.",
+  "confusedWith": [
+   "describir",
+   "enumerar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "analizar",
+  "term": "Analizar",
+  "oe": "OE2",
+  "official": "«Separar (las partes de un todo) hasta llegar a identificar los elementos esenciales o la estructura.»",
+  "plain": "Descompón una situación en sus partes y muestra cómo se relacionan: qué influye en qué y con qué resultado. Es más que describir: hay que conectar las partes.",
+  "asks": [
+   "Separar el tema en componentes",
+   "Relacionar los componentes con cadenas de causa y efecto",
+   "Usar datos del caso"
+  ],
+  "doesnt": [
+   "No pide solo contar qué ocurrió",
+   "No exige un veredicto final (eso es evaluar)",
+   "No pide una lista sin conexión"
+  ],
+  "structure": [
+   "Identifica los componentes relevantes",
+   "Relaciona cada uno con los otros o con el resultado",
+   "Cierra con qué revela la estructura sobre el problema"
+  ],
+  "scope": [
+   "P1A",
+   "P3-2"
+  ],
+  "sample": {
+   "q": "Analice el efecto de una subida del 20 % en el precio de la arcilla sobre el flujo de caja de Cerámicas Mayu. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Cerámicas Mayu compra arcilla y fabrica platos. Si sube la arcilla, la empresa gasta más.",
+   "note": "Solo repite que habrá un mayor gasto. No separa efectos ni conecta con el flujo."
+  },
+  "strong": {
+   "text": "Una subida del 20 % en la arcilla eleva el costo de cada plato, que representa la mayor parte de las salidas mensuales. Si Mayu mantiene el precio de venta, cada venta deja menos caja y las salidas superan antes a las entradas, lo que puede provocar saldos negativos. Si en cambio sube el precio, puede perder clientes sensibles al precio, reduciendo entradas.",
+   "annotations": [
+    {
+     "quote": "eleva el costo de cada plato",
+     "note": "Primer componente: efecto en costos."
+    },
+    {
+     "quote": "cada venta deja menos caja",
+     "note": "Relación entre costo y entrada neta."
+    },
+    {
+     "quote": "puede perder clientes sensibles al precio",
+     "note": "Segunda rama de análisis: reacción de la demanda."
+    }
+   ]
+  },
+  "mistakes": [
+   "Describir sin conectar partes",
+   "Dar una lista de factores sin relación",
+   "Olvidar el caso y hacerlo genérico"
+  ],
+  "pointsNote": "El verbo exige separar y relacionar; el puntaje dice cuántos componentes o relaciones se esperan, no cuántas frases escribir.",
+  "confusedWith": [
+   "describir",
+   "explicar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "aplicar",
+  "term": "Aplicar",
+  "oe": "OE2",
+  "official": "«Utilizar una idea, ecuación, principio, teoría o ley con relación a una cuestión o problema determinados.»",
+  "plain": "Toma una herramienta o teoría del curso y úsala sobre el caso concreto. No basta con definirla: hay que mostrar qué dice sobre esta empresa.",
+  "asks": [
+   "Elegir la herramienta o teoría adecuada",
+   "Usarla con los datos del caso",
+   "Obtener una conclusión para el caso"
+  ],
+  "doesnt": [
+   "No pide solo explicar la teoría en abstracto",
+   "No pide comparar teorías",
+   "No pide valorar la teoría"
+  ],
+  "structure": [
+   "Nombra el concepto",
+   "Conéctalo con un dato del caso",
+   "Muestra qué implica para la empresa"
+  ],
+  "scope": [
+   "P1A",
+   "P3-3"
+  ],
+  "sample": {
+   "q": "Aplique la matriz de Ansoff a la propuesta de Verde Sur Cosméticos de vender sus jabones actuales en Ecuador. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "La matriz de Ansoff tiene cuatro cuadrantes: penetración de mercado, desarrollo de mercado, desarrollo de producto y diversificación.",
+   "note": "Define la herramienta sin aplicarla. No toca el caso."
+  },
+  "strong": {
+   "text": "Vender los jabones actuales en Ecuador es una estrategia de desarrollo de mercados: el producto no cambia pero el mercado sí. Su riesgo es medio, porque la empresa conoce el producto pero no los hábitos de compra ecuatorianos.",
+   "annotations": [
+    {
+     "quote": "desarrollo de mercados",
+     "note": "Ubica la propuesta en el cuadrante correcto."
+    },
+    {
+     "quote": "el producto no cambia pero el mercado sí",
+     "note": "Justifica con los datos de la propuesta."
+    },
+    {
+     "quote": "Su riesgo es medio",
+     "note": "Saca una implicación para la empresa."
+    }
+   ]
+  },
+  "mistakes": [
+   "Describir la herramienta sin usarla",
+   "Clasificar mal el caso",
+   "Aplicar una herramienta que no encaja con la pregunta"
+  ],
+  "pointsNote": "Los puntos suelen repartirse entre usar bien el concepto y relacionarlo con el caso. Nombrar la herramienta sola rara vez basta.",
+  "confusedWith": [
+   "explicar",
+   "demostrar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "comentar",
+  "term": "Comentar",
+  "oe": "OE2",
+  "official": "«Emitir un juicio basado en un enunciado determinado o en el resultado de un cálculo.»",
+  "plain": "Tras un dato o un cálculo, di qué significa y si es bueno, malo o preocupante para la empresa. No es solo repetir la cifra.",
+  "asks": [
+   "Interpretar el dato o resultado",
+   "Emitir un juicio breve basado en él",
+   "Relacionarlo con el contexto"
+  ],
+  "doesnt": [
+   "No pide recalcular",
+   "No pide una evaluación extensa",
+   "No pide solo repetir el número"
+  ],
+  "structure": [
+   "Cita la cifra o enunciado",
+   "Di qué indica",
+   "Añade un juicio breve con el contexto"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Una empresa tiene una cuota de mercado del 8 %, con dos competidores de 40 % y 35 %. Comente este resultado. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "La cuota de mercado es 8 %.",
+   "note": "Repite la cifra sin interpretarla."
+  },
+  "strong": {
+   "text": "Una cuota del 8 % es baja frente a los dos líderes, lo que indica poco poder para negociar con proveedores y para fijar precios, aunque deja margen para crecer si encuentra un nicho.",
+   "annotations": [
+    {
+     "quote": "es baja frente a los dos líderes",
+     "note": "Juicio basado en la cifra y el contexto."
+    },
+    {
+     "quote": "deja margen para crecer si encuentra un nicho",
+     "note": "Matiza el juicio con una consecuencia."
+    }
+   ]
+  },
+  "mistakes": [
+   "Repetir el resultado sin interpretarlo",
+   "Dar un juicio sin apoyarse en los datos",
+   "Escribir una evaluación larga"
+  ],
+  "pointsNote": "Suele puntuar por interpretar y por juzgar con apoyo del dato. No se exige un número fijo de frases.",
+  "confusedWith": [
+   "evaluar",
+   "explicar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "demostrar",
+  "term": "Demostrar",
+  "oe": "OE2",
+  "official": "«Aclarar mediante razonamientos o datos, ilustrando con ejemplos o aplicaciones prácticas.»",
+  "plain": "Prueba una afirmación con datos y razonamientos del caso o con ejemplos. Es mostrar que algo es cierto.",
+  "asks": [
+   "Probar la afirmación con datos",
+   "Razonar paso a paso",
+   "Usar ejemplos o aplicaciones"
+  ],
+  "doesnt": [
+   "No pide solo afirmar",
+   "No pide valorar ni recomendar"
+  ],
+  "structure": [
+   "Plantea la afirmación a demostrar",
+   "Aporta datos o ejemplos del caso",
+   "Concluye que se cumple"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Demuestre que el beneficio no garantiza liquidez en Lácteos Pampa Alta. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Lácteos Pampa Alta tiene beneficios, pero a veces le falta dinero.",
+   "note": "Afirma sin pruebas. No hay datos ni razonamiento."
+  },
+  "strong": {
+   "text": "Pampa Alta registró un beneficio de S/ 40 000 en marzo, pero cobra a 60 días y paga a sus ganaderos al contado. Ese mes cobró S/ 25 000 y pagó S/ 52 000, con un flujo neto de −S/ 27 000. Aunque ganó dinero en términos contables, no pudo pagar a tiempo sus deudas.",
+   "annotations": [
+    {
+     "quote": "beneficio de S/ 40 000 en marzo",
+     "note": "Dato que muestra el beneficio."
+    },
+    {
+     "quote": "flujo neto de −S/ 27 000",
+     "note": "Dato que prueba la falta de liquidez."
+    },
+    {
+     "quote": "no pudo pagar a tiempo sus deudas",
+     "note": "Conclusión que cierra la demostración."
+    }
+   ]
+  },
+  "mistakes": [
+   "Afirmar sin dar datos",
+   "Dar datos sin enlazarlos con la afirmación",
+   "Confundir demostrar con describir"
+  ],
+  "pointsNote": "El esquema suele valorar la claridad del razonamiento con evidencia. No hay número universal de frases.",
+  "confusedWith": [
+   "explicar",
+   "justificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "distinguir",
+  "term": "Distinguir",
+  "oe": "OE2",
+  "official": "«Indicar de forma clara las diferencias entre dos o más conceptos o elementos.»",
+  "plain": "Muestra con claridad qué hace diferentes a dos conceptos, para que no se confundan. Se enfoca en diferencias.",
+  "asks": [
+   "Señalar diferencias claras",
+   "Aludir a ambos conceptos",
+   "Ser preciso"
+  ],
+  "doesnt": [
+   "No pide semejanzas",
+   "No pide explicar cada concepto por separado",
+   "No pide valorar"
+  ],
+  "structure": [
+   "Nombra los conceptos",
+   "Indica la diferencia principal entre ambos",
+   "Añade un ejemplo o criterio si el puntaje lo permite"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Distinga entre gastos de capital y gastos de ingreso. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Los gastos de capital son importantes. Los gastos de ingreso son los del día a día.",
+   "note": "No contrasta con criterio; el primer enunciado no distingue."
+  },
+  "strong": {
+   "text": "Los gastos de capital compran o mejoran activos duraderos, como una máquina, y benefician a la empresa durante varios años. En cambio, los gastos de ingreso cubren las operaciones diarias, como sueldos o electricidad, y se consumen en el período.",
+   "annotations": [
+    {
+     "quote": "compran o mejoran activos duraderos",
+     "note": "Rasgo clave del primer concepto."
+    },
+    {
+     "quote": "En cambio",
+     "note": "Marca la diferencia de forma explícita."
+    },
+    {
+     "quote": "cubren las operaciones diarias",
+     "note": "Rasgo clave del segundo concepto."
+    }
+   ]
+  },
+  "mistakes": [
+   "Definir cada concepto sin marcar la diferencia",
+   "Dar semejanzas",
+   "Usar ejemplos sin criterio"
+  ],
+  "pointsNote": "Por lo general se premia cada diferencia clara. La pregunta puede valer 2 o 4 según cuántas diferencias pida.",
+  "confusedWith": [
+   "comparar",
+   "contrastar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "explicar",
+  "term": "Explicar",
+  "oe": "OE2",
+  "official": "«Exponer detalladamente las razones o causas de algo.»",
+  "plain": "Di por qué ocurre algo, con razones o causas. Responde a «¿por qué?». Si solo cuentas qué pasó, estás describiendo.",
+  "asks": [
+   "Dar razones o causas",
+   "Enlazar causa y consecuencia",
+   "Usar el caso como evidencia"
+  ],
+  "doesnt": [
+   "No pide solo describir",
+   "No pide valorar ni recomendar",
+   "No pide una lista de hechos"
+  ],
+  "structure": [
+   "Identifica lo que hay que explicar",
+   "Da la causa o razón",
+   "Conecta con la consecuencia y con el caso"
+  ],
+  "scope": [
+   "P1A",
+   "P3-2"
+  ],
+  "sample": {
+   "q": "Explique una razón por la que Panadería Inti Sabor perdió clientes después del cambio de gerente. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Desde que llegó el nuevo gerente, los clientes ya no van a la panadería.",
+   "note": "Describe lo ocurrido pero no da la razón."
+  },
+  "strong": {
+   "text": "Inti Sabor perdió clientes porque el nuevo gerente cambió la receta del pan sin avisar, y los clientes habituales dejaron de encontrar el sabor que esperaban. Por eso las ventas diarias bajaron.",
+   "annotations": [
+    {
+     "quote": "porque el nuevo gerente cambió la receta del pan sin avisar",
+     "note": "Da la causa concreta."
+    },
+    {
+     "quote": "Por eso las ventas diarias bajaron",
+     "note": "Enlaza causa y consecuencia."
+    }
+   ]
+  },
+  "mistakes": [
+   "Describir sin causa",
+   "Dar una causa sin consecuencia",
+   "Ser genérico sin usar el caso"
+  ],
+  "pointsNote": "El puntaje indica cuántas razones o cuántos pasos de razonamiento se esperan. En un esquema típico, 1 punto es identificar y otro explicar o aplicar.",
+  "confusedWith": [
+   "describir",
+   "justificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "sugerir",
+  "term": "Sugerir",
+  "oe": "OE2",
+  "official": "«Proponer una solución, una hipótesis u otra posible respuesta.»",
+  "plain": "Propón una idea razonable ante un problema. A diferencia de recomendar, no se exige un plan completo con prueba, pero la idea debe encajar con el caso.",
+  "asks": [
+   "Proponer una solución o hipótesis posible",
+   "Ser coherente con el caso"
+  ],
+  "doesnt": [
+   "No exige un plan completo (eso es recomendar)",
+   "No pide valorar todas las alternativas"
+  ],
+  "structure": [
+   "Identifica el problema",
+   "Propón una solución viable",
+   "Opcionalmente añade una razón breve"
+  ],
+  "scope": [
+   "P1A",
+   "P3-2"
+  ],
+  "sample": {
+   "q": "Sugiera una forma en que Cerámicas Mayu pueda reducir su déficit de caja. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Que la empresa mejore la situación.",
+   "note": "Demasiado vaga: no propone acción alguna."
+  },
+  "strong": {
+   "text": "Mayu podría pedir a sus clientes mayoristas que paguen a 30 días en lugar de 60, para recibir el dinero antes.",
+   "annotations": [
+    {
+     "quote": "pedir a sus clientes mayoristas que paguen a 30 días en lugar de 60",
+     "note": "Propuesta concreta y viable."
+    },
+    {
+     "quote": "para recibir el dinero antes",
+     "note": "Razón breve que la une al problema."
+    }
+   ]
+  },
+  "mistakes": [
+   "Respuesta vaga",
+   "Propuesta ajena al caso",
+   "Escribir una evaluación completa"
+  ],
+  "pointsNote": "Una sugerencia clara con enlace suele cubrir los puntos disponibles. No se pide un plan extenso.",
+  "confusedWith": [
+   "recomendar",
+   "justificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "comparar",
+  "term": "Comparar",
+  "oe": "OE3",
+  "official": "«Exponer las semejanzas entre dos (o más) elementos o situaciones refiriéndose constantemente a ambos (o a todos).»",
+  "plain": "Busca lo que tienen en común dos elementos, hablando de ambos a la vez. No es describir uno y luego el otro.",
+  "asks": [
+   "Señalar semejanzas",
+   "Mencionar ambos elementos en cada punto"
+  ],
+  "doesnt": [
+   "No pide solo diferencias (eso es contrastar)",
+   "No pide describir cada uno por separado"
+  ],
+  "structure": [
+   "Elige un criterio común",
+   "Muestra la semejanza refiriéndote a ambos",
+   "Repite con otro criterio si el puntaje lo exige"
+  ],
+  "scope": [
+   "P1B"
+  ],
+  "sample": {
+   "q": "Compare el crecimiento interno y el crecimiento externo. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "El crecimiento interno es lento y barato. El crecimiento externo es rápido y arriesgado.",
+   "note": "Solo muestra diferencias y trata cada uno por separado."
+  },
+  "strong": {
+   "text": "Tanto el crecimiento interno como el externo buscan aumentar ventas y cuota de mercado, y ambos necesitan financiación: ya sea reinvertir beneficios o pagar una compra.",
+   "annotations": [
+    {
+     "quote": "Tanto el crecimiento interno como el externo",
+     "note": "Cita ambos elementos juntos."
+    },
+    {
+     "quote": "ambos necesitan financiación",
+     "note": "Segunda semejanza con referencia mutua."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar solo diferencias",
+   "Describir cada elemento por separado",
+   "Mencionar uno solo"
+  ],
+  "pointsNote": "El puntaje depende de las semejanzas bien desarrolladas, no de la longitud.",
+  "confusedWith": [
+   "contrastar",
+   "comparar y contrastar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "contrastar",
+  "term": "Contrastar",
+  "oe": "OE3",
+  "official": "«Exponer las diferencias entre dos (o más) elementos o situaciones refiriéndose constantemente a ambos (o a todos).»",
+  "plain": "Señala en qué se diferencian dos elementos, hablando de ambos en cada punto.",
+  "asks": [
+   "Señalar diferencias",
+   "Referirse a ambos en cada punto"
+  ],
+  "doesnt": [
+   "No pide semejanzas",
+   "No pide describir uno y luego otro"
+  ],
+  "structure": [
+   "Elige un criterio",
+   "Muestra la diferencia con ambos nombrados",
+   "Repite con otro criterio"
+  ],
+  "scope": [
+   "P1B"
+  ],
+  "sample": {
+   "q": "Contraste la financiación interna con la externa. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Ambas dan dinero a la empresa y se usan para invertir.",
+   "note": "Solo muestra semejanzas."
+  },
+  "strong": {
+   "text": "La financiación interna proviene de la propia empresa, como los beneficios retenidos, y no genera deuda, mientras que la externa proviene de terceros, como un préstamo, y suele implicar intereses o ceder control.",
+   "annotations": [
+    {
+     "quote": "proviene de la propia empresa",
+     "note": "Rasgo de la interna."
+    },
+    {
+     "quote": "mientras que",
+     "note": "Conector de contraste."
+    },
+    {
+     "quote": "suele implicar intereses o ceder control",
+     "note": "Rasgo opuesto de la externa."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar semejanzas",
+   "Describir por separado",
+   "Una sola diferencia vaga"
+  ],
+  "pointsNote": "Cada diferencia clara y bilateral suma. El número de elementos en la pregunta indica cuántas diferencias.",
+  "confusedWith": [
+   "comparar",
+   "distinguir"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "comparar-y-contrastar",
+  "term": "Comparar y contrastar",
+  "oe": "OE3",
+  "official": "«Exponer las semejanzas y diferencias entre dos (o más) elementos o situaciones refiriéndose constantemente a ambos (o a todos).»",
+  "plain": "Debes dar tanto semejanzas como diferencias. Si omites una de las dos, pierdes puntos.",
+  "asks": [
+   "Dar semejanzas y diferencias",
+   "Referirse a ambos elementos constantemente"
+  ],
+  "doesnt": [
+   "No es describir uno y luego otro",
+   "No pide valorar cuál es mejor"
+  ],
+  "structure": [
+   "Elige criterios (p. ej., motivación, jerarquía, aplicación)",
+   "Señala al menos una semejanza y una diferencia",
+   "Mantén ambos nombres en la oración"
+  ],
+  "scope": [
+   "P1B",
+   "P3-3"
+  ],
+  "sample": {
+   "q": "Compare y contraste las teorías de Maslow y Herzberg. [6]",
+   "points": 6
+  },
+  "weak": {
+   "text": "Maslow tiene cinco niveles. Herzberg tiene factores higiénicos y motivadores.",
+   "note": "Describe por separado y no compara ni contrasta."
+  },
+  "strong": {
+   "text": "Ambas teorías sostienen que satisfacer las necesidades de las personas influye en su motivación. Sin embargo, Maslow organiza las necesidades en una jerarquía que se debe satisfacer en orden, mientras que Herzberg separa factores que evitan insatisfacción de los que realmente motivan.",
+   "annotations": [
+    {
+     "quote": "Ambas teorías sostienen",
+     "note": "Semejanza con referencia a ambas."
+    },
+    {
+     "quote": "Sin embargo",
+     "note": "Marca el paso a las diferencias."
+    },
+    {
+     "quote": "Herzberg separa factores que evitan insatisfacción",
+     "note": "Diferencia concreta con el segundo elemento."
+    }
+   ]
+  },
+  "mistakes": [
+   "Solo semejanzas o solo diferencias",
+   "Describir por separado",
+   "Sin criterios"
+  ],
+  "pointsNote": "En 6 puntos suelen esperarse varias semejanzas y diferencias integradas; no hay un reparto único.",
+  "confusedWith": [
+   "comparar",
+   "contrastar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "discutir",
+  "term": "Discutir",
+  "oe": "OE3",
+  "official": "«Presentar una crítica equilibrada y bien fundamentada que incluya una serie de argumentos, factores o hipótesis. Las opiniones o conclusiones deberán presentarse de forma clara y respaldarse mediante pruebas adecuadas.»",
+  "plain": "Examina un tema desde varios lados, con argumentos a favor y en contra apoyados en datos, y termina con una conclusión clara. No es solo dar ventajas ni solo contar tu opinión.",
+  "asks": [
+   "Argumentos en más de un sentido",
+   "Datos del caso que sostengan cada argumento",
+   "Una conclusión razonada y clara",
+   "Valorar el peso relativo de los argumentos"
+  ],
+  "doesnt": [
+   "No pide solo enumerar pros y contras",
+   "No pide una opinión sin pruebas",
+   "No pide describir la empresa"
+  ],
+  "structure": [
+   "Introduce la decisión en una frase",
+   "Desarrolla argumentos a favor con datos",
+   "Desarrolla argumentos en contra con datos",
+   "Pondera: ¿cuáles pesan más y por qué?",
+   "Concluye y señala una limitación o dato que faltó"
+  ],
+  "scope": [
+   "P1B"
+  ],
+  "sample": {
+   "q": "Discuta si Textiles Qori debería crecer mediante la adquisición de un competidor. [10]",
+   "points": 10
+  },
+  "weak": {
+   "text": "Comprar un competidor es bueno porque la empresa crece más rápido y tendrá más clientes. También puede ser malo porque cuesta mucho. Creo que sí debería comprarlo.",
+   "note": "Menciona un lado y otro sin desarrollar ni usar datos. La conclusión no está respaldada."
+  },
+  "strong": {
+   "text": "Una adquisición permitiría a Qori ganar de golpe los 14 puntos de venta del competidor y acceder a clientes de Lima, algo que tardaría años con crecimiento interno. Sin embargo, el precio de S/ 6 millones supera su caja, y financiarlo con un préstamo elevaría sus gastos financieros mientras sus márgenes son del 6 %. Además, fusionar dos culturas distintas podría aumentar la rotación del personal. Como el principal beneficio es acceder a Lima y el riesgo financiero es alto pero manejable si se compra por fases, la adquisición convendría solo si se financia con una mezcla de capital y deuda; faltaría conocer el estado financiero del competidor.",
+   "annotations": [
+    {
+     "quote": "ganar de golpe los 14 puntos de venta del competidor",
+     "note": "Argumento a favor con dato del caso."
+    },
+    {
+     "quote": "Sin embargo",
+     "note": "Pasa al lado contrario."
+    },
+    {
+     "quote": "supera su caja",
+     "note": "Argumento en contra con evidencia."
+    },
+    {
+     "quote": "Como el principal beneficio es acceder a Lima",
+     "note": "Pondera los argumentos."
+    },
+    {
+     "quote": "faltaría conocer el estado financiero del competidor",
+     "note": "Reconoce una limitación del análisis."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar una lista de pros y contras sin desarrollar",
+   "No usar datos del caso",
+   "Conclusión sin relación con los argumentos",
+   "Responder solo con un lado"
+  ],
+  "pointsNote": "Se corrige con bandas (0, 1–2, 3–4, 5–6, 7–8, 9–10) por juicio global; no se suman puntos por contar argumentos o palabras. Lo que cambia la banda es la calidad: desarrollo, evidencia, equilibrio y conclusión.",
+  "confusedWith": [
+   "evaluar",
+   "en-que-medida"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "en-que-medida",
+  "term": "¿En qué medida…?",
+  "oe": "OE3",
+  "official": "«Considerar la eficacia u otros aspectos de un argumento o concepto. Las opiniones y conclusiones deberán presentarse de forma clara y justificarse mediante pruebas apropiadas y argumentos sólidos.»",
+  "plain": "Te pregunta hasta qué punto algo es cierto, eficaz o suficiente. No respondes sí o no: respondes «mucho», «poco» o «depende de…» con razones.",
+  "asks": [
+   "Considerar eficacia o aspectos del argumento",
+   "Un grado: hasta qué punto",
+   "Pruebas y argumentos sólidos",
+   "Conclusión clara con matices"
+  ],
+  "doesnt": [
+   "No pide solo describir",
+   "No pide un sí o no sin matices"
+  ],
+  "structure": [
+   "Plantea el grado de la afirmación",
+   "Argumentos que respaldan",
+   "Argumentos que limitan",
+   "Concluye con una medida: «en gran medida», «parcialmente» y por qué"
+  ],
+  "scope": [
+   "P1B"
+  ],
+  "sample": {
+   "q": "¿En qué medida la segmentación geográfica ayudó a Café Quilla a aumentar sus ventas? [10]",
+   "points": 10
+  },
+  "weak": {
+   "text": "La segmentación geográfica ayudó mucho porque la empresa vende más. Hay otros factores.",
+   "note": "Da un juicio sin pruebas y no considera aspectos del argumento."
+  },
+  "strong": {
+   "text": "La segmentación geográfica ayudó de manera importante: al concentrar su publicidad en tres distritos de Lima, donde vive el 70 % de sus clientes, las ventas subieron 15 %. Sin embargo, no fue el único factor, pues en el mismo período lanzó una promoción de precios que también pudo atraer clientes. Además, solo segmentar por zona ignora diferencias de edad o ingresos, lo que limita su eficacia. En conjunto, ayudó de manera importante pero parcial, porque los datos no permiten separar su efecto del de la promoción.",
+   "annotations": [
+    {
+     "quote": "ayudó de manera importante",
+     "note": "Responde con un grado desde el inicio."
+    },
+    {
+     "quote": "el 70 % de sus clientes",
+     "note": "Evidencia del caso."
+    },
+    {
+     "quote": "no fue el único factor",
+     "note": "Considera otros aspectos."
+    },
+    {
+     "quote": "importante pero parcial",
+     "note": "Conclusión matizada con justificación."
+    }
+   ]
+  },
+  "mistakes": [
+   "Responder solo sí o no",
+   "No dar un grado",
+   "No considerar factores alternativos",
+   "Sin evidencia"
+  ],
+  "pointsNote": "Pide una valoración global, como en Discutir. El nivel lo marca el equilibrio, la evidencia y la conclusión, no el largo.",
+  "confusedWith": [
+   "discutir",
+   "evaluar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "evaluar",
+  "term": "Evaluar",
+  "oe": "OE3",
+  "official": "«Realizar una valoración de los puntos fuertes y débiles.»",
+  "plain": "Pesa los puntos fuertes y débiles de algo y emite un juicio. No basta con enumerar ventajas o desventajas.",
+  "asks": [
+   "Puntos fuertes y puntos débiles",
+   "Valorarlos con evidencia",
+   "Un juicio final"
+  ],
+  "doesnt": [
+   "No es una lista de ventajas",
+   "No pide solo describir",
+   "No pide un plan"
+  ],
+  "structure": [
+   "Presenta los puntos fuertes con evidencia",
+   "Presenta los puntos débiles con evidencia",
+   "Valora cuál pesa más",
+   "Concluye con un juicio"
+  ],
+  "scope": [
+   "P1B",
+   "P3-3"
+  ],
+  "sample": {
+   "q": "Evalúe el uso de un préstamo bancario para financiar la compra de hornos nuevos en Panadería Inti Sabor. [6]",
+   "points": 6
+  },
+  "weak": {
+   "text": "Un préstamo bancario tiene ventajas: da dinero rápido, la empresa mantiene el control y se paga en cuotas. Tiene desventajas: hay intereses y la empresa se endeuda.",
+   "note": "Enumera ventajas y desventajas, pero no valora ni concluye ni usa el caso."
+  },
+  "strong": {
+   "text": "El préstamo permite comprar los hornos ahora, sin ceder propiedad, y las cuotas de S/ 3 000 cabrían dentro del flujo mensual proyectado. Pero los intereses del 14 % elevan el costo total y, si las ventas bajaran, la empresa podría no pagar. Dado que los hornos aumentarían la producción un 30 %, los ingresos adicionales probablemente cubrirían las cuotas, por lo que el préstamo es adecuado si se mantiene un colchón de caja.",
+   "annotations": [
+    {
+     "quote": "cuotas de S/ 3 000 cabrían dentro del flujo mensual",
+     "note": "Punto fuerte con dato."
+    },
+    {
+     "quote": "los intereses del 14 % elevan el costo total",
+     "note": "Punto débil con dato."
+    },
+    {
+     "quote": "por lo que el préstamo es adecuado si se mantiene un colchón de caja",
+     "note": "Juicio final matizado."
+    }
+   ]
+  },
+  "mistakes": [
+   "Enumerar ventajas y desventajas sin valorar",
+   "No usar el caso",
+   "Sin conclusión"
+  ],
+  "pointsNote": "En 6 puntos se esperan fortalezas, debilidades y juicio apoyados en el caso; en 10, mayor desarrollo. Si solo das ventajas, estás enumerando.",
+  "confusedWith": [
+   "discutir",
+   "enumerar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "examinar",
+  "term": "Examinar",
+  "oe": "OE3",
+  "official": "«Considerar un argumento o concepto de modo que se revelen los supuestos e interrelaciones inherentes a la cuestión.»",
+  "plain": "Analiza una idea sacando a la luz lo que da por supuesto y cómo se conectan sus partes. Tienes que decir qué se asume y qué pasaría si no fuese cierto.",
+  "asks": [
+   "Revelar supuestos",
+   "Mostrar interrelaciones entre factores",
+   "Considerar lo que pasa si fallan"
+  ],
+  "doesnt": [
+   "No pide solo describir",
+   "No pide solo dar ventajas y desventajas"
+  ],
+  "structure": [
+   "Plantea la idea",
+   "Identifica sus supuestos",
+   "Muestra cómo se conectan los factores",
+   "Valora su solidez"
+  ],
+  "scope": [
+   "P1B"
+  ],
+  "sample": {
+   "q": "Examine la decisión de Ruta Norte Logística de formar una empresa conjunta con una firma extranjera. [10]",
+   "points": 10
+  },
+  "weak": {
+   "text": "Una empresa conjunta permite compartir riesgos y costos. Ruta Norte tendrá acceso a nuevos mercados.",
+   "note": "Solo enumera beneficios; no revela supuestos ni conexiones."
+  },
+  "strong": {
+   "text": "La decisión supone que el socio extranjero aportará los clientes que Ruta Norte no tiene; si esto falla, la empresa conjunta no cumpliría su objetivo. También supone que ambas culturas de gestión podrán alinearse, lo que se vincula con la rapidez de decisión: si cada socio quiere decidir a su modo, se frenará la expansión y aumentarán los costos. Finalmente, depende de que el tipo de cambio sea estable, pues una devaluación reduciría el valor de los ingresos en soles.",
+   "annotations": [
+    {
+     "quote": "supone que el socio extranjero aportará los clientes",
+     "note": "Revela un supuesto central."
+    },
+    {
+     "quote": "se vincula con",
+     "note": "Muestra interrelación."
+    },
+    {
+     "quote": "depende de que el tipo de cambio sea estable",
+     "note": "Otro supuesto externo."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar ventajas y desventajas sin supuestos",
+   "No relacionar factores",
+   "Quedarse en lo descriptivo"
+  ],
+  "pointsNote": "Se corrige con juicio global en Sección B; premia profundidad al descubrir supuestos e interrelaciones, no cantidad.",
+  "confusedWith": [
+   "analizar",
+   "discutir"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "justificar",
+  "term": "Justificar",
+  "oe": "OE3",
+  "official": "«Proporcionar razones o pruebas válidas que respalden una respuesta o conclusión.»",
+  "plain": "Defiende una decisión o respuesta dando razones y pruebas. Ya hay una conclusión: tú la sostienes.",
+  "asks": [
+   "Dar razones o pruebas",
+   "Apoyarse en datos",
+   "Mantener el hilo con la conclusión"
+  ],
+  "doesnt": [
+   "No pide describir la decisión",
+   "No pide dar ventajas y desventajas generales"
+  ],
+  "structure": [
+   "Retoma la respuesta o decisión",
+   "Da la razón principal con dato",
+   "Añade otra razón o prueba"
+  ],
+  "scope": [
+   "P1A",
+   "P1B",
+   "P3-2"
+  ],
+  "sample": {
+   "q": "Justifique la decisión de Verde Sur Cosméticos de segmentar por estilo de vida. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Verde Sur segmentó por estilo de vida. Esto significa que divide el mercado según cómo viven las personas.",
+   "note": "Describe la decisión y no da razones que la respalden."
+  },
+  "strong": {
+   "text": "La decisión se justifica porque su producto es de alto precio y sus clientes valoran la vida sana: el 62 % de sus compradores asiste a gimnasios o compra alimentos orgánicos. Con ello puede diseñar anuncios más precisos, y evita gastar en personas que no compran cosmética natural.",
+   "annotations": [
+    {
+     "quote": "el 62 % de sus compradores",
+     "note": "Prueba del caso."
+    },
+    {
+     "quote": "diseñar anuncios más precisos",
+     "note": "Razón vinculada a la decisión."
+    },
+    {
+     "quote": "evita gastar en personas",
+     "note": "Segunda razón: eficiencia de recursos."
+    }
+   ]
+  },
+  "mistakes": [
+   "Explicar la decisión en lugar de defenderla",
+   "Razones sin datos",
+   "Repetir la decisión como si fuera la justificación"
+  ],
+  "pointsNote": "El puntaje indica cuántas razones o pruebas se esperan. Justificar defiende; explicar muestra causas de un hecho.",
+  "confusedWith": [
+   "explicar",
+   "recomendar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "recomendar",
+  "term": "Recomendar",
+  "oe": "OE3",
+  "official": "«Con pruebas o razonamientos que lo respalden, presentar un plan de acción aconsejable para abordar una situación, un problema o una cuestión determinados.»",
+  "plain": "Aconseja qué hacer, con un plan o curso de acción y razones basadas en el caso. Debes justificar y prever riesgos.",
+  "asks": [
+   "Un plan o curso de acción claro",
+   "Razones y pruebas",
+   "Considerar alternativas y riesgos"
+  ],
+  "doesnt": [
+   "No pide solo sugerir sin respaldo",
+   "No pide solo describir la situación"
+  ],
+  "structure": [
+   "Enuncia la recomendación",
+   "Justifica con datos",
+   "Prevé riesgos y alternativas",
+   "Concluye con una secuencia de acciones"
+  ],
+  "scope": [
+   "P1B",
+   "P3-3"
+  ],
+  "sample": {
+   "q": "Recomiende si Café Quilla debe abrir un segundo local o lanzar ventas en línea. [10]",
+   "points": 10
+  },
+  "weak": {
+   "text": "Café Quilla debería abrir un segundo local porque así tendrá más clientes y ganará más.",
+   "note": "Elige una opción pero sin pruebas ni plan ni riesgos."
+  },
+  "strong": {
+   "text": "Recomiendo lanzar primero las ventas en línea. Requieren una inversión de S/ 15 000, frente a S/ 120 000 de un local, y su flujo de caja es positivo desde el mes cuatro. El riesgo es que el café pierda parte de su experiencia, pero puede mitigarse con presentaciones de calidad. Si en doce meses supera el 20 % de ventas, se puede evaluar el segundo local con recursos propios.",
+   "annotations": [
+    {
+     "quote": "Recomiendo lanzar primero las ventas en línea",
+     "note": "Recomendación clara."
+    },
+    {
+     "quote": "S/ 15 000, frente a S/ 120 000",
+     "note": "Prueba del caso."
+    },
+    {
+     "quote": "puede mitigarse",
+     "note": "Considera el riesgo."
+    },
+    {
+     "quote": "Si en doce meses supera el 20 % de ventas",
+     "note": "Plan secuenciado con condición."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar la opción sin justificarla",
+   "No considerar riesgos",
+   "Repetir ventajas sin plan"
+  ],
+  "pointsNote": "En Prueba 3 la pregunta de 17 puntos se corrige con criterios A–D; en Prueba 1 con bandas. La demanda del verbo es siempre aconsejar con respaldo.",
+  "confusedWith": [
+   "sugerir",
+   "justificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "anotar",
+  "term": "Anotar",
+  "oe": "OE4",
+  "official": "«Añadir notas breves a un diagrama o gráfico.»",
+  "plain": "Escribe notas cortas sobre el diagrama o gráfico ya dado, junto a los puntos que importan. No redibujes ni escribas un ensayo.",
+  "asks": [
+   "Notas breves sobre el propio gráfico",
+   "Ubicadas en el punto relevante",
+   "Con datos o causas del caso"
+  ],
+  "doesnt": [
+   "No pide dibujar de nuevo",
+   "No pide un texto largo aparte"
+  ],
+  "structure": [
+   "Localiza el punto a anotar",
+   "Escribe una nota breve (qué, por qué)",
+   "Repite con los demás puntos"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Anote el diagrama de flujo de caja de Cerámicas Mayu (mes 1 a mes 4), señalando dos hechos importantes. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "El flujo de caja de Mayu va bajando y luego sube.",
+   "note": "Es un comentario general que no se vincula a puntos ni meses del diagrama."
+  },
+  "strong": {
+   "text": "Mes 2: saldo −S/ 4 000, por el pago de la nueva prensa. Mes 4: saldo +S/ 3 000, tras cobrar el pedido de exportación.",
+   "annotations": [
+    {
+     "quote": "Mes 2: saldo −S/ 4 000, por el pago de la nueva prensa",
+     "note": "Nota anclada a un punto del diagrama con causa."
+    },
+    {
+     "quote": "Mes 4: saldo +S/ 3 000, tras cobrar el pedido de exportación",
+     "note": "Segunda nota breve, con otro punto."
+    }
+   ]
+  },
+  "mistakes": [
+   "Describir todo el gráfico en un párrafo",
+   "Copiar los números sin explicar",
+   "Olvidar la ubicación de cada nota"
+  ],
+  "pointsNote": "Las notas suelen puntuarse por pertinencia y brevedad. El verbo no pide más palabras, sino ubicar bien las notas.",
+  "confusedWith": [
+   "rotular",
+   "elaborar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "calcular",
+  "term": "Calcular",
+  "oe": "OE4",
+  "official": "«Obtener una respuesta numérica y mostrar las operaciones pertinentes.»",
+  "plain": "Resuelve un problema numérico mostrando la fórmula, la sustitución y el resultado con unidad.",
+  "asks": [
+   "Respuesta numérica",
+   "Operaciones visibles",
+   "Unidades correctas"
+  ],
+  "doesnt": [
+   "No pide solo el número",
+   "No pide valorar el resultado"
+  ],
+  "structure": [
+   "Escribe la fórmula",
+   "Sustituye los datos",
+   "Resultado final con unidad"
+  ],
+  "scope": [
+   "P1A",
+   "P3-1"
+  ],
+  "sample": {
+   "q": "En 2024 Café Quilla vendió S/ 360 000 y el mercado total vendió S/ 2 400 000. Calcule su cuota de mercado. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "15.",
+   "note": "Resultado sin operaciones y sin unidad."
+  },
+  "strong": {
+   "text": "Cuota = ventas de la empresa ÷ ventas del mercado × 100 = 360 000 ÷ 2 400 000 × 100 = 15 %.",
+   "annotations": [
+    {
+     "quote": "360 000 ÷ 2 400 000 × 100",
+     "note": "Sustitución visible."
+    },
+    {
+     "quote": "= 15 %",
+     "note": "Resultado con unidad."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar solo el número",
+   "Fórmula incorrecta",
+   "Olvidar unidades"
+  ],
+  "pointsNote": "Los puntos suelen repartirse entre método y resultado. En cálculos con error arrastrado, el método correcto puede puntuar.",
+  "confusedWith": [
+   "determinar",
+   "indicar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "completar",
+  "term": "Completar",
+  "oe": "OE4",
+  "official": "«Añadir información o datos que faltan.»",
+  "plain": "Rellena los espacios que faltan en una tabla, un diagrama o un texto con la información adecuada.",
+  "asks": [
+   "Añadir datos faltantes",
+   "Coherentes con el resto"
+  ],
+  "doesnt": [
+   "No pide rehacer toda la tabla",
+   "No pide explicar"
+  ],
+  "structure": [
+   "Identifica los huecos",
+   "Calcula o deduce lo que falta",
+   "Escribe cada dato en su sitio"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Complete la tabla: Mes 1: saldo inicial S/ 2 000, entradas S/ 5 000, salidas S/ 6 500, flujo neto (?), saldo final (?). [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Flujo neto = −1 500.",
+   "note": "Solo completa un hueco; falta el saldo final."
+  },
+  "strong": {
+   "text": "Flujo neto = −S/ 1 500; saldo final = S/ 500.",
+   "annotations": [
+    {
+     "quote": "Flujo neto = −S/ 1 500",
+     "note": "Primer hueco con signo y unidad."
+    },
+    {
+     "quote": "saldo final = S/ 500",
+     "note": "Segundo hueco coherente con el primero."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dejar huecos",
+   "Datos incoherentes",
+   "Escribir sin unidades"
+  ],
+  "pointsNote": "Cada dato correcto suele puntuar. Los huecos con errores consecuentes pueden aceptarse si el método es correcto.",
+  "confusedWith": [
+   "determinar",
+   "elaborar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "determinar",
+  "term": "Determinar",
+  "oe": "OE4",
+  "official": "«Obtener la única respuesta posible.»",
+  "plain": "Hay una sola respuesta correcta que se obtiene de los datos. Debes llegar a ella.",
+  "asks": [
+   "Una respuesta exacta",
+   "Derivada de los datos"
+  ],
+  "doesnt": [
+   "No pide varias opciones",
+   "No pide argumentar"
+  ],
+  "structure": [
+   "Identifica los datos",
+   "Aplica el método",
+   "Escribe la respuesta única con unidad"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Determine el saldo final de caja de marzo si el saldo inicial es S/ 3 000, las entradas S/ 9 500 y las salidas S/ 11 200. [2]",
+   "points": 2
+  },
+  "weak": {
+   "text": "Es de 3 000 más 9 500 menos 11 200, lo que da más o menos 1 300.",
+   "note": "El resultado es correcto pero el «más o menos» sugiere duda; debe ser exacto."
+  },
+  "strong": {
+   "text": "Saldo final = 3 000 + 9 500 − 11 200 = S/ 1 300.",
+   "annotations": [
+    {
+     "quote": "3 000 + 9 500 − 11 200",
+     "note": "Método a la vista."
+    },
+    {
+     "quote": "= S/ 1 300",
+     "note": "Respuesta única con unidad."
+    }
+   ]
+  },
+  "mistakes": [
+   "Dar rangos",
+   "Dudas",
+   "Olvidar la unidad"
+  ],
+  "pointsNote": "Se premia el resultado exacto; si el método es visible, un error numérico puede conservar parte de los puntos.",
+  "confusedWith": [
+   "calcular",
+   "indicar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "dibujar-con-precision",
+  "term": "Dibujar con precisión",
+  "oe": "OE4",
+  "official": "«Representar a lápiz por medio de un diagrama o un gráfico precisos y rotulados. Se debe utilizar la regla para las líneas rectas. Los diagramas se deben dibujar a escala. En los gráficos, cuando el caso lo requiera, los puntos deben aparecer correctamente situados y unidos, bien por una línea recta o por una curva suave.»",
+  "plain": "Debes dibujar un gráfico o diagrama exacto: a lápiz, con regla, a escala, con ejes rotulados y puntos bien colocados.",
+  "asks": [
+   "Escala adecuada",
+   "Ejes rotulados",
+   "Puntos situados con exactitud",
+   "Líneas rectas con regla o curva suave"
+  ],
+  "doesnt": [
+   "No pide un boceto a mano alzada",
+   "No pide explicar"
+  ],
+  "structure": [
+   "Traza los ejes con regla",
+   "Elige la escala",
+   "Sitúa los puntos",
+   "Une los puntos",
+   "Rotula los ejes y la línea"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Dibuje con precisión el gráfico del saldo de caja de Cerámicas Mayu para cuatro meses: ene +4 000, feb +1 000, mar −2 000, abr +3 000 (S/). [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Dibuja una línea que sube y baja sin escala ni rótulos.",
+   "note": "Sin escala ni rótulos, los puntos no se pueden verificar."
+  },
+  "strong": {
+   "text": "Eje horizontal rotulado «Mes» (ene–abr) con espacios iguales; eje vertical rotulado «Saldo de caja (S/ miles)» de −2 a +4, una unidad por cuadro. Puntos: ene 4, feb 1, mar −2, abr 3, unidos con regla, y el eje cruza en cero para mostrar el déficit de marzo.",
+   "annotations": [
+    {
+     "quote": "Eje horizontal rotulado «Mes»",
+     "note": "Ejes rotulados."
+    },
+    {
+     "quote": "una unidad por cuadro",
+     "note": "Escala uniforme."
+    },
+    {
+     "quote": "unidos con regla",
+     "note": "Líneas rectas con regla."
+    }
+   ]
+  },
+  "mistakes": [
+   "Sin escala",
+   "Sin rótulos",
+   "Puntos mal situados"
+  ],
+  "pointsNote": "Los puntos se reparten entre ejes y escala, puntos correctos y rotulado. La precisión importa más que el tamaño.",
+  "confusedWith": [
+   "rotular",
+   "situar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "elaborar",
+  "term": "Elaborar",
+  "oe": "OE4",
+  "official": "«Mostrar información de forma lógica o con un gráfico.»",
+  "plain": "Organiza información en un formato claro y lógico, como una tabla o un diagrama. Tú decides la estructura, pero debe tener sentido.",
+  "asks": [
+   "Estructura lógica",
+   "Información correcta",
+   "Presentación clara"
+  ],
+  "doesnt": [
+   "No pide solo escribir un párrafo",
+   "No pide evaluar"
+  ],
+  "structure": [
+   "Elige el formato adecuado",
+   "Coloca cada dato en su lugar",
+   "Revisa que sea claro"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Elabore un diagrama FODA de Bicicletas Tiana con un factor en cada cuadrante. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Bicicletas Tiana vende bicicletas y tiene buena calidad pero hay mucha competencia.",
+   "note": "Es un párrafo sin la estructura de la herramienta."
+  },
+  "strong": {
+   "text": "Fortaleza: bicicletas con garantía de 5 años. Debilidad: solo una tienda física. Oportunidad: crecimiento del ciclismo urbano en Lima. Amenaza: bicicletas importadas más baratas.",
+   "annotations": [
+    {
+     "quote": "Fortaleza: bicicletas con garantía de 5 años",
+     "note": "Factor interno positivo."
+    },
+    {
+     "quote": "Oportunidad: crecimiento del ciclismo urbano en Lima",
+     "note": "Factor externo positivo."
+    },
+    {
+     "quote": "Amenaza: bicicletas importadas más baratas",
+     "note": "Factor externo negativo."
+    }
+   ]
+  },
+  "mistakes": [
+   "Confundir interno y externo",
+   "Párrafo en vez de cuadros",
+   "Factores ajenos al caso"
+  ],
+  "pointsNote": "Cada elemento correcto bien ubicado suma; el verbo pide lógica y orden, no argumentos.",
+  "confusedWith": [
+   "preparar",
+   "completar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "preparar",
+  "term": "Preparar",
+  "oe": "OE4",
+  "official": "«Disponer los datos o la información de un material de estímulo o de una fuente en un formato apropiado.»",
+  "plain": "Toma datos del caso y organízalos en un formato útil, como una proyección de caja. Tú decides el formato.",
+  "asks": [
+   "Usar datos del material",
+   "Formato apropiado",
+   "Orden y claridad"
+  ],
+  "doesnt": [
+   "No pide interpretar los datos",
+   "No pide inventar datos"
+  ],
+  "structure": [
+   "Identifica los datos",
+   "Elige el formato",
+   "Organízalos",
+   "Revisa los totales"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "A partir del caso: ventas en efectivo S/ 8 000 al mes, alquiler S/ 3 000, sueldos S/ 4 000, saldo inicial S/ 1 000. Prepare un pronóstico de flujo de caja para dos meses. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Las ventas son 8 000 y los gastos son 7 000, así que sobran 1 000 cada mes.",
+   "note": "Resumen en texto, sin tabla ni saldos acumulados."
+  },
+  "strong": {
+   "text": "Tabla con columnas «Mes 1» y «Mes 2» y filas «Entradas» (8 000 / 8 000), «Salidas» (7 000 / 7 000), «Flujo neto» (1 000 / 1 000), «Saldo inicial» (1 000 / 2 000) y «Saldo final» (2 000 / 3 000).",
+   "annotations": [
+    {
+     "quote": "columnas «Mes 1» y «Mes 2»",
+     "note": "Formato de pronóstico."
+    },
+    {
+     "quote": "«Flujo neto» (1 000 / 1 000)",
+     "note": "Dato derivado de la fuente."
+    },
+    {
+     "quote": "«Saldo final» (2 000 / 3 000)",
+     "note": "Acumulado correcto."
+    }
+   ]
+  },
+  "mistakes": [
+   "Texto sin tabla",
+   "Saldos que no se arrastran",
+   "Datos inventados"
+  ],
+  "pointsNote": "El puntaje cubre formato y exactitud. No hay número de frases porque la respuesta es una tabla.",
+  "confusedWith": [
+   "elaborar",
+   "completar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "rotular",
+  "term": "Rotular",
+  "oe": "OE4",
+  "official": "«Añadir rótulos o encabezamientos a un diagrama.»",
+  "plain": "Escribe los nombres o títulos de las partes de un diagrama ya dibujado. Solo etiquetas.",
+  "asks": [
+   "Poner el nombre correcto a cada parte",
+   "Ser breve"
+  ],
+  "doesnt": [
+   "No pide explicar cada parte",
+   "No pide dibujar"
+  ],
+  "structure": [
+   "Identifica cada parte",
+   "Escribe su nombre junto a ella",
+   "Revisa que no falte ninguna"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "Rotule los cuatro cuadrantes de la matriz de Ansoff. [4]",
+   "points": 4
+  },
+  "weak": {
+   "text": "Los cuadrantes son cosas para crecer.",
+   "note": "No usa los nombres correctos."
+  },
+  "strong": {
+   "text": "Producto actual y mercado actual: penetración de mercado. Producto actual y mercado nuevo: desarrollo de mercados. Producto nuevo y mercado actual: desarrollo de productos. Producto nuevo y mercado nuevo: diversificación.",
+   "annotations": [
+    {
+     "quote": "penetración de mercado",
+     "note": "Rótulo del cuadrante 1."
+    },
+    {
+     "quote": "desarrollo de mercados",
+     "note": "Rótulo del cuadrante 2."
+    },
+    {
+     "quote": "desarrollo de productos",
+     "note": "Rótulo del cuadrante 3."
+    },
+    {
+     "quote": "diversificación",
+     "note": "Rótulo del cuadrante 4."
+    }
+   ]
+  },
+  "mistakes": [
+   "Explicar en vez de rotular",
+   "Cuadrantes intercambiados",
+   "Omitir ejes"
+  ],
+  "pointsNote": "Cada rótulo correcto suele valer un punto. La brevedad es parte de la demanda.",
+  "confusedWith": [
+   "anotar",
+   "situar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ },
+ {
+  "id": "situar",
+  "term": "Situar",
+  "oe": "OE4",
+  "official": "«Marcar la posición de puntos en un diagrama.»",
+  "plain": "Marca dónde va un elemento en un diagrama ya dado, por ejemplo un producto en una matriz.",
+  "asks": [
+   "Marcar posiciones exactas",
+   "Coherentes con los datos"
+  ],
+  "doesnt": [
+   "No pide explicar",
+   "No pide dibujar el diagrama"
+  ],
+  "structure": [
+   "Lee los datos",
+   "Ubica el punto en el diagrama",
+   "Márcalo con claridad"
+  ],
+  "scope": [
+   "P1A"
+  ],
+  "sample": {
+   "q": "En la matriz de Ansoff, sitúe la estrategia de vender el yogur actual de Lácteos Pampa Alta en Ecuador. [1]",
+   "points": 1
+  },
+  "weak": {
+   "text": "Es una estrategia de crecer.",
+   "note": "No marca posición alguna."
+  },
+  "strong": {
+   "text": "Cuadrante de producto actual y mercado nuevo, es decir, desarrollo de mercados.",
+   "annotations": [
+    {
+     "quote": "producto actual y mercado nuevo",
+     "note": "Ubicación según las dos dimensiones."
+    },
+    {
+     "quote": "desarrollo de mercados",
+     "note": "Etiqueta del cuadrante elegido."
+    }
+   ]
+  },
+  "mistakes": [
+   "Marcar mal el cuadrante",
+   "No indicar la posición",
+   "Explicar en lugar de marcar"
+  ],
+  "pointsNote": "Se puntúa por la posición correcta; el verbo es de baja extensión.",
+  "confusedWith": [
+   "rotular",
+   "identificar"
+  ],
+  "ns": false,
+  "refs": [
+   "Guía de Gestión Empresarial, glosario de términos de instrucción (clase)"
+  ]
+ }
+]

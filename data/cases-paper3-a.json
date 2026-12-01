@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "P3-S1",
+  "title": "Inti Fogón: aire limpio en la cocina andina",
+  "version": "1.0",
+  "organization": "Inti Fogón S.A.C.",
+  "country": "Perú (provincias altoandinas de Huancavelica)",
+  "sector": "Iniciativa social con fines de lucro: cocinas mejoradas de bajo humo para familias rurales",
+  "intro": [
+   "Inti Fogón S.A.C. fue fundada en 2019 por Rosa Quispe Huamán, una ingeniera mecánica que creció en una comunidad quechuahablante a más de 3 800 metros de altitud. En esas alturas hace mucho frío y muchas familias cocinan, calientan la casa y secan la ropa sobre un fogón abierto de tres piedras, alimentado con leña, bosta seca y arbustos. La cocina suele ser un cuarto cerrado y sin chimenea, de modo que el humo se queda dentro de la vivienda durante varias horas al día.",
+   "Las consecuencias las sufren sobre todo las mujeres y los niños pequeños: tos crónica, infecciones respiratorias, ojos irritados y quemaduras por accidentes con el fuego. Además, las mujeres dedican varias horas a la semana a recoger leña, cada vez más escasa en las laderas. Inti Fogón fabrica en su taller de Huancavelica una cocina de bajo humo con chimenea, la vende a las familias y la instala en su hogar. La empresa busca ganar dinero para sostenerse y reinvertirlo, pero su razón de ser es mejorar la vida cotidiana de los hogares rurales.",
+   "Hoy Inti Fogón emplea a 25 personas: seis artesanos de taller, doce técnicos instaladores, tres promotoras comunitarias, tres personas de administración y la fundadora. Opera en tres provincias y quiere decidir cómo crecer en los próximos cinco años."
+  ],
+  "product": {
+   "name": "Cocina Qori",
+   "description": "Cocina mejorada de bajo humo con dos hornillas. Tiene una cámara de combustión de arcilla refractaria dentro de una estructura metálica y una chimenea de dos metros que saca el humo al exterior. Según las pruebas de la propia empresa, reduce el humo dentro de la casa en cerca de 70 % y el consumo de leña en cerca de 45 %. Precio: S/ 420, con instalación incluida y un año de garantía.",
+   "icon": "stove"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Entrevista",
+    "title": "«Una cocina no cambia el mundo, pero cambia una cocina»",
+    "from": "Rosa Quispe Huamán, fundadora de Inti Fogón, en una radio regional",
+    "paras": [
+     "«Empecé regalando tres cocinas a vecinas de mi comunidad. Al mes, una de ellas me dijo que por primera vez había dormido sin toser. Ahí entendí que no era un tema de aparatos, era un tema de respirar. Pero regalar no se sostiene. Por eso decidí vender: si la cocina se paga, hay dinero para fabricar la siguiente y para mantener a la gente que la instala.»",
+     "«Hoy hemos vendido más de 4 000 cocinas en seis años y el taller trabaja casi a su máxima capacidad de 2 200 cocinas al año. Me preocupa crecer demasiado rápido. Una cocina mal instalada es peor que ninguna, porque la familia pierde la confianza y se lo cuenta a toda la comunidad. Yo decido casi todo desde la oficina de Huancavelica, y reconozco que a veces no escucho lo suficiente a quienes están en el campo.»",
+     "«Mi sueño es que ninguna familia de la zona dependa de un fogón abierto. Pero también tengo que pagar sueldos, repuestos y el transporte hasta comunidades donde el camino se corta con las lluvias. El equilibrio entre misión y caja es mi mayor dolor de cabeza.»"
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Correo interno",
+    "title": "Asunto: Instaladores, calidad y renuncias",
+    "from": "Marleny Ccora, jefa de instalaciones, para Rosa Quispe",
+    "paras": [
+     "Rosa: te escribo antes de la reunión del lunes. En los últimos doce meses han renunciado 5 de los 12 técnicos instaladores. Dos de ellos, los más experimentados, se fueron a una empresa minera que les ofrece sueldo fijo, seguro y casco nuevo. Cada reemplazo nos cuesta tres semanas de capacitación en las que el nuevo técnico instala menos y acompaña a otro.",
+     "Hoy pagamos S/ 35 por cada cocina instalada, sin sueldo base y con contratos de temporada. Eso empuja a instalar rápido: los muchachos hacen hasta cuatro cocinas por día para ganar más, pero el 9 % de las cocinas instaladas el trimestre pasado volvió a visita de postventa por chimeneas mal selladas. Cada visita de postventa nos cuesta combustible, un día de trabajo y, sobre todo, la confianza de la familia.",
+     "En conversaciones con el equipo, lo que más piden no es solamente plata: quieren un contrato estable, capacitación certificada, equipo de protección, y que alguien reconozca cuando una instalación queda perfecta. Uno me dijo: «a mí nadie me felicita, solo me regañan cuando falla». Creo que debemos revisar cómo les pagamos y cómo los tratamos antes de crecer más."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe de marketing",
+    "title": "Estudio del mercado de cocinas mejoradas en tres provincias (2023-2025)",
+    "from": "Consultora local Taller de Mercados Andinos, para Inti Fogón",
+    "paras": [
+     "El estudio cuenta cuántas cocinas mejoradas (con chimenea) se instalaron cada año en las tres provincias donde opera Inti Fogón, sea cual sea la marca. Se estima que todavía menos de tres de cada diez hogares rurales de la zona tienen una cocina de este tipo, de modo que el potencial es grande.",
+     "El programa estatal «Hogares sin Humo» distribuye cocinas a precio muy subsidiado y mantiene un 40 % del mercado. El resto lo comparten Inti Fogón y vendedores informales de cocinas metálicas baratas (alrededor de S/ 290) cuyas chimeneas se rajan en pocos meses. Las familias con niños menores de cinco años y las que venden su cosecha entre junio y agosto son los segmentos que más compran. Las principales barreras de compra son el precio (S/ 420 equivale a más de un mes de ingresos de muchas familias), la desconfianza hacia algo nuevo y la costumbre. Inti Fogón promociona sobre todo por radio en quechua y con visitas de tres promotoras."
+    ],
+    "table": {
+     "head": [
+      "Año",
+      "Mercado total (cocinas instaladas)",
+      "Inti Fogón",
+      "Programa estatal",
+      "Otros vendedores"
+     ],
+     "rows": [
+      [
+       "2023",
+       "9 000",
+       "810",
+       "3 600",
+       "4 590"
+      ],
+      [
+       "2024",
+       "10 800",
+       "1 296",
+       "4 320",
+       "5 184"
+      ],
+      [
+       "2025",
+       "13 500",
+       "1 890",
+       "5 400",
+       "6 210"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R4",
+    "kind": "Comentarios en redes",
+    "title": "Grupo de WhatsApp y página «Familias Qori»",
+    "from": "Clientes y promotoras de Inti Fogón",
+    "paras": [
+     "**Julia (Huanta):** «Ya no lloro cuando cocino y mi hijito tose mucho menos. Se la recomiendo a todas las mamás.»",
+     "**Marco (Acobamba):** «S/ 420 es lo que saco de la papa en un mes. Ojalá hubiera pagos en cuotas, porque todos mis vecinos quieren una pero no pueden pagarla de una vez.»",
+     "**Nieta de doña Eulalia:** «Mi abuela dice que la comida ya no sabe igual y que extraña el calor del fogón para sentarse en las noches. Usa la cocina nueva solo a veces.»",
+     "**Pedro (Angaraes):** «Cuando llovió fuerte se le metió agua por la chimenea. Avisé y el técnico vino a las tres semanas.»",
+     "**Elvira, promotora comunitaria:** «Las señoras confían cuando ven la cocina funcionando en la casa de una vecina. Con folletos no avanzo, pero con una demostración se animan. Necesito más cocinas de muestra y alguien que me ayude con las visitas.»"
+    ]
+   },
+   {
+    "id": "R5",
+    "kind": "Informe financiero",
+    "title": "Dos caminos para crecer: nota del asesor financiero a la gerencia",
+    "from": "Jorge Valdivia, asesor financiero externo",
+    "paras": [
+     "El costo variable de fabricar e instalar una cocina Qori es de S/ 300. Los costos fijos anuales (alquiler del taller, sueldos de administración, transporte) son de unos S/ 380 000. El taller actual produce como máximo 2 200 cocinas al año. Veo dos opciones realistas para los próximos años, y cada una exige renunciar a algo.",
+     "**Opción A, venta a cuotas con red de promotoras:** una caja municipal de ahorro financiaría las cocinas en 12 cuotas de S/ 40 y pagaría a Inti Fogón a los 30 días. Se necesitaría capital de trabajo para formar a 20 promotoras y comprar cocinas de demostración. Se mantiene el precio de S/ 420 y el crecimiento ocurre en las mismas provincias, familia por familia. El riesgo es la morosidad y que la caja decida cambiar sus condiciones.",
+     "**Opción B, contrato con un programa público de cocinas:** una entidad pública licitaría 6 000 cocinas en dos años a S/ 360 cada una. Los ingresos serían seguros y de gran volumen, pero el margen por cocina baja, el pago llega hasta 120 días después de la entrega y habría que ampliar el taller y contratar más instaladores. Además, dependeríamos de un solo cliente y de los cambios de gobierno."
+    ],
+    "table": {
+     "head": [
+      "Criterio",
+      "Opción A: cuotas y promotoras",
+      "Opción B: contrato público"
+     ],
+     "rows": [
+      [
+       "Inversión inicial",
+       "S/ 180 000",
+       "S/ 520 000"
+      ],
+      [
+       "Precio por cocina",
+       "S/ 420",
+       "S/ 360"
+      ],
+      [
+       "Margen bruto por cocina (precio menos costo variable)",
+       "S/ 120",
+       "S/ 60"
+      ],
+      [
+       "Cocinas esperadas por año (año 3)",
+       "Unas 3 600",
+       "Unas 3 000"
+      ],
+      [
+       "Plazo de cobro",
+       "30 días (la caja paga)",
+       "120 días"
+      ],
+      [
+       "Riesgo principal",
+       "Morosidad, cambio de condiciones de la caja",
+       "Dependencia de un cliente político, presión sobre la calidad"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R6",
+    "kind": "Artículo de prensa",
+    "title": "Neumonías infantiles suben con el frío y el humo en casa",
+    "from": "Diario Andino del Sur, sección Salud y Comunidad",
+    "paras": [
+     "La Dirección Regional de Salud informó que los casos de infecciones respiratorias agudas en menores de cinco años aumentaron 18 % durante la última temporada de heladas. El pediatra Raúl Llallico, del hospital provincial, sostiene que el humo del fogón abierto es uno de los factores que más contribuyen: «Veo niños de tres años con pulmones de adultos fumadores. Una chimenea no es un lujo, es salud pública».",
+     "Mientras tanto, la leña es cada vez más difícil de conseguir y las familias caminan más lejos para obtenerla. En los mercados se venden cocinas metálicas baratas que prometen «cero humo» y cuyas chimeneas se rajan al primer invierno. Una ONG de salud, Paqarina, ha manifestado interés en cofinanciar iniciativas que reduzcan el humo en hogares con niños pequeños, siempre que presenten datos de salud medibles.",
+     "Por otro lado, el gobierno regional anunció que elaborará un plan para reducir el humo en hogares con presupuesto aprobado a partir de 2027. Las autoridades regionales cambiarán en 2026, por lo que los especialistas piden cautela: los programas públicos suelen pagar tarde y a veces se cancelan con el cambio de gestión."
+    ]
+   }
+  ],
+  "prep": [
+   {
+    "id": "c1",
+    "label": "Cuota de mercado de Inti Fogón en 2025 (%)",
+    "answer": 14.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Cuota de mercado = ventas de la empresa ÷ ventas totales del mercado × 100",
+     "1 890 ÷ 13 500 × 100 = 14,0 %"
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Crecimiento del mercado total de 2024 a 2025 (%)",
+    "answer": 25.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Crecimiento = (valor nuevo − valor anterior) ÷ valor anterior × 100",
+     "(13 500 − 10 800) ÷ 10 800 × 100 = 25,0 %"
+    ]
+   },
+   {
+    "id": "c3",
+    "label": "Crecimiento de las ventas de Inti Fogón de 2024 a 2025 (%)",
+    "answer": 45.8,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "(1 890 − 1 296) ÷ 1 296 × 100",
+     "594 ÷ 1 296 × 100 = 45,8 %"
+    ]
+   }
+  ],
+  "q1": {
+   "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Inti Fogón busca satisfacer. [2]",
+   "points": 2,
+   "allowTheory": true,
+   "scheme": [
+    {
+     "pts": 1,
+     "desc": "Nombra o aplica una teoría adecuada (p. ej. la jerarquía de necesidades de Maslow) y ubica la necesidad en ella (fisiológicas o seguridad)."
+    },
+    {
+     "pts": 1,
+     "desc": "Describe la necesidad humana (carencia de las familias, no el producto) con evidencia del caso: humo en casa, tos infantil, quemaduras, esfuerzo para recoger leña."
+    }
+   ],
+   "acceptNeeds": [
+    "Salud y respirar aire limpio dentro del hogar: Maslow, necesidades fisiológicas (R1, R6).",
+    "Seguridad física frente a quemaduras y enfermedades respiratorias: Maslow, seguridad (Introducción, R4).",
+    "Acceso a energía para cocinar y calentarse con menos esfuerzo y menos leña: Maslow, fisiológicas (Introducción, R3, R6).",
+    "Se acepta otra necesidad pertinente con teoría y evidencia (p. ej. tiempo para otras actividades, como seguridad económica)."
+   ],
+   "model": "Según la jerarquía de necesidades de Maslow, las familias rurales de Huancavelica tienen sin cubrir necesidades fisiológicas y de seguridad: respirar aire limpio y mantenerse sanas. Cocinar en un fogón abierto dentro de una cocina cerrada llena la casa de humo, de modo que los niños pequeños sufren tos e infecciones respiratorias (R6) y existe riesgo de quemaduras. La Cocina Qori busca satisfacer esa necesidad de salud y seguridad en el hogar, con menos humo y menos leña.",
+   "mistakes": [
+    "Responder «necesitan una cocina mejorada»: eso es el producto, no la necesidad (la necesidad es salud, seguridad, energía).",
+    "Nombrar la teoría sin describir la necesidad con datos del caso, o describirla sin nombrar teoría.",
+    "Escribir una respuesta de generalidades («las personas necesitan cocinar») que no usa el humo, los niños o el frío del caso.",
+    "Confundir la necesidad de la empresa (vender más, ganar dinero) con la necesidad humana de los clientes."
+   ]
+  },
+  "q2": {
+   "text": "Explique dos desafíos que enfrenta Inti Fogón: uno de recursos humanos y otro de marketing. [6]",
+   "points": 6,
+   "areas": [
+    "Recursos humanos",
+    "Marketing"
+   ],
+   "scheme": [
+    {
+     "pts": 3,
+     "desc": "Primer desafío (el que corresponda al área): 1 identifica el desafío + 1 lo explica con causa y consecuencia para la empresa o su misión + 1 lo aplica con evidencia concreta del caso."
+    },
+    {
+     "pts": 3,
+     "desc": "Segundo desafío (de la otra área): 1 identifica + 1 explica con causa y consecuencia + 1 aplica con evidencia concreta del caso."
+    }
+   ],
+   "pool": [
+    {
+     "area": "Recursos humanos",
+     "challenge": "Alta rotación de técnicos instaladores",
+     "evidence": "R2",
+     "cause": "Pagan a destajo (S/ 35 por cocina), con contratos de temporada, sin capacitación certificada ni reconocimiento; una minera ofrece sueldo fijo y seguro.",
+     "effect": "Cada reemplazo cuesta tres semanas de capacitación, se pierde experiencia, baja la productividad y la calidad de las instalaciones."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Pago por pieza que perjudica la calidad",
+     "evidence": "R2",
+     "cause": "Para ganar más, los instaladores hacen hasta cuatro cocinas por día (Taylor: incentivo económico por producción).",
+     "effect": "El 9 % de las cocinas vuelve a postventa por chimeneas mal selladas, aumentan los costos y se pierde la confianza de las familias."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Estilo de gestión muy centralizado y poca escucha al personal de campo",
+     "evidence": "R1, R2",
+     "cause": "La fundadora decide casi todo desde la oficina y reconoce que no escucha lo suficiente; los técnicos sienten que solo reciben críticas.",
+     "effect": "Menor motivación (Herzberg: falta de reconocimiento), problemas de campo que no llegan a la gerencia a tiempo y mayor rotación."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Precio alto frente a los ingresos de las familias",
+     "evidence": "R4, R3",
+     "cause": "S/ 420 equivale a más de un mes de ingresos y no hay pagos en cuotas; el programa estatal subsidiado y los vendedores informales a S/ 290 ofrecen alternativas más baratas.",
+     "effect": "Familias que quieren la cocina no pueden comprarla, la cuota de mercado queda en 14 % y se frena la misión social."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Desconfianza y costumbres frente al producto",
+     "evidence": "R4, R3",
+     "cause": "Las familias confían en lo que ven funcionando; algunas, como la abuela de doña Eulalia, prefieren el fogón por el sabor y el calor; la promoción en folletos tiene poco efecto.",
+     "effect": "Se usa poco la cocina nueva, baja el boca a boca y el beneficio de salud no se logra aunque se venda."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Competencia subsidiada e informal en un mercado en crecimiento",
+     "evidence": "R3, R6",
+     "cause": "El programa estatal tiene 40 % del mercado y los vendedores informales ofrecen cocinas baratas con chimeneas que se rajan.",
+     "effect": "Presión sobre precios y riesgo de que se dañe la imagen de las cocinas mejoradas en general."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Capacidad del taller cerca de su límite",
+     "evidence": "R1, R5",
+     "cause": "El taller produce como máximo 2 200 cocinas por año y ya vendió 1 890 en 2025.",
+     "effect": "No puede atender un crecimiento rápido sin ampliar el taller."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Elegir entre crecer con S/ 180 000 o S/ 520 000 de inversión y cobros diferentes",
+     "evidence": "R5",
+     "cause": "Cada opción exige capital, con distintos plazos de cobro (30 o 120 días).",
+     "effect": "Riesgo de falta de liquidez si se elige mal la opción."
+    }
+   ],
+   "model": "Un desafío de recursos humanos es la alta rotación de los técnicos instaladores. Inti Fogón les paga solo por cocina instalada (S/ 35), sin sueldo base y con contratos de temporada, mientras una empresa minera ofrece sueldo fijo y seguro (R2). Por eso 5 de los 12 instaladores renunciaron en un año, y cada reemplazo requiere tres semanas de capacitación en las que se instala menos. Como resultado, la empresa pierde experiencia y calidad: el 9 % de las cocinas necesitó postventa, lo que encarece el servicio y daña la confianza de las familias. Un desafío de marketing es el precio alto frente a los ingresos de las familias. La cocina cuesta S/ 420, que según un cliente equivale a lo que gana con la papa en un mes, y no se ofrecen cuotas (R4); además, el programa estatal subsidiado tiene 40 % del mercado y los vendedores informales ofrecen cocinas a S/ 290 (R3). Como consecuencia, muchas familias que quieren la cocina no pueden comprarla, la cuota de mercado de Inti Fogón se queda en 14 % y se limita el alcance de la misión de reducir el humo.",
+   "mistakes": [
+    "Nombrar dos desafíos sin explicar la causa y la consecuencia (se obtiene solo 1 punto por desafío).",
+    "Escoger un desafío de un área que no pidió la pregunta (p. ej. finanzas cuando se pide RR. HH. y marketing).",
+    "Repetir el mismo desafío con otras palabras (precio y «es caro») o elegir dos de la misma área.",
+    "Copiar frases del recurso sin explicar por qué es un desafío para la empresa.",
+    "Dar cualquier desafío sin evidencia: «hay competencia» sin decir cuál (programa estatal, vendedores informales) ni su cuota."
+   ]
+  },
+  "q3": {
+   "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende a Rosa Quispe un plan de acción para los próximos cinco años que permita a Inti Fogón seguir atendiendo la necesidad humana identificada. [17]",
+   "points": 17,
+   "resourceUse": {
+    "R1": "Misión y límites: más de 4 000 cocinas vendidas y taller al límite de 2 200 al año; la fundadora decide casi todo y reconoce que escucha poco al campo. Justifica delegar, mejorar la calidad antes de crecer y equilibrar misión con caja.",
+    "R2": "Núcleo de RR. HH.: rotación de 5 de 12, destajo de S/ 35, 9 % de postventa y petición de reconocimiento. Permite aplicar Taylor, Herzberg y Maslow a la propuesta de pago y de contratos.",
+    "R3": "Datos para calcular cuota 14 % y crecimiento (mercado +25 %, empresa +45,8 %) y entender a la competencia estatal e informal y las barreras. Justifica penetración de mercado y 4P.",
+    "R4": "Voz del cliente y de las promotoras: el precio sin cuotas, la costumbre del fogón, la demora de la postventa y el poder de la demostración. Justifica cuotas, cocinas de muestra y ajuste del producto.",
+    "R5": "Las dos opciones estratégicas (A y B) con inversiones, márgenes y plazos de cobro: base para decidir, combinar o secuenciar y para evaluar el efecto en el flujo de caja.",
+    "R6": "Evidencia de la necesidad (infecciones infantiles +18 %), amenaza de cocinas informales, interés de la ONG Paqarina y riesgo político del programa público de 2027."
+   },
+   "toolsExpected": [
+    "Maslow, Herzberg y Taylor (núcleo): para rediseñar pago y condiciones de los técnicos; el destajo motiva la cantidad pero no la calidad, y los factores higiénicos (contrato, seguridad) y motivadores (reconocimiento, capacitación) deben cubrirse.",
+    "Matriz de Ansoff: penetración de mercado (más ventas en las mismas provincias) frente a desarrollo de mercado (nuevas provincias) como camino de crecimiento.",
+    "Marketing mix (4P/7P): precio (cuotas), plaza (promotoras locales), promoción (demostraciones, quechua), producto (ajustes por costumbre y sabor), personas (instaladores) y procesos (postventa).",
+    "FODA o STEEPLE: fortalezas de misión y producto, debilidades de capacidad y rotación, amenazas de competidores y cambio político (factores políticos y sociales).",
+    "Flujo de caja y fuentes de financiación: comparar 30 frente a 120 días de cobro; préstamo, caja municipal o cofinanciamiento de una ONG.",
+    "Partes interesadas (stakeholders): familias, instaladores, caja municipal, gobierno regional, ONG de salud.",
+    "Economías de escala (si se amplía el taller) y estilos de liderazgo (pasar de autocrático a más democrático).",
+    "Apoyo NS opcional: McClelland (logro y reconocimiento) o Adams (equidad frente a la minera); siempre con Maslow, Herzberg o Taylor como núcleo."
+   ],
+   "areasToLink": [
+    "RR. HH. a operaciones y marketing: mejores condiciones y reconocimiento reducen la rotación, lo que aumenta la calidad de instalación y reduce la postventa, lo que mejora la confianza de las familias y el boca a boca.",
+    "Marketing a finanzas: las cuotas con caja municipal aumentan las ventas (y los cobros en 30 días), lo que mejora el flujo de caja y permite financiar capacitación y ampliación del taller.",
+    "Operaciones a RR. HH. y finanzas: el taller al límite exige ampliar (capex); más volumen requiere más técnicos, por lo que primero hay que estabilizar al personal.",
+    "Todas a la misión social: más hogares con cocina que se usa (calidad y confianza) implica menos humo en casa, mejor salud infantil y datos que atraen a socios como la ONG Paqarina."
+   ],
+   "modelPlan": {
+    "intro": "Se recomienda que Inti Fogón priorice la Opción A (venta a cuotas con promotoras) y deje la Opción B como un piloto limitado en el año 3. La necesidad de las familias es salud y seguridad en el hogar (Maslow: fisiológicas y seguridad); para atenderla se necesita que la cocina se compre, se instale bien y se use. Esto exige primero arreglar la calidad y el equipo humano, después ampliar el acceso y solo entonces ganar escala.",
+    "diagnosis": "El mercado crece (+25 %) y la empresa crece más rápido (+45,8 %), pero su cuota es de solo 14 % porque el programa estatal tiene 40 % y hay vendedores informales (R3). La barrera principal es el precio sin cuotas y la desconfianza (R4). Internamente, el taller está cerca de su capacidad (R1) y la rotación del 41,7 % de los instaladores (5 de 12) y el 9 % de postventa (R2) amenazan la reputación. La Opción B ofrece volumen pero con margen S/ 60, cobro a 120 días y dependencia política (R5, R6).",
+    "phases": [
+     {
+      "when": "Año 1",
+      "title": "Estabilizar al equipo y la calidad antes de crecer",
+      "actions": [
+       "Cambiar el pago a un sueldo base más un bono por instalaciones sin postventa, en lugar del pago puro por cocina.",
+       "Ofrecer contratos anuales con seguro y equipo de protección, y un programa de capacitación certificada con la categoría «Instalador Qori».",
+       "Reunión mensual con los técnicos y delegar decisiones de campo a un coordinador por provincia."
+      ],
+      "justification": "Según Taylor, el pago por pieza aumenta la cantidad, pero R2 muestra que sacrifica la calidad (9 % de postventa). Según Herzberg, el contrato, el seguro y el equipo son factores higiénicos que la minera ya cubre, y el reconocimiento y la capacitación son motivadores que hoy faltan. Un estilo más democrático corrige la escasa escucha reconocida en R1. Se retiene la experiencia, se instala mejor y se reduce el costo de capacitar reemplazos.",
+      "tool": "Taylor, Herzberg y Maslow (seguridad y estima); estilos de liderazgo",
+      "area": "Recursos humanos",
+      "resource": "R2",
+      "kpi": "Rotación anual menor de 20 %; postventa menor de 4 %",
+      "risk": "El sueldo base sube los costos fijos en un año en que el taller ya está al límite; se compensa con menos postventa."
+     },
+     {
+      "when": "Año 2",
+      "title": "Penetración de mercado: cuotas, promotoras y demostraciones",
+      "actions": [
+       "Firmar con la caja municipal la Opción A: 12 cuotas de S/ 40 con pago a Inti Fogón a los 30 días.",
+       "Formar 20 promotoras con cocinas de demostración, y comunicar en quechua con demostraciones en vivo.",
+       "Mejorar la postventa con un plazo máximo de 7 días y un sello de chimenea contra el agua; ofrecer una plancha tradicional para tostar y mantener el calor nocturno."
+      ],
+      "justification": "R3 muestra mercado en crecimiento y la mayoría de hogares sin cocina mejorada, por lo que Ansoff aconseja penetración de mercado antes de expandir. R4 muestra que el precio y la confianza son las barreras: las cuotas (precio y plaza) y las demostraciones (promoción) responden directamente. Corregir la postventa lenta y la tradición del calor evita que la cocina quede sin usar (producto y procesos).",
+      "tool": "Ansoff (penetración) y marketing mix 4P/7P; partes interesadas (caja municipal, promotoras)",
+      "area": "Marketing",
+      "resource": "R4",
+      "kpi": "Cuota de mercado de 14 % a 18 %; porcentaje de cocinas en uso después de 6 meses",
+      "risk": "Morosidad o cambio de condiciones de la caja; se mitiga con un contrato de 3 años y selección de clientes con historial."
+     },
+     {
+      "when": "Año 3",
+      "title": "Controlar el flujo de caja y probar la Opción B en pequeño",
+      "actions": [
+       "Ampliar primero el taller (hoy trabaja casi a su límite de 2 200 cocinas al año y no tiene capacidad ociosa) y solo entonces aceptar un piloto del contrato público de 1 500 cocinas al año, con un anticipo mínimo del 30 %.",
+       "Financiar la ampliación modular del taller con una línea de crédito y con las ventas a cuotas ya cobradas (la Opción A ya exige unas 3 600 cocinas en el año 3, por encima de la capacidad actual).",
+       "Hacer un presupuesto de flujo de caja trimestral que compare cobros a 30 días (A) y a 120 días (B)."
+      ],
+      "justification": "R5 muestra que la Opción B exige S/ 520 000 de inversión, margen S/ 60 y cobro a 120 días, además de dependencia política (R6, cambio de autoridades). Un piloto aprovecha el volumen y compensa costos fijos sin arriesgar la liquidez. La Opción A genera cobros rápidos que sirven para financiar la ampliación. El volumen adicional puede reducir el costo medio por cocina (economías de escala).",
+      "tool": "Flujo de caja, fuentes de financiación y economías de escala",
+      "area": "Finanzas y operaciones",
+      "resource": "R5",
+      "kpi": "Saldo de caja positivo todos los trimestres; costo variable por cocina menor o igual a S/ 300",
+      "risk": "Retraso del pago público o que la entidad no acepte un lote menor al licitado de 6 000 cocinas; se limita el piloto al 25 % de la producción y, si no hay acuerdo, se descarta la Opción B."
+     },
+     {
+      "when": "Año 4",
+      "title": "Aliados y evidencia de salud",
+      "actions": [
+       "Pactar con la ONG Paqarina y el hospital provincial un estudio de reducción de infecciones respiratorias en hogares con Cocina Qori.",
+       "Usar los datos para negociar cofinanciamiento de cocinas para hogares de menores ingresos y para el plan regional de 2027.",
+       "Evaluar nuevas provincias (desarrollo de mercado) solo si la calidad se mantiene."
+      ],
+      "justification": "R6 muestra que la ONG exige datos medibles y que el plan público existe pero es incierto; con evidencia, Inti Fogón se diferencia de las cocinas informales de bajo costo que se rajan. El análisis STEEPLE justifica estar atento al factor político (nueva gestión) y al social (sensibilidad a la salud infantil).",
+      "tool": "STEEPLE y partes interesadas; Ansoff (desarrollo de mercado)",
+      "area": "Marketing y relaciones externas",
+      "resource": "R6",
+      "kpi": "Estudio de salud publicado; hogares subsidiados atendidos por año",
+      "risk": "El estudio puede mostrar un efecto menor al esperado; se debe aceptar el resultado y mejorar el producto."
+     },
+     {
+      "when": "Año 5",
+      "title": "Consolidar, evaluar y decidir cómo escalar",
+      "actions": [
+       "Evaluar con indicadores de cuota, rotación, flujo de caja y salud, y decidir si se expande el piloto B o se amplía la red de promotoras a otra provincia.",
+       "Dar más autonomía a los coordinadores provinciales y promover técnicos con buen desempeño.",
+       "Seguir reinvirtiendo parte de las ganancias en el subsidio para hogares de menores ingresos."
+      ],
+      "justification": "Con resultados de cuatro años, se puede decidir con datos (R1: equilibrio entre misión y caja). Una estructura menos centralizada permite crecer sin que la fundadora sea el cuello de botella y mantiene la motivación del personal (Herzberg: responsabilidad y promoción).",
+      "tool": "FODA actualizado; estilos de liderazgo; evaluación de la Opción B con datos reales",
+      "area": "Gestión general",
+      "resource": "R1",
+      "kpi": "Cuota de 20 % o más; ganancia reinvertida; satisfacción del equipo",
+      "risk": "Expandir antes de tiempo y repetir los problemas de calidad del año 1."
+     }
+    ],
+    "impact": "En RR. HH., el nuevo sistema mejora la retención y el trabajo bien hecho, aunque eleva el costo fijo. En operaciones, menos postventa libera días de trabajo, pero el taller necesita ampliarse al crecer. En marketing, las cuotas y las demostraciones abren el mercado a las familias de menores ingresos y elevan la cuota. En finanzas, la Opción A mejora el flujo (cobro a 30 días); el piloto B suma volumen con margen menor. En lo social, más cocinas bien instaladas y en uso reducen el humo y las enfermedades respiratorias. Las áreas están conectadas: sin instaladores estables no hay calidad; sin calidad no hay confianza ni ventas; sin ventas no hay caja para sostener a los instaladores.",
+    "risks": "Compensaciones principales: la Opción A crece más despacio que un gran contrato, pero conserva margen y flexibilidad; la Opción B da volumen y presencia pública, pero con margen de S/ 60, cobro a 120 días y dependencia política. Otros riesgos: morosidad, retrasos por lluvias, competencia informal y que el estudio de salud no confirme los resultados. El plan supone que las familias usen realmente la cocina, lo cual se vigila con visitas de seguimiento.",
+    "conclusion": "Se recomienda priorizar la Opción A y limitar la Opción B a un piloto, después de estabilizar la calidad y el equipo humano. Así Inti Fogón puede seguir atendiendo la necesidad de salud y seguridad de las familias andinas sin poner en riesgo su caja ni su reputación. El impacto social se sostiene si la cocina se usa bien y si la empresa mide y comunica sus resultados."
+   },
+   "criteriaNotes": {
+    "A": "Nivel alto (4): usa los seis recursos con propósito, no solo los menciona. Ejemplos: R2 para rediseñar el pago y los contratos, R3 para los datos de cuota y competencia, R4 para el precio, la confianza y la postventa, R5 para decidir entre A y B, R6 para el aliado y la política, R1 para los límites de la fundadora. Interpreta y relaciona las fuentes (p. ej. cocinas informales de R6 con la competencia de R3).",
+    "B": "Nivel alto (4): elige herramientas pertinentes y las aplica con datos del caso, no las describe en general. Maslow, Herzberg y Taylor aplicados a R2; Ansoff y 4P a R3 y R4; flujo de caja a R5; STEEPLE o partes interesadas a R6. McClelland o Adams solo como apoyo, señalado como NS.",
+    "C": "Nivel alto (6): evalúa el impacto en varias áreas (RR. HH., marketing, operaciones, finanzas) y las relaciones entre ellas con cadenas de causa y efecto; valora ventajas, riesgos, compensaciones entre A y B y la viabilidad; considera el impacto social y llega a un juicio justificado.",
+    "D": "Nivel alto (3): secuencia lógica con dependencias explicadas: primero equipo y calidad, luego acceso y ventas, luego caja y escala, después alianzas y consolidación. Las acciones se conectan con el recurso y el motivo; no es una lista cronológica vacía."
+   },
+   "mistakes": [
+    "Enumerar los recursos (R1 a R6) sin usarlos para tomar decisiones.",
+    "Recomendar solo la Opción B o solo la A sin evaluar las compensaciones (margen, cobro, dependencia).",
+    "Proponer crecer en nuevas provincias sin arreglar antes la rotación y la postventa.",
+    "Describir Maslow o Herzberg en general sin aplicarlos a los instaladores o a las familias del caso.",
+    "No evaluar el impacto en otras áreas ni sus relaciones (criterio C).",
+    "Plan desordenado, sin secuencia, o con datos inventados que no están en el caso."
+   ]
+  }
+ },
+ {
+  "id": "P3-S2",
+  "title": "Pisada Libre: caminar de nuevo sin endeudarse",
+  "version": "1.0",
+  "organization": "Pisada Libre S.A.S.",
+  "country": "Colombia (Cali y suroccidente del país)",
+  "sector": "Iniciativa social con fines de lucro: prótesis de miembro inferior de bajo costo fabricadas localmente",
+  "intro": [
+   "Pisada Libre S.A.S. fue fundada en 2018 en Cali por Julián Arboleda, un ingeniero biomédico cuyo primo perdió una pierna en un accidente de moto y pasó once meses esperando una prótesis. En el suroccidente de Colombia, miles de personas viven con amputaciones de miembro inferior causadas por accidentes de tránsito, diabetes y minas antipersonal. Una prótesis importada cuesta entre US$ 2 500 y US$ 6 000, y los trámites con las aseguradoras de salud pueden durar entre ocho y catorce meses.",
+   "Mientras esperan, muchas personas no pueden trabajar, dependen de sus familiares, se aíslan por vergüenza o se exponen a caídas con muletas. Pisada Libre diseña y fabrica prótesis transtibiales (por debajo de la rodilla) en un taller de Cali con impresión 3D y polímeros reciclados, y las ajusta con ortopedistas. Vende a pacientes, hospitales y aseguradoras a precios que no son regalados pero que la gran mayoría puede pagar.",
+   "Hasta 2025 la empresa había entregado 1 150 prótesis, tiene 14 empleados y está en un momento clave: la demanda crece más rápido que su capacidad y su caja está ajustada. Julián debe decidir cómo crecer en los próximos cinco años sin perder calidad ni su misión."
+  ],
+  "product": {
+   "name": "Prótesis Paso Firme",
+   "description": "Prótesis transtibial modular. El encaje (la pieza que abraza la pierna) se imprime en 3D a medida a partir de un escáner del muñón, usando polímero reciclado; el tubo y el pie de fibra de carbono se importan y se ensamblan en Cali. Precio: US$ 380 (la importada promedio cuesta US$ 2 500), con dos años de garantía y tres sesiones de ajuste incluidas.",
+   "icon": "health"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Publicación en blog",
+    "title": "Por qué vendemos prótesis y no las regalamos",
+    "from": "Julián Arboleda, fundador de Pisada Libre",
+    "paras": [
+     "Cuando mi primo recibió por fin su prótesis, lo primero que me dijo fue: «Ya no tengo que pedir que me lleven a todas partes». Ese día entendí que el problema no era solo médico: era de independencia y de dignidad. Si una persona puede moverse sola, puede volver a trabajar, recoger a sus hijos y que la miren como a alguien capaz y no con lástima.",
+     "A veces me preguntan por qué una iniciativa social cobra. Porque una empresa que cobra puede sostener a sus ortopedistas, comprar materiales y atender a la siguiente persona. Hemos entregado 1 150 prótesis en siete años. El reto es que cada vez nos llegan más solicitudes que las que podemos producir y que los hospitales y aseguradoras nos pagan a tres o cuatro meses, mientras que los materiales los pagamos de contado.",
+     "Hay inversionistas y colegas que me dicen que debemos crecer ya. Yo tengo una duda: si crecemos rápido y una sola prótesis queda mal ajustada, la persona pierde más que dinero, pierde la confianza en volver a intentarlo. Quiero crecer, pero sin perder lo que nos hace distintos."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe financiero",
+    "title": "Flujo de caja trimestral 2025 (en US$)",
+    "from": "Carmen Rueda, contadora de Pisada Libre",
+    "paras": [
+     "El siguiente cuadro resume las entradas y salidas de efectivo de cada trimestre. El saldo inicial del año fue de US$ 12 000. Aunque la empresa registró ventas por unos US$ 156 000 durante el año, el efectivo que realmente entró fue menor, porque el 60 % de los ingresos viene de hospitales y aseguradoras que pagan entre 90 y 120 días después de la entrega.",
+     "Las salidas de efectivo incluyen sueldos, resina y polímero reciclado (que se pagan de contado), repuestos y el pie de carbono que se importa en dólares y se paga por adelantado. En el tercer trimestre, el saldo se volvió negativo y se cubrió con un sobregiro bancario con interés del 14 % anual. El cuarto trimestre mejoró porque se cobraron entregas atrasadas y se redujeron algunas compras. Un banco ofreció un préstamo de largo plazo a 14 %, pero pide garantía real."
+    ],
+    "table": {
+     "head": [
+      "Trimestre 2025",
+      "Entradas de efectivo",
+      "Salidas de efectivo",
+      "Flujo neto de efectivo",
+      "Saldo final"
+     ],
+     "rows": [
+      [
+       "T1",
+       "38 000",
+       "35 000",
+       "3 000",
+       "15 000"
+      ],
+      [
+       "T2",
+       "33 000",
+       "41 000",
+       "-8 000",
+       "7 000"
+      ],
+      [
+       "T3",
+       "31 000",
+       "44 000",
+       "-13 000",
+       "-6 000"
+      ],
+      [
+       "T4",
+       "48 000",
+       "40 000",
+       "8 000",
+       "2 000"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R3",
+    "kind": "Correo interno",
+    "title": "Asunto: Cuello de botella en el taller",
+    "from": "Carolina Muñoz, jefa de producción, para Julián Arboleda",
+    "paras": [
+     "Julián: la capacidad actual es de 40 prótesis al mes con cinco impresoras 3D, de las cuales tres tienen más de seis años y se averían con frecuencia. Cada mes recibimos más solicitudes de las que podemos fabricar, y la espera real hoy es de nueve semanas, cuando prometemos cuatro. Hay pacientes que han cancelado y otros que llaman a diario.",
+     "El proceso depende de solo dos ortopedistas protesistas, que deben probar y ajustar cada encaje. Uno de ellos, Mauricio, ha presentado su renuncia para irse a un hospital en Bogotá. Si se va, la capacidad cae a la mitad. Además, el 12,5 % de las prótesis del último trimestre tuvo que rehacerse porque el encaje no ajustaba bien. El pie de carbono viene de un único proveedor extranjero con un plazo de entrega de seis semanas y precio en dólares, que subió 9 % este año.",
+     "Propongo medir el retrabajo semanalmente, reemplazar dos impresoras y que escuchemos a los pacientes antes de la entrega. No creo que debamos comprometer más entregas hasta resolver esto."
+    ],
+    "table": {
+     "head": [
+      "Mes (último trimestre)",
+      "Solicitudes recibidas",
+      "Prótesis producidas",
+      "Prótesis con retrabajo"
+     ],
+     "rows": [
+      [
+       "Octubre",
+       "62",
+       "40",
+       "6"
+      ],
+      [
+       "Noviembre",
+       "66",
+       "40",
+       "5"
+      ],
+      [
+       "Diciembre",
+       "68",
+       "40",
+       "4"
+      ],
+      [
+       "Total",
+       "196",
+       "120",
+       "15"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R4",
+    "kind": "Informe de marketing",
+    "title": "Mercado de prótesis transtibiales en el suroccidente (2025)",
+    "from": "Estudio encargado por Pisada Libre a un centro de investigación universitario",
+    "paras": [
+     "Se estima que en 2025 se necesitaron o renovaron 5 000 prótesis transtibiales en la región. El cuadro muestra cuántas se obtuvieron por cada vía. Según el estudio, el 41 % de los usuarios llegó por diabetes, el 38 % por accidentes de tránsito y el resto por conflicto armado u otras causas. Los usuarios jóvenes que tienen empleo informal son quienes más urgencia tienen por volver a trabajar.",
+     "Las principales barreras son la desconfianza («una prótesis impresa no es de verdad»), la preferencia de algunas aseguradoras por proveedores importados con trayectoria y la falta de información de los usuarios sobre dónde acudir. Los fisioterapeutas y los usuarios satisfechos aparecen como los mejores promotores. El precio de US$ 380 es considerado «razonable» por el 74 % de los encuestados."
+    ],
+    "table": {
+     "head": [
+      "Vía de obtención (2025)",
+      "Prótesis"
+     ],
+     "rows": [
+      [
+       "Importadas (aseguradoras y clínicas privadas)",
+       "1 900"
+      ],
+      [
+       "Donaciones de organizaciones y programas",
+       "1 100"
+      ],
+      [
+       "Talleres artesanales locales",
+       "1 590"
+      ],
+      [
+       "Pisada Libre",
+       "410"
+      ],
+      [
+       "Total del mercado regional",
+       "5 000"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R5",
+    "kind": "Correo interno",
+    "title": "Asunto: Dos opciones para crecer",
+    "from": "Mariana Bedoya, inversionista de impacto y miembro de la junta, para Julián Arboleda",
+    "paras": [
+     "Julián: después de revisar los números, veo dos caminos serios. Ninguno está libre de costos.",
+     "**Opción A, taller satélite en Pasto o Popayán:** abrir un segundo taller con un centro de adaptación cerca de los pacientes del sur. Costaría unos US$ 90 000, que se financiarían con un préstamo a 14 % o con un inversionista de impacto a cambio del 20 % del capital. Se sumarían unas 30 prótesis mensuales, se mantendría el control de calidad y se acortaría el viaje de los pacientes, pero tomaría unos diez meses ponerlo en marcha y exigiría contratar ortopedistas, que escasean.",
+     "**Opción B, licenciar el diseño a talleres ortopédicos locales:** se capacitaría y certificaría a talleres de otras ciudades para que fabriquen la prótesis con nuestro diseño y paguen una regalía por unidad. La inversión sería de unos US$ 25 000 en capacitación y kits, y se sumarían unas 50 prótesis al mes en cinco meses. Pero ganaríamos solo US$ 60 por prótesis, el control de calidad sería menor y una mala prótesis dañaría la reputación de la marca."
+    ],
+    "table": {
+     "head": [
+      "Criterio",
+      "Opción A: taller satélite",
+      "Opción B: licencia a terceros"
+     ],
+     "rows": [
+      [
+       "Inversión inicial",
+       "US$ 90 000",
+       "US$ 25 000"
+      ],
+      [
+       "Capacidad adicional",
+       "Unas 30 por mes",
+       "Unas 50 por mes"
+      ],
+      [
+       "Ingreso por prótesis para Pisada Libre",
+       "US$ 380",
+       "US$ 60 (regalía)"
+      ],
+      [
+       "Control de calidad",
+       "Alto",
+       "Medio o bajo"
+      ],
+      [
+       "Tiempo para empezar",
+       "Unos 10 meses",
+       "Unos 5 meses"
+      ],
+      [
+       "Riesgo principal",
+       "Endeudamiento y falta de ortopedistas",
+       "Daño a la reputación por mala calidad de terceros"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R6",
+    "kind": "Comentarios en redes",
+    "title": "Testimonios y comentarios de usuarios y profesionales",
+    "from": "Foro de usuarios de Pisada Libre y página de la empresa",
+    "paras": [
+     "**Andrés, mototaxista (Jamundí):** «Con la prótesis volví a manejar. Ya no dependo de mi hermano y puedo pagar mi cuota de la casa.»",
+     "**Lucía, estudiante (Cali):** «Antes me escondía con pantalón largo. Ahora salgo con mis amigos y ya no me miran con lástima. Me siento parte del grupo otra vez.»",
+     "**Hernán, jubilado (Buenaventura):** «Esperé nueve semanas y casi me arrepiento. A los cinco meses se sintió floja, y para volver a ajustarla tuve que viajar tres horas.»",
+     "**Marta, fisioterapeuta:** «Les recomiendo Pisada Libre por el precio y la calidad, pero cuesta que mis pacientes confíen en una prótesis impresa. Si hablan con un usuario como Andrés, cambian de opinión. Y en el país faltan ortopedistas protesistas: pocas universidades forman a estos profesionales.»",
+     "**Gestor de una aseguradora:** «Los proveedores importados nos dan facturación centralizada y respaldo; con Pisada Libre debemos hacer más trámites. Si la calidad se demuestra con datos, podemos incluirlos en la lista de proveedores.»"
+    ]
+   }
+  ],
+  "prep": [
+   {
+    "id": "c1",
+    "label": "Cuota de mercado de Pisada Libre en 2025 (%)",
+    "answer": 8.2,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Cuota de mercado = ventas de la empresa ÷ ventas totales del mercado × 100",
+     "410 ÷ 5 000 × 100 = 8,2 %"
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Flujo neto de efectivo del tercer trimestre (US$)",
+    "answer": -13000,
+    "tolerance": 0,
+    "unit": "US$",
+    "solution": [
+     "Flujo neto = entradas − salidas",
+     "31 000 − 44 000 = −13 000 US$ (déficit de efectivo)"
+    ]
+   },
+   {
+    "id": "c3",
+    "label": "Porcentaje de prótesis con retrabajo en el último trimestre (%)",
+    "answer": 12.5,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Retrabajo (%) = prótesis rehechas ÷ prótesis producidas × 100",
+     "15 ÷ 120 × 100 = 12,5 %"
+    ]
+   }
+  ],
+  "q1": {
+   "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Pisada Libre busca satisfacer. [2]",
+   "points": 2,
+   "allowTheory": true,
+   "scheme": [
+    {
+     "pts": 1,
+     "desc": "Nombra o aplica una teoría adecuada (p. ej. la jerarquía de necesidades de Maslow) y ubica la necesidad en el nivel pertinente (seguridad, pertenencia, estima o autorrealización)."
+    },
+    {
+     "pts": 1,
+     "desc": "Describe la necesidad humana (no la prótesis) con evidencia: independencia para moverse y trabajar, dignidad, no ser mirado con lástima, volver a ser parte del grupo."
+    }
+   ],
+   "acceptNeeds": [
+    "Autonomía para moverse y volver a trabajar: Maslow, seguridad (empleo, ingresos) y estima (independencia) (R1, R6, Andrés).",
+    "Pertenencia y aceptación social: dejar de esconderse y sentirse parte del grupo (R6, Lucía), Maslow, necesidades sociales.",
+    "Estima, dignidad y respeto de los demás: ser visto como capaz y no con lástima (R1, R6).",
+    "Se acepta otra necesidad pertinente con teoría y evidencia (p. ej. seguridad física al evitar caídas con muletas)."
+   ],
+   "model": "Según la jerarquía de Maslow, las personas con amputaciones de pierna que no pueden costear una prótesis tienen insatisfechas sus necesidades de estima y pertenencia: la autonomía para moverse solas y ser vistas como capaces. En el caso, Julián explica que su primo necesitaba «no pedir que me lleven a todas partes», y Lucía dice que antes se escondía y ahora se siente parte del grupo (R6). Pisada Libre busca satisfacer esa necesidad de independencia, dignidad y pertenencia a un precio accesible.",
+   "mistakes": [
+    "Responder «necesitan una prótesis barata»: eso es el producto, no la necesidad.",
+    "Usar solo una teoría de manera genérica sin explicar qué necesidad concreta tienen las personas del caso.",
+    "Limitar la respuesta a la salud física y no usar las pistas de estima, pertenencia y trabajo que da el caso.",
+    "Confundir la necesidad de los pacientes con la del negocio (vender, financiar la expansión)."
+   ]
+  },
+  "q2": {
+   "text": "Explique dos desafíos que enfrenta Pisada Libre: uno de finanzas y otro de operaciones. [6]",
+   "points": 6,
+   "areas": [
+    "Finanzas",
+    "Operaciones"
+   ],
+   "scheme": [
+    {
+     "pts": 3,
+     "desc": "Primer desafío (el que corresponda al área): 1 identifica el desafío + 1 lo explica con causa y consecuencia para la empresa o su misión + 1 lo aplica con evidencia concreta del caso."
+    },
+    {
+     "pts": 3,
+     "desc": "Segundo desafío (de la otra área): 1 identifica + 1 explica con causa y consecuencia + 1 aplica con evidencia concreta del caso."
+    }
+   ],
+   "pool": [
+    {
+     "area": "Finanzas",
+     "challenge": "Déficit de flujo de caja por cobros tardíos",
+     "evidence": "R2",
+     "cause": "El 60 % de los ingresos viene de hospitales y aseguradoras que pagan a 90 a 120 días, mientras que materiales y el pie importado se pagan de contado o por adelantado.",
+     "effect": "En el T3 el flujo neto fue de −US$ 13 000 y el saldo final de −US$ 6 000; la empresa recurrió a un sobregiro a 14 % y podría tener problemas para pagar sueldos y proveedores."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Financiación de la expansión costosa o con pérdida de control",
+     "evidence": "R5, R2",
+     "cause": "Los US$ 90 000 de la Opción A exigen un préstamo a 14 % con garantía real o ceder 20 % del capital a un inversionista.",
+     "effect": "Más intereses con un flujo ya débil, o menor control de la misión; la decisión puede comprometer la liquidez."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Riesgo cambiario y dependencia del pie de carbono importado",
+     "evidence": "R3, R2",
+     "cause": "El proveedor único cobra en dólares con adelanto y el precio subió 9 %.",
+     "effect": "Sube el costo por prótesis mientras el precio está fijo en US$ 380 y se reduce el margen."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Capacidad menor a la demanda y largos plazos de entrega",
+     "evidence": "R3, R6",
+     "cause": "Solo se pueden producir 40 al mes frente a unas 65 solicitudes y tres de las cinco impresoras son antiguas y se averían.",
+     "effect": "La espera es de nueve semanas y no cuatro; hay cancelaciones y pacientes insatisfechos como Hernán."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Retrabajo y calidad del ajuste",
+     "evidence": "R3, R6",
+     "cause": "El 12,5 % de las prótesis tuvo que rehacerse porque el encaje no ajustaba; el ajuste depende de pocas personas.",
+     "effect": "Más costos de material y tiempo, menos capacidad y riesgo para la confianza y la reputación."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Dependencia de dos ortopedistas y de un único proveedor",
+     "evidence": "R3, R6",
+     "cause": "Si el ortopedista Mauricio se va, la capacidad cae a la mitad; hay escasez de protesistas y un único proveedor del pie.",
+     "effect": "Cuello de botella y riesgo de parar la producción."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Desconfianza hacia prótesis impresas y preferencia de aseguradoras por importados",
+     "evidence": "R4, R6",
+     "cause": "Los usuarios creen que una prótesis impresa «no es de verdad» y las aseguradoras prefieren proveedores con trayectoria.",
+     "effect": "La cuota de mercado es de solo 8,2 %."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Escasez y posible salida de ortopedistas protesistas",
+     "evidence": "R3, R6",
+     "cause": "Pocas universidades los forman y un ortopedista presentó su renuncia.",
+     "effect": "Se limita la capacidad y la calidad de ajuste."
+    }
+   ],
+   "model": "Un desafío financiero es el déficit de flujo de caja. El 60 % de los ingresos viene de hospitales y aseguradoras que pagan a 90 o 120 días, pero los materiales y el pie de carbono se pagan de contado o por adelantado (R2). Por eso, en el tercer trimestre las salidas (US$ 44 000) superaron a las entradas (US$ 31 000), el flujo neto fue de −US$ 13 000 y el saldo se volvió negativo, lo que obligó a usar un sobregiro con interés de 14 %. Como consecuencia, aumentan los costos financieros y hay riesgo de no poder pagar sueldos o proveedores. Un desafío de operaciones es que la capacidad de producción es menor que la demanda. El taller puede fabricar 40 prótesis al mes, pero recibe unas 65 solicitudes, y tres de las cinco impresoras tienen más de seis años y se averían (R3). Por eso la espera real es de nueve semanas y no cuatro, y algunos pacientes cancelan o se desesperan, como Hernán (R6). La consecuencia es que se pierden ventas y la misión de ayudar a las personas a caminar pronto no se cumple.",
+   "mistakes": [
+    "Describir el problema (hay déficit, hay espera) sin explicar sus causas ni sus consecuencias.",
+    "Mezclar los dos desafíos en un solo párrafo o elegir dos desafíos del mismo área.",
+    "Dar cifras del caso mal interpretadas (p. ej. confundir el flujo neto con el saldo final).",
+    "Usar el desafío de marketing (desconfianza) cuando la pregunta pide finanzas y operaciones.",
+    "No citar evidencia de los recursos: «hay poca capacidad» sin decir cuántas se fabrican y cuántas se piden."
+   ]
+  },
+  "q3": {
+   "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende a Julián Arboleda un plan de acción para los próximos cinco años que permita a Pisada Libre seguir atendiendo la necesidad humana identificada. [17]",
+   "points": 17,
+   "resourceUse": {
+    "R1": "Misión y dilema: independencia y dignidad como necesidad; cobrar para sostenerse; temor de crecer rápido y perder calidad; cobros a 3 o 4 meses. Justifica priorizar calidad y caja antes que velocidad.",
+    "R2": "Flujo de caja 2025: déficit en T2 y T3, saldo final de −US$ 6 000 en el T3 y sobregiro a 14 %. Base del plan financiero (cobros, financiación, capital de trabajo).",
+    "R3": "Cuello de botella: 40 frente a 65 al mes, nueve semanas de espera, dos ortopedistas (uno se va), 12,5 % de retrabajo, proveedor único. Base para decidir inversión en capacidad, personal y procesos.",
+    "R4": "Cuota de 8,2 %, segmentos (diabetes, accidentes), barreras de confianza y de aseguradoras, buen precio. Base para el marketing y la estrategia de crecimiento.",
+    "R5": "Las dos opciones estratégicas A y B con inversión, capacidad, control de calidad y riesgo, para elegir, secuenciar o combinar.",
+    "R6": "Voz del usuario: autonomía, pertenencia, espera y ajuste; la fisioterapeuta como promotora; la aseguradora pide datos de calidad; escasez de protesistas."
+   },
+   "toolsExpected": [
+    "Maslow (estima, pertenencia, seguridad) para definir la necesidad y el valor del producto; Herzberg y Taylor para retener y motivar a ortopedistas y operarios (R3).",
+    "Flujo de caja y fuentes de financiación: ordenar cobros y pagos, comparar préstamo a 14 %, capital de un inversionista de impacto, factoring o anticipos, y capital de trabajo.",
+    "Matriz de Ansoff: penetración (más ventas en la región), desarrollo de mercado (nuevas ciudades con A o B) y desarrollo de producto.",
+    "Marketing mix (4P) y segmentación: personas con diabetes, accidentes y jóvenes con empleo informal; promoción por fisioterapeutas y usuarios embajadores.",
+    "FODA o partes interesadas (pacientes, aseguradoras, hospitales, ortopedistas, inversionista, proveedor).",
+    "Economías de escala y gestión de calidad en el taller; estilos de liderazgo para delegar el ajuste.",
+    "Apoyo NS opcional: Porter (diferenciación o enfoque de costos) para posicionar la prótesis; Adams (equidad salarial de ortopedistas): solo como complemento."
+   ],
+   "areasToLink": [
+    "Finanzas a operaciones: sin caja no se compran impresoras ni se amplía la plantilla; ordenar los cobros libera recursos para la capacidad.",
+    "Operaciones a marketing: menos esperas y menos retrabajo aumentan la satisfacción y los testimonios, lo que mejora la confianza y la cuota.",
+    "RR. HH. a operaciones: retener y formar ortopedistas elimina el cuello de botella y permite crecer con calidad.",
+    "Marketing a finanzas: más ventas directas y contratos con aseguradoras mejoran el flujo si se negocian plazos de pago."
+   ],
+   "modelPlan": {
+    "intro": "Se recomienda que Pisada Libre combine las opciones de R5 en secuencia: primero fortalecer caja y calidad, después abrir el taller satélite (Opción A) con una combinación de financiación y, solo cuando haya datos de calidad, licenciar el diseño (Opción B) en un piloto con pocos talleres. La necesidad es de autonomía, pertenencia y estima, y exige tanto producir más como garantizar un buen ajuste.",
+    "diagnosis": "La demanda es mayor que la capacidad (65 frente a 40, R3) y la cuota es de 8,2 % (R4). Sin embargo, el flujo de caja ya es frágil: déficit de US$ 13 000 en el T3 y un sobregiro a 14 % (R2). El cuello de botella son los ortopedistas, el proveedor único y las impresoras antiguas (R3). La Opción A da control, pero con US$ 90 000 de inversión; la Opción B es barata y rápida, pero con riesgo de reputación (R5). Los usuarios valoran la independencia (R6), y la aseguradora pide datos.",
+    "phases": [
+     {
+      "when": "Año 1",
+      "title": "Ordenar la caja y arreglar el cuello de botella",
+      "actions": [
+       "Negociar anticipos del 30 % con hospitales y aseguradoras y plazos máximos de 60 días; vender más directamente a pacientes con pago en cuotas.",
+       "Sustituir el sobregiro improvisado (14 % anual) por una línea de capital de trabajo planificada con plazo definido, y construir un presupuesto de flujo de caja mensual.",
+       "Reemplazar dos impresoras antiguas, medir el retrabajo semanalmente y retener a los ortopedistas con mejores condiciones y desarrollo profesional."
+      ],
+      "justification": "R2 muestra que el problema financiero es de tiempos de cobro y pago, no de falta de ventas; ordenar el flujo es lo primero porque ninguna otra inversión es viable con saldo negativo. R3 muestra que la capacidad depende de pocas personas y máquinas; Herzberg indica que los ortopedistas necesitan reconocimiento, desarrollo y un buen salario para quedarse. Reducir el retrabajo al 12,5 % hacia menos del 5 % libera capacidad sin invertir mucho.",
+      "tool": "Flujo de caja y fuentes de financiación; Herzberg y Taylor",
+      "area": "Finanzas y operaciones",
+      "resource": "R2",
+      "kpi": "Saldo de caja positivo en los cuatro trimestres; retrabajo menor de 5 %",
+      "risk": "Algunas aseguradoras pueden negarse a pagar antes; se compensa con más ventas directas."
+     },
+     {
+      "when": "Año 2",
+      "title": "Generar confianza con datos y embajadores",
+      "actions": [
+       "Medir y publicar resultados de ajuste y durabilidad con una universidad (p. ej. porcentaje de usuarios que vuelven a caminar sin ayuda a los seis meses).",
+       "Crear un programa de usuarios embajadores y alianzas con fisioterapeutas; lanzar el segmento de personas con diabetes y de jóvenes con empleo informal.",
+       "Presentar los datos a las aseguradoras para ingresar a sus listas de proveedores, ofreciendo una sola factura mensual."
+      ],
+      "justification": "R4 señala que la barrera es la desconfianza, y R6 muestra que los usuarios satisfechos y los fisioterapeutas convencen mejor que la publicidad. El gestor de la aseguradora pide datos (R6). Esto es promoción y segmentación dentro del marketing mix y la penetración de mercado (Ansoff), y aumenta la cuota sin necesidad de capacidad nueva si el retrabajo bajó.",
+      "tool": "Marketing mix (promoción y personas), segmentación, Ansoff (penetración)",
+      "area": "Marketing",
+      "resource": "R6",
+      "kpi": "Cuota de mercado de 8,2 % a 11 %; número de aseguradoras que incluyen a Pisada Libre",
+      "risk": "Los datos pueden mostrar problemas y obligar a rediseñar; es mejor saberlo pronto."
+     },
+     {
+      "when": "Año 3",
+      "title": "Abrir el taller satélite con financiación mixta (Opción A)",
+      "actions": [
+       "Abrir un centro de adaptación y producción en Pasto o Popayán, financiado con un inversionista de impacto (por ejemplo 20 % del capital) y un préstamo más pequeño.",
+       "Contratar y formar ortopedistas con un convenio con una universidad y un plan de desarrollo.",
+       "Mantener una compra conjunta con un segundo proveedor del pie de carbono para reducir el riesgo de precio y de entrega."
+      ],
+      "justification": "R5 indica que la Opción A mantiene el control de calidad y acerca el servicio, pero exige US$ 90 000. Con la caja ya ordenada (año 1) y la confianza demostrada (año 2), el riesgo es menor. Combinar capital y deuda evita un préstamo de 14 % sobre un flujo débil. Un segundo proveedor reduce la dependencia y las alzas (R3). Las economías de escala bajan el costo por prótesis al repartir costos fijos entre más unidades.",
+      "tool": "Fuentes de financiación; economías de escala; Ansoff (desarrollo de mercado)",
+      "area": "Finanzas y operaciones",
+      "resource": "R5",
+      "kpi": "30 prótesis más al mes; plazo de entrega de cuatro semanas",
+      "risk": "Sobrecostos o falta de ortopedistas; se escalona la apertura por fases."
+     },
+     {
+      "when": "Año 4",
+      "title": "Piloto controlado de licencia (Opción B)",
+      "actions": [
+       "Certificar a dos o tres talleres ortopédicos con auditoría trimestral de calidad y condiciones de retiro de la licencia.",
+       "Fijar una regalía que cubra la supervisión y un sello de calidad Pisada Libre visible para los usuarios.",
+       "Incluir a los talleres licenciados en el programa de embajadores y de formación."
+      ],
+      "justification": "R5 muestra que la Opción B suma mucha capacidad por poca inversión, pero con riesgo de reputación por baja calidad de terceros y solo US$ 60 por prótesis. Con datos y procedimientos probados en los años 1 a 3, el piloto limita el riesgo y permite llegar a más personas, que es lo que busca la misión (R1, R6). Los stakeholders (aseguradoras, usuarios) exigen respaldo, por eso se necesita el sello.",
+      "tool": "Partes interesadas; FODA; gestión de la calidad",
+      "area": "Operaciones y marketing",
+      "resource": "R1",
+      "kpi": "Retrabajo de talleres licenciados menor de 8 %; tasa de satisfacción de usuarios",
+      "risk": "Un taller con mala práctica daña la marca; se retira la licencia."
+     },
+     {
+      "when": "Año 5",
+      "title": "Evaluar, consolidar y decidir la siguiente etapa",
+      "actions": [
+       "Evaluar la cuota, el flujo de caja, el retrabajo, la rotación de ortopedistas y el impacto de los usuarios (empleo, autonomía).",
+       "Decidir si ampliar las licencias, abrir otro satélite o desarrollar prótesis transfemorales (producto nuevo).",
+       "Reinvertir una parte de las utilidades en un fondo de ayuda para pacientes de menores ingresos."
+      ],
+      "justification": "Tras cuatro años se puede decidir con evidencia en lugar de intuición; la matriz de Ansoff permite elegir entre más mercado y más producto. El fondo social mantiene la misión y aporta legitimidad ante las partes interesadas.",
+      "tool": "Ansoff (desarrollo de producto); evaluación con KPI; partes interesadas",
+      "area": "Gestión general",
+      "resource": "R4",
+      "kpi": "Cuota de 15 % o más; saldo de caja estable; usuarios que vuelven a trabajar",
+      "risk": "Crecer en productos antes de consolidar calidad; se decide con datos."
+     }
+    ],
+    "impact": "En finanzas, ordenar cobros y combinar capital con deuda reduce el costo de financiación, aunque la apertura del satélite requiere vigilancia de la liquidez. En operaciones, menos retrabajo, más impresoras y un segundo taller reducen la espera de nueve a cuatro semanas. En RR. HH., mejores condiciones retienen a los ortopedistas, pero hay que invertir en formación. En marketing, los datos y los embajadores aumentan la confianza y la cuota. En lo social, más personas caminan antes y con una prótesis bien ajustada, y recuperan autonomía, estima y trabajo. Las áreas se refuerzan: sin caja no hay capacidad; sin capacidad y calidad no hay confianza; sin confianza no hay más ventas ni caja.",
+    "risks": "La Opción A concentra inversión y riesgo de endeudamiento; la Opción B crece rápido, pero con menor control y menor ingreso por unidad (US$ 60). Se asume que las aseguradoras aceptarán cambiar sus plazos y su preferencia por importados, lo que no es seguro. También hay riesgos cambiarios y de escasez de ortopedistas. La secuencia propuesta reduce estos riesgos, pero ralentiza el crecimiento, lo que implica que algunas personas esperarán más en los dos primeros años.",
+    "conclusion": "Se recomienda ordenar la caja y la calidad, generar confianza con datos, abrir el taller satélite con financiación mixta y solo después licenciar el diseño en un piloto controlado. Así Pisada Libre puede seguir atendiendo la necesidad de autonomía, pertenencia y dignidad sin sacrificar la calidad, y su impacto social se sostiene mientras la empresa sea financieramente viable."
+   },
+   "criteriaNotes": {
+    "A": "Nivel alto (4): usa los seis recursos para sustentar decisiones concretas. R2 y R3 para caja y capacidad, R4 para cuota y confianza, R5 para elegir A, B o ambas en secuencia, R6 para los testimonios y la aseguradora, R1 para la misión y el dilema calidad frente a velocidad. Relaciona fuentes (p. ej. espera de R3 con la queja de Hernán en R6).",
+    "B": "Nivel alto (4): aplica con datos el flujo de caja (R2), fuentes de financiación (préstamo a 14 % frente a capital), Ansoff, marketing mix y segmentación, economías de escala, partes interesadas; y Maslow/Herzberg/Taylor en lo humano. Porter o Adams solo como apoyo NS señalado.",
+    "C": "Nivel alto (6): evalúa efectos en finanzas, operaciones, RR. HH. y marketing y las relaciones entre ellas; compara A y B con sus compensaciones (inversión, control, ingreso por unidad, tiempo); incluye viabilidad, riesgos y efecto social; llega a una conclusión con juicio.",
+    "D": "Nivel alto (3): secuencia lógica y justificada (caja y calidad, confianza, satélite, licencia en piloto, evaluación), con dependencias explícitas; no es una lista de acciones sueltas."
+   },
+   "mistakes": [
+    "Recomendar abrir el taller satélite o licenciar de inmediato sin resolver el déficit de caja y la calidad.",
+    "Decidir entre A y B sin comparar inversión, control de calidad, ingreso por prótesis y tiempos.",
+    "Citar R1 a R6 como lista sin usarlos para tomar decisiones.",
+    "Hablar de «aumentar ventas» sin explicar cómo se financia, quién fabrica y cómo se garantiza el ajuste.",
+    "Evaluar solo el impacto financiero y olvidar el efecto en usuarios, ortopedistas y reputación.",
+    "Plan sin secuencia, sin riesgos o con datos que no están en el caso."
+   ]
+  }
+ },
+ {
+  "id": "P3-S3",
+  "title": "Ciclorutas Luna: llegar a la escuela sin miedo",
+  "version": "1.0",
+  "organization": "Ciclorutas Luna S.A.",
+  "country": "Guatemala (zona periurbana al norte de la capital)",
+  "sector": "Iniciativa social con fines de lucro: transporte escolar seguro en triciclos eléctricos para niñas",
+  "intro": [
+   "Ciclorutas Luna S.A. fue fundada en 2021 por Paola Estrada, una maestra que vio cómo cada año varias de sus alumnas de secundaria dejaban de asistir. En los barrios periurbanos al norte de la capital, el colegio queda a unos cinco o seis kilómetros de muchas casas. El camino es de tierra, sin alumbrado y con tramos desolados. Para llegar a tiempo, las niñas toman microbuses informales abarrotados, o caminan una hora entre acosos y riesgos de asaltos y accidentes. Muchas familias prefieren que la hija se quede en casa, y el abandono escolar en secundaria afecta sobre todo a las niñas.",
+   "Ciclorutas Luna ofrece un servicio de transporte escolar por suscripción mensual en triciclos eléctricos con cabina techada, para tres niñas por vehículo, conducidos por «pilotas», mujeres de la propia comunidad. Las rutas son fijas y conectan la puerta de la casa con la puerta del colegio. La empresa cobra una tarifa mensual para sostener la flota, los sueldos y el mantenimiento, y reinvierte sus ganancias en ampliar el servicio.",
+   "En 2025 Ciclorutas Luna transportó a 336 niñas con 14 triciclos y 17 pilotas. El servicio funciona durante el año escolar (febrero a octubre). Paola quiere definir cómo crecer en los próximos cinco años sin comprometer la seguridad ni las cuentas."
+  ],
+  "product": {
+   "name": "Triciclo Luna",
+   "description": "Triciclo eléctrico de pedaleo asistido con cabina techada, cinturones y cortinas laterales para la lluvia, con espacio para tres niñas y sus mochilas. Tiene luces y una alarma de pánico conectada a la central, y es conducido por una pilota capacitada. Tarifa: Q 150 por niña al mes, con ruta fija de ida y vuelta.",
+   "icon": "bike"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Publicación en blog",
+    "title": "Una ruta es una promesa",
+    "from": "Paola Estrada, fundadora de Ciclorutas Luna",
+    "paras": [
+     "Todas las mañanas, antes de que salgan los triciclos, repetimos lo mismo en la central: «la ruta no es un camino, es una promesa a una familia». Una madre me dijo una vez que dormía tranquila porque sabía que su hija llegaba al colegio. Eso es lo que vendemos: tranquilidad y la posibilidad de que una niña siga estudiando.",
+     "No somos una organización benéfica: cobramos Q 150 al mes por niña para pagar las pilotas, las baterías y el mantenimiento. Pero sé que para algunas familias esa cuota es difícil. He pensado en tarifas solidarias, y también en trabajar con los colegios, pero no sé cuál de los dos caminos nos permitiría ampliar sin descuidar el servicio.",
+     "Mi mayor miedo es que, al crecer, se rompa la confianza. Una niña que llega tarde por una avería, o una pilota agotada por turnos largos, pueden terminar con la reputación que construimos en cuatro años."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Correo interno",
+    "title": "Asunto: Cancelaciones, baterías y turnos",
+    "from": "Lourdes Chután, jefa de operaciones, para Paola Estrada",
+    "paras": [
+     "Paola: te resumo el último trimestre del año escolar (agosto a octubre). Programamos 5 700 viajes y tuvimos que cancelar o retrasar 399. Las causas principales: baterías que no alcanzan a cargarse (solo tenemos un cargador por cada dos triciclos y la energía se corta en dos barrios), lluvias fuertes que bloquean las rutas de tierra y, en promedio, 4 triciclos fuera de servicio por mantenimiento diario.",
+     "En el último trimestre, 6 de las 17 pilotas renunciaron. Se les paga por viaje realizado, lo que significa que si se cancela un viaje por lluvia o por avería no cobran; muchas pilotas trabajan turnos de hasta diez horas para completar un ingreso, y varias me cuentan que han sufrido comentarios o acoso en las rutas. Solo 5 han recibido la capacitación completa en primeros auxilios, manejo defensivo y protocolo de protección infantil, porque cada nueva pilota entra a trabajar enseguida para cubrir las rutas.",
+     "Necesitamos más cargadores, un taller de mantenimiento propio y un sistema de pago más estable para las pilotas. Si crecemos sin resolver esto, será peor."
+    ],
+    "table": {
+     "head": [
+      "Mes",
+      "Viajes programados",
+      "Viajes cancelados o retrasados"
+     ],
+     "rows": [
+      [
+       "Agosto",
+       "1 800",
+       "80"
+      ],
+      [
+       "Septiembre",
+       "1 900",
+       "124"
+      ],
+      [
+       "Octubre",
+       "2 000",
+       "195"
+      ],
+      [
+       "Total del trimestre",
+       "5 700",
+       "399"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R3",
+    "kind": "Informe de marketing",
+    "title": "Encuesta a familias y estimación del mercado de transporte para niñas de secundaria",
+    "from": "Estudio de Pensar Datos, consultora local, para Ciclorutas Luna",
+    "paras": [
+     "Se encuestaron 400 familias con niñas de 11 a 15 años en los barrios atendidos. El 68 % escogió la seguridad como su principal preocupación al transportar a sus hijas; el precio fue la segunda (52 %). Los microbuses informales cuestan unos Q 80 mensuales, pero el 61 % de las familias los describe como «inseguros». El 31 % de las familias dice que pagaría más fácil si pudiera hacerlo por semana, porque sus ingresos son informales y variables.",
+     "Las familias con dos o más hijas en secundaria, y las madres que trabajan en jornadas largas, son los segmentos con mayor disposición a pagar. Entre las razones para no contratar el servicio, aparecen el precio, no conocer a las pilotas y la preocupación de que el triciclo se averíe o llegue tarde. La confianza se construye con referencias de otras madres y de las escuelas. El cuadro compara el número de niñas que necesitan transporte pago frente a las que usan Ciclorutas Luna."
+    ],
+    "table": {
+     "head": [
+      "Año",
+      "Niñas de secundaria que necesitan transporte en la zona",
+      "Niñas transportadas por Ciclorutas Luna"
+     ],
+     "rows": [
+      [
+       "2024",
+       "2 800",
+       "240"
+      ],
+      [
+       "2025",
+       "3 200",
+       "336"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R4",
+    "kind": "Entrevista",
+    "title": "«La asistencia de las niñas subió cuando llegaron los triciclos»",
+    "from": "Hilda Tzoc, directora de un colegio de secundaria, en un programa de radio local",
+    "paras": [
+     "«En los dos últimos años, la asistencia de las alumnas que usan el servicio pasó del 71 % al 89 %. Las madres me dicen que ya no tienen miedo de mandarlas y las niñas llegan descansadas y a tiempo. Ya no tengo que justificar tantas ausencias.»",
+     "«Pero también tengo quejas. Cuando un triciclo no llega, la niña pierde la primera clase y se desmotiva. Y hay familias que no pueden pagar los Q 150; yo he tenido alumnas que dejan de ir otra vez por esa razón. Mi colegio estaría dispuesto a firmar un convenio con la empresa si los horarios están coordinados con la entrada y la salida y si hay un protocolo claro de seguridad. También me gustaría que las pilotas participaran en nuestras charlas de protección para las niñas.»"
+    ]
+   },
+   {
+    "id": "R5",
+    "kind": "Correo interno",
+    "title": "Asunto: Dos formas de crecer",
+    "from": "Andrés Morán, inversionista de impacto y miembro de la junta, para Paola Estrada",
+    "paras": [
+     "Paola: tras revisar los números, veo dos caminos para los próximos años. Ambos tienen costos.",
+     "**Opción A, convenios con colegios:** firmar contratos con tres colegios de la zona, que pagarían una tarifa institucional de Q 110 por niña al mes por unas 600 niñas, con rutas coordinadas con los horarios escolares. Se necesitarían 12 triciclos más, cargadores y un taller de mantenimiento, con una inversión de unos Q 480 000. Los ingresos serían más estables, pero dependeríamos de tres clientes grandes, con una tarifa menor por niña y con pagos tardíos por parte de los colegios.",
+     "**Opción B, suscripción familiar con tarifa solidaria:** mantener la venta directa a las familias a Q 150, añadir una aplicación de seguimiento GPS para dar tranquilidad a los padres y crear una tarifa solidaria de Q 60 para el 30 % de las niñas, financiada por empresas patrocinadoras. La inversión sería de unos Q 150 000, y se esperarían unas 700 niñas en el año 3. El riesgo es la dependencia de patrocinadores y que algunas familias perciban desigualdad."
+    ],
+    "table": {
+     "head": [
+      "Criterio",
+      "Opción A: convenios con colegios",
+      "Opción B: suscripción con tarifa solidaria"
+     ],
+     "rows": [
+      [
+       "Inversión inicial",
+       "Q 480 000",
+       "Q 150 000"
+      ],
+      [
+       "Niñas esperadas en el año 3",
+       "Unas 900",
+       "Unas 700"
+      ],
+      [
+       "Ingreso por niña al mes",
+       "Q 110 (colegio)",
+       "Q 150 (familia) o Q 60 (solidaria, con aporte de patrocinador)"
+      ],
+      [
+       "Estabilidad de ingresos",
+       "Alta, pero con pocos clientes",
+       "Media, depende de familias y patrocinadores"
+      ],
+      [
+       "Riesgo principal",
+       "Dependencia de tres colegios; pagos tardíos; estacionalidad",
+       "Dependencia de patrocinadores; percepción de desigualdad entre familias"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R6",
+    "kind": "Artículo de prensa",
+    "title": "La municipalidad regulará los triciclos de pasajeros",
+    "from": "Noticiero Metropolitano Norte, sección Local",
+    "paras": [
+     "El concejo municipal aprobó una norma que exigirá permisos, seguro de pasajeros y revisión técnica anual a los triciclos y mototaxis que transporten pasajeros. El costo estimado de cumplir será de unos Q 8 000 por vehículo al año, y las empresas tendrán seis meses para ponerse al día. Los transportistas informales, que cobran unos Q 70 al mes por niño sin ningún seguro, han protestado.",
+     "Especialistas en movilidad sostienen que la regulación puede elevar la seguridad, pero también favorecer a las empresas formales. Por otro lado, en los últimos meses se han denunciado asaltos y acosos en rutas de microbuses informales. Una madre de familia dice: «Yo pago más, pero sé quién maneja y sé dónde está mi hija».",
+     "El alcalde indicó que la municipalidad busca alianzas para ampliar la iluminación de caminos y estudiará una ciclovía segura hacia los centros educativos, aunque aún no hay presupuesto aprobado."
+    ]
+   }
+  ],
+  "prep": [
+   {
+    "id": "c1",
+    "label": "Cuota de mercado de Ciclorutas Luna en 2025 (%)",
+    "answer": 10.5,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Cuota de mercado = niñas transportadas por la empresa ÷ niñas que necesitan transporte × 100",
+     "336 ÷ 3 200 × 100 = 10,5 %"
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Crecimiento del número de niñas transportadas por Ciclorutas Luna de 2024 a 2025 (%)",
+    "answer": 40.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Crecimiento = (valor nuevo − valor anterior) ÷ valor anterior × 100",
+     "(336 − 240) ÷ 240 × 100 = 40,0 %"
+    ]
+   },
+   {
+    "id": "c3",
+    "label": "Porcentaje de viajes cancelados o retrasados en el trimestre (%)",
+    "answer": 7.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Porcentaje = viajes cancelados o retrasados ÷ viajes programados × 100",
+     "399 ÷ 5 700 × 100 = 7,0 %"
+    ]
+   }
+  ],
+  "q1": {
+   "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Ciclorutas Luna busca satisfacer. [2]",
+   "points": 2,
+   "allowTheory": true,
+   "scheme": [
+    {
+     "pts": 1,
+     "desc": "Nombra o aplica una teoría adecuada (p. ej. la jerarquía de necesidades de Maslow) y ubica la necesidad en el nivel pertinente (seguridad, pertenencia o estima/autorrealización por la educación)."
+    },
+    {
+     "pts": 1,
+     "desc": "Describe la necesidad humana (no el triciclo) con evidencia: llegar a la escuela de forma segura, sin acoso ni accidentes, y poder seguir estudiando."
+    }
+   ],
+   "acceptNeeds": [
+    "Seguridad personal en el trayecto, sin acoso, asaltos ni accidentes: Maslow, seguridad (Introducción, R1, R6).",
+    "Acceso a la educación para poder seguir estudiando: Maslow, estima y autorrealización (R4, Introducción).",
+    "Tranquilidad de las familias y pertenencia a la escuela: Maslow, seguridad y pertenencia (R1, R3).",
+    "Se acepta otra necesidad pertinente con teoría y evidencia."
+   ],
+   "model": "Según la jerarquía de necesidades de Maslow, las niñas de los barrios periurbanos y sus familias tienen necesidades de seguridad sin cubrir: poder desplazarse hasta la escuela sin sufrir acoso, asaltos ni accidentes. El caso indica que el camino es de tierra, sin alumbrado, y que los microbuses informales están abarrotados (Introducción, R3), por lo que muchas familias prefieren que sus hijas se queden en casa. Ciclorutas Luna busca satisfacer esa necesidad de seguridad, que a su vez permite que las niñas sigan estudiando y se desarrollen.",
+   "mistakes": [
+    "Responder «necesitan un triciclo» o «necesitan transporte»: es el producto, no la necesidad.",
+    "Escribir solo «educación» sin explicar la carencia concreta (el trayecto inseguro).",
+    "Nombrar la teoría sin vincularla con evidencia del caso.",
+    "Confundir la necesidad de las niñas con la del negocio (aumentar suscriptoras)."
+   ]
+  },
+  "q2": {
+   "text": "Explique dos desafíos que enfrenta Ciclorutas Luna: uno de marketing y otro de operaciones. [6]",
+   "points": 6,
+   "areas": [
+    "Marketing",
+    "Operaciones"
+   ],
+   "scheme": [
+    {
+     "pts": 3,
+     "desc": "Primer desafío (el que corresponda al área): 1 identifica el desafío + 1 lo explica con causa y consecuencia para la empresa o su misión + 1 lo aplica con evidencia concreta del caso."
+    },
+    {
+     "pts": 3,
+     "desc": "Segundo desafío (de la otra área): 1 identifica + 1 explica con causa y consecuencia + 1 aplica con evidencia concreta del caso."
+    }
+   ],
+   "pool": [
+    {
+     "area": "Marketing",
+     "challenge": "Precio difícil de pagar para familias con ingresos informales",
+     "evidence": "R3, R4",
+     "cause": "La tarifa de Q 150 es casi el doble de un microbús informal (Q 80), y el 31 % de las familias preferiría pagar por semana.",
+     "effect": "Algunas niñas dejan el servicio o no lo contratan, la cuota de mercado queda en 10,5 % y se limita la misión."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Construir confianza de las familias",
+     "evidence": "R3",
+     "cause": "Las familias temen no conocer a las pilotas, las averías y los retrasos; la confianza depende de referencias de otras madres y de las escuelas.",
+     "effect": "Menos contrataciones y dependencia del boca a boca, lo que limita el crecimiento."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Competencia informal más barata",
+     "evidence": "R3, R6",
+     "cause": "Microbuses informales a Q 80 y transportistas informales a Q 70, sin seguro y sin regulación.",
+     "effect": "Presión sobre el precio, aunque se pueda diferenciar por seguridad."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Cancelaciones y retrasos por baterías, lluvias y averías",
+     "evidence": "R2",
+     "cause": "Hay un cargador por cada dos triciclos, cortes de energía, caminos de tierra y 4 triciclos en mantenimiento.",
+     "effect": "El 7,0 % de los viajes se cancela o retrasa, las niñas pierden clases y la confianza (R4) se erosiona."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Cumplir con la nueva normativa municipal",
+     "evidence": "R6",
+     "cause": "Se exigirán permisos, seguro y revisión técnica, con un costo de Q 8 000 por vehículo al año.",
+     "effect": "Aumenta el costo de operar 14 triciclos (unos Q 112 000 al año) y podría limitar la ampliación."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Capacidad y calidad de la flota con más demanda",
+     "evidence": "R2, R3",
+     "cause": "El mercado crece (de 2 800 a 3 200 niñas) y la empresa crece 40 %, pero la flota es limitada.",
+     "effect": "Riesgo de saturación y de dañar la calidad."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Rotación y malas condiciones de las pilotas",
+     "evidence": "R2",
+     "cause": "Pago por viaje realizado, turnos de hasta diez horas, acoso y solo 5 con capacitación completa.",
+     "effect": "6 de 17 pilotas renunciaron, lo que afecta la seguridad y la continuidad del servicio."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Alto capital para crecer",
+     "evidence": "R5",
+     "cause": "La Opción A exige Q 480 000 y los colegios pagan tarde.",
+     "effect": "Riesgo de liquidez."
+    }
+   ],
+   "model": "Un desafío de marketing es que el precio resulta difícil de pagar para muchas familias con ingresos informales. La tarifa es de Q 150 al mes, frente a unos Q 80 de un microbús informal, y el 31 % de las familias dijo que pagaría más fácil por semana (R3); además, la directora cuenta que alumnas dejan de asistir por no poder pagar (R4). Por eso algunas familias eligen opciones más baratas pero menos seguras, la cuota de mercado queda en 10,5 % y la empresa llega a menos niñas de las que necesitan el servicio. Un desafío de operaciones es la cantidad de viajes cancelados o retrasados. Hay un cargador por cada dos triciclos, la energía se corta en dos barrios, las lluvias bloquean rutas de tierra y cuatro triciclos están en mantenimiento (R2). Como resultado, el 7,0 % de los viajes del trimestre se canceló o retrasó (399 de 5 700), las niñas pierden la primera clase (R4) y se debilita la confianza de las familias, que es la razón por la que contratan el servicio.",
+   "mistakes": [
+    "Elegir un desafío de RR. HH. o de finanzas cuando la pregunta pide marketing y operaciones.",
+    "Mencionar «hay competencia» o «hay averías» sin explicar la causa ni la consecuencia concreta.",
+    "No usar datos: cifra de cancelaciones, tarifa frente a la competencia, número de pilotas.",
+    "Describir dos veces el mismo desafío con otras palabras.",
+    "Confundir el desafío (problema de la empresa) con una solución (más cargadores)."
+   ]
+  },
+  "q3": {
+   "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende a Paola Estrada un plan de acción para los próximos cinco años que permita a Ciclorutas Luna seguir atendiendo la necesidad humana identificada. [17]",
+   "points": 17,
+   "resourceUse": {
+    "R1": "Misión y dilema: seguridad y educación como promesa; la cuota es difícil para algunas familias; duda entre tarifas solidarias y convenios con colegios; riesgo de perder la confianza al crecer.",
+    "R2": "Operaciones y personal: 7,0 % de viajes cancelados, baterías, mantenimiento, rotación de 6 de 17 pilotas, pago por viaje, turnos largos y poca capacitación. Base de las acciones de calidad y de RR. HH.",
+    "R3": "Cuota de 10,5 %, crecimiento de 40 % frente a 14,3 % del mercado, seguridad (68 %), precio (52 %), pagos semanales (31 %), segmentos y competencia informal. Base de marketing y de Ansoff.",
+    "R4": "Voz de la escuela: asistencia de 71 % a 89 %, quejas por retrasos, familias que no pueden pagar, disposición a firmar un convenio con horarios coordinados y protocolo de seguridad.",
+    "R5": "Las dos opciones (A y B) con inversiones, volumen, ingresos y riesgos: base para elegir, secuenciar o combinar y evaluar el flujo de caja.",
+    "R6": "Entorno externo: nueva norma municipal (costo Q 8 000 por vehículo), competencia informal sin seguro, inseguridad en microbuses, posible iluminación y ciclovía."
+   },
+   "toolsExpected": [
+    "Maslow (seguridad, pertenencia, estima) para la necesidad de las niñas y de las pilotas; Herzberg y Taylor para rediseñar el pago por viaje, las condiciones y el reconocimiento de las pilotas.",
+    "Marketing mix (4P/7P): precio con pago semanal y tarifa solidaria; plaza con rutas y convenios; promoción con referencias de madres y escuelas; personas, procesos y evidencias (pilotas capacitadas, aplicación GPS).",
+    "Segmentación: familias con dos o más hijas, madres con jornadas largas; y Ansoff (penetración, desarrollo de mercado).",
+    "STEEPLE y partes interesadas: normativa municipal, infraestructura (iluminación, ciclovía), colegios, patrocinadores, municipalidad, familias, pilotas.",
+    "Flujo de caja y fuentes de financiación: comparar inversión de Q 480 000 (A) con Q 150 000 (B) y el efecto de los pagos tardíos de los colegios; aportes de patrocinadores.",
+    "Operaciones: mantenimiento preventivo, capacidad y economías de escala en carga y taller; calidad.",
+    "Apoyo NS opcional: Porter (diferenciación por seguridad), Adams (equidad entre pilotas) o McClelland: solo como complemento."
+   ],
+   "areasToLink": [
+    "Operaciones a marketing: menos cancelaciones (cargadores, mantenimiento) fortalecen la confianza de las familias y de los colegios, lo que facilita los convenios y el boca a boca.",
+    "RR. HH. a operaciones: pilotas estables, bien pagadas y capacitadas hacen el servicio más seguro y puntual, lo que mejora la reputación.",
+    "Marketing a finanzas: tarifas con pago semanal y subsidio solidario aumentan las suscripciones, pero reducen el ingreso por niña, por lo que requieren patrocinio y control de caja.",
+    "Entorno a todo: la regulación eleva costos pero favorece a las empresas formales frente a la competencia informal."
+   ],
+   "modelPlan": {
+    "intro": "Se recomienda combinar las dos opciones de R5 en secuencia: primero asegurar la calidad operativa y las condiciones de las pilotas (años 1 y 2), luego lanzar la tarifa solidaria con la aplicación de seguimiento (Opción B), y después, con la confianza y la caja fortalecidas, firmar convenios piloto con colegios (Opción A) de forma gradual. La necesidad es de seguridad y de acceso a la educación para las niñas, por lo que la confianza y la puntualidad son la base del plan.",
+    "diagnosis": "La demanda crece: la empresa pasó de 240 a 336 niñas (+40 %) en un mercado que crece 14,3 % y que tiene 3 200 niñas, por lo que la cuota (10,5 %) tiene mucho margen (R3). Sin embargo, el 7,0 % de los viajes se cancela, 6 de 17 pilotas renunciaron (R2) y hay familias que no pueden pagar (R4). La norma municipal exigirá Q 8 000 por vehículo (R6). La Opción A necesita Q 480 000 y concentra el riesgo en tres colegios; la B necesita Q 150 000 pero depende de patrocinadores (R5).",
+    "phases": [
+     {
+      "when": "Año 1",
+      "title": "Operación confiable y pilotas estables",
+      "actions": [
+       "Comprar cargadores (uno por triciclo), instalar paneles de respaldo o baterías de repuesto y crear un taller de mantenimiento preventivo.",
+       "Cambiar el pago de las pilotas a un sueldo base más un bono por puntualidad y seguridad, con turnos máximos de ocho horas y capacitación completa antes de empezar.",
+       "Cumplir con los permisos y el seguro municipales antes del plazo."
+      ],
+      "justification": "R2 muestra que las cancelaciones se deben a baterías, mantenimiento y lluvias, y que el pago por viaje castiga a las pilotas cuando el problema es de la empresa. Según Herzberg, los turnos largos, el pago inestable y el acoso son factores higiénicos que causan insatisfacción, y la capacitación y el reconocimiento son motivadores; según Taylor, el pago por pieza solo funciona cuando el trabajador controla el resultado. Cumplir con la norma de R6 evita multas y distingue a la empresa de los informales.",
+      "tool": "Herzberg y Taylor; mantenimiento y calidad; STEEPLE (factor legal)",
+      "area": "Operaciones y recursos humanos",
+      "resource": "R2",
+      "kpi": "Viajes cancelados menor de 3 %; rotación de pilotas menor de 15 %",
+      "risk": "El costo de cargadores y sueldo base, más unos Q 112 000 al año de cumplimiento de la norma municipal (14 triciclos × Q 8 000, R6), eleva los costos en un año; se compensa con menos cancelaciones, más retención de clientes y la ventaja frente a los informales sin seguro."
+     },
+     {
+      "when": "Año 2",
+      "title": "Marketing: precio flexible, confianza y alianzas con escuelas",
+      "actions": [
+       "Ofrecer pago semanal o quincenal, y una tarifa solidaria piloto para 15 % de las niñas con aportes de empresas patrocinadoras.",
+       "Presentar a cada pilota con foto y capacitación a las familias, y activar el boca a boca con madres embajadoras y presencia en los colegios.",
+       "Lanzar la aplicación de seguimiento GPS y la alarma de pánico para informar a las familias en tiempo real."
+      ],
+      "justification": "R3 indica que el precio y la seguridad son los dos motivos principales, y que el 31 % de las familias prefiere pagar por semana: ajustar el precio y la plaza de pago responde a la barrera. La confianza se construye con referencias y con evidencia visible (personas y evidencia física del marketing mix de servicios), tal como indica R3 y la directora en R4. Se trata de penetración de mercado: el 10,5 % de cuota permite crecer en los mismos barrios.",
+      "tool": "Marketing mix de servicios (7P), segmentación y Ansoff (penetración)",
+      "area": "Marketing",
+      "resource": "R3",
+      "kpi": "Cuota de 10,5 % a 14 %; porcentaje de niñas con tarifa solidaria; satisfacción de las familias",
+      "risk": "Percepción de desigualdad entre familias; se resuelve con criterios transparentes."
+     },
+     {
+      "when": "Año 3",
+      "title": "Convenio piloto con un colegio y control de caja",
+      "actions": [
+       "Firmar un convenio piloto con el colegio de la directora Hilda Tzoc (alrededor de 150 niñas) con horarios coordinados, un protocolo de seguridad y cobro anticipado trimestral.",
+       "Ampliar la flota con 4 triciclos nuevos y contratar a las pilotas formadas en el año 1.",
+       "Preparar un presupuesto de flujo de caja trimestral que considere los meses sin clases (noviembre a enero)."
+      ],
+      "justification": "R4 muestra que la escuela quiere un convenio y plantea sus condiciones; R5 indica que la Opción A concentra riesgo y pagos tardíos, por lo que un piloto con cobro anticipado limita la inversión (menos de los Q 480 000) y prueba el modelo. La estacionalidad (febrero a octubre) exige un control de caja para mantener a las pilotas durante la pausa.",
+      "tool": "Flujo de caja; partes interesadas (colegios); economías de escala",
+      "area": "Finanzas y operaciones",
+      "resource": "R4",
+      "kpi": "Saldo de caja positivo en los meses sin clases; asistencia de las niñas transportadas mayor de 90 %",
+      "risk": "El colegio puede retrasar el pago; se exige anticipo y se limita la exposición."
+     },
+     {
+      "when": "Año 4",
+      "title": "Ampliar con alianzas y mejorar la infraestructura",
+      "actions": [
+       "Ampliar convenios a dos colegios más si el piloto cumplió con puntualidad y pagos.",
+       "Trabajar con la municipalidad para financiar la iluminación y una ciclovía segura en las rutas más largas.",
+       "Aumentar la cuota de patrocinio solidario con datos de asistencia y reportes para las empresas."
+      ],
+      "justification": "R6 muestra que la municipalidad estudia mejorar caminos y que la regulación favorece a las empresas formales; con una buena relación se pueden compartir inversiones y reducir riesgos. Los datos de R4 (asistencia de 71 % a 89 %) sirven para atraer a patrocinadores. Es desarrollo de mercado dentro de Ansoff: más colegios y más barrios.",
+      "tool": "Partes interesadas y STEEPLE; Ansoff (desarrollo de mercado)",
+      "area": "Marketing y relaciones externas",
+      "resource": "R6",
+      "kpi": "Número de niñas transportadas (hacia 900); porcentaje de ingresos de convenios menor del 50 %",
+      "risk": "Retrasos en las obras públicas; se mantiene el servicio sin depender de ellas."
+     },
+     {
+      "when": "Año 5",
+      "title": "Evaluar y consolidar el modelo",
+      "actions": [
+       "Evaluar la puntualidad, la cuota de mercado, la rotación, el flujo de caja y la asistencia de las niñas.",
+       "Decidir si ampliar a otro barrio o ciudad con el mismo modelo, o profundizar en los ya atendidos.",
+       "Dar más autonomía a las coordinadoras de zona y premiar a las pilotas con desarrollo (formación como supervisoras)."
+      ],
+      "justification": "R1 recuerda que la confianza es el activo central y que crecer demasiado rápido la pone en riesgo; una evaluación con datos permite decidir sin improvisar. Delegar en coordinadoras de zona y ofrecer carrera a las pilotas refuerza la motivación (Herzberg: responsabilidad y promoción) y reduce la dependencia de la fundadora.",
+      "tool": "FODA actualizado; liderazgo democrático; Ansoff",
+      "area": "Gestión general",
+      "resource": "R1",
+      "kpi": "Cuota de 20 % o más; rotación de pilotas menor de 15 %; ganancia reinvertida",
+      "risk": "Replicar demasiado rápido el modelo en otras zonas sin la misma calidad."
+     }
+    ],
+    "impact": "En operaciones, los cargadores y el mantenimiento reducen las cancelaciones, aunque aumentan los costos fijos. En RR. HH., condiciones estables bajan la rotación y mejoran la seguridad. En marketing, el pago semanal, la tarifa solidaria y las alianzas con escuelas aumentan la cuota y la confianza, pero reducen el ingreso medio por niña. En finanzas, la secuencia limita la inversión inicial (mucho menos de Q 480 000 al principio) pero exige control de caja por los meses sin clases y por los pagos de los colegios. En lo social, más niñas llegan a la escuela de forma segura y con menos ausencias. Las áreas se refuerzan: sin operación confiable no hay confianza; sin confianza no hay suscripciones ni convenios; sin ingresos estables no se sostienen las pilotas ni la flota.",
+    "risks": "La Opción B depende de patrocinadores y puede generar percepciones de desigualdad; la A concentra riesgo en pocos colegios y paga tarde. Combinarlas en secuencia exige más gestión y retrasa el crecimiento en los dos primeros años. Otros riesgos: lluvias, cambios en la norma, inseguridad en las rutas y la competencia informal más barata. El plan supone que las empresas patrocinen y que la municipalidad coopere, lo cual no está garantizado.",
+    "conclusion": "Se recomienda asegurar primero una operación confiable y pilotas estables, ajustar el precio y la confianza con la tarifa solidaria y la aplicación, y escalar con convenios por etapas con los colegios. Así Ciclorutas Luna puede seguir atendiendo la necesidad de seguridad y acceso a la educación de las niñas sin poner en riesgo su caja, y el impacto social se sostiene si la empresa mantiene la puntualidad, las pilotas y la transparencia."
+   },
+   "criteriaNotes": {
+    "A": "Nivel alto (4): usa los seis recursos con propósito: R2 para operaciones y pilotas, R3 para cuota y precio, R4 para el convenio y la asistencia, R5 para decidir A, B o ambas en secuencia, R6 para la regulación y el entorno, R1 para la misión y el riesgo de perder la confianza. Cruza datos entre recursos (p. ej. 7,0 % de cancelaciones de R2 con la queja de la directora de R4).",
+    "B": "Nivel alto (4): aplica con datos Maslow, Herzberg y Taylor (pilotas), marketing mix de servicios y segmentación (R3), Ansoff, STEEPLE o partes interesadas (R6) y flujo de caja (R5). Porter, Adams o McClelland solo como apoyo señalado como NS.",
+    "C": "Nivel alto (6): evalúa el impacto en operaciones, RR. HH., marketing y finanzas y sus relaciones; compara A y B (inversión, estabilidad de ingresos, dependencia); valora viabilidad, riesgos, estacionalidad y efecto social; concluye con juicio.",
+    "D": "Nivel alto (3): secuencia lógica y justificada (operación y personal, precio y confianza, piloto con colegio, alianzas y ampliación, evaluación), con dependencias explícitas; no es una tabla cronológica vacía."
+   },
+   "mistakes": [
+    "Recomendar firmar con los tres colegios desde el año 1 sin resolver cancelaciones ni rotación.",
+    "Decidir entre A y B sin comparar inversión, volumen, estabilidad y riesgos.",
+    "Mencionar los recursos sin explicar cómo justifican las acciones.",
+    "Proponer bajar mucho el precio sin explicar cómo se financia.",
+    "Evaluar solo el impacto financiero y olvidar el efecto en pilotas, familias y niñas.",
+    "Ignorar la estacionalidad (febrero a octubre) y la nueva normativa municipal.",
+    "Plan sin secuencia, sin riesgos o con datos que no están en el caso."
+   ]
+  }
+ }
+]

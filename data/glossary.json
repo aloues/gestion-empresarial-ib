@@ -1,0 +1,4498 @@
+[
+ {
+  "id": "g-accionistas",
+  "term": "Accionistas",
+  "en": "Shareholders",
+  "def": "Propietarios de acciones de una empresa que buscan dividendos y valor.",
+  "example": "Un inversor con acciones.",
+  "confused": {
+   "with": "Partes interesadas",
+   "note": "Los accionistas son un tipo de parte interesada."
+  },
+  "exam": "Priorizan rentabilidad.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-adaptacion-frente-a-estandarizacion",
+  "term": "Adaptación frente a estandarización",
+  "en": "Standardisation vs adaptation",
+  "def": "Elección entre ofrecer el mismo producto en todo el mundo o ajustarlo a cada mercado.",
+  "example": "Una cadena de comida adapta sus menús por país.",
+  "confused": {
+   "with": "Globalización",
+   "note": "Es una decisión de la multinacional."
+  },
+  "exam": "Relaciona con costos y gustos locales.",
+  "blocks": [
+   "P1-05",
+   "P1-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 4, p. 90 y siguientes (solo NS)",
+   "Pronósticos y marketing internacional (clase, NS)"
+  ]
+ },
+ {
+  "id": "g-adquisicion",
+  "term": "Adquisición (absorción)",
+  "en": "Acquisition",
+  "def": "Compra de una empresa por otra, que pasa a controlarla.",
+  "example": "Una empresa de bebidas compra una marca de jugos.",
+  "confused": {
+   "with": "Fusión",
+   "note": "La adquisición implica control de una sobre otra; la fusión es una unión entre iguales."
+  },
+  "exam": "Puede ser amistosa u hostil.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-adquisicion-hostil",
+  "term": "Adquisición hostil (toma de control)",
+  "en": "Hostile takeover",
+  "def": "Compra de una empresa sin el acuerdo de su dirección, normalmente comprando las acciones.",
+  "example": "Un competidor compra acciones hasta tomar el control.",
+  "confused": {
+   "with": "Fusión",
+   "note": "La hostil se hace contra la voluntad de la directiva; la fusión es acordada."
+  },
+  "exam": "Suele generar rechazo del personal y rotación.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-amenazas",
+  "term": "Amenazas",
+  "en": "Threats",
+  "def": "Factores externos que pueden perjudicar a la empresa.",
+  "example": "La llegada de una cadena extranjera con precios muy bajos.",
+  "confused": {
+   "with": "Debilidades",
+   "note": "Las amenazas vienen del entorno; las debilidades, de la propia empresa."
+  },
+  "exam": "Plantea cómo mitigarlas.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 2, 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "g-ampliacion-del-puesto",
+  "term": "Ampliación del puesto",
+  "en": "Job enlargement",
+  "def": "Añadir más tareas similares a un puesto, sin darle mayor responsabilidad.",
+  "example": "Un operario pasa a manejar dos máquinas en vez de una.",
+  "confused": {
+   "with": "Enriquecimiento del puesto",
+   "note": "Ampliar suma tareas; enriquecer añade autonomía y responsabilidad."
+  },
+  "exam": "Puede aburrir si solo aumenta la carga.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-angeles-inversionistas",
+  "term": "Ángeles inversionistas",
+  "en": "Business angels",
+  "def": "Personas con capital propio que invierten en negocios nuevos a cambio de una participación y a veces aportan experiencia.",
+  "example": "Una exejecutiva invierte S/ 150 000 en una empresa de reparto.",
+  "confused": {
+   "with": "Capital de riesgo",
+   "note": "El ángel invierte dinero propio; el fondo de capital de riesgo invierte dinero de terceros y suele exigir más."
+  },
+  "exam": "Resalta que aporta fondos y asesoría, pero cede parte del control.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-arbol-de-decisiones",
+  "term": "Árbol de decisiones",
+  "en": "Decision tree",
+  "def": "Diagrama que muestra opciones, resultados posibles, probabilidades y valores esperados de cada decisión.",
+  "example": "Una empresa compara abrir una sucursal o ampliar la planta.",
+  "confused": {
+   "with": "FODA",
+   "note": "El árbol cuantifica opciones; el FODA diagnostica la situación."
+  },
+  "exam": "Calcula el valor esperado y resta el costo.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 16–18"
+  ]
+ },
+ {
+  "id": "g-arrendamiento-financiero",
+  "term": "Arrendamiento financiero",
+  "en": "Leasing",
+  "def": "Contrato por el cual la empresa usa un activo pagando cuotas periódicas, sin comprarlo de inmediato.",
+  "example": "Una clínica alquila un equipo de rayos X con cuotas mensuales.",
+  "confused": {
+   "with": "Préstamo",
+   "note": "En el leasing el activo pertenece al arrendador durante el contrato; en el préstamo la empresa compra y es dueña."
+  },
+  "exam": "Apropiado cuando se evita un gran desembolso inicial, aunque encarece el uso a largo plazo.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-atrapado-en-el-medio",
+  "term": "Atrapado en el medio",
+  "en": "Stuck in the middle",
+  "def": "Situación NS en que una empresa no logra costo bajo ni diferenciación clara y pierde competitividad.",
+  "example": "Una cadena de restaurantes con precios medios y sin rasgo distintivo.",
+  "confused": {
+   "with": "Diferenciación",
+   "note": "La diferenciación es una estrategia clara (algo único que justifica un precio mayor); estar atrapado en el medio es no tener ni costo bajo ni diferenciación."
+  },
+  "exam": "Advierte del riesgo de combinar estrategias sin recursos.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-ausentismo",
+  "term": "Ausentismo",
+  "en": "Absenteeism",
+  "def": "Faltas al trabajo de los empleados en un periodo, sobre todo las no justificadas; suele medirse como porcentaje de los días laborables.",
+  "example": "Un taller con muchas faltas los lunes sufre retrasos en la entrega.",
+  "confused": {
+   "with": "Rotación de personal",
+   "note": "El ausentismo es faltar; la rotación es abandonar la empresa."
+  },
+  "exam": "Suele indicar baja motivación o clima laboral deficiente.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-autorrealizacion",
+  "term": "Autorrealización",
+  "en": "Self-actualisation",
+  "def": "Quinto nivel de Maslow: desarrollar el potencial personal, crear y crecer.",
+  "example": "Una diseñadora lidera un proyecto creativo propio.",
+  "confused": {
+   "with": "Necesidades de estima",
+   "note": "La autorrealización viene del desarrollo interior; la estima, de la valoración ajena."
+  },
+  "exam": "Se favorece con retos, autonomía y formación.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-beneficiarios",
+  "term": "Beneficiarios",
+  "en": "Beneficiaries",
+  "def": "Personas que reciben el beneficio de una iniciativa social.",
+  "example": "Familias que usan cocinas limpias.",
+  "confused": {
+   "with": "Clientes",
+   "note": "Los beneficiarios pueden no pagar; los clientes sí."
+  },
+  "exam": "Describe a quién ayuda.",
+  "blocks": [
+   "P3-01",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-beneficio",
+  "term": "Beneficio",
+  "en": "Profit",
+  "def": "Resultado positivo cuando los ingresos superan a los costos de un periodo.",
+  "example": "Una tienda vende S/ 100 000 y tiene costos por S/ 85 000, con beneficio de S/ 15 000.",
+  "confused": {
+   "with": "Flujo de caja",
+   "note": "El beneficio es contable y puede incluir ventas a crédito; el flujo de caja solo cuenta dinero que se mueve."
+  },
+  "exam": "Sirve para explicar rentabilidad, no necesariamente disponibilidad de dinero.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-beneficio-retenido",
+  "term": "Beneficio retenido",
+  "en": "Retained profit",
+  "def": "Parte de las utilidades que no se reparte a los dueños y se reinvierte en la empresa.",
+  "example": "Una pastelería deja S/ 18 000 de utilidades en la empresa para ampliar su local.",
+  "confused": {
+   "with": "Reservas de efectivo",
+   "note": "El beneficio retenido es una fuente de fondos de origen contable; el efectivo es el dinero disponible hoy."
+  },
+  "exam": "Es la fuente interna más barata, pero solo existe si la empresa ya gana dinero.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-cadena-de-mando",
+  "term": "Cadena de mando",
+  "en": "Chain of command",
+  "def": "Línea de autoridad desde la dirección hasta los niveles operativos.",
+  "example": "Gerente, jefe, supervisor, operario.",
+  "confused": {
+   "with": "Tramo de control",
+   "note": "La cadena es la línea; el tramo de control, el número de subordinados."
+  },
+  "exam": "Relaciona con comunicación.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-cadena-de-suministro",
+  "term": "Cadena de suministro",
+  "en": "Supply chain",
+  "def": "Secuencia de empresas y procesos para producir y entregar un producto.",
+  "example": "Del agricultor a la tienda.",
+  "confused": {
+   "with": "Canal de distribución",
+   "note": "La cadena incluye producción; el canal, solo la entrega."
+  },
+  "exam": "Evalúa riesgo de proveedores.",
+  "blocks": [
+   "P3-02",
+   "P3-03"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Herramientas"
+  ]
+ },
+ {
+  "id": "g-calidad",
+  "term": "Calidad",
+  "en": "Quality",
+  "def": "Grado en que un producto cumple las expectativas del cliente.",
+  "example": "Una prenda sin defectos.",
+  "confused": {
+   "with": "Satisfacción del cliente",
+   "note": "La calidad es una característica del producto; la satisfacción es lo que siente el cliente al usarlo."
+  },
+  "exam": "Afecta reputación.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-capacitacion-del-personal",
+  "term": "Capacitación del personal",
+  "en": "Staff training",
+  "def": "Formación para mejorar habilidades de los empleados.",
+  "example": "Un curso de atención al cliente.",
+  "confused": {
+   "with": "Reclutamiento y selección",
+   "note": "La capacitación forma al personal que ya trabaja en la empresa; el reclutamiento y la selección incorporan personal nuevo."
+  },
+  "exam": "Afecta motivación y productividad.",
+  "blocks": [
+   "P3-02",
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-capital",
+  "term": "Capital",
+  "en": "Capital",
+  "def": "Dinero y bienes que una empresa invierte para operar y crecer; en financiación, los fondos que se obtienen para comprar activos o cubrir gastos.",
+  "example": "Una panadería reúne S/ 40 000 para comprar hornos y harina.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "El capital es el dinero y los bienes que se aportan o se consiguen para operar; el beneficio es lo que se gana después de cubrir los costos."
+  },
+  "exam": "Úsalo al explicar para qué necesita fondos la empresa y de dónde pueden venir.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-capital-de-riesgo",
+  "term": "Capital de riesgo",
+  "en": "Venture capital",
+  "def": "Inversión de fondos especializados en empresas jóvenes con alto potencial de crecimiento y alto riesgo.",
+  "example": "Un fondo invierte en una aplicación de pagos que quiere expandirse al exterior.",
+  "confused": {
+   "with": "Ángeles inversionistas",
+   "note": "El capital de riesgo lo gestionan instituciones; el ángel es un individuo."
+  },
+  "exam": "Adecuado para crecimiento rápido; implica ceder participación.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-capital-de-trabajo",
+  "term": "Capital de trabajo",
+  "en": "Working capital",
+  "def": "Fondos disponibles para las operaciones diarias: activos corrientes menos pasivos corrientes.",
+  "example": "Una empresa con S/ 50 000 en activos corrientes y S/ 30 000 en deudas inmediatas tiene S/ 20 000 de capital de trabajo.",
+  "confused": {
+   "with": "Capital social",
+   "note": "El capital de trabajo financia la operación diaria; el capital social es el aporte de accionistas."
+  },
+  "exam": "Un capital de trabajo bajo es un riesgo de iliquidez.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 27, 35",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-capital-social",
+  "term": "Capital social",
+  "en": "Share capital",
+  "def": "Fondos que se obtienen emitiendo acciones a inversores, que pasan a ser dueños parciales de la empresa.",
+  "example": "Una empresa de software emite acciones y recauda US$ 200 000.",
+  "confused": {
+   "with": "Préstamo",
+   "note": "El capital social no se devuelve ni genera deuda, pero diluye el control; el préstamo se devuelve con intereses."
+  },
+  "exam": "Señala la ventaja (sin deuda) y el costo (pérdida de control y dividendos).",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-ciclo-de-vida-del-producto",
+  "term": "Ciclo de vida del producto",
+  "en": "Product life cycle",
+  "def": "Etapas por las que pasan las ventas de un producto: introducción, crecimiento, madurez y declive.",
+  "example": "Un reproductor de música pasa de novedad a producto en declive.",
+  "confused": {
+   "with": "Matriz de Boston",
+   "note": "El ciclo describe la evolución en el tiempo; la matriz clasifica productos según cuota y crecimiento."
+  },
+  "exam": "Relaciona cada fase con las ventas, el flujo de caja y las decisiones de marketing.",
+  "blocks": [
+   "P1-03",
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–49",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-clima-laboral",
+  "term": "Clima laboral",
+  "en": "Organisational climate",
+  "def": "Ambiente de trabajo percibido por el personal, que afecta su motivación y compromiso.",
+  "example": "Un equipo con jefes cercanos y metas claras reporta buen clima.",
+  "confused": {
+   "with": "Cultura organizacional",
+   "note": "El clima es un estado de ánimo actual; la cultura son valores y hábitos duraderos."
+  },
+  "exam": "Relaciona un clima negativo con rotación, ausentismo y baja productividad.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-comercio-justo",
+  "term": "Comercio justo",
+  "en": "Fair trade",
+  "def": "Prácticas que pagan precios justos a productores y fomentan buenas condiciones.",
+  "example": "Una chocolatería compra cacao a cooperativas.",
+  "confused": {
+   "with": "Filantropía",
+   "note": "El comercio justo es una relación comercial con precios y condiciones equitativas para el productor; la filantropía son donaciones sin contraprestación."
+  },
+  "exam": "Mejora imagen y costos suben.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-compensacion",
+  "term": "Compensación (trade-off)",
+  "en": "Trade-off",
+  "def": "Renunciar a algo al elegir una opción.",
+  "example": "Bajar el precio mejora ventas pero reduce el margen.",
+  "confused": {
+   "with": "Riesgo",
+   "note": "El trade-off es el sacrificio seguro al elegir una opción (se renuncia a otra); el riesgo es la posibilidad de un resultado adverso."
+  },
+  "exam": "Muestra madurez analítica.",
+  "blocks": [
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-conflicto-de-intereses-entre-partes-interesadas",
+  "term": "Conflicto de intereses entre partes interesadas",
+  "en": "Stakeholder conflict",
+  "def": "Situación en que los objetivos de dos grupos se oponen.",
+  "example": "Los empleados piden aumentos y los accionistas, más dividendos.",
+  "confused": {
+   "with": "Cooperación",
+   "note": "El conflicto surge cuando los objetivos de dos grupos no pueden cumplirse a la vez; la cooperación, cuando ambos pueden lograr los suyos."
+  },
+  "exam": "Evalúa compromisos y prioriza.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-costo-medio-unitario",
+  "term": "Costo medio unitario",
+  "en": "Average cost per unit",
+  "def": "Costo total dividido entre las unidades producidas.",
+  "example": "Producir 500 piezas con costos de S/ 5 000 da S/ 10 por pieza.",
+  "confused": {
+   "with": "Costo marginal",
+   "note": "El medio es el promedio; el marginal es el costo de la unidad adicional."
+  },
+  "exam": "Fórmula: costo total ÷ cantidad.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 69–73, 76–78, 81, 85"
+  ]
+ },
+ {
+  "id": "g-costos-fijos",
+  "term": "Costos fijos",
+  "en": "Fixed costs",
+  "def": "Costos que no cambian con el volumen producido en el corto plazo, como el alquiler.",
+  "example": "Un taller paga S/ 2 000 de alquiler produzca o no.",
+  "confused": {
+   "with": "Costos variables",
+   "note": "Los fijos no dependen de la producción; los variables sí."
+  },
+  "exam": "Se usan para calcular el punto de equilibrio.",
+  "blocks": [
+   "P1-01",
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de costos e ingresos"
+  ]
+ },
+ {
+  "id": "g-costos-variables",
+  "term": "Costos variables",
+  "en": "Variable costs",
+  "def": "Costos que cambian en proporción al volumen producido o vendido, como materias primas.",
+  "example": "Cada pizza lleva S/ 4 de ingredientes.",
+  "confused": {
+   "with": "Costos fijos",
+   "note": "Los variables crecen con la producción; los fijos permanecen."
+  },
+  "exam": "Con ellos se halla el margen de contribución por unidad.",
+  "blocks": [
+   "P1-01",
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de costos e ingresos"
+  ]
+ },
+ {
+  "id": "g-crecimiento-del-mercado",
+  "term": "Crecimiento del mercado",
+  "en": "Market growth",
+  "def": "Porcentaje en que aumentan las ventas totales del mercado de un periodo a otro.",
+  "example": "Un mercado pasa de S/ 8 millones a S/ 9 millones: crece 12,5 %.",
+  "confused": {
+   "with": "Crecimiento de ventas de la empresa",
+   "note": "El del mercado afecta a todos; el de la empresa solo a ella."
+  },
+  "exam": "Fórmula: (ventas nuevas − ventas antiguas) ÷ ventas antiguas × 100.",
+  "blocks": [
+   "P1-03",
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 2–7, 52–56"
+  ]
+ },
+ {
+  "id": "g-crecimiento-externo",
+  "term": "Crecimiento externo (inorgánico)",
+  "en": "External growth",
+  "def": "Expansión mediante fusiones, adquisiciones, alianzas o franquicias con otras empresas.",
+  "example": "Una cadena de farmacias compra otra para ganar cuota.",
+  "confused": {
+   "with": "Crecimiento interno",
+   "note": "El externo es rápido pero más riesgoso; el interno es gradual."
+  },
+  "exam": "Analiza costo, integración cultural y control.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-crecimiento-interno",
+  "term": "Crecimiento interno (orgánico)",
+  "en": "Organic growth",
+  "def": "Expansión de la empresa con sus propios recursos: más ventas, nuevos productos o nuevas sucursales.",
+  "example": "Una pastelería abre su tercer local con utilidades retenidas.",
+  "confused": {
+   "with": "Crecimiento externo",
+   "note": "El interno usa recursos propios y es lento; el externo implica a otras empresas y es rápido."
+  },
+  "exam": "Ventaja: control y menor riesgo; desventaja: lentitud.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-credito-comercial",
+  "term": "Crédito comercial",
+  "en": "Trade credit",
+  "def": "Acuerdo con un proveedor para pagar los insumos más tarde, por ejemplo a 30 o 60 días.",
+  "example": "Una panadería recibe harina hoy y la paga dentro de 45 días.",
+  "confused": {
+   "with": "Sobregiro",
+   "note": "El crédito comercial lo da el proveedor; el sobregiro lo da el banco."
+  },
+  "exam": "Mejora el flujo de caja a corto plazo, pero puede hacer perder descuentos por pronto pago.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-cuentas-por-cobrar",
+  "term": "Cuentas por cobrar",
+  "en": "Accounts receivable",
+  "def": "Dinero que los clientes deben a la empresa por ventas a crédito.",
+  "example": "Una imprenta aún no cobra S/ 12 000 de una factura.",
+  "confused": {
+   "with": "Cuentas por pagar",
+   "note": "Las por cobrar son derechos de cobro; las por pagar son deudas con proveedores."
+  },
+  "exam": "Un cobro lento deteriora el flujo de caja aunque las ventas sean altas.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-cuentas-por-pagar",
+  "term": "Cuentas por pagar",
+  "en": "Accounts payable",
+  "def": "Dinero que la empresa debe a sus proveedores por compras a crédito.",
+  "example": "Una pastelería debe S/ 5 000 de harina.",
+  "confused": {
+   "with": "Cuentas por cobrar",
+   "note": "Las por pagar son deudas; las por cobrar son dinero a favor."
+  },
+  "exam": "Alargar el plazo de pago mejora temporalmente el flujo de caja.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-cultura-organizacional",
+  "term": "Cultura organizacional",
+  "en": "Organisational culture",
+  "def": "Valores, normas y hábitos compartidos dentro de la empresa.",
+  "example": "Una empresa que premia la colaboración.",
+  "confused": {
+   "with": "Clima laboral",
+   "note": "La cultura es duradera; el clima, momentáneo."
+  },
+  "exam": "Importa en fusiones.",
+  "blocks": [
+   "P1-02",
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2",
+   "Clase RR. HH.",
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-cuota-de-mercado",
+  "term": "Cuota de mercado",
+  "en": "Market share",
+  "def": "Porcentaje de las ventas totales del mercado que corresponde a una empresa.",
+  "example": "Con ventas de S/ 2 millones en un mercado de S/ 10 millones, la cuota es del 20 %.",
+  "confused": {
+   "with": "Crecimiento del mercado",
+   "note": "La cuota mide el tamaño relativo de la empresa; el crecimiento mide cuánto cambia el mercado."
+  },
+  "exam": "Fórmula: ventas de la empresa ÷ ventas totales del mercado × 100.",
+  "blocks": [
+   "P1-03",
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 2–7, 52–56"
+  ]
+ },
+ {
+  "id": "g-debilidades",
+  "term": "Debilidades",
+  "en": "Weaknesses",
+  "def": "Factores internos negativos que limitan el desempeño de la empresa.",
+  "example": "Un taller con maquinaria antigua y baja liquidez.",
+  "confused": {
+   "with": "Amenazas",
+   "note": "Las debilidades son internas; las amenazas, externas."
+  },
+  "exam": "Propón cómo corregirlas.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 2, 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "g-deficit-de-caja",
+  "term": "Déficit de caja",
+  "en": "Cash deficit",
+  "def": "Situación en que las salidas de efectivo superan a las entradas y el saldo es negativo.",
+  "example": "Un gimnasio paga equipos en enero y termina con saldo de menos S/ 6 000.",
+  "confused": {
+   "with": "Pérdida",
+   "note": "El déficit de caja es falta temporal de efectivo; una pérdida es un resultado contable negativo."
+  },
+  "exam": "Propón financiación a corto plazo (sobregiro, crédito comercial) y justifica.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-delegacion",
+  "term": "Delegación",
+  "en": "Delegation",
+  "def": "Traspasar autoridad y tareas a subordinados, manteniendo la responsabilidad final del superior.",
+  "example": "Una gerente confía a su asistente el control de inventarios.",
+  "confused": {
+   "with": "Descentralización",
+   "note": "La delegación es traspasar una tarea concreta; la descentralización reparte la toma de decisiones en toda la estructura."
+  },
+  "exam": "Favorece la motivación y descongestiona al jefe.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-dependencia-entre-acciones",
+  "term": "Dependencia entre acciones",
+  "en": "Dependency",
+  "def": "Relación en que una acción solo puede empezar si otra ya concluyó.",
+  "example": "Capacitar al personal antes de lanzar el servicio.",
+  "confused": {
+   "with": "Prioridad",
+   "note": "La dependencia es secuencial; la prioridad es importancia."
+  },
+  "exam": "Justifica el orden del plan.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-depreciacion",
+  "term": "Depreciación",
+  "en": "Depreciation",
+  "def": "Reducción del valor de un activo duradero a lo largo de su vida útil, repartida como costo en cada año.",
+  "example": "Una furgoneta de S/ 60 000 que dura 5 años se deprecia S/ 12 000 por año.",
+  "confused": {
+   "with": "Salida de efectivo",
+   "note": "La depreciación no es un pago, es un costo contable; la compra de la furgoneta sí fue una salida."
+  },
+  "exam": "No aparece como salida en un flujo de caja.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-desafio-empresarial",
+  "term": "Desafío empresarial",
+  "en": "Business challenge",
+  "def": "Problema o dificultad que limita el logro de objetivos en un área de la empresa.",
+  "example": "Alta rotación en una planta.",
+  "confused": {
+   "with": "Problema aislado",
+   "note": "Un desafío tiene causas y consecuencias para varias áreas."
+  },
+  "exam": "Identifica, explica y aplica con evidencia.",
+  "blocks": [
+   "P3-02"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-desarrollo-de-mercado",
+  "term": "Desarrollo de mercado",
+  "en": "Market development",
+  "def": "Estrategia de Ansoff: vender productos existentes en mercados nuevos.",
+  "example": "Una marca de cereales empieza a exportar a otro país.",
+  "confused": {
+   "with": "Desarrollo de producto",
+   "note": "En el desarrollo de mercado cambia el mercado; en el de producto, lo que se vende."
+  },
+  "exam": "Riesgo moderado: requiere conocer al nuevo mercado.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "g-desarrollo-de-producto",
+  "term": "Desarrollo de producto",
+  "en": "Product development",
+  "def": "Estrategia de Ansoff: crear productos nuevos para los mercados actuales.",
+  "example": "Una panadería lanza una línea sin gluten para sus clientes actuales.",
+  "confused": {
+   "with": "Diversificación",
+   "note": "En el desarrollo de producto el mercado ya se conoce; en la diversificación todo es nuevo."
+  },
+  "exam": "Requiere inversión en investigación.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "g-descentralizacion",
+  "term": "Descentralización",
+  "en": "Decentralisation",
+  "def": "Reparto de la toma de decisiones a niveles inferiores.",
+  "example": "Cada sucursal fija sus precios.",
+  "confused": {
+   "with": "Delegación",
+   "note": "La descentralización es estructural; la delegación, de una tarea."
+  },
+  "exam": "Aumenta motivación pero reduce control.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-deseconomias-de-escala",
+  "term": "Deseconomías de escala",
+  "en": "Diseconomies of scale",
+  "def": "Aumento del costo medio por unidad cuando la empresa crece demasiado.",
+  "example": "Una empresa con tantas capas jerárquicas tiene problemas de comunicación.",
+  "confused": {
+   "with": "Economías de escala",
+   "note": "En las deseconomías el crecimiento encarece; en las economías, abarata."
+  },
+  "exam": "Causas: comunicación deficiente, baja motivación, coordinación.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 69–73, 76–78, 81, 85"
+  ]
+ },
+ {
+  "id": "g-deslocalizacion",
+  "term": "Deslocalización (offshoring)",
+  "en": "Offshoring",
+  "def": "Trasladar procesos o producción a otro país, generalmente para reducir costos.",
+  "example": "Una marca de ropa produce en un país con salarios más bajos.",
+  "confused": {
+   "with": "Externalización (outsourcing)",
+   "note": "El offshoring cambia la ubicación; el outsourcing, quién lo hace."
+  },
+  "exam": "Evalúa costos, imagen y ética.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-diferenciacion",
+  "term": "Diferenciación",
+  "en": "Differentiation",
+  "def": "Estrategia genérica de Porter: ofrecer algo único que justifique un precio más alto en un mercado amplio.",
+  "example": "Una marca de ropa deportiva con diseño exclusivo y tecnología propia.",
+  "confused": {
+   "with": "Liderazgo en costos",
+   "note": "La diferenciación compite por singularidad; el liderazgo en costos, por precio."
+  },
+  "exam": "Debe ser valorada por el cliente.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-dilema-etico",
+  "term": "Dilema ético",
+  "en": "Ethical dilemma",
+  "def": "Situación en que dos opciones tienen consecuencias morales difíciles de equilibrar.",
+  "example": "Despedir personal para evitar el cierre.",
+  "confused": {
+   "with": "Problema legal",
+   "note": "El dilema es moral; el legal es una infracción de la norma."
+  },
+  "exam": "Analiza costos y beneficios para cada grupo.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-diversificacion",
+  "term": "Diversificación",
+  "en": "Diversification",
+  "def": "Estrategia de Ansoff: vender productos nuevos en mercados nuevos.",
+  "example": "Un fabricante de zapatos abre un hotel boutique.",
+  "confused": {
+   "with": "Penetración de mercado",
+   "note": "La diversificación es la más arriesgada; la penetración, la más segura."
+  },
+  "exam": "Justifica con la capacidad financiera y la experiencia de la empresa.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "g-economias-de-escala",
+  "term": "Economías de escala",
+  "en": "Economies of scale",
+  "def": "Reducción del costo medio por unidad cuando aumenta la producción.",
+  "example": "Una fábrica que compra insumos en mayor volumen logra un descuento.",
+  "confused": {
+   "with": "Deseconomías de escala",
+   "note": "Con economías, el costo unitario baja al crecer; con deseconomías, sube."
+  },
+  "exam": "Menciona tipos: compras, financieras, técnicas, marketing, gerenciales.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 69–73, 76–78, 81, 85"
+  ]
+ },
+ {
+  "id": "g-elasticidad-precio-de-la-demanda",
+  "term": "Elasticidad precio de la demanda",
+  "en": "Price elasticity of demand",
+  "def": "Medida de cuánto cambia la cantidad demandada cuando cambia el precio.",
+  "example": "Si subir un 10 % el precio hace caer un 20 % las ventas, la demanda es elástica.",
+  "confused": {
+   "with": "Elasticidad ingreso",
+   "note": "La del precio mide la reacción a cambios de precio; la del ingreso, a cambios en el ingreso del cliente."
+  },
+  "exam": "Si es elástica, bajar el precio puede aumentar los ingresos totales.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 4, p. 67 (solo NS)"
+  ]
+ },
+ {
+  "id": "g-empresa-con-fines-de-lucro",
+  "term": "Empresa con fines de lucro",
+  "en": "For-profit business",
+  "def": "Empresa cuyo objetivo principal es obtener beneficios para sus dueños.",
+  "example": "Una tienda de ropa.",
+  "confused": {
+   "with": "Organización sin fines de lucro",
+   "note": "La de lucro reparte beneficios; la otra los reinvierte en su causa."
+  },
+  "exam": "Tipos: privadas, públicas.",
+  "blocks": [
+   "P1-06",
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 19, 35–38, 64"
+  ]
+ },
+ {
+  "id": "g-empresa-conjunta",
+  "term": "Empresa conjunta (joint venture)",
+  "en": "Joint venture",
+  "def": "Acuerdo entre dos o más empresas para crear un negocio compartido con riesgos y beneficios repartidos.",
+  "example": "Una empresa local y otra extranjera crean una fábrica juntas.",
+  "confused": {
+   "with": "Alianza estratégica",
+   "note": "La joint venture crea una entidad nueva; la alianza solo coordina acciones."
+  },
+  "exam": "Útil para entrar a mercados extranjeros.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-empresa-social-con-fines-de-lucro",
+  "term": "Empresa social con fines de lucro",
+  "en": "For-profit social enterprise",
+  "def": "Negocio que vende bienes o servicios y busca beneficios, pero también un impacto social medible.",
+  "example": "Una empresa vende estufas limpias y reinvierte parte de las ganancias.",
+  "confused": {
+   "with": "Organización sin fines de lucro",
+   "note": "La empresa social cubre costos con ventas; la ONG, con donaciones."
+  },
+  "exam": "Equilibra impacto y rentabilidad.",
+  "blocks": [
+   "P3-01",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-empresa-unipersonal",
+  "term": "Empresa unipersonal",
+  "en": "Sole trader",
+  "def": "Negocio con un único dueño que responde con sus bienes personales.",
+  "example": "Un fotógrafo independiente.",
+  "confused": {
+   "with": "Sociedad anónima",
+   "note": "La unipersonal tiene responsabilidad ilimitada; la anónima, limitada."
+  },
+  "exam": "Fácil de crear, difícil de financiar.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-enfoque-de-diferenciacion",
+  "term": "Enfoque de diferenciación",
+  "en": "Differentiation focus",
+  "def": "Estrategia genérica de Porter: ofrecer un producto único para un nicho específico.",
+  "example": "Un hotel boutique de lujo para viajeros de aventura.",
+  "confused": {
+   "with": "Enfoque en costos",
+   "note": "Atiende nicho con singularidad, no con precio bajo."
+  },
+  "exam": "Precio premium con segmento especializado.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-enfoque-en-costos",
+  "term": "Enfoque en costos",
+  "en": "Cost focus",
+  "def": "Estrategia genérica de Porter: competir por bajo costo en un nicho específico.",
+  "example": "Una tienda de útiles escolares económicos solo para escuelas rurales.",
+  "confused": {
+   "with": "Enfoque de diferenciación",
+   "note": "Ambos atienden un nicho; uno compite por precio y el otro por singularidad."
+  },
+  "exam": "Requiere conocer bien el nicho.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-enriquecimiento-del-puesto",
+  "term": "Enriquecimiento del puesto",
+  "en": "Job enrichment",
+  "def": "Dar a un puesto más responsabilidad, autonomía y variedad para volverlo más motivador.",
+  "example": "Una cajera también planifica las promociones del local.",
+  "confused": {
+   "with": "Ampliación del puesto",
+   "note": "El enriquecimiento da más responsabilidad; la ampliación solo suma más tareas del mismo nivel."
+  },
+  "exam": "Vincúlalo con los motivadores de Herzberg.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, p. 53"
+  ]
+ },
+ {
+  "id": "g-entradas-de-efectivo",
+  "term": "Entradas de efectivo",
+  "en": "Cash inflows",
+  "def": "Dinero que recibe la empresa: ventas al contado, cobros a clientes, préstamos recibidos.",
+  "example": "Una escuela cobra matrículas por S/ 25 000.",
+  "confused": {
+   "with": "Ingresos por ventas",
+   "note": "Las entradas se registran cuando entra el dinero; los ingresos, cuando se vende, aunque no se cobre."
+  },
+  "exam": "Úsalo en la fila superior de la tabla de flujo de caja.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-escalar-el-impacto",
+  "term": "Escalar el impacto",
+  "en": "Scaling impact",
+  "def": "Ampliar el alcance de una iniciativa para atender a más beneficiarios.",
+  "example": "Abrir centros en nuevas regiones.",
+  "confused": {
+   "with": "Crecimiento",
+   "note": "Escalar prioriza impacto; crecer, tamaño."
+  },
+  "exam": "Considera costos y calidad.",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-estilo-de-liderazgo-autocratico",
+  "term": "Estilo de liderazgo autocrático",
+  "en": "Autocratic leadership",
+  "def": "Estilo en que el líder decide solo y da órdenes sin consultar al equipo.",
+  "example": "El jefe de cocina fija el menú y exige cumplirlo sin discusión.",
+  "confused": {
+   "with": "Estilo paternalista",
+   "note": "El autocrático ordena sin explicar; el paternalista decide solo pero explica y cuida al personal."
+  },
+  "exam": "Ventaja: decisiones rápidas; desventaja: baja motivación y rotación.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH. 2.3"
+  ]
+ },
+ {
+  "id": "g-estilo-de-liderazgo-democratico",
+  "term": "Estilo de liderazgo democrático",
+  "en": "Democratic leadership",
+  "def": "Estilo en que el líder consulta o hace participar al equipo y toma en cuenta sus opiniones antes de decidir.",
+  "example": "Un jefe reúne a su equipo para elegir el nuevo sistema de pedidos.",
+  "confused": {
+   "with": "Estilo laissez-faire",
+   "note": "En el democrático el líder guía y decide con el equipo; en el laissez-faire deja decidir casi todo al equipo."
+  },
+  "exam": "Ventaja: compromiso del equipo; desventaja: decisiones más lentas.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH. 2.3"
+  ]
+ },
+ {
+  "id": "g-estilo-de-liderazgo-laissez-faire",
+  "term": "Estilo de liderazgo laissez-faire",
+  "en": "Laissez-faire leadership",
+  "def": "Estilo en que el líder delega casi todas las decisiones y supervisa poco.",
+  "example": "Un estudio de diseño deja a cada equipo elegir sus proyectos y plazos.",
+  "confused": {
+   "with": "Estilo democrático",
+   "note": "El laissez-faire da libertad total; el democrático mantiene la guía del líder."
+  },
+  "exam": "Adecuado con personal experto y motivado; arriesgado si falta dirección.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH. 2.3"
+  ]
+ },
+ {
+  "id": "g-estilo-de-liderazgo-paternalista",
+  "term": "Estilo de liderazgo paternalista",
+  "en": "Paternalistic leadership",
+  "def": "Estilo en que el líder decide, pero explica sus razones y se preocupa por el bienestar del personal.",
+  "example": "Una gerente anuncia cambios de horario y explica cómo ayudarán a las familias.",
+  "confused": {
+   "with": "Estilo democrático",
+   "note": "El paternalista decide por el equipo; el democrático decide con el equipo."
+  },
+  "exam": "Útil para señalar que el personal se siente atendido sin participar en la decisión.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH. 2.3"
+  ]
+ },
+ {
+  "id": "g-estrategia",
+  "term": "Estrategia",
+  "en": "Strategy",
+  "def": "Plan a largo plazo para alcanzar los objetivos.",
+  "example": "Crecer en nuevas ciudades.",
+  "confused": {
+   "with": "Táctica",
+   "note": "La estrategia es de largo plazo; la táctica, de corto."
+  },
+  "exam": "Debe ser coherente.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas"
+  ]
+ },
+ {
+  "id": "g-estrategia-de-extension-del-producto",
+  "term": "Estrategia de extensión del producto",
+  "en": "Extension strategy",
+  "def": "Acciones para prolongar la vida de un producto en madurez: nuevos usos, empaques, mercados o precios.",
+  "example": "Un chocolate clásico lanza una versión sin azúcar.",
+  "confused": {
+   "with": "Innovación",
+   "note": "La extensión mejora algo existente; la innovación crea algo nuevo."
+  },
+  "exam": "Sugiérela cuando las ventas empiezan a estancarse.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–49",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-estrategias-genericas-de-porter",
+  "term": "Estrategias genéricas de Porter",
+  "en": "Porter’s generic strategies",
+  "def": "Contenido NS: cuatro caminos para obtener ventaja competitiva: liderazgo en costos, diferenciación, enfoque en costos y enfoque de diferenciación.",
+  "example": "Una cadena de supermercados de bajo precio sigue liderazgo en costos.",
+  "confused": {
+   "with": "Matriz de Ansoff",
+   "note": "Porter elige cómo competir; Ansoff elige hacia dónde crecer."
+  },
+  "exam": "Úsalas con evidencia del caso.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-estrella",
+  "term": "Estrella (Boston)",
+  "en": "Star",
+  "def": "Producto con alta cuota en un mercado de alto crecimiento que necesita inversión para mantener su posición.",
+  "example": "Una línea de bicicletas eléctricas líder en un mercado que crece.",
+  "confused": {
+   "with": "Vaca lechera",
+   "note": "La estrella crece y consume efectivo; la vaca genera efectivo en un mercado maduro."
+  },
+  "exam": "Se invierte para sostener el liderazgo.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 19–20",
+   "Unidad 4, pp. 52–55"
+  ]
+ },
+ {
+  "id": "g-estructura-jerarquica-alta",
+  "term": "Estructura jerárquica alta (alargada)",
+  "en": "Tall structure",
+  "def": "Estructura con muchos niveles y tramos de control estrechos.",
+  "example": "Una empresa con ocho niveles.",
+  "confused": {
+   "with": "Estructura plana",
+   "note": "La alta tiene muchos niveles y tramos estrechos; la plana, pocos niveles y tramos amplios."
+  },
+  "exam": "Comunicación más lenta.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-estructura-plana",
+  "term": "Estructura plana",
+  "en": "Flat structure",
+  "def": "Estructura con pocos niveles y tramos de control amplios.",
+  "example": "Una startup con tres niveles.",
+  "confused": {
+   "with": "Estructura jerárquica alta (alargada)",
+   "note": "La plana tiene pocos niveles y tramos amplios, con comunicación más rápida; la alta tiene muchos niveles y tramos estrechos."
+  },
+  "exam": "Mayor autonomía.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-etica-empresarial",
+  "term": "Ética empresarial",
+  "en": "Business ethics",
+  "def": "Principios morales que guían las decisiones y el comportamiento de la empresa.",
+  "example": "Informar con honestidad sobre los ingredientes.",
+  "confused": {
+   "with": "Legalidad",
+   "note": "Lo ético va más allá de lo legal."
+  },
+  "exam": "Ligado a reputación y confianza.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 50–53, 58"
+  ]
+ },
+ {
+  "id": "g-evaluacion-de-opciones-estrategicas",
+  "term": "Evaluación de opciones estratégicas",
+  "en": "Evaluating options",
+  "def": "Comparar alternativas según ventajas, desventajas, riesgos y efectos en las partes interesadas.",
+  "example": "Entre ampliar la planta y alianza.",
+  "confused": {
+   "with": "Recomendación",
+   "note": "La evaluación compara; la recomendación elige."
+  },
+  "exam": "Justifica la opción elegida.",
+  "blocks": [
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-evidencia-del-caso",
+  "term": "Evidencia del caso",
+  "en": "Case evidence",
+  "def": "Datos, citas o cifras del texto que respaldan una afirmación.",
+  "example": "«Las ventas cayeron 12 % (R3)».",
+  "confused": {
+   "with": "Opinión",
+   "note": "La evidencia viene del caso; la opinión es del alumno."
+  },
+  "exam": "Cita el recurso en cada afirmación.",
+  "blocks": [
+   "P3-02",
+   "P3-03"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Herramientas"
+  ]
+ },
+ {
+  "id": "g-evidencia-fisica",
+  "term": "Evidencia física (7P)",
+  "en": "Physical evidence",
+  "def": "Elemento de las 7P: aspectos tangibles que dan pistas de la calidad del servicio, como el local, el uniforme o el sitio web.",
+  "example": "Un consultorio con sala limpia y moderna genera confianza.",
+  "confused": {
+   "with": "Producto",
+   "note": "La evidencia física rodea un servicio intangible; el producto es la oferta principal."
+  },
+  "exam": "Sirve para reducir la incertidumbre del cliente.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–46, 81–83",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-externalizacion",
+  "term": "Externalización (outsourcing)",
+  "en": "Outsourcing",
+  "def": "Contratar a una empresa externa para realizar una actividad que antes hacía la propia.",
+  "example": "Una firma contrata un servicio de nómina.",
+  "confused": {
+   "with": "Deslocalización (offshoring)",
+   "note": "El outsourcing cambia quién hace la actividad (un tercero); el offshoring cambia dónde se hace (otro país)."
+  },
+  "exam": "Reduce costos, pero puede bajar el control.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-factores-ambientales",
+  "term": "Factores ambientales",
+  "en": "Environmental factors",
+  "def": "Aspectos relacionados con la naturaleza y la sostenibilidad: clima, recursos, contaminación.",
+  "example": "Una sequía aumenta el costo del agua para una cervecería.",
+  "confused": {
+   "with": "Factores legales",
+   "note": "Los ambientales son la realidad natural; los legales, las normas que la regulan."
+  },
+  "exam": "Une con RSE y sostenibilidad.",
+  "blocks": [
+   "P1-04",
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-economicos",
+  "term": "Factores económicos",
+  "en": "Economic factors",
+  "def": "Condiciones de la economía como inflación, tipo de cambio, empleo y crecimiento.",
+  "example": "La subida de la inflación reduce el consumo.",
+  "confused": {
+   "with": "Factores sociales",
+   "note": "Los económicos se miden con cifras macroeconómicas; los sociales, con cambios en la población."
+  },
+  "exam": "Explica cómo afectan costos y demanda.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-eticos",
+  "term": "Factores éticos",
+  "en": "Ethical factors",
+  "def": "Valores y principios sobre lo que es correcto o incorrecto que influyen en el comportamiento empresarial.",
+  "example": "Los consumidores rechazan a una marca por usar trabajo infantil.",
+  "confused": {
+   "with": "Factores sociales",
+   "note": "Los éticos son juicios morales; los sociales, tendencias de la población."
+  },
+  "exam": "Conéctalos con reputación e imagen.",
+  "blocks": [
+   "P1-04",
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-higienicos",
+  "term": "Factores higiénicos",
+  "en": "Hygiene factors",
+  "def": "Condiciones del trabajo, como salario, supervisión o seguridad, que evitan la insatisfacción pero no motivan por sí solos.",
+  "example": "Una oficina limpia con salarios justos no hace que alguien rinda más.",
+  "confused": {
+   "with": "Factores motivadores",
+   "note": "Los higiénicos evitan el descontento; los motivadores crean entusiasmo."
+  },
+  "exam": "Si faltan, hay insatisfacción; si están, el personal no se queja pero no necesariamente se motiva.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 37–38",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-factores-legales",
+  "term": "Factores legales",
+  "en": "Legal factors",
+  "def": "Leyes y normas que afectan a la empresa, como las laborales, de consumo o de impuestos.",
+  "example": "Una nueva ley exige etiquetar los alimentos.",
+  "confused": {
+   "with": "Factores políticos",
+   "note": "Los legales son normas concretas; los políticos, la orientación del gobierno."
+  },
+  "exam": "Menciona costos de cumplimiento y riesgos de sanción.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-motivadores",
+  "term": "Factores motivadores",
+  "en": "Motivators",
+  "def": "Aspectos del trabajo, como logro, reconocimiento, responsabilidad y crecimiento, que generan satisfacción y motivación.",
+  "example": "Un técnico asume la dirección de un proyecto nuevo.",
+  "confused": {
+   "with": "Factores higiénicos",
+   "note": "Los motivadores impulsan el esfuerzo; los higiénicos solo previenen la queja."
+  },
+  "exam": "Propón enriquecimiento del puesto o reconocimiento para aplicarlos.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 37–38",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-factores-politicos",
+  "term": "Factores políticos",
+  "en": "Political factors",
+  "def": "Influencia de los gobiernos en el entorno empresarial: estabilidad, subsidios, aranceles, regulación.",
+  "example": "Un subsidio agrícola reduce los costos de una empresa de alimentos.",
+  "confused": {
+   "with": "Factores legales",
+   "note": "Los políticos son decisiones y estabilidad del gobierno; los legales son leyes concretas."
+  },
+  "exam": "Es parte de STEEPLE: da un ejemplo del caso.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-sociales",
+  "term": "Factores sociales",
+  "en": "Social factors",
+  "def": "Cambios en valores, población, estilos de vida y hábitos de consumo.",
+  "example": "Más personas cuidan su alimentación y piden productos saludables.",
+  "confused": {
+   "with": "Factores éticos",
+   "note": "Los sociales describen cómo cambia la gente; los éticos, lo que se considera correcto."
+  },
+  "exam": "Aprovéchalos para detectar oportunidades.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-factores-tecnologicos",
+  "term": "Factores tecnológicos",
+  "en": "Technological factors",
+  "def": "Avances técnicos que cambian cómo se produce, vende o comunica.",
+  "example": "El pago por celular reemplaza al efectivo.",
+  "confused": {
+   "with": "Factores económicos",
+   "note": "Los tecnológicos cambian los procesos; los económicos, el poder de compra."
+  },
+  "exam": "Evalúa si es oportunidad o amenaza.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-fidelizacion-de-clientes",
+  "term": "Fidelización de clientes",
+  "en": "Customer loyalty",
+  "def": "Conjunto de acciones para que los clientes sigan comprando en la empresa.",
+  "example": "Un supermercado entrega puntos canjeables por compras.",
+  "confused": {
+   "with": "Adquisición de clientes",
+   "note": "La fidelización retiene a los actuales; la adquisición busca nuevos."
+  },
+  "exam": "Es más barato retener que captar a un cliente nuevo.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-fijacion-de-precios-por-descremado",
+  "term": "Fijación de precios por descremado",
+  "en": "Price skimming",
+  "def": "Fijar un precio alto al lanzar un producto novedoso y bajarlo con el tiempo.",
+  "example": "Un nuevo teléfono sale a US$ 1 000 y baja a los pocos meses.",
+  "confused": {
+   "with": "Fijación de precios por penetración",
+   "note": "El descremado empieza alto; la penetración, bajo para ganar mercado."
+  },
+  "exam": "Funciona si el producto es novedoso y los clientes pagan por exclusividad.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 48, 54, 62, 83"
+  ]
+ },
+ {
+  "id": "g-fijacion-de-precios-por-penetracion",
+  "term": "Fijación de precios por penetración",
+  "en": "Penetration pricing",
+  "def": "Precio inicial bajo para ganar cuota de mercado rápidamente.",
+  "example": "Una aplicación de reparto regala el envío durante un mes.",
+  "confused": {
+   "with": "Fijación de precios por descremado",
+   "note": "La penetración empieza bajo para ganar clientes; el descremado, alto para recuperar inversión."
+  },
+  "exam": "Riesgo: costos que no se cubren o clientes que no aceptan luego subidas.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 48, 54, 62, 83"
+  ]
+ },
+ {
+  "id": "g-financiacion-a-corto-plazo",
+  "term": "Financiación a corto plazo",
+  "en": "Short-term finance",
+  "def": "Fondos que se devuelven en menos de un año, normalmente para cubrir la operación diaria.",
+  "example": "Un sobregiro para pagar sueldos de un mes.",
+  "confused": {
+   "with": "Financiación a largo plazo",
+   "note": "La de corto plazo cubre necesidades temporales; la de largo plazo, inversiones duraderas."
+  },
+  "exam": "Empareja el plazo del fondo con la duración de la necesidad.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-financiacion-a-largo-plazo",
+  "term": "Financiación a largo plazo",
+  "en": "Long-term finance",
+  "def": "Fondos que se devuelven en más de un año, adecuados para activos y proyectos duraderos.",
+  "example": "Una hipoteca a 15 años para una planta nueva.",
+  "confused": {
+   "with": "Financiación a corto plazo",
+   "note": "La de largo plazo sostiene inversiones; la de corto plazo cubre la operación."
+  },
+  "exam": "Financiar un activo duradero con deuda de corto plazo es un error clásico.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-financiacion-colectiva",
+  "term": "Financiación colectiva",
+  "en": "Crowdfunding",
+  "def": "Recaudar pequeñas sumas de muchas personas, normalmente por internet, para financiar un proyecto.",
+  "example": "Una marca de bicicletas eléctricas reúne US$ 80 000 de 900 aportantes.",
+  "confused": {
+   "with": "Ángeles inversionistas",
+   "note": "El crowdfunding junta a muchos aportantes pequeños; un ángel es una persona que invierte un monto mayor."
+  },
+  "exam": "Útil para validar la demanda; no garantiza llegar a la meta.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-flujo-de-caja",
+  "term": "Flujo de caja",
+  "en": "Cash flow",
+  "def": "Movimiento de dinero que entra y sale de la empresa durante un periodo.",
+  "example": "En marzo una tienda cobra S/ 30 000 y paga S/ 26 000.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "El flujo de caja es dinero real que se mueve; el beneficio es un resultado contable que puede incluir ventas aún no cobradas."
+  },
+  "exam": "Distingue siempre liquidez de rentabilidad al interpretar una tabla de flujo.",
+  "blocks": [
+   "P1-01",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-flujo-neto-de-caja",
+  "term": "Flujo neto de caja",
+  "en": "Net cash flow",
+  "def": "Diferencia entre las entradas y las salidas de efectivo de un periodo.",
+  "example": "Entradas S/ 30 000 menos salidas S/ 26 000 dan S/ 4 000.",
+  "confused": {
+   "with": "Saldo final",
+   "note": "El flujo neto es el resultado de un solo periodo; el saldo final acumula los periodos anteriores."
+  },
+  "exam": "Calcúlalo como entradas menos salidas y muestra la resta.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-foda",
+  "term": "FODA",
+  "en": "SWOT analysis",
+  "def": "Herramienta que identifica fortalezas y debilidades internas, y oportunidades y amenazas externas de una empresa.",
+  "example": "Una cervecería artesanal anota su marca fuerte, costos altos, auge del consumo local y nuevas leyes.",
+  "confused": {
+   "with": "STEEPLE",
+   "note": "El FODA mezcla análisis interno y externo; STEEPLE solo analiza el entorno externo."
+  },
+  "exam": "No basta listar: extrae conclusiones y decisiones.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 2, 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "g-fortalezas",
+  "term": "Fortalezas",
+  "en": "Strengths",
+  "def": "Factores internos positivos que dan ventaja a la empresa.",
+  "example": "Una marca con personal experto y clientes fieles.",
+  "confused": {
+   "with": "Oportunidades",
+   "note": "Las fortalezas son internas y controlables; las oportunidades son externas."
+  },
+  "exam": "Cita evidencia del caso para cada fortaleza.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 2, 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "g-franquicia",
+  "term": "Franquicia",
+  "en": "Franchise",
+  "def": "Contrato por el cual el franquiciante permite a otro negocio usar su marca y su modelo a cambio de pagos.",
+  "example": "Un empresario abre una tienda con la marca de una cadena de sándwiches.",
+  "confused": {
+   "with": "Sucursal propia",
+   "note": "La franquicia crece con capital ajeno; la sucursal propia usa capital propio."
+  },
+  "exam": "Ventajas: expansión rápida; riesgos: pérdida de control de la calidad.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-franquiciado",
+  "term": "Franquiciado",
+  "en": "Franchisee",
+  "def": "Persona o empresa que paga por operar un negocio con la marca de otro.",
+  "example": "El dueño de un local de la cadena.",
+  "confused": {
+   "with": "Franquiciante",
+   "note": "El franquiciado opera y paga; el franquiciante concede y supervisa."
+  },
+  "exam": "Corre el riesgo de la inversión inicial.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-franquiciante",
+  "term": "Franquiciante",
+  "en": "Franchisor",
+  "def": "Empresa dueña de la marca y del modelo de negocio que concede la franquicia.",
+  "example": "La casa matriz de la cadena de sándwiches.",
+  "confused": {
+   "with": "Franquiciado",
+   "note": "El franquiciante da la marca; el franquiciado la usa y paga."
+  },
+  "exam": "Cobra derechos y regalías.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-fuentes-de-ingresos-de-una-empresa-social",
+  "term": "Fuentes de ingresos de una empresa social",
+  "en": "Revenue streams",
+  "def": "Formas en que una empresa social obtiene dinero: ventas, donaciones, subvenciones.",
+  "example": "Venta de productos y un subsidio.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "Los ingresos son entradas; el beneficio es lo que queda."
+  },
+  "exam": "Analiza dependencia de donaciones.",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-fuentes-externas-de-financiacion",
+  "term": "Fuentes externas de financiación",
+  "en": "External sources of finance",
+  "def": "Fondos que provienen de personas u organizaciones ajenas a la empresa: préstamos, sobregiro, capital social, leasing, crowdfunding.",
+  "example": "Un taller pide un préstamo a un banco para comprar maquinaria.",
+  "confused": {
+   "with": "Fuentes internas de financiación",
+   "note": "Las externas aportan más monto pero suelen añadir deuda, intereses o pérdida de control."
+  },
+  "exam": "Justifica la elección según el monto, el plazo, el riesgo y el estado del negocio.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-fuentes-internas-de-financiacion",
+  "term": "Fuentes internas de financiación",
+  "en": "Internal sources of finance",
+  "def": "Fondos que la empresa obtiene dentro de sí misma, sin recurrir a terceros: beneficios retenidos, venta de activos y capital propio de los dueños.",
+  "example": "Una lavandería reinvierte sus utilidades para abrir una segunda sucursal.",
+  "confused": {
+   "with": "Fuentes externas de financiación",
+   "note": "Las internas salen de la propia empresa; las externas implican a prestamistas o nuevos inversores."
+  },
+  "exam": "Compara costo, rapidez y control: las internas evitan intereses pero limitan el monto.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-fusion",
+  "term": "Fusión",
+  "en": "Merger",
+  "def": "Unión voluntaria de dos empresas para formar una sola nueva entidad.",
+  "example": "Dos cadenas de gimnasios se unen bajo un solo nombre.",
+  "confused": {
+   "with": "Adquisición",
+   "note": "En la fusión ambas se integran de común acuerdo; en la adquisición una compra a otra."
+  },
+  "exam": "Ventajas: economías de escala; riesgos: choque de culturas.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-garantia",
+  "term": "Garantía (colateral)",
+  "en": "Collateral",
+  "def": "Bien que se ofrece al prestamista como respaldo de un préstamo y que este puede tomar si no se paga.",
+  "example": "Una lavandería ofrece su local como respaldo de un préstamo.",
+  "confused": {
+   "with": "Fianza",
+   "note": "La garantía es un bien concreto; la fianza es la promesa de un tercero de pagar la deuda."
+  },
+  "exam": "Explica por qué una nueva empresa sin activos tiene menos acceso al crédito.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-gasto-de-capital",
+  "term": "Gasto de capital",
+  "en": "Capital expenditure (CAPEX)",
+  "def": "Desembolso para comprar o mejorar activos duraderos que se usarán durante varios años.",
+  "example": "Una cafetería compra una máquina de espresso de S/ 12 000.",
+  "confused": {
+   "with": "Gasto de ingresos",
+   "note": "El gasto de capital genera un activo de larga vida; el de ingresos se consume en la operación diaria."
+  },
+  "exam": "Clasifica el gasto según su duración y su efecto en el balance, no según su monto.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de gasto de ingresos y de capital"
+  ]
+ },
+ {
+  "id": "g-gasto-de-ingresos",
+  "term": "Gasto de ingresos",
+  "en": "Revenue expenditure (OPEX)",
+  "def": "Desembolso para la operación diaria que se consume en el año: sueldos, alquiler, materias primas, servicios.",
+  "example": "Una librería paga S/ 3 500 de alquiler mensual.",
+  "confused": {
+   "with": "Gasto de capital",
+   "note": "El gasto de ingresos se agota en el periodo; el de capital queda como activo."
+  },
+  "exam": "Pide identificar el tipo de gasto: justifica con la vida útil del bien o servicio.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de gasto de ingresos y de capital"
+  ]
+ },
+ {
+  "id": "g-gestion",
+  "term": "Gestión",
+  "en": "Management",
+  "def": "Proceso de planificar, organizar, coordinar y controlar recursos para alcanzar los objetivos de la empresa.",
+  "example": "Un gerente asigna turnos, controla costos y revisa metas semanales.",
+  "confused": {
+   "with": "Liderazgo",
+   "note": "La gestión se ocupa de tareas y recursos; el liderazgo, de personas y visión."
+  },
+  "exam": "Úsala para describir funciones del gerente: planificar, organizar, controlar.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2",
+   "Clase RR. HH."
+  ]
+ },
+ {
+  "id": "g-gestion-del-cambio",
+  "term": "Gestión del cambio",
+  "en": "Change management",
+  "def": "Acciones para guiar a las personas en una transformación.",
+  "example": "Capacitar tras un nuevo sistema.",
+  "confused": {
+   "with": "Resistencia al cambio",
+   "note": "La gestión del cambio es la respuesta planificada para guiar a las personas; la resistencia es la oposición que enfrenta."
+  },
+  "exam": "Reduce la resistencia.",
+  "blocks": [
+   "P1-05",
+   "P3-04"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1",
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-globalizacion",
+  "term": "Globalización",
+  "en": "Globalisation",
+  "def": "Creciente integración de economías, mercados y culturas del mundo.",
+  "example": "Una marca vende en línea a clientes de decenas de países.",
+  "confused": {
+   "with": "Multinacional",
+   "note": "La globalización es el fenómeno; la multinacional es la empresa que opera en él."
+  },
+  "exam": "Relaciónala con competencia y oportunidades.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 74, 82–85"
+  ]
+ },
+ {
+  "id": "g-gobierno-corporativo",
+  "term": "Gobierno corporativo",
+  "en": "Corporate governance",
+  "def": "Sistema de reglas para dirigir y controlar la empresa con transparencia.",
+  "example": "Un directorio independiente supervisa.",
+  "confused": {
+   "with": "Gestión",
+   "note": "Gobierno controla a los directivos; la gestión opera."
+  },
+  "exam": "Relaciona con confianza de inversores.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-hipoteca",
+  "term": "Hipoteca",
+  "en": "Mortgage",
+  "def": "Préstamo a largo plazo garantizado por un inmueble, que el banco puede tomar si no se paga.",
+  "example": "Una fábrica obtiene un crédito de 15 años con su terreno como garantía.",
+  "confused": {
+   "with": "Préstamo",
+   "note": "La hipoteca tiene un bien como garantía; un préstamo puede no tenerla."
+  },
+  "exam": "Opción para inversiones grandes y de largo plazo en infraestructura.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "Unidad 1, p. 40",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-hito",
+  "term": "Hito",
+  "en": "Milestone",
+  "def": "Punto de control importante que marca el avance de un plan.",
+  "example": "Abrir la segunda planta en el año 3.",
+  "confused": {
+   "with": "Plazo",
+   "note": "El hito es un logro marcado; el plazo es un tiempo límite."
+  },
+  "exam": "Ayuda a secuenciar.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-impacto-ambiental",
+  "term": "Impacto ambiental",
+  "en": "Environmental impact",
+  "def": "Efecto de las actividades de la empresa sobre el entorno natural.",
+  "example": "Una curtiembre contamina un río.",
+  "confused": {
+   "with": "Impacto social",
+   "note": "El ambiental afecta a la naturaleza; el social, a las personas."
+  },
+  "exam": "Cita impactos positivos y negativos.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-impacto-social",
+  "term": "Impacto social",
+  "en": "Social impact",
+  "def": "Efecto de las actividades de la empresa en las personas y comunidades.",
+  "example": "Una empresa crea empleos locales.",
+  "confused": {
+   "with": "Impacto ambiental",
+   "note": "El social afecta a personas; el ambiental, a la naturaleza."
+  },
+  "exam": "Mide cuánto cambia la vida de los beneficiarios.",
+  "blocks": [
+   "P1-06",
+   "P3-05"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1",
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-indicador-clave-de-desempeno",
+  "term": "Indicador clave de desempeño (KPI)",
+  "en": "Key performance indicator",
+  "def": "Medida cuantificable que muestra el progreso hacia un objetivo.",
+  "example": "Número de familias atendidas por mes.",
+  "confused": {
+   "with": "Objetivo",
+   "note": "El KPI mide; el objetivo es la meta."
+  },
+  "exam": "Asigna un KPI a cada acción.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-ingresos-por-ventas",
+  "term": "Ingresos por ventas",
+  "en": "Sales revenue",
+  "def": "Dinero que se genera por vender bienes o servicios: precio por cantidad vendida.",
+  "example": "Se venden 500 mochilas a S/ 80 y los ingresos son S/ 40 000.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "Los ingresos son el total vendido; el beneficio es lo que queda tras restar los costos."
+  },
+  "exam": "Se calculan como precio por cantidad; no los confundas con utilidades.",
+  "blocks": [
+   "P1-01",
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de costos e ingresos"
+  ]
+ },
+ {
+  "id": "g-iniciativa-social",
+  "term": "Iniciativa social",
+  "en": "Social initiative",
+  "def": "Proyecto que busca resolver un problema social o ambiental, con o sin ganancia.",
+  "example": "Programa de reparto de cocinas eficientes.",
+  "confused": {
+   "with": "Empresa social",
+   "note": "La iniciativa es el proyecto; la empresa social es la forma organizativa."
+  },
+  "exam": "Define misión e impacto.",
+  "blocks": [
+   "P3-01",
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-innovacion",
+  "term": "Innovación",
+  "en": "Innovation",
+  "def": "Introducción de ideas, productos o métodos nuevos.",
+  "example": "Un servicio de entrega por drones.",
+  "confused": {
+   "with": "Extensión del producto",
+   "note": "La innovación crea algo nuevo; la extensión mejora lo existente."
+  },
+  "exam": "Puede dar ventaja pero es costosa.",
+  "blocks": [
+   "P1-03",
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing",
+   "Herramientas"
+  ]
+ },
+ {
+  "id": "g-integracion-horizontal",
+  "term": "Integración horizontal",
+  "en": "Horizontal integration",
+  "def": "Unión con una empresa que opera en la misma etapa de la cadena de producción y en el mismo sector.",
+  "example": "Dos fábricas de zapatos se fusionan.",
+  "confused": {
+   "with": "Integración vertical",
+   "note": "La horizontal une competidores de la misma etapa; la vertical une etapas distintas de la cadena."
+  },
+  "exam": "Reduce la competencia y aumenta cuota.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-integracion-vertical",
+  "term": "Integración vertical",
+  "en": "Vertical integration",
+  "def": "Adquirir empresas de otra etapa de la cadena: proveedores (hacia atrás) o distribuidores (hacia adelante).",
+  "example": "Una cadena de café compra una finca de grano.",
+  "confused": {
+   "with": "Integración horizontal",
+   "note": "La vertical une etapas distintas de la cadena (proveedor, distribuidor); la horizontal une empresas de la misma etapa."
+  },
+  "exam": "Asegura suministros pero exige más inversión.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 65, 75–81"
+  ]
+ },
+ {
+  "id": "g-interrogante",
+  "term": "Interrogante (Boston)",
+  "en": "Question mark",
+  "def": "Producto con baja cuota en un mercado de alto crecimiento: tiene potencial pero es incierto.",
+  "example": "Una nueva bebida energética en un segmento en auge.",
+  "confused": {
+   "with": "Perro",
+   "note": "El interrogante tiene potencial de crecimiento; el perro, no."
+  },
+  "exam": "Decide si invertir o abandonar.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 19–20",
+   "Unidad 4, pp. 52–55"
+  ]
+ },
+ {
+  "id": "g-investigacion-de-mercado",
+  "term": "Investigación de mercado",
+  "en": "Market research",
+  "def": "Recopilación y análisis de datos sobre clientes, competidores y mercado para decidir mejor.",
+  "example": "Una empresa encuesta a 300 consumidores antes de lanzar un yogur.",
+  "confused": {
+   "with": "Pronóstico",
+   "note": "La investigación recoge datos del mercado; el pronóstico estima lo que ocurrirá."
+  },
+  "exam": "Distingue datos primarios (propios) de secundarios (existentes).",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 31–37"
+  ]
+ },
+ {
+  "id": "g-investigacion-primaria",
+  "term": "Investigación primaria",
+  "en": "Primary research",
+  "def": "Datos nuevos recogidos directamente por la empresa mediante encuestas, entrevistas u observación.",
+  "example": "Una panadería hace una encuesta a sus clientes.",
+  "confused": {
+   "with": "Investigación secundaria",
+   "note": "La primaria se recoge para el problema; la secundaria ya existía."
+  },
+  "exam": "Más específica pero más costosa y lenta.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 31–37"
+  ]
+ },
+ {
+  "id": "g-investigacion-secundaria",
+  "term": "Investigación secundaria",
+  "en": "Secondary research",
+  "def": "Uso de información que ya existe: informes, estadísticas, publicaciones.",
+  "example": "Una cadena consulta un informe del sector.",
+  "confused": {
+   "with": "Investigación primaria",
+   "note": "La secundaria es más barata pero menos específica; la primaria se recoge a medida."
+  },
+  "exam": "Útil como primer paso exploratorio.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 31–37"
+  ]
+ },
+ {
+  "id": "g-jerarquia-de-necesidades-de-maslow",
+  "term": "Jerarquía de necesidades de Maslow",
+  "en": "Maslow’s hierarchy of needs",
+  "def": "Teoría que ordena las necesidades humanas en cinco niveles: fisiológicas, seguridad, sociales, estima y autorrealización.",
+  "example": "Una cooperativa ofrece salario estable (seguridad) y reconocimiento público (estima).",
+  "confused": {
+   "with": "Teoría de Herzberg",
+   "note": "Maslow clasifica necesidades de las personas; Herzberg separa lo que evita insatisfacción de lo que motiva."
+  },
+  "exam": "Identifica el nivel cubierto o carente y propón medidas de motivación coherentes.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-las-7p-del-marketing-de-servicios",
+  "term": "Las 7P del marketing de servicios",
+  "en": "7Ps",
+  "def": "Ampliación de las 4P que agrega personas, procesos y evidencia física para servicios.",
+  "example": "Una clínica cuida el trato del personal, la rapidez de la atención y la limpieza.",
+  "confused": {
+   "with": "Las 4P",
+   "note": "Las 7P añaden tres elementos propios de los servicios; las 4P bastan para bienes."
+  },
+  "exam": "Aplícalas a servicios (hoteles, clínicas, escuelas).",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–46, 81–83",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-liderazgo",
+  "term": "Liderazgo",
+  "en": "Leadership",
+  "def": "Capacidad de influir en las personas e inspirarlas para que trabajen hacia una visión o meta común.",
+  "example": "Una directora convence a su equipo de lanzar un nuevo servicio con una meta clara.",
+  "confused": {
+   "with": "Gestión",
+   "note": "El liderazgo inspira y marca dirección; la gestión planifica, organiza y controla recursos."
+  },
+  "exam": "Distingue liderazgo de gestión antes de analizar un estilo.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 25–33",
+   "Clase RR. HH. 2.3"
+  ]
+ },
+ {
+  "id": "g-liderazgo-en-costos",
+  "term": "Liderazgo en costos",
+  "en": "Cost leadership",
+  "def": "Estrategia genérica de Porter: ser el productor de menor costo en un mercado amplio para ofrecer precios bajos.",
+  "example": "Una tienda de ropa básica con grandes volúmenes y márgenes pequeños.",
+  "confused": {
+   "with": "Diferenciación",
+   "note": "El liderazgo en costos compite por precio; la diferenciación, por singularidad."
+  },
+  "exam": "Requiere economías de escala.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Herramientas, pp. 26–27 (solo NS)",
+   "Unidad 4, p. 20 y siguientes (solo NS)"
+  ]
+ },
+ {
+  "id": "g-liquidez",
+  "term": "Liquidez",
+  "en": "Liquidity",
+  "def": "Capacidad de la empresa para pagar sus deudas a corto plazo con el efectivo y los activos fáciles de convertir en efectivo.",
+  "example": "Una librería con poco efectivo no puede pagar a su proveedor en la fecha pactada.",
+  "confused": {
+   "with": "Rentabilidad",
+   "note": "La liquidez mide si se puede pagar ahora; la rentabilidad, si se gana dinero con el tiempo."
+  },
+  "exam": "Una empresa rentable puede quebrar por falta de liquidez: es un argumento clásico.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-mapa-de-partes-interesadas",
+  "term": "Mapa de partes interesadas",
+  "en": "Stakeholder mapping",
+  "def": "Herramienta que ubica a los grupos según su interés e influencia para decidir cómo gestionarlos.",
+  "example": "Una empresa clasifica a sus proveedores clave.",
+  "confused": {
+   "with": "Análisis FODA",
+   "note": "El mapa se centra en grupos; el FODA, en factores."
+  },
+  "exam": "Alta influencia y alto interés exigen atención estrecha.",
+  "blocks": [
+   "P1-06",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-marca",
+  "term": "Marca",
+  "en": "Brand",
+  "def": "Nombre, símbolo o diseño que identifica a un producto y lo diferencia de otros.",
+  "example": "Una marca de zapatillas con un logotipo reconocible.",
+  "confused": {
+   "with": "Producto",
+   "note": "La marca es el nombre y la identidad que distinguen al producto; el producto es el bien o servicio en sí."
+  },
+  "exam": "Una marca fuerte permite cobrar precios más altos y fidelizar.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-margen-de-seguridad",
+  "term": "Margen de seguridad",
+  "en": "Margin of safety",
+  "def": "Diferencia entre las ventas reales o previstas y el punto de equilibrio.",
+  "example": "Si el equilibrio es de 1 000 vasos y se venden 1 300, el margen es de 300 vasos.",
+  "confused": {
+   "with": "Margen de beneficio",
+   "note": "El margen de seguridad mide cuánto pueden caer las ventas antes de perder; el margen de beneficio mide ganancia sobre ventas."
+  },
+  "exam": "Se calcula como ventas previstas menos punto de equilibrio.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de costos e ingresos"
+  ]
+ },
+ {
+  "id": "g-marketing",
+  "term": "Marketing",
+  "en": "Marketing",
+  "def": "Proceso de identificar, anticipar y satisfacer las necesidades de los clientes de forma rentable.",
+  "example": "Una marca de mochilas escolares descubre que los estudiantes quieren espacio para laptops y las diseña.",
+  "confused": {
+   "with": "Ventas",
+   "note": "El marketing estudia necesidades y crea valor; las ventas son la transacción final."
+  },
+  "exam": "Úsalo para conectar decisiones de producto, precio, plaza y promoción con las necesidades del cliente.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-marketing-digital",
+  "term": "Marketing digital",
+  "en": "Digital marketing",
+  "def": "Promoción de productos mediante canales en línea: redes sociales, correo, buscadores.",
+  "example": "Una tienda anuncia en redes sociales con segmentación por edad.",
+  "confused": {
+   "with": "Publicidad tradicional",
+   "note": "El digital permite medir y segmentar con detalle; el tradicional llega a públicos amplios."
+  },
+  "exam": "Analiza alcance, costo y ajuste al mercado objetivo.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-marketing-internacional",
+  "term": "Marketing internacional",
+  "en": "International marketing",
+  "def": "Aplicación del marketing en mercados de otros países, adaptando la mezcla a cada cultura y ley.",
+  "example": "Un fabricante de cereales ajusta sabores para el mercado asiático.",
+  "confused": {
+   "with": "Marketing local",
+   "note": "El internacional debe decidir si estandariza o adapta la mezcla a culturas, leyes y gustos distintos; el local opera en un solo entorno."
+  },
+  "exam": "Menciona estandarizar frente a adaptar la mezcla.",
+  "blocks": [
+   "P1-03",
+   "P1-05"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 4, p. 90 y siguientes (solo NS)",
+   "Pronósticos y marketing internacional (clase, NS)"
+  ]
+ },
+ {
+  "id": "g-matriz-de-ansoff",
+  "term": "Matriz de Ansoff",
+  "en": "Ansoff matrix",
+  "def": "Herramienta que combina productos y mercados, nuevos o existentes, para definir cuatro estrategias de crecimiento.",
+  "example": "Una marca de lácteos decide si vender yogures nuevos a clientes actuales o a nuevos países.",
+  "confused": {
+   "with": "Matriz de Boston",
+   "note": "Ansoff plantea rutas de crecimiento; Boston clasifica productos según cuota y crecimiento."
+  },
+  "exam": "Elige la casilla, justifica con riesgo y evidencia.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "g-matriz-de-boston",
+  "term": "Matriz de Boston",
+  "en": "BCG matrix",
+  "def": "Herramienta que clasifica los productos según su cuota de mercado relativa y el crecimiento del mercado en estrellas, vacas lecheras, interrogantes y perros.",
+  "example": "Una empresa revisa qué línea de producto financiar.",
+  "confused": {
+   "with": "Ciclo de vida del producto",
+   "note": "La matriz compara productos de la cartera; el ciclo describe la evolución de uno solo."
+  },
+  "exam": "Úsala para repartir recursos entre productos.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 19–20",
+   "Unidad 4, pp. 52–55"
+  ]
+ },
+ {
+  "id": "g-mercado-masivo",
+  "term": "Mercado masivo",
+  "en": "Mass market",
+  "def": "Mercado amplio al que se ofrece un producto estándar a un gran número de clientes.",
+  "example": "Un jabón de uso diario vendido en todos los supermercados.",
+  "confused": {
+   "with": "Nicho de mercado",
+   "note": "El masivo busca volumen con un mismo producto; el nicho, especialización."
+  },
+  "exam": "Permite economías de escala pero enfrenta mucha competencia.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 8–13, 19",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-mercado-objetivo",
+  "term": "Mercado objetivo",
+  "en": "Target market",
+  "def": "Grupo específico de clientes al que la empresa dirige su producto y su mezcla de marketing.",
+  "example": "Un gimnasio se dirige a mujeres de 25 a 40 años que trabajan en oficinas.",
+  "confused": {
+   "with": "Mercado total",
+   "note": "El mercado objetivo es la parte elegida; el mercado total incluye a todos los compradores posibles."
+  },
+  "exam": "Define el público antes de elegir precio o promoción.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 8–13, 19",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-mezcla-de-marketing",
+  "term": "Mezcla de marketing",
+  "en": "Marketing mix",
+  "def": "Conjunto de decisiones sobre producto, precio, plaza y promoción (4P) que una empresa combina para llegar a su mercado objetivo.",
+  "example": "Una cafetería de especialidad combina grano local, precio alto, ubicación céntrica y promoción en redes.",
+  "confused": {
+   "with": "Plan de marketing",
+   "note": "La mezcla son las cuatro decisiones tácticas; el plan de marketing es el documento completo con objetivos y presupuesto."
+  },
+  "exam": "Debe ser coherente con el mercado objetivo.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-microfinanzas",
+  "term": "Microfinanzas",
+  "en": "Microfinance",
+  "def": "Servicios financieros, como pequeños préstamos, dirigidos a personas o microempresas con bajos ingresos que no acceden a la banca tradicional.",
+  "example": "Una tejedora pide S/ 2 000 para comprar lana.",
+  "confused": {
+   "with": "Préstamo bancario",
+   "note": "Las microfinanzas usan montos pequeños y requisitos flexibles; la banca tradicional pide garantías mayores."
+  },
+  "exam": "Vincúlalo con empresas sociales y con iniciativas para reducir la pobreza.",
+  "blocks": [
+   "P1-01",
+   "P3-02"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-mision",
+  "term": "Misión",
+  "en": "Mission statement",
+  "def": "Declaración del propósito de la organización: qué hace, para quién y por qué.",
+  "example": "«Llevar agua limpia a comunidades rurales».",
+  "confused": {
+   "with": "Visión",
+   "note": "La misión es el propósito presente; la visión, el futuro deseado."
+  },
+  "exam": "Alinea el plan con la misión.",
+  "blocks": [
+   "P3-01",
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-mitigacion-del-riesgo",
+  "term": "Mitigación del riesgo",
+  "en": "Risk mitigation",
+  "def": "Medidas para reducir la probabilidad o el impacto de un riesgo.",
+  "example": "Contratar a dos proveedores.",
+  "confused": {
+   "with": "Plan de contingencia",
+   "note": "La mitigación actúa antes, para reducir la probabilidad o el impacto; la contingencia es la respuesta si el riesgo ocurre."
+  },
+  "exam": "Acompaña cada riesgo con una medida.",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-motivacion",
+  "term": "Motivación",
+  "en": "Motivation",
+  "def": "Fuerza interna o externa que impulsa a las personas a esforzarse por lograr un objetivo.",
+  "example": "Una vendedora se esfuerza más porque su equipo reconoce su trabajo.",
+  "confused": {
+   "with": "Satisfacción laboral",
+   "note": "La motivación empuja a actuar; la satisfacción es el sentimiento sobre el trabajo ya realizado."
+  },
+  "exam": "Relaciona la motivación con productividad, ausentismo y rotación.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–40",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-multinacional",
+  "term": "Multinacional",
+  "en": "Multinational company (MNC)",
+  "def": "Empresa que opera y produce o vende en varios países.",
+  "example": "Una marca de electrodomésticos con fábricas en tres continentes.",
+  "confused": {
+   "with": "Empresa exportadora",
+   "note": "La multinacional produce en varios países; la exportadora produce en uno y vende fuera."
+  },
+  "exam": "Ventajas: escala y mercados; riesgos: cultura y política.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 74, 82–85"
+  ]
+ },
+ {
+  "id": "g-necesidad-humana",
+  "term": "Necesidad humana",
+  "en": "Human need",
+  "def": "Carencia básica de las personas, física o psicológica, que debe cubrirse para vivir con bienestar.",
+  "example": "Una familia sin acceso a agua potable.",
+  "confused": {
+   "with": "Deseo",
+   "note": "La necesidad es básica; el deseo es una preferencia."
+  },
+  "exam": "Identifícala con una teoría, como Maslow.",
+  "blocks": [
+   "P3-01"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-necesidades-de-estima",
+  "term": "Necesidades de estima",
+  "en": "Esteem needs",
+  "def": "Cuarto nivel de Maslow: reconocimiento, respeto, prestigio y confianza en uno mismo.",
+  "example": "Una empresa nombra a su mejor técnico «empleado del año».",
+  "confused": {
+   "with": "Autorrealización",
+   "note": "La estima depende del reconocimiento de otros; la autorrealización, del crecimiento personal."
+  },
+  "exam": "Se cubren con ascensos, premios y reconocimiento público.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-necesidades-de-seguridad",
+  "term": "Necesidades de seguridad",
+  "en": "Safety needs",
+  "def": "Segundo nivel de Maslow: estabilidad, protección, empleo seguro y condiciones laborales saludables.",
+  "example": "Un contrato indefinido y un seguro de salud dan tranquilidad a los empleados.",
+  "confused": {
+   "with": "Necesidades sociales",
+   "note": "La seguridad protege frente a riesgos; las sociales buscan pertenecer."
+  },
+  "exam": "Se cubren con contratos estables, seguridad en el puesto y seguros.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-necesidades-fisiologicas",
+  "term": "Necesidades fisiológicas",
+  "en": "Physiological needs",
+  "def": "Primer nivel de Maslow: necesidades básicas para sobrevivir, como alimento, agua y descanso.",
+  "example": "Un trabajador agrícola necesita un salario que cubra comida y vivienda.",
+  "confused": {
+   "with": "Necesidades de seguridad",
+   "note": "Las fisiológicas son supervivencia inmediata; las de seguridad son estabilidad y protección."
+  },
+  "exam": "En el trabajo: salario suficiente, pausas y condiciones básicas.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-necesidades-sociales",
+  "term": "Necesidades sociales",
+  "en": "Social needs",
+  "def": "Tercer nivel de Maslow: pertenencia, amistad y vínculos con otros.",
+  "example": "Un equipo de ventas hace actividades de integración cada mes.",
+  "confused": {
+   "with": "Necesidades de estima",
+   "note": "Las sociales buscan pertenencia; las de estima, reconocimiento y respeto."
+  },
+  "exam": "Se cubren con trabajo en equipo, buen clima y espacios de convivencia.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-nicho-de-mercado",
+  "term": "Nicho de mercado",
+  "en": "Niche market",
+  "def": "Segmento pequeño y especializado con necesidades específicas poco atendidas por las grandes empresas.",
+  "example": "Una marca de ropa para ciclistas urbanos con prendas reflectantes.",
+  "confused": {
+   "with": "Mercado masivo",
+   "note": "El nicho es pequeño y especializado; el masivo busca a la mayoría con un mismo producto."
+  },
+  "exam": "Ventaja: menos competencia; riesgo: demanda limitada.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 8–13, 19",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-objetivo-smart",
+  "term": "Objetivo SMART",
+  "en": "SMART objective",
+  "def": "Objetivo específico, medible, alcanzable, relevante y con plazo.",
+  "example": "Aumentar ventas 15 % en 12 meses.",
+  "confused": {
+   "with": "Meta vaga",
+   "note": "SMART se puede evaluar; la vaga no."
+  },
+  "exam": "Úsalo en cada fase.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-objetivos-empresariales",
+  "term": "Objetivos empresariales",
+  "en": "Business objectives",
+  "def": "Metas medibles que la empresa busca lograr.",
+  "example": "Aumentar la cuota al 15 %.",
+  "confused": {
+   "with": "Misión",
+   "note": "Objetivos son medibles; la misión es general."
+  },
+  "exam": "Dirigen las decisiones.",
+  "blocks": [
+   "P1-04",
+   "P3-04"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Herramientas",
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-oportunidades",
+  "term": "Oportunidades",
+  "en": "Opportunities",
+  "def": "Factores externos favorables que la empresa puede aprovechar.",
+  "example": "Un nuevo tratado reduce aranceles para exportar.",
+  "confused": {
+   "with": "Fortalezas",
+   "note": "Las oportunidades están fuera de la empresa; las fortalezas, dentro."
+  },
+  "exam": "Relaciónalas con fortalezas para diseñar estrategias.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 2, 12",
+   "Unidad 1, pp. 54–58"
+  ]
+ },
+ {
+  "id": "g-organigrama",
+  "term": "Organigrama",
+  "en": "Organisational chart",
+  "def": "Diagrama que muestra la jerarquía y las líneas de autoridad de la empresa.",
+  "example": "Dirección, jefes de área y empleados.",
+  "confused": {
+   "with": "Cadena de mando",
+   "note": "El organigrama es el diagrama; la cadena de mando, la línea de autoridad."
+  },
+  "exam": "Describe estructuras jerárquicas.",
+  "blocks": [
+   "P1-02",
+   "P3-02"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 16–19",
+   "Clase RR. HH. 2.2"
+  ]
+ },
+ {
+  "id": "g-organizacion-sin-fines-de-lucro",
+  "term": "Organización sin fines de lucro",
+  "en": "Non-profit organisation",
+  "def": "Organización que reinvierte sus excedentes en su misión social.",
+  "example": "Una ONG que ofrece clases a niños.",
+  "confused": {
+   "with": "Empresa social",
+   "note": "La ONG depende de donaciones; la empresa social vende."
+  },
+  "exam": "Finanzas: donaciones y subvenciones.",
+  "blocks": [
+   "P1-06",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 19, 35–38, 64"
+  ]
+ },
+ {
+  "id": "g-pago-a-destajo",
+  "term": "Pago a destajo",
+  "en": "Piece rate",
+  "def": "Sistema de pago según la cantidad de unidades producidas.",
+  "example": "Una costurera cobra S/ 3 por cada prenda terminada.",
+  "confused": {
+   "with": "Salario por tiempo",
+   "note": "El destajo paga por unidad producida; el salario por tiempo, por horas trabajadas."
+  },
+  "exam": "Ventaja: incentiva la productividad; desventaja: puede bajar la calidad.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 49–50, 54",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-partes-interesadas",
+  "term": "Partes interesadas",
+  "en": "Stakeholders",
+  "def": "Personas o grupos que afectan o son afectados por las decisiones de la empresa: dueños, empleados, clientes, proveedores, comunidad.",
+  "example": "Una nueva fábrica afecta a vecinos, trabajadores y proveedores.",
+  "confused": {
+   "with": "Accionistas",
+   "note": "Las partes interesadas son todos los afectados; los accionistas son solo los dueños."
+  },
+  "exam": "Identifica quién es afectado y cómo.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-partes-interesadas-externas",
+  "term": "Partes interesadas externas",
+  "en": "External stakeholders",
+  "def": "Grupos fuera de la organización: clientes, proveedores, gobierno, comunidad.",
+  "example": "Los vecinos de una planta.",
+  "confused": {
+   "with": "Partes interesadas internas",
+   "note": "Las externas están fuera pero influyen."
+  },
+  "exam": "Piden calidad, precios justos y cumplimiento legal.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-partes-interesadas-internas",
+  "term": "Partes interesadas internas",
+  "en": "Internal stakeholders",
+  "def": "Grupos dentro de la organización: dueños, directivos y empleados.",
+  "example": "Los empleados de una fábrica.",
+  "confused": {
+   "with": "Partes interesadas externas",
+   "note": "Las internas pertenecen a la empresa; las externas, no."
+  },
+  "exam": "Priorizan salario, seguridad y beneficios.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+  ]
+ },
+ {
+  "id": "g-penetracion-de-mercado",
+  "term": "Penetración de mercado",
+  "en": "Market penetration",
+  "def": "Estrategia de Ansoff: vender más productos existentes en mercados existentes.",
+  "example": "Un supermercado aumenta sus ofertas para vender más a sus clientes actuales.",
+  "confused": {
+   "with": "Desarrollo de mercado",
+   "note": "La penetración mantiene producto y mercado; el desarrollo de mercado busca nuevos clientes."
+  },
+  "exam": "Es la estrategia de menor riesgo.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, p. 6",
+   "Unidad 1, p. 56",
+   "Unidad 4, pp. 77–78, 85"
+  ]
+ },
+ {
+  "id": "g-perro",
+  "term": "Perro (Boston)",
+  "en": "Dog",
+  "def": "Producto con baja cuota en un mercado de bajo crecimiento, con poca rentabilidad.",
+  "example": "Un modelo de reproductor MP3 casi sin ventas.",
+  "confused": {
+   "with": "Interrogante (Boston)",
+   "note": "El perro está en un mercado sin crecimiento; el interrogante tiene potencial."
+  },
+  "exam": "Suele plantearse su retiro o venta.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 19–20",
+   "Unidad 4, pp. 52–55"
+  ]
+ },
+ {
+  "id": "g-personas",
+  "term": "Personas (7P)",
+  "en": "People",
+  "def": "Elemento de las 7P: quienes entregan el servicio y su trato con los clientes.",
+  "example": "Camareros formados para atender con amabilidad.",
+  "confused": {
+   "with": "Procesos",
+   "note": "Personas es quién atiende; procesos es cómo se organiza la atención."
+  },
+  "exam": "Relaciónalo con la capacitación y la motivación.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–46, 81–83",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-plan-de-accion",
+  "term": "Plan de acción",
+  "en": "Action plan",
+  "def": "Conjunto organizado de acciones, plazos, responsables y recursos para alcanzar un objetivo.",
+  "example": "Un plan a cinco años con fases anuales.",
+  "confused": {
+   "with": "Estrategia",
+   "note": "El plan detalla qué, cuándo y quién; la estrategia define la orientación."
+  },
+  "exam": "Secuencia y justifica.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-plan-de-contingencia",
+  "term": "Plan de contingencia",
+  "en": "Contingency plan",
+  "def": "Acciones previstas para responder si ocurre un evento adverso.",
+  "example": "Reserva de efectivo para tres meses.",
+  "confused": {
+   "with": "Mitigación del riesgo",
+   "note": "La contingencia es la respuesta prevista si el riesgo ya ocurrió; la mitigación actúa antes para reducir su probabilidad o impacto."
+  },
+  "exam": "Muestra anticipación.",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-plan-de-marketing",
+  "term": "Plan de marketing",
+  "en": "Marketing plan",
+  "def": "Documento que fija objetivos de marketing, mercado objetivo, mezcla, presupuesto y control de resultados.",
+  "example": "Una cadena de cafés planifica su lanzamiento en una nueva ciudad.",
+  "confused": {
+   "with": "Mezcla de marketing",
+   "note": "El plan es el documento global; la mezcla son sus cuatro decisiones tácticas."
+  },
+  "exam": "Incluye análisis de la situación, objetivos, estrategia, acciones y control.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-plaza",
+  "term": "Plaza (distribución)",
+  "en": "Place",
+  "def": "Canales y lugares por los que el producto llega al cliente: tiendas, internet, distribuidores.",
+  "example": "Una marca de ropa vende en tienda propia y en su sitio web.",
+  "confused": {
+   "with": "Promoción",
+   "note": "La plaza se ocupa de dónde y cómo se compra; la promoción, de cómo se comunica."
+  },
+  "exam": "Elige canales según el mercado objetivo y el tipo de producto.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-precio",
+  "term": "Precio",
+  "en": "Price",
+  "def": "Cantidad de dinero que el cliente paga por un producto o servicio.",
+  "example": "Un auricular se vende a S/ 199.",
+  "confused": {
+   "with": "Valor",
+   "note": "El precio es lo que se paga; el valor es lo que el cliente percibe que recibe."
+  },
+  "exam": "Justifica el nivel de precio con costos, competencia y percepción del cliente.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-prestamo",
+  "term": "Préstamo",
+  "en": "Loan",
+  "def": "Cantidad de dinero que un banco u otra entidad entrega a la empresa y que esta devuelve en cuotas con intereses.",
+  "example": "Una ferretería recibe S/ 60 000 a cinco años para comprar mercadería.",
+  "confused": {
+   "with": "Sobregiro",
+   "note": "El préstamo tiene monto y plazo definidos y se devuelve en cuotas; el sobregiro es un límite flexible de corto plazo con intereses altos."
+  },
+  "exam": "Evalúa la carga de intereses frente a la capacidad de pago.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-presupuesto",
+  "term": "Presupuesto",
+  "en": "Budget",
+  "def": "Plan financiero que fija ingresos y gastos previstos.",
+  "example": "Presupuesto anual de marketing.",
+  "confused": {
+   "with": "Pronóstico de ventas",
+   "note": "El presupuesto es un plan; el pronóstico, una estimación."
+  },
+  "exam": "Sirve para controlar.",
+  "blocks": [
+   "P1-01",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-prevision-de-flujo-de-caja",
+  "term": "Previsión de flujo de caja",
+  "en": "Cash flow forecast",
+  "def": "Estimación por periodos de las entradas, salidas y saldos de efectivo que tendrá la empresa en el futuro.",
+  "example": "Una heladería proyecta sus seis meses de verano.",
+  "confused": {
+   "with": "Presupuesto",
+   "note": "La previsión de flujo muestra solo dinero y su momento; el presupuesto es un plan de ingresos y gastos más amplio."
+  },
+  "exam": "Úsala para anticipar déficits y decidir cómo financiarlos.",
+  "blocks": [
+   "P1-01",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-procesos",
+  "term": "Procesos (7P)",
+  "en": "Process",
+  "def": "Elemento de las 7P: pasos y sistemas con que se presta el servicio.",
+  "example": "Una app de reservas que confirma la cita en dos minutos.",
+  "confused": {
+   "with": "Personas",
+   "note": "Procesos es el sistema; personas, el trato humano."
+  },
+  "exam": "Úsalo para evaluar rapidez y calidad del servicio.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 45–46, 81–83",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-productividad-laboral",
+  "term": "Productividad laboral",
+  "en": "Labour productivity",
+  "def": "Cantidad producida por trabajador en un periodo.",
+  "example": "Un taller de 10 personas produce 2 000 piezas al mes: 200 por trabajador.",
+  "confused": {
+   "with": "Producción",
+   "note": "La productividad mide eficiencia; la producción solo mide cantidad total."
+  },
+  "exam": "Fórmula: producción total ÷ número de trabajadores.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2",
+   "Clase RR. HH."
+  ]
+ },
+ {
+  "id": "g-producto",
+  "term": "Producto",
+  "en": "Product",
+  "def": "Bien o servicio que satisface una necesidad, con sus características, marca, envase y calidad.",
+  "example": "Una cadena de panaderías lanza un pan integral sin azúcar.",
+  "confused": {
+   "with": "Marca",
+   "note": "El producto es lo que se ofrece; la marca es el nombre e identidad que lo distingue."
+  },
+  "exam": "Primera P: se analiza diseño, calidad, marca y ciclo de vida.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-promocion",
+  "term": "Promoción",
+  "en": "Promotion",
+  "def": "Actividades para comunicar el producto e incentivar su compra: publicidad, ofertas, relaciones públicas.",
+  "example": "Una heladería regala una bola a quien trae a un amigo.",
+  "confused": {
+   "with": "Publicidad",
+   "note": "La promoción es el conjunto de herramientas; la publicidad es solo una de ellas."
+  },
+  "exam": "Relaciónala con el mercado objetivo y el presupuesto.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 14, 39, 45–54",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-promocion-de-ventas",
+  "term": "Promoción de ventas",
+  "en": "Sales promotion",
+  "def": "Incentivos de corto plazo para estimular compras: descuentos, cupones, muestras, 2x1.",
+  "example": "Una tienda ofrece 20 % de descuento en el fin de semana.",
+  "confused": {
+   "with": "Publicidad",
+   "note": "La promoción de ventas busca resultados inmediatos; la publicidad construye imagen y conocimiento."
+  },
+  "exam": "Útil para lanzar o liquidar, pero puede dañar la imagen si se abusa.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-pronostico-de-ventas",
+  "term": "Pronóstico de ventas",
+  "en": "Sales forecast",
+  "def": "Estimación de las ventas futuras a partir de datos pasados y del mercado.",
+  "example": "Una tienda calcula que sus ventas de diciembre subirán un 30 %.",
+  "confused": {
+   "with": "Presupuesto",
+   "note": "El pronóstico estima la demanda; el presupuesto fija montos que se desea gastar o ganar."
+  },
+  "exam": "Úsalo con cautela: depende de datos y supuestos.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 4, pp. 24–28 (solo NS)",
+   "Pronósticos y marketing internacional (clase, NS)"
+  ]
+ },
+ {
+  "id": "g-publicidad",
+  "term": "Publicidad",
+  "en": "Advertising",
+  "def": "Comunicación pagada para dar a conocer un producto a un público amplio.",
+  "example": "Anuncios en radio para un nuevo detergente.",
+  "confused": {
+   "with": "Relaciones públicas",
+   "note": "La publicidad se paga y controla; las relaciones públicas buscan buena imagen sin pago directo por mensaje."
+  },
+  "exam": "Evalúa su alcance frente a su costo.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-punto-de-equilibrio",
+  "term": "Punto de equilibrio",
+  "en": "Break-even point",
+  "def": "Nivel de ventas en que los ingresos igualan los costos totales y no hay ganancia ni pérdida.",
+  "example": "Un puesto de jugos con S/ 3 000 de costos fijos y un margen de S/ 3 por vaso necesita vender 1 000 vasos.",
+  "confused": {
+   "with": "Meta de ventas",
+   "note": "El punto de equilibrio es el mínimo para no perder; la meta es lo que se desea lograr."
+  },
+  "exam": "Cálculo estándar: costos fijos divididos entre el margen por unidad.",
+  "blocks": [
+   "P1-01",
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Clase de costos e ingresos"
+  ]
+ },
+ {
+  "id": "g-reclutamiento-y-seleccion",
+  "term": "Reclutamiento y selección",
+  "en": "Recruitment and selection",
+  "def": "Proceso de atraer candidatos y elegir al más adecuado.",
+  "example": "Anuncios y entrevistas.",
+  "confused": {
+   "with": "Capacitación",
+   "note": "El reclutamiento incorpora; la capacitación forma."
+  },
+  "exam": "Tema de recursos humanos.",
+  "blocks": [
+   "P3-02"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-recurso",
+  "term": "Recurso (caso Prueba 3)",
+  "en": "Resource",
+  "def": "Documento del caso, como un correo o informe, con información útil.",
+  "example": "R2: informe financiero.",
+  "confused": {
+   "with": "Fuente externa",
+   "note": "El recurso está en el caso; la fuente externa no."
+  },
+  "exam": "Cítalo como R1, R2…",
+  "blocks": [
+   "P3-02",
+   "P3-03"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Herramientas"
+  ]
+ },
+ {
+  "id": "g-relacion-causa-efecto",
+  "term": "Relación causa-efecto",
+  "en": "Cause and effect",
+  "def": "Vínculo en que un hecho provoca otro.",
+  "example": "Salarios bajos causan rotación alta.",
+  "confused": {
+   "with": "Correlación",
+   "note": "Causa produce efecto; correlación solo coexiste."
+  },
+  "exam": "Usa la cadena «esto provoca… lo cual…».",
+  "blocks": [
+   "P3-02",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-relacion-entre-areas-funcionales",
+  "term": "Relación entre áreas funcionales",
+  "en": "Interrelationship of functions",
+  "def": "Vínculo entre finanzas, marketing, RR. HH. y operaciones.",
+  "example": "Más ventas exigen más producción.",
+  "confused": {
+   "with": "Área funcional",
+   "note": "Un área funcional (finanzas, marketing, RR. HH., operaciones) se analiza por separado; la relación explica cómo una decisión en un área afecta a las otras."
+  },
+  "exam": "Criterio C premia estas relaciones.",
+  "blocks": [
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-reputacion-corporativa",
+  "term": "Reputación corporativa",
+  "en": "Corporate reputation",
+  "def": "Imagen que tienen las partes interesadas de la empresa.",
+  "example": "Una marca evita escándalos de calidad.",
+  "confused": {
+   "with": "Marca",
+   "note": "La reputación es una percepción; la marca es una identidad."
+  },
+  "exam": "La RSE mejora la reputación.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-reservas-de-efectivo",
+  "term": "Reservas de efectivo",
+  "en": "Cash reserves",
+  "def": "Dinero que la empresa guarda para imprevistos o futuras inversiones.",
+  "example": "Un hotel mantiene el equivalente a tres meses de gastos como reserva.",
+  "confused": {
+   "with": "Beneficio retenido",
+   "note": "La reserva es efectivo disponible; el beneficio retenido puede estar ya reinvertido en activos."
+  },
+  "exam": "Úsalo para justificar la capacidad de resistir un periodo de ventas bajas.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-resistencia-al-cambio",
+  "term": "Resistencia al cambio",
+  "en": "Resistance to change",
+  "def": "Oposición de los empleados a cambios por miedo o incertidumbre.",
+  "example": "El personal rechaza el nuevo horario.",
+  "confused": {
+   "with": "Gestión del cambio",
+   "note": "La resistencia es el problema; la gestión, la respuesta."
+  },
+  "exam": "Se reduce con comunicación.",
+  "blocks": [
+   "P1-05",
+   "P3-02"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1",
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-responsabilidad-social-empresarial",
+  "term": "Responsabilidad social empresarial (RSE)",
+  "en": "Corporate social responsibility (CSR)",
+  "def": "Compromiso voluntario de la empresa de actuar de modo responsable con la sociedad y el ambiente.",
+  "example": "Una cervecería ahorra agua y apoya a la comunidad.",
+  "confused": {
+   "with": "Filantropía",
+   "note": "La RSE integra lo social en la actividad; la filantropía son donaciones."
+  },
+  "exam": "Evalúa costos y beneficios.",
+  "blocks": [
+   "P1-06"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 50–53, 58"
+  ]
+ },
+ {
+  "id": "g-riesgo",
+  "term": "Riesgo",
+  "en": "Risk",
+  "def": "Posibilidad de que un hecho incierto perjudique el logro de objetivos.",
+  "example": "Una subida del costo del plástico.",
+  "confused": {
+   "with": "Incertidumbre",
+   "note": "El riesgo se puede estimar; la incertidumbre no."
+  },
+  "exam": "Identifica riesgos y mitigaciones.",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-rotacion-de-personal",
+  "term": "Rotación de personal",
+  "en": "Labour turnover",
+  "def": "Porcentaje de empleados que dejan la empresa en un periodo.",
+  "example": "De 50 empleados, 10 renuncian: la rotación es del 20 %.",
+  "confused": {
+   "with": "Ausentismo",
+   "note": "La rotación es la salida definitiva del personal; el ausentismo, faltar al trabajo."
+  },
+  "exam": "Fórmula: empleados que se van ÷ promedio de empleados × 100.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 41–42",
+   "Clase RR. HH. 2.1"
+  ]
+ },
+ {
+  "id": "g-salario-por-tiempo",
+  "term": "Salario por tiempo",
+  "en": "Time rate",
+  "def": "Pago calculado según las horas trabajadas.",
+  "example": "Un guardia cobra S/ 12 por hora.",
+  "confused": {
+   "with": "Pago a destajo",
+   "note": "El salario por tiempo no depende de la producción; el destajo sí."
+  },
+  "exam": "Da estabilidad al empleado, pero no premia la productividad.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 49–50, 54",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-saldo-final",
+  "term": "Saldo final",
+  "en": "Closing balance",
+  "def": "Efectivo con que termina un periodo: saldo inicial más flujo neto.",
+  "example": "Con S/ 5 000 iniciales y un flujo neto de S/ 4 000, termina con S/ 9 000.",
+  "confused": {
+   "with": "Flujo neto de caja",
+   "note": "El saldo final incluye el efectivo previo; el flujo neto no."
+  },
+  "exam": "Calcúlalo así: saldo inicial + flujo neto = saldo final.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-saldo-inicial",
+  "term": "Saldo inicial",
+  "en": "Opening balance",
+  "def": "Cantidad de efectivo con que comienza un periodo; coincide con el saldo final del periodo anterior.",
+  "example": "Una óptica inicia abril con S/ 5 000 en caja.",
+  "confused": {
+   "with": "Saldo final",
+   "note": "El saldo inicial abre el periodo; el saldo final lo cierra."
+  },
+  "exam": "En una tabla, el saldo inicial de un mes es el saldo final del anterior.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-salidas-de-efectivo",
+  "term": "Salidas de efectivo",
+  "en": "Cash outflows",
+  "def": "Dinero que paga la empresa: sueldos, proveedores, alquileres, impuestos y devolución de préstamos.",
+  "example": "Un restaurante paga S/ 9 000 en insumos.",
+  "confused": {
+   "with": "Costos",
+   "note": "Las salidas son pagos efectivamente hechos; el costo puede registrarse antes de pagarse."
+  },
+  "exam": "Revísalas para detectar en qué mes la empresa pierde liquidez.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-satisfaccion-del-cliente",
+  "term": "Satisfacción del cliente",
+  "en": "Customer satisfaction",
+  "def": "Grado en que la experiencia cumple las expectativas.",
+  "example": "Una encuesta con 90 % de satisfechos.",
+  "confused": {
+   "with": "Fidelización de clientes",
+   "note": "La satisfacción es sentimiento; la fidelización, conducta."
+  },
+  "exam": "Se mide con encuestas.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-segmentacion-de-mercado",
+  "term": "Segmentación de mercado",
+  "en": "Market segmentation",
+  "def": "Dividir el mercado en grupos de clientes con características o necesidades parecidas.",
+  "example": "Una agencia de viajes separa familias, jóvenes y jubilados.",
+  "confused": {
+   "with": "Mercado objetivo",
+   "note": "La segmentación divide el mercado; el objetivo es el segmento que se elige atender."
+  },
+  "exam": "Menciona criterios: demográficos, geográficos, psicográficos, conductuales.",
+  "blocks": [
+   "P1-03"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 4, pp. 8–13, 19",
+   "Plan de marketing"
+  ]
+ },
+ {
+  "id": "g-sobregiro",
+  "term": "Sobregiro",
+  "en": "Overdraft",
+  "def": "Facilidad bancaria que permite gastar más dinero del que hay en la cuenta, hasta un límite, para cubrir faltas temporales de efectivo.",
+  "example": "Una tienda cubre sueldos en un mes flojo con su sobregiro.",
+  "confused": {
+   "with": "Préstamo",
+   "note": "El sobregiro es un límite flexible de corto plazo con intereses altos; el préstamo tiene monto y plazo definidos y se devuelve en cuotas."
+  },
+  "exam": "Úsalo para resolver déficits breves de caja, no para inversiones de largo plazo.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-sociedad-anonima",
+  "term": "Sociedad anónima",
+  "en": "Limited company",
+  "def": "Empresa con responsabilidad limitada cuyo capital se divide en acciones.",
+  "example": "Una constructora emite acciones entre varios socios.",
+  "confused": {
+   "with": "Empresa unipersonal",
+   "note": "En la sociedad anónima la responsabilidad se limita al capital aportado; en la unipersonal el dueño responde con sus bienes personales."
+  },
+  "exam": "Menciona responsabilidad limitada y financiación por acciones.",
+  "blocks": [
+   "P1-05",
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-sostenibilidad",
+  "term": "Sostenibilidad",
+  "en": "Sustainability",
+  "def": "Satisfacer las necesidades actuales sin comprometer las de generaciones futuras.",
+  "example": "Usar energía solar.",
+  "confused": {
+   "with": "Responsabilidad social",
+   "note": "La sostenibilidad se orienta al largo plazo; la RSE, al comportamiento actual."
+  },
+  "exam": "Incluye dimensiones económica, social y ambiental.",
+  "blocks": [
+   "P1-06",
+   "P3-05"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 1",
+   "Guía de la Prueba 3 (clase)"
+  ]
+ },
+ {
+  "id": "g-sostenibilidad-del-impacto-social",
+  "term": "Sostenibilidad del impacto social",
+  "en": "Sustaining social impact",
+  "def": "Capacidad de mantener los beneficios sociales a largo plazo.",
+  "example": "Un modelo con ventas que cubre costos.",
+  "confused": {
+   "with": "Impacto social",
+   "note": "El impacto social es el efecto producido; su sostenibilidad es que ese efecto se mantenga en el tiempo sin depender de ayuda externa."
+  },
+  "exam": "Cierra la conclusión.",
+  "blocks": [
+   "P3-05"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-steeple",
+  "term": "STEEPLE",
+  "en": "STEEPLE analysis",
+  "def": "Herramienta que analiza el entorno externo según factores sociales, tecnológicos, económicos, ambientales, políticos, legales y éticos.",
+  "example": "Una empresa de transporte evalúa impuestos, nuevas leyes y cambios culturales.",
+  "confused": {
+   "with": "FODA",
+   "note": "STEEPLE detalla el entorno externo; el FODA lo resume junto con el interno."
+  },
+  "exam": "Clasifica los factores y explica su efecto en la empresa.",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 3–4",
+   "Unidad 1, pp. 49, 58, 65–68"
+  ]
+ },
+ {
+  "id": "g-tamano-de-la-empresa",
+  "term": "Tamaño de la empresa",
+  "en": "Size of the firm",
+  "def": "Escala de una empresa medida por ventas, empleados, activos o cuota de mercado.",
+  "example": "Un taller de cinco empleados es pequeño.",
+  "confused": {
+   "with": "Crecimiento",
+   "note": "El tamaño es una foto; el crecimiento es un cambio."
+  },
+  "exam": "Importa para evaluar ventajas y riesgos.",
+  "blocks": [
+   "P1-05"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Unidad 1"
+  ]
+ },
+ {
+  "id": "g-teoria-de-la-administracion-cientifica-de-taylor",
+  "term": "Teoría de la administración científica de Taylor",
+  "en": "Taylor’s scientific management",
+  "def": "Enfoque que busca la máxima eficiencia mediante tareas especializadas, estudio de tiempos y pago según el rendimiento.",
+  "example": "Una fábrica divide el armado en pasos y paga más por pieza producida.",
+  "confused": {
+   "with": "Teoría de Herzberg",
+   "note": "Taylor ve el dinero como motivador principal; Herzberg distingue entre factores higiénicos y motivadores."
+  },
+  "exam": "Aplícalo cuando el caso trate de producción en serie y pago por rendimiento.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-teoria-de-la-autodeterminacion",
+  "term": "Teoría de la autodeterminación (Deci y Ryan)",
+  "en": "Self-determination theory",
+  "def": "Teoría NS: la motivación es mayor cuando se satisfacen autonomía, competencia y relación con los demás.",
+  "example": "Un equipo elige cómo cumplir una meta, se capacita y se apoya mutuamente.",
+  "confused": {
+   "with": "Teoría de Herzberg",
+   "note": "Deci y Ryan destacan la motivación interna; Herzberg, los factores del puesto."
+  },
+  "exam": "Apoyo contextual NS: distingue motivación intrínseca de extrínseca.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 2, pp. 39–40 (solo NS)",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-teoria-de-la-equidad-de-adams",
+  "term": "Teoría de la equidad de Adams",
+  "en": "Adams’ equity theory",
+  "def": "Teoría NS: las personas comparan lo que aportan y reciben con lo que reciben otros, y se desmotivan si perciben injusticia.",
+  "example": "Una empleada se desanima al enterarse de que un colega con igual cargo gana más.",
+  "confused": {
+   "with": "Teoría de Herzberg",
+   "note": "Adams analiza comparaciones entre personas; Herzberg analiza condiciones del puesto."
+  },
+  "exam": "Úsala como apoyo NS al explicar quejas por salarios desiguales.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 2, pp. 39–40 (solo NS)",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-teoria-de-las-necesidades-de-mcclelland",
+  "term": "Teoría de las necesidades de McClelland",
+  "en": "McClelland’s acquired needs theory",
+  "def": "Teoría NS: las personas están motivadas por necesidad de logro, de poder o de afiliación.",
+  "example": "Un vendedor muy competitivo prefiere metas desafiantes y retroalimentación.",
+  "confused": {
+   "with": "Jerarquía de Maslow",
+   "note": "McClelland dice que las necesidades se aprenden y varían; Maslow las ordena en niveles."
+  },
+  "exam": "Úsala solo como apoyo en Prueba 3 o modo escolar; el núcleo siguen Maslow y Herzberg.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": true,
+  "refs": [
+   "Unidad 2, p. 38 (solo NS)",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-teoria-de-los-dos-factores-de-herzberg",
+  "term": "Teoría de los dos factores de Herzberg",
+  "en": "Herzberg’s two-factor theory",
+  "def": "Teoría que separa factores higiénicos, que evitan la insatisfacción, y factores motivadores, que generan satisfacción.",
+  "example": "Un buen salario evita quejas; asumir un proyecto propio motiva.",
+  "confused": {
+   "with": "Jerarquía de Maslow",
+   "note": "Herzberg se centra en el trabajo y distingue dos tipos de factores; Maslow ordena necesidades en niveles."
+  },
+  "exam": "Clasifica cada medida del caso como higiénica o motivadora y explica el efecto.",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "Unidad 2, pp. 37–38",
+   "Clase RR. HH. 2.4"
+  ]
+ },
+ {
+  "id": "g-tramo-de-control",
+  "term": "Tramo de control",
+  "en": "Span of control",
+  "def": "Número de subordinados directos que supervisa un jefe.",
+  "example": "Un supervisor con ocho operarios.",
+  "confused": {
+   "with": "Cadena de mando",
+   "note": "El tramo es cantidad; la cadena, jerarquía."
+  },
+  "exam": "Un tramo amplio descentraliza.",
+  "blocks": [
+   "P1-02"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-triple-resultado",
+  "term": "Triple resultado (triple cuenta)",
+  "en": "Triple bottom line",
+  "def": "Marco que mide resultados económicos, sociales y ambientales de la empresa.",
+  "example": "Un informe mide beneficio, empleo y emisiones.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "El triple resultado incluye más que dinero."
+  },
+  "exam": "Úsalo para evaluar sostenibilidad.",
+  "blocks": [
+   "P1-06",
+   "P3-05"
+  ],
+  "paper": "both",
+  "ns": false,
+  "refs": [
+   "ext: concepto estándar de la asignatura (no figura en el material del profesor)"
+  ]
+ },
+ {
+  "id": "g-vaca-lechera",
+  "term": "Vaca lechera",
+  "en": "Cash cow",
+  "def": "Producto con alta cuota en un mercado maduro de poco crecimiento que genera efectivo.",
+  "example": "Una marca histórica de galletas.",
+  "confused": {
+   "with": "Estrella (Boston)",
+   "note": "La vaca genera caja estable; la estrella necesita inversión."
+  },
+  "exam": "Su flujo de caja financia otros productos.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 19–20",
+   "Unidad 4, pp. 52–55"
+  ]
+ },
+ {
+  "id": "g-valor-monetario-esperado",
+  "term": "Valor monetario esperado",
+  "en": "Expected monetary value",
+  "def": "Promedio ponderado de los resultados posibles de una decisión según su probabilidad.",
+  "example": "60 % × S/ 100 000 + 40 % × S/ 20 000 = S/ 68 000.",
+  "confused": {
+   "with": "Beneficio",
+   "note": "El valor esperado es una estimación; el beneficio real puede variar."
+  },
+  "exam": "Compara resultados netos de las opciones.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 16–18"
+  ]
+ },
+ {
+  "id": "g-venta-de-activos",
+  "term": "Venta de activos",
+  "en": "Sale of assets",
+  "def": "Obtener fondos vendiendo bienes que la empresa posee y ya no necesita.",
+  "example": "Una constructora vende una excavadora que casi no usa.",
+  "confused": {
+   "with": "Venta y arrendamiento posterior",
+   "note": "En la venta simple se pierde el activo; en el arrendamiento posterior se vende y se sigue usando mediante alquiler."
+  },
+  "exam": "Explica que da liquidez rápida pero reduce la capacidad productiva futura.",
+  "blocks": [
+   "P1-01"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, finanzas (término estándar; no verificado en línea)"
+  ]
+ },
+ {
+  "id": "g-ventaja-competitiva",
+  "term": "Ventaja competitiva",
+  "en": "Competitive advantage",
+  "def": "Característica que permite a una empresa superar a sus rivales: costos más bajos, diferenciación, marca.",
+  "example": "Una aerolínea con los precios más bajos del mercado.",
+  "confused": {
+   "with": "Estrategia",
+   "note": "La ventaja es lo que da superioridad; la estrategia es el plan para lograrla."
+  },
+  "exam": "Debe ser difícil de copiar.",
+  "blocks": [
+   "P1-04"
+  ],
+  "paper": "P1",
+  "ns": false,
+  "refs": [
+   "Herramientas, pp. 26–27"
+  ]
+ },
+ {
+  "id": "g-vision",
+  "term": "Visión",
+  "en": "Vision statement",
+  "def": "Declaración de lo que la organización quiere lograr en el futuro.",
+  "example": "«Que ninguna familia carezca de agua segura en 2035».",
+  "confused": {
+   "with": "Misión",
+   "note": "La visión es futura; la misión, presente."
+  },
+  "exam": "Úsala para dar dirección al plan a cinco años.",
+  "blocks": [
+   "P3-04"
+  ],
+  "paper": "P3",
+  "ns": false,
+  "refs": [
+   "ext: vocabulario estándar de la Prueba 3 (no figura definido en el material del profesor)"
+  ]
+ }
+]

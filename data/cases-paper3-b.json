@@ -1,0 +1,841 @@
+[
+ {
+  "id": "P3-S4",
+  "title": "Ola Comunal: lavandería con cuidado infantil para madres solteras",
+  "version": "1.0",
+  "organization": "Ola Comunal S.A.C.",
+  "country": "Perú (Lima)",
+  "sector": "Servicios de lavandería y cuidado infantil comunitario",
+  "intro": [
+   "Ola Comunal es una lavandería comunitaria con fines de lucro, fundada en 2022 en San Juan de Miraflores, un distrito popular del sur de Lima, Perú. Su fundadora, Gabriela Tello, trabajó muchos años como trabajadora social y comprobó que numerosas madres solteras del barrio rechazaban ofertas de empleo porque no tenían con quién dejar a sus hijos durante la jornada.",
+   "Ola Comunal contrata solo a madres solteras del barrio y ofrece, dentro del mismo local, un espacio de cuidado infantil llamado «Rinconcito», atendido por dos cuidadoras certificadas. Las familias, los pequeños comercios y algunos hostales llevan su ropa y la recogen lavada, secada y doblada en 48 horas. Una parte importante de las utilidades se reinvierte en el negocio y en los salarios. Las cifras de este caso están expresadas en soles (S/)."
+  ],
+  "product": {
+   "name": "Lavado por kilo + Rinconcito",
+   "description": "Un local luminoso con ocho lavadoras y secadoras domésticas de gran tamaño, mesas de doblado y un mostrador con bolsas de tela numeradas. Al fondo, detrás de una puerta baja de madera, un rincón alfombrado con cunas, libros y juguetes donde las cuidadoras atienden a 22 niños de 1 a 5 años mientras sus madres trabajan. El precio es de S/ 4,00 por kilo de ropa.",
+   "icon": "laundry"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Artículo de prensa",
+    "title": "Sin quién cuide a los niños, no hay trabajo posible",
+    "from": "Crónica del Sur (periódico local), sección Barrio",
+    "paras": [
+     "Un diagnóstico de la municipalidad distrital indica que en uno de cada cuatro hogares de San Juan de Miraflores una mujer es la única responsable de los ingresos y del cuidado de los hijos. Mientras tanto, el distrito solo cuenta con tres cunas públicas, que juntas tienen cupo para menos de 120 niños pequeños.",
+     "«He rechazado dos empleos de cajera porque salía a las siete y la guardería cierra a las cinco», cuenta Carmen Huamán, madre de dos niños. «Termino vendiendo caramelos en la calle, sin seguro y sin saber cuánto voy a ganar al mes.»",
+     "El regidor de desarrollo social, Iván Paredes, reconoce que el problema es grande: «Las iniciativas privadas como Ola Comunal ayudan, pero no sustituyen a una política pública. Estamos estudiando un programa de compras locales para que las oficinas municipales contraten servicios a empresas del barrio con impacto social»."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Entrevista",
+    "title": "«Aquí tengo mi sueldo y a mi hija cerca»",
+    "from": "Entrevista a Rosa Quispe, encargada de planchado y doblado (dos años en Ola Comunal), para el boletín interno",
+    "paras": [
+     "«Antes lavaba ropa ajena en mi casa y cobraba lo que me quisieran pagar. Ahora tengo un sueldo de S/ 1 300 al mes, seguro de salud y sé que mi hija está a veinte pasos de mí. Además tengo amigas: nos ayudamos con los problemas de la casa y celebramos los cumpleaños en el local.»",
+     "Rosa también menciona lo que no funciona: «Los lunes y los sábados llega toda la ropa junta y no damos abasto; entonces hay horas extra y a veces no puedo recoger a mi hija a tiempo. Con el vapor y el calor de las secadoras terminamos agotadas. Y todas hacemos lo mismo año tras año; yo quisiera aprender a llevar la caja o los pedidos, pero nadie nos ha dicho que se pueda.»",
+     "Sobre la dirección: «Gabriela nos escucha en la reunión mensual y a veces cambia las cosas, pero al final decide ella. Dos compañeras se fueron este año a un hotel porque les ofrecieron S/ 1 500. Seis salidas en un año, con 16 que somos, es mucho»."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe financiero",
+    "title": "Resumen financiero 2023-2025",
+    "from": "Informe de la contadora externa a la gerencia",
+    "paras": [
+     "Ola Comunal ha duplicado su volumen en tres años, pero su rentabilidad sigue siendo ajustada: 2023 y 2024 cerraron con pérdidas y 2025 con una utilidad operativa de S/ 16 800. Casi la mitad de los costos son sueldos y el servicio de Rinconcito, que no genera ingresos directos. La empresa mantiene un préstamo de S/ 60 000 con una caja municipal, con una cuota mensual de S/ 2 400.",
+     "La contadora advierte que los hostales y comercios pagan a 30 días, mientras que los sueldos y la cuota del préstamo se pagan cada mes, por lo que en los meses de menor venta el saldo de caja llega a ser muy bajo. El precio por kilo no se ha modificado desde 2023."
+    ],
+    "table": {
+     "head": [
+      "Indicador",
+      "2023",
+      "2024",
+      "2025"
+     ],
+     "rows": [
+      [
+       "Ingresos por lavado (S/)",
+       "108 000",
+       "180 000",
+       "240 000"
+      ],
+      [
+       "Costos totales (S/)",
+       "121 000",
+       "187 500",
+       "223 200"
+      ],
+      [
+       "Kilos lavados al año",
+       "27 000",
+       "45 000",
+       "60 000"
+      ],
+      [
+       "Capacidad instalada (kg al año)",
+       "80 000",
+       "80 000",
+       "80 000"
+      ],
+      [
+       "Empleadas al cierre del año",
+       "8",
+       "12",
+       "16"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R4",
+    "kind": "Informe de marketing",
+    "title": "Quiénes nos eligen y por qué",
+    "from": "Lucía Ramos, encargada de ventas y atención al cliente",
+    "paras": [
+     "Los hogares representan el 60 % de los kilos lavados, los pequeños comercios (peluquerías, consultorios) el 25 % y los hostales el 15 %. Una encuesta a 150 clientes muestra que eligen Ola Comunal por la cercanía (41 %), el precio (28 %), el impacto social (19 %) y la rapidez (12 %). Solo uno de cada cinco clientes menciona espontáneamente el impacto social; la mayoría ni sabe que existe Rinconcito.",
+     "La mayor queja es el plazo: nuestra competencia más fuerte entrega en 24 horas y nosotras en 48. Aun así, el 70 % de los encuestados dice que recomendaría el servicio. Casi no hacemos promoción: solo una página de redes sociales y volantes en el mercado.",
+     "La tabla resume el mercado de lavandería por kilo del distrito, estimado con datos de ventas de 2025."
+    ],
+    "table": {
+     "head": [
+      "Lavandería",
+      "Ventas anuales 2025 (S/)",
+      "Precio por kilo (S/)",
+      "Plazo de entrega"
+     ],
+     "rows": [
+      [
+       "Espuma Express",
+       "420 000",
+       "3,50",
+       "24 horas"
+      ],
+      [
+       "Lavaseco Don Pepe",
+       "300 000",
+       "4,50",
+       "48 horas"
+      ],
+      [
+       "Ola Comunal",
+       "240 000",
+       "4,00",
+       "48 horas"
+      ],
+      [
+       "Otras lavanderías pequeñas",
+       "240 000",
+       "3,80",
+       "variable"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R5",
+    "kind": "Correo interno",
+    "title": "Dos caminos para crecer: necesito una recomendación",
+    "from": "Gabriela Tello, fundadora y gerente, a la junta de socias y a los dos inversionistas locales",
+    "paras": [
+     "«Estimados y estimadas: la sede actual ya no da más y debemos decidir cómo crecer. Les planteo dos opciones.",
+     "Opción A: abrir una segunda sede en Villa María del Triunfo. La inversión es de S/ 150 000: S/ 40 000 saldrían de utilidades acumuladas y S/ 110 000 de un préstamo a cinco años con interés del 18 % anual. Contrataríamos a 12 madres más y abriríamos otro Rinconcito para 30 niños. Calculo ingresos adicionales de unos S/ 200 000 al año desde el segundo año, pero el primer año habría pérdidas y nuestra cuota mensual total subiría a más del doble. Me preocupa que la calidad y el clima de equipo se diluyan si no logro estar en las dos sedes.",
+     "Opción B: firmar contratos con hostales y clínicas privadas de la zona. Necesitaríamos dos lavadoras-secadoras industriales por S/ 70 000, que compraríamos con un leasing. Los ingresos extra serían de unos S/ 120 000 al año, con un volumen estable, pero los clientes pagarían a 45 días, pedirían un descuento del 15 % por kilo y exigirían recojo a las 5:30 a. m. y entregas muy temprano, cuando Rinconcito aún no abre (abre a las 7:30). Además, una sola cadena de hostales podría llegar a representar la mitad de ese ingreso adicional.",
+     "Don Aurelio, nuestro inversionista, prefiere la B porque es más rápida. Yo me inclino por la A, pero quiero escuchar sus argumentos. Cualquiera que sea la decisión, no quiero perder lo que nos hace distintas: que cada mujer pueda trabajar con sus hijos seguros»."
+    ]
+   },
+   {
+    "id": "R6",
+    "kind": "Comentarios en redes",
+    "title": "Lo que dicen nuestros clientes y vecinas",
+    "from": "Página de Ola Comunal en una red social (comentarios de los últimos tres meses)",
+    "paras": [
+     "Marisol P.: «Me encanta apoyar a mujeres del barrio. La ropa queda impecable y huele rico. Cinco estrellas.»",
+     "Jorge T.: «Mi ropa tardó cuatro días en vez de dos y no apareció una camisa. Me devolvieron el dinero, pero no la camisa. Voy a probar Espuma Express, que cobra menos y entrega en un día.»",
+     "Carmen H.: «Mi hijo está en Rinconcito y las cuidadoras son un amor. Ojalá abrieran los sábados, porque yo trabajo ese día en el mercado. Pero siempre hay lista de espera para entrar.»",
+     "Cliente anónimo: «Si ofrecieran recojo y entrega a domicilio, pagaría un poco más. No tengo tiempo de ir al local.»",
+     "Colectivo Mujeres Vecinas: «Ojalá existiera algo así en Villa María. Somos muchas las que necesitamos un trabajo cerca de casa y un lugar seguro para los niños.»"
+    ]
+   }
+  ],
+  "prep": [
+   {
+    "id": "c1",
+    "label": "Crecimiento de los ingresos por lavado de 2024 a 2025 (%)",
+    "answer": 33.3,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Crecimiento = (Ingresos 2025 − Ingresos 2024) ÷ Ingresos 2024 × 100",
+     "(240 000 − 180 000) ÷ 180 000 × 100 = 33.3 %"
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Utilización de la capacidad instalada en 2025 (%)",
+    "answer": 75.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Utilización = Kilos lavados ÷ Capacidad instalada × 100",
+     "60 000 ÷ 80 000 × 100 = 75.0 %"
+    ]
+   },
+   {
+    "id": "c3",
+    "label": "Cuota de mercado de Ola Comunal en 2025 (%)",
+    "answer": 20.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Mercado total = 420 000 + 300 000 + 240 000 + 240 000 = 1 200 000",
+     "Cuota = 240 000 ÷ 1 200 000 × 100 = 20.0 %"
+    ]
+   }
+  ],
+  "q1": {
+   "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Ola Comunal busca satisfacer. [2]",
+   "points": 2,
+   "allowTheory": true,
+   "scheme": [
+    {
+     "pts": 1,
+     "desc": "Nombra una teoría de gestión pertinente (Maslow o Herzberg; Taylor no sirve para describir una necesidad) y la relaciona con un nivel o factor concreto."
+    },
+    {
+     "pts": 1,
+     "desc": "Describe la carencia de las madres solteras (no el servicio de lavandería) apoyándose en evidencia del caso."
+    }
+   ],
+   "acceptNeeds": [
+    "Seguridad (Maslow): ingresos estables, empleo formal y seguro de salud frente a la venta ambulante incierta (R1: Carmen vende caramelos sin seguro; R2: sueldo de S/ 1 300 y seguro).",
+    "Seguridad/protección de los hijos (Maslow): saber que los niños están cuidados mientras trabajan (R1, R2: «mi hija está a veinte pasos»).",
+    "Pertenencia o necesidades sociales (Maslow): amistad y apoyo entre mujeres en situaciones parecidas (R2: «tengo amigas»).",
+    "Fisiológicas (Maslow): ingresos suficientes para alimentar y vestir a la familia (R1, R2) si se explica el vínculo con el sueldo.",
+    "Herzberg: factores de higiene (salario, seguridad laboral, condiciones) que evitan la insatisfacción; la necesidad de reconocimiento y crecimiento es un motivador (R2: querer aprender la caja)."
+   ],
+   "model": "Según la jerarquía de necesidades de Maslow, Ola Comunal satisface sobre todo la necesidad de seguridad de las madres solteras de San Juan de Miraflores. Muchas no pueden aceptar un empleo estable porque no tienen quién cuide a sus hijos y terminan en la venta ambulante, sin seguro ni ingresos predecibles (R1); en Ola Comunal obtienen un sueldo mensual de S/ 1 300, seguro de salud y la tranquilidad de que su hija está cerca (R2).",
+   "mistakes": [
+    "Decir que la necesidad es «lavar ropa» o «una lavandería asequible»: eso es el producto, no la carencia de las empleadas.",
+    "Nombrar a Maslow sin indicar qué nivel y sin ninguna prueba del caso.",
+    "Describir la necesidad de los clientes (ropa limpia) en lugar de la necesidad de las personas a quienes la iniciativa quiere ayudar."
+   ]
+  },
+  "q2": {
+   "text": "Explique dos desafíos que enfrenta Ola Comunal: uno de finanzas y otro de operaciones. [6]",
+   "points": 6,
+   "areas": [
+    "Finanzas",
+    "Operaciones"
+   ],
+   "scheme": [
+    {
+     "pts": 3,
+     "desc": "Desafío de finanzas: 1 identifica el desafío + 1 lo explica con una cadena causa→consecuencia + 1 lo aplica con evidencia del caso (R3, R5)."
+    },
+    {
+     "pts": 3,
+     "desc": "Desafío de operaciones: 1 identifica el desafío + 1 lo explica con una cadena causa→consecuencia + 1 lo aplica con evidencia del caso (R2, R4, R6)."
+    }
+   ],
+   "pool": [
+    {
+     "area": "Finanzas",
+     "challenge": "Rentabilidad muy baja y frágil",
+     "evidence": "R3",
+     "cause": "El precio por kilo no ha cambiado desde 2023 y casi la mitad de los costos son sueldos y Rinconcito, que no genera ingresos; el margen operativo de 2025 es de solo 7 % tras dos años de pérdidas.",
+     "effect": "Cualquier alza de costos o caída de ventas devuelve a Ola Comunal a pérdidas y deja poco para reinvertir, lo que amenaza los empleos de las madres."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Financiar el crecimiento sin ahogar la caja",
+     "evidence": "R5",
+     "cause": "La opción A exige un préstamo de S/ 110 000 al 18 % y el primer año tendría pérdidas, mientras ya existe una cuota de S/ 2 400 al mes.",
+     "effect": "La cuota total más que se duplicaría; si los ingresos de la nueva sede tardan, Ola Comunal podría no pagar sueldos ni la deuda."
+    },
+    {
+     "area": "Finanzas",
+     "challenge": "Desajuste entre cobros y pagos (liquidez)",
+     "evidence": "R3, R5",
+     "cause": "Hoy se cobra a 30 días y con la opción B se cobraría a 45, pero los sueldos y la cuota se pagan cada mes.",
+     "effect": "En meses flojos el saldo de caja casi se agota, obligando a pedir crédito caro o retrasar pagos, aunque la empresa tenga utilidades en el año."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Picos de demanda y plazo de entrega de 48 horas",
+     "evidence": "R2, R4, R6",
+     "cause": "La ropa llega concentrada los lunes y sábados y el local no la procesa a tiempo, aunque usa solo el 75 % de su capacidad anual; el competidor entrega en 24 horas.",
+     "effect": "Se acumulan horas extra y retrasos, los clientes se quejan o se pasan a Espuma Express y se pierden ventas y motivación del equipo."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Control de calidad y prendas extraviadas",
+     "evidence": "R6",
+     "cause": "Un cliente recibió su ropa en cuatro días en vez de dos y no apareció una camisa (R6), lo que sugiere fallas de conteo y etiquetado cuando la carga se junta.",
+     "effect": "Hay reembolsos, mala imagen y menos recomendaciones en un negocio donde el 41 % elige por cercanía y confía en la reputación."
+    },
+    {
+     "area": "Operaciones",
+     "challenge": "Capacidad limitada del cuidado infantil",
+     "evidence": "R6, R5",
+     "cause": "Rinconcito atiende a 22 niños con lista de espera, abre de 7:30 y no en sábado, y exige personal certificado y espacio adicional.",
+     "effect": "Limita la contratación de nuevas madres y la ampliación de horarios o de contratos con recojo temprano, frenando el crecimiento y el propósito social."
+    }
+   ],
+   "model": "Un desafío de finanzas es la baja rentabilidad. En 2025 Ola Comunal ganó S/ 16 800 con ingresos de S/ 240 000, un margen de apenas 7 %, y venía de dos años de pérdidas (R3). Esto ocurre porque el precio por kilo no ha cambiado desde 2023 y casi la mitad de los costos son sueldos y el servicio de Rinconcito, que no genera ingresos directos. Como consecuencia, si suben los costos o bajan las ventas, la empresa vuelve a pérdidas y tendría que reducir empleos, justo lo contrario de su misión social. Un desafío de operaciones es el plazo de entrega y la gestión de los picos de demanda. La ropa llega junta los lunes y sábados y, aunque el negocio usa solo el 75 % de su capacidad anual, el plazo es de 48 horas frente a las 24 de Espuma Express (R4); una empleada cuenta que hay horas extra y no dan abasto (R2). Esto provoca quejas, como las de Jorge T. (R6), que se cambia de lavandería, y perjudica las ventas y la moral de las trabajadoras.",
+   "mistakes": [
+    "Elegir dos desafíos del mismo área (por ejemplo, dos financieros) o de un área no pedida (RR. HH. o marketing): no gana los puntos del área pedida.",
+    "Solo nombrar el desafío («tienen poco dinero») sin cadena de causa y consecuencia.",
+    "Dar una causa o dato que no aparece en el caso o confundir problema con solución (por ejemplo, «necesitan una segunda sede»).",
+    "Sin cita de recurso: la tercera marca de cada desafío es la aplicación a la evidencia."
+   ]
+  },
+  "q3": {
+   "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Ola Comunal crecer de forma sostenible sin perder su propósito social. [17]",
+   "points": 17,
+   "criteria": [
+    {
+     "id": "A",
+     "max": 4
+    },
+    {
+     "id": "B",
+     "max": 4
+    },
+    {
+     "id": "C",
+     "max": 6
+    },
+    {
+     "id": "D",
+     "max": 3
+    }
+   ],
+   "resourceUse": {
+    "R1": "Demuestra la necesidad (hogares con jefa sola, solo tres cunas públicas) y la oportunidad de alianza con la municipalidad (compras locales): se usa para justificar subvenciones o contratos y para la segunda sede donde el déficit de cuidado es mayor.",
+    "R2": "Aporta la voz de las trabajadoras: motivación positiva (sueldo, amistad, hija cerca) y desmotivación (picos, calor, sin carrera, rotación de 6 de 16, S/ 1 500 en hotel). Fundamenta turnos escalonados, plan de carrera y bono, y reunión de decisión más participativa.",
+    "R3": "Base de la capacidad de pago: margen operativo del 7 %, crecimiento del 33,3 %, utilización del 75 % y cuotas de deuda. Limita el endeudamiento y exige un flujo de caja mensual.",
+    "R4": "Segmentos, cuota de mercado del 20 %, brecha de 24 frente a 48 horas y baja promoción del impacto social. Fundamenta mejoras de precio/plazo/promoción y la selección de segmentos.",
+    "R5": "Las dos opciones estratégicas y sus compensaciones (A: deuda de S/ 110 000 y riesgo de dilución; B: precios 15 % menores, pago a 45 días, concentración y horario incompatible con Rinconcito). Se decide, se secuencia y se combinan partes con condiciones.",
+    "R6": "Evidencia de lealtad e identidad (impacto social) y de fallas (plazo, pérdida de prendas), demanda de sábados, domicilio y lista de espera de Rinconcito, y demanda de otra sede en Villa María."
+   },
+   "toolsExpected": [
+    "Maslow y Herzberg (núcleo): seguridad y pertenencia como motivación de las madres; salario y condiciones como factores de higiene y carrera/reconocimiento como motivadores; Taylor solo si se justifica un bono por calidad o productividad y se evalúa su efecto.",
+    "Ansoff: penetración de mercado en el barrio (Año 1) y desarrollo de mercado con la segunda sede (Año 3); los contratos B2B son nuevos segmentos con el mismo servicio.",
+    "Flujo de caja y fuentes de financiación: mezcla de utilidades, apoyo externo y deuda; comparar costo y riesgo de un préstamo del 18 % con otras fuentes.",
+    "Marketing 4P: precio (paquetes y suscripción), plaza (plazo 24 horas, domicilio), promoción (comunicar el impacto social) y producto (Rinconcito como valor agregado).",
+    "Partes interesadas: madres, niños, municipalidad, inversionistas, clientes y competidores; valorar poder e interés.",
+    "FODA o economías de escala como apoyo (máquinas industriales y segunda sede diluyen costos fijos). McClelland y Deci-Ryan (autonomía, competencia) solo como apoyo señalado NS."
+   ],
+   "areasToLink": [
+    "Operaciones → marketing: cumplir el plazo de 24 horas reduce las quejas (R6) y mejora la recomendación, lo que aumenta las ventas y mejora el margen.",
+    "RR. HH. → operaciones → finanzas: una carrera, bono y turnos escalonados reducen la rotación (6 de 16), lo que baja costos de selección y capacitación y mejora la calidad y la entrega.",
+    "Finanzas → RR. HH. y propósito social: una deuda excesiva (opción A completa) podría obligar a recortar salarios o Rinconcito; una financiación mixta protege ambos.",
+    "Marketing → finanzas: comunicar el impacto social (solo uno de cada cinco lo menciona) puede sostener un precio ligeramente mayor y atraer a la municipalidad y a clientes corporativos."
+   ],
+   "modelPlan": {
+    "intro": "Se recomienda un crecimiento por etapas: primero ordenar la sede actual y cuidar a las trabajadoras, luego abrir la segunda sede con financiación mixta y, solo después, aceptar contratos B2B seleccionados que no choquen con el horario de Rinconcito. Así se combina lo mejor de las opciones A y B sin asumir de golpe sus riesgos, y se mantiene la necesidad de seguridad y pertenencia de las madres en el centro.",
+    "diagnosis": "Ola Comunal atiende una necesidad real de seguridad (R1, R2) y crece al 33,3 % anual (R3), pero su margen es del 7 % y 2025 es su primer año con utilidad. Usa el 75 % de su capacidad, pero entrega en 48 horas frente a las 24 del líder (R4, R6), y pierde empleadas por salario y falta de carrera (R2). La decisión de R5 es peligrosa si se hace entera: la deuda de la opción A presiona la caja y los contratos de la B chocan con el horario del cuidado infantil.",
+    "phases": [
+     {
+      "when": "Año 1",
+      "title": "Ordenar la operación y la caja",
+      "actions": [
+       "Dos turnos escalonados (7:30-15:30 y 9:30-17:30) y refuerzo los lunes y sábados con horas pagadas y planificadas.",
+       "Sistema de etiquetado y conteo de prendas; meta de entrega de 24 horas con recargo opcional «exprés».",
+       "Plan mensual prepago de 20 kg a S/ 3,80 y recojo a domicilio los sábados con costo adicional.",
+       "Presupuesto de caja mensual y reserva equivalente a dos cuotas del préstamo."
+      ],
+      "justification": "Aprovecha el 25 % de capacidad libre (R3), responde a la queja principal (R4, R6) y mejora la liquidez con pagos adelantados. Es de bajo riesgo y financia las etapas siguientes.",
+      "tool": "Marketing 4P (plaza y precio) + flujo de caja",
+      "area": "Operaciones, marketing y finanzas",
+      "resource": "R3, R4, R6",
+      "kpi": "Entrega en 24 horas en el 90 % de pedidos; quejas −50 %; utilización de capacidad al 85 %",
+      "risk": "El plazo de 24 horas puede aumentar el cansancio si los turnos no se respetan."
+     },
+     {
+      "when": "Año 2",
+      "title": "Personas y alianzas de apoyo",
+      "actions": [
+       "Plan de carrera: tres puestos de supervisora, caja y pedidos con capacitación pagada.",
+       "Bono trimestral por calidad (sin pérdidas de prendas) y por asistencia, junto a una pausa de recuperación del calor.",
+       "Reunión mensual con voto en horarios, turnos y uso del bono (estilo más participativo).",
+       "Convenio con la municipalidad para que sus oficinas contraten servicios de Ola Comunal y búsqueda de un aporte no reembolsable para la nueva sede."
+      ],
+      "justification": "R2 muestra que el salario y el trabajo cerca de los hijos satisfacen necesidades de seguridad y pertenencia, pero la falta de crecimiento y las horas extras desmotivan. Mejorar la retención baja costos de capacitación y mantiene la calidad antes de duplicar el tamaño. R1 abre la puerta a un cliente estable y a fondos.",
+      "tool": "Maslow y Herzberg (estima y reconocimiento como motivador); liderazgo democrático; partes interesadas",
+      "area": "Recursos humanos y finanzas",
+      "resource": "R1, R2",
+      "kpi": "Rotación de 6 a 2 salidas al año; 3 puestos de ascenso cubiertos; convenio municipal firmado",
+      "risk": "Un bono mal diseñado puede presionar la velocidad en vez de la calidad; los aportes públicos pueden demorarse."
+     },
+     {
+      "when": "Año 3",
+      "title": "Abrir la segunda sede con financiación mixta",
+      "actions": [
+       "Abrir una sede en Villa María del Triunfo con 12 nuevas madres y un Rinconcito para 30 niños.",
+       "Financiar los S/ 150 000 con S/ 40 000 de utilidades, S/ 60 000 de aporte municipal o de una ONG y un préstamo reducido de S/ 50 000.",
+       "Una encargada de la sede actual forma a la nueva gerente; reuniones semanales entre sedes."
+      ],
+      "justification": "R5 (opción A) amplía el impacto social donde hay demanda (R6) y aprovecha la capacidad de crecimiento, pero R3 muestra que la caja no soporta S/ 110 000 de deuda. Reducir el préstamo baja la cuota y el riesgo.",
+      "tool": "Ansoff (desarrollo de mercado) + fuentes de financiación",
+      "area": "Finanzas, operaciones y marketing",
+      "resource": "R5, R1, R6",
+      "kpi": "Sede abierta con más de 70 % de la capacidad al mes 12; cuota total menor al 15 % de los ingresos",
+      "risk": "Pérdidas del primer año, dispersión de la calidad y de la cultura."
+     },
+     {
+      "when": "Año 4",
+      "title": "Contratos B2B seleccionados y diurnos",
+      "actions": [
+       "Comprar una máquina industrial con leasing y firmar contratos con hostales o clínicas que acepten recojo a las 8:00 a. m. y entregas diurnas.",
+       "Ningún cliente podrá superar el 30 % de los ingresos extra y se exige pago a 30 días o anticipo del 50 %.",
+       "Mantener precios con descuento máximo del 10 %."
+      ],
+      "justification": "R5 (opción B) aporta volumen estable (S/ 120 000), pero solo de forma compatible con Rinconcito y sin concentración (R3: cobro a 30 días). Aprovecha economías de escala de la máquina.",
+      "tool": "Economías de escala + flujo de caja + partes interesadas (clientes corporativos)",
+      "area": "Marketing, operaciones y finanzas",
+      "resource": "R5, R4, R3",
+      "kpi": "Ingresos B2B de S/ 70 000 a S/ 100 000; ningún cliente por encima del 30 %",
+      "risk": "Un cliente clave podría salirse; los plazos de pago pueden alargarse."
+     },
+     {
+      "when": "Año 5",
+      "title": "Evaluar impacto y decidir la escala",
+      "actions": [
+       "Informe anual de impacto: ingresos de las madres, retención, niños atendidos y satisfacción.",
+       "Decidir una tercera sede o una alianza de réplica a otras organizaciones según rentabilidad y capacidad de gestión.",
+       "Revisar precios y paquetes; campaña de comunicación del impacto social."
+      ],
+      "justification": "Cierra el ciclo: comprueba si se atendió la necesidad de seguridad y pertenencia (R1, R2), si los clientes valoran el impacto (R4, R6) y si las finanzas lo permiten (R3).",
+      "tool": "FODA + partes interesadas + indicadores",
+      "area": "Todas las áreas",
+      "resource": "R1, R2, R3, R4, R6",
+      "kpi": "Margen operativo de 10 % o más; 40 madres empleadas; 52 niños atendidos",
+      "risk": "Crecer sin control puede diluir el propósito social."
+     }
+    ],
+    "impact": "Finanzas: se espera pasar de un margen del 7 % a cerca del 10 %, con deuda controlada gracias a la financiación mixta; el riesgo es el primer año de la segunda sede. Operaciones: el plazo de 24 horas y el control de prendas reducen quejas y aprovechan la capacidad. RR. HH.: la carrera, el bono y la participación bajan la rotación y mejoran el clima. Marketing: se comunica mejor el impacto social, hay más segmentos y mayor recomendación. Relaciones entre áreas: una mejor retención (RR. HH.) mejora la calidad (operaciones), que disminuye las quejas y reembolsos (finanzas) y fortalece la reputación (marketing), lo cual financia la expansión.",
+    "risks": "El plan es más lento que la opción B y exige gestionar tres frentes; el aporte externo puede no llegar, y en ese caso se pospone la sede o se aumenta el préstamo hasta un límite de cuota. El bono y los turnos pueden tensionar al equipo. Una compensación clave: crecer despacio protege la calidad y la deuda, pero deja que competidores como Espuma Express ganen terreno.",
+    "conclusion": "Se recomienda crecer en etapas: ordenar la operación y cuidar a las madres, abrir la segunda sede con financiación mixta y aceptar solo contratos B2B diurnos y no concentrados. Así Ola Comunal puede seguir cubriendo la necesidad de seguridad y pertenencia de más mujeres sin poner en peligro su caja; el éxito se medirá con rentabilidad, retención e impacto social."
+   },
+   "criteriaNotes": {
+    "A": "Nivel alto (4): usa los seis recursos con función propia (no solo «según R2») y los cruza, por ejemplo R3 con R5 para medir cuánta deuda soporta la empresa; no copia frases.",
+    "B": "Nivel alto (4): aplica con eficacia al menos dos o tres herramientas o teorías pertinentes (Maslow/Herzberg, Ansoff, flujo de caja, 4P) con datos del caso y explica por qué la herramienta sirve en esta decisión.",
+    "C": "Nivel alto (6): valora el impacto de cada fase en varias áreas y sus relaciones (RR. HH.→operaciones→finanzas→marketing), compara las opciones A y B, discute riesgos, compensaciones, viabilidad y efecto en las madres, y llega a un juicio justificado.",
+    "D": "Nivel alto (3): secuencia lógica (estabilizar → personas → sede → contratos → evaluar), con dependencias justificadas (por qué la sede va después del Año 2) y conclusión coherente con el plan."
+   },
+   "mistakes": [
+    "Elegir A o B sin discutir las compensaciones de cada una; el caso invita a una recomendación matizada.",
+    "Citar R1-R6 solo como lista, sin decir qué decisión sustenta cada uno.",
+    "Plan de cinco años sin criterio de secuencia («Año 1: marketing, Año 2: RR. HH.») y sin justificar el orden.",
+    "Evaluar solo el impacto financiero y olvidar RR. HH., operaciones y el efecto social.",
+    "Exigir datos que el caso no ofrece (por ejemplo, el costo exacto de un anuncio) o inventar cifras no respaldadas.",
+    "Usar McClelland o Deci-Ryan como núcleo y no Maslow, Herzberg o Taylor."
+   ]
+  }
+ },
+ {
+  "id": "P3-S5",
+  "title": "Libre Prenda: ropa adaptada cosida por una cooperativa",
+  "version": "1.0",
+  "organization": "Libre Prenda S.A.S.",
+  "country": "Colombia (Bogotá)",
+  "sector": "Confección de ropa adaptada para personas con movilidad reducida",
+  "intro": [
+   "Libre Prenda es una empresa social con fines de lucro fundada en 2021 en Bogotá, Colombia, por la diseñadora Mariana Ospina. Su hermano Daniel usa silla de ruedas y tardaba más de veinte minutos en vestirse cada mañana, casi siempre con ayuda de otra persona. Mariana descubrió que la mayor parte de la ropa del mercado no está pensada para personas con movilidad reducida: tiene botones pequeños, cierres traseros y costuras que lastiman.",
+   "La empresa diseña ropa adaptada (cierres laterales y magnéticos, cinturas elásticas, aberturas para la silla) y la encarga a la Cooperativa Tejedoras del Sur, formada por 14 mujeres de una localidad popular de Bogotá que antes trabajaban en casa sin contrato. Libre Prenda vende por internet, a través de distribuidores ortopédicos y fundaciones, y en ferias. Los precios se muestran en pesos colombianos (COP)."
+  ],
+  "product": {
+   "name": "Línea Independencia: Pantalón Libre y Camisa Libre",
+   "description": "Un pantalón gris con cierre lateral oculto y cintura elástica, y una camisa azul con cierres magnéticos en el frente y una abertura en la espalda para quienes se visten sentados. Las etiquetas están bordadas por las socias de la cooperativa y cada prenda viene con una tarjeta con el nombre de la costurera que la elaboró. El pantalón cuesta COP 120 000 y la camisa COP 90 000.",
+   "icon": "shirt"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Publicación en blog",
+    "title": "Vestirse solo no debería ser un lujo",
+    "from": "Mariana Ospina, fundadora de Libre Prenda, blog de la empresa",
+    "paras": [
+     "«Mi hermano Daniel me enseñó que vestirse es la primera decisión de cada día: qué quiero ser hoy. Para él, esa decisión dependía de que alguien lo ayudara. En una encuesta que hicimos a 120 hogares de Bogotá con personas con movilidad reducida, siete de cada diez dijeron que necesitan ayuda para vestirse todos los días, y muchas contaron que se sienten una carga.",
+     "Nuestra ropa no es especial: es ropa común hecha con otro pensamiento. Cuando alguien se pone nuestro pantalón y logra cerrarlo solo, lo vemos en su cara. No vendemos prendas, vendemos la posibilidad de decidir y de sentirse digno.",
+     "Sabemos que el precio es alto frente a un pantalón común, que cuesta unos COP 70 000, pero detrás de cada prenda hay mano de obra cooperativa, telas de calidad y cierres que no se consiguen en tiendas»."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Correo interno",
+    "title": "Lo que dicen las socias y lo que me preocupa",
+    "from": "Nelly Cárdenas, coordinadora de la Cooperativa Tejedoras del Sur, a la gerencia de Libre Prenda",
+    "paras": [
+     "«Les escribo después de la asamblea de socias. Hoy se paga por pieza: COP 9 000 por pantalón y COP 6 000 por camisa. Quien cose rápido gana bien, pero quien cose con más cuidado gana menos. Los defectos de costura llegan al 9 % de las piezas y re-coser nos quita horas; a veces las compañeras se enojan entre sí por quién tiene la culpa.",
+     "En 2025 se fueron tres socias, que pasaron de 17 a 14, porque una fábrica industrial les ofreció sueldo fijo y seguro. Las que quedamos estamos orgullosas de ver las tarjetas con nuestros nombres y queremos aprender patronaje adaptado y control de calidad, pero nadie nos ha ofrecido esa formación. También sufrimos dolor de espalda por las mesas y las sillas.",
+     "Una socia dijo en la asamblea: «Nos piden opinar, pero los diseños siempre vienen decididos desde la oficina». Pedimos un salario base más un bono por calidad y poder participar en la elección de modelos y colores, y una máquina nueva de zig-zag, porque la actual se daña a menudo»."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe financiero",
+    "title": "Resultados 2025 por producto",
+    "from": "Informe del contador de Libre Prenda a la gerencia",
+    "paras": [
+     "En 2025 los costos fijos de la empresa (alquiler del taller, sueldos administrativos, página web, certificaciones y transporte) sumaron COP 241 200 000. Los distribuidores pagan a 60 días, mientras que las telas y el pago a la cooperativa se pagan de inmediato, y el contador advierte que el capital de trabajo es muy ajustado. Un banco ofrece una línea de crédito para capital de trabajo al 21 % anual.",
+     "El contador recuerda que la tela representa más de la mitad del costo variable y que los defectos de costura aumentan ese costo."
+    ],
+    "table": {
+     "head": [
+      "Producto",
+      "Precio de venta (COP)",
+      "Costo variable por unidad (COP)",
+      "Unidades vendidas 2025"
+     ],
+     "rows": [
+      [
+       "Pantalón Libre",
+       "120 000",
+       "78 000",
+       "3 800"
+      ],
+      [
+       "Camisa Libre",
+       "90 000",
+       "54 000",
+       "2 600"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R4",
+    "kind": "Informe de marketing",
+    "title": "Quién compra, por dónde y qué piensa",
+    "from": "Valentina Rojas, jefa de marketing",
+    "paras": [
+     "El 70 % de las compras las hacen familiares o cuidadores y no la persona usuaria. En una encuesta a 200 personas, el 58 % dijo que el precio es alto, el 46 % opinó que el diseño «parece ropa de hospital» y el 35 % echó en falta tallas y colores más variados (hoy solo hay de la S a la XL y tres colores). La tienda en línea tiene muchas visitas y pocas compras; la gente pregunta mucho por las tallas.",
+     "Además, una marca de ropa rápida lanzó en el último trimestre una línea adaptada con prendas de COP 85 000, aunque con costuras y telas de menor calidad y sin ninguna historia social.",
+     "La tabla muestra las unidades vendidas en 2025 por canal."
+    ],
+    "table": {
+     "head": [
+      "Canal de venta",
+      "Unidades vendidas 2025"
+     ],
+     "rows": [
+      [
+       "Tienda en línea",
+       "2 560"
+      ],
+      [
+       "Distribuidores ortopédicos y fundaciones",
+       "2 240"
+      ],
+      [
+       "Ferias y pedidos directos",
+       "1 600"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "R5",
+    "kind": "Correo interno",
+    "title": "Dos caminos para crecer: elegir con cuidado",
+    "from": "Comité directivo (Mariana Ospina, el contador y el asesor financiero) a un asesor externo",
+    "paras": [
+     "«Tenemos dos opciones, y no coinciden en el comité.",
+     "Opción A: producir con una fábrica industrial de Medellín. Reduciría el costo variable un 25 %, triplicaría la capacidad y permitiría bajar el precio un 20 %, con entregas de 10 días. Pero el contrato exige mínimo 8 000 unidades al año y de las 14 socias solo ocho se quedarían, en diseño de muestras y control de calidad. Además, el mensaje «hecho por una cooperativa de mujeres», que muchos clientes valoran, quedaría debilitado.",
+     "Opción B: mantener la cooperativa y crecer con alianzas institucionales. Dos entidades de salud y tres fundaciones de rehabilitación podrían comprar unas 3 000 unidades al año con un 15 % de descuento. Exige invertir COP 90 millones en seis máquinas nuevas, capacitar a las socias en patronaje adaptado y mejorar la ergonomía, con certificaciones sanitarias. El crecimiento es más lento, los pagos tardan hasta 90 días y dependeríamos de pocos compradores institucionales.",
+     "Nos preocupa tanto perder el alma de la marca como no poder atender la demanda de quienes más nos necesitan»."
+    ]
+   },
+   {
+    "id": "R6",
+    "kind": "Comentarios en redes",
+    "title": "Voces de usuarias, cuidadores y críticos",
+    "from": "Publicaciones y comentarios en las redes sociales de Libre Prenda",
+    "paras": [
+     "Daniel O., usuario de silla de ruedas: «Es la primera vez que me visto solo. Me siento otra persona y salgo con más ganas. Pero necesito una talla XXL y un color más serio para el trabajo.»",
+     "Luz Marina C., cuidadora de su madre: «El cierre magnético le ahorra a mi mamá el dolor de los botones. Es una compra emocional, aunque a fin de mes pesa. Me demoraron tres semanas el pedido.»",
+     "Andrés F.: «Bonita iniciativa, pero me parece muy cara y con diseño anticuado. En la otra marca consigo algo parecido por menos.»",
+     "Fundación Pasos Firmes: «Quisiéramos comprar para nuestros pacientes, pero necesitamos factura y precios por volumen, y que cumplan fechas.»",
+     "Sofía R., diseñadora: «Que no parezca ropa de hospital. La moda también es dignidad.»"
+    ]
+   }
+  ],
+  "prep": [
+   {
+    "id": "c1",
+    "label": "Margen de contribución por unidad del Pantalón Libre (COP)",
+    "answer": 42000,
+    "tolerance": 1,
+    "unit": "COP",
+    "solution": [
+     "Contribución unitaria = Precio − Costo variable unitario",
+     "120 000 − 78 000 = 42 000 COP"
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Beneficio operativo de Libre Prenda en 2025 (millones de COP)",
+    "answer": 12.0,
+    "tolerance": 0.1,
+    "unit": "millones COP",
+    "solution": [
+     "Contribución total = 3 800 × 42 000 + 2 600 × 36 000 = 159 600 000 + 93 600 000 = 253 200 000",
+     "Beneficio = 253 200 000 − 241 200 000 = 12 000 000 COP = 12.0 millones"
+    ]
+   },
+   {
+    "id": "c3",
+    "label": "Participación de la tienda en línea en las unidades vendidas en 2025 (%)",
+    "answer": 40.0,
+    "tolerance": 0.1,
+    "unit": "%",
+    "solution": [
+     "Unidades totales = 2 560 + 2 240 + 1 600 = 6 400",
+     "2 560 ÷ 6 400 × 100 = 40.0 %"
+    ]
+   }
+  ],
+  "q1": {
+   "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Libre Prenda busca satisfacer. [2]",
+   "points": 2,
+   "allowTheory": true,
+   "scheme": [
+    {
+     "pts": 1,
+     "desc": "Nombra una teoría pertinente (Maslow o Herzberg) y la vincula con un nivel o factor concreto. Taylor no es adecuada para describir una necesidad."
+    },
+    {
+     "pts": 1,
+     "desc": "Describe la carencia de las personas con movilidad reducida (autonomía, dignidad, estima) con evidencia del caso, sin confundirla con la ropa."
+    }
+   ],
+   "acceptNeeds": [
+    "Estima (Maslow): sentirse capaz, digno e independiente al vestirse y no ser «una carga» (R1, R6: «me visto solo, me siento otra persona»).",
+    "Seguridad física (Maslow): vestirse sin dolor ni accidentes, con cierres y costuras que no lastiman (R1, R6: el cierre magnético ahorra dolor).",
+    "Pertenencia (Maslow): participar en la vida social y laboral con una imagen normal y sin ropa «de hospital» (R4, R6: Sofía y Daniel).",
+    "Autorrealización (Maslow): tomar decisiones sobre quién ser cada día (R1) si se justifica bien.",
+    "Apoyo NS: autonomía como necesidad psicológica básica (Deci y Ryan); se acepta solo como complemento, no como teoría principal."
+   ],
+   "model": "Con la jerarquía de necesidades de Maslow, Libre Prenda atiende la necesidad de estima de las personas con movilidad reducida: poder vestirse solas, sentirse independientes y dignas y no una carga para su familia. La fundadora cuenta que siete de cada diez personas de su encuesta necesitan ayuda para vestirse a diario y que muchas se sienten una carga (R1), y un usuario afirma que, al vestirse solo, «se siente otra persona» (R6).",
+   "mistakes": [
+    "Decir que la necesidad es «ropa adaptada»: eso es el producto; la necesidad es autonomía y dignidad.",
+    "Confundir la necesidad con el objetivo de la empresa (vender más) o con la necesidad de empleo de las socias (que es una segunda necesidad secundaria).",
+    "Nombrar una teoría sin indicar un nivel/factor, o usar Taylor, que explica la motivación con pagos y no una necesidad humana."
+   ]
+  },
+  "q2": {
+   "text": "Explique dos desafíos que enfrenta Libre Prenda: uno de marketing y otro de recursos humanos. [6]",
+   "points": 6,
+   "areas": [
+    "Marketing",
+    "Recursos humanos"
+   ],
+   "scheme": [
+    {
+     "pts": 3,
+     "desc": "Desafío de marketing: 1 identifica + 1 explica (causa→consecuencia) + 1 aplica con evidencia (R4, R6)."
+    },
+    {
+     "pts": 3,
+     "desc": "Desafío de recursos humanos: 1 identifica + 1 explica (causa→consecuencia) + 1 aplica con evidencia (R2)."
+    }
+   ],
+   "pool": [
+    {
+     "area": "Marketing",
+     "challenge": "Precio percibido como alto frente a la competencia",
+     "evidence": "R1, R4, R6",
+     "cause": "El pantalón cuesta COP 120 000 frente a unos COP 70 000 de uno común y a COP 85 000 de la nueva línea de ropa rápida; el 58 % de los encuestados dice que es caro.",
+     "effect": "Se frena el crecimiento de las ventas en línea y se pierden compradores, que son sobre todo cuidadores con ingresos limitados, de modo que menos personas alcanzan la autonomía."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Producto y diseño poco atractivos o con tallas limitadas",
+     "evidence": "R4, R6",
+     "cause": "Solo hay tallas S-XL y tres colores, y el 46 % cree que parece ropa de hospital; los usuarios piden XXL y colores más formales.",
+     "effect": "Las personas que no encuentran su talla o su estilo no compran y la marca no logra la dignidad e imagen que promete, lo que limita las ventas."
+    },
+    {
+     "area": "Marketing",
+     "challenge": "Conversión baja en línea y cumplimiento de plazos",
+     "evidence": "R4, R6",
+     "cause": "La tienda en línea tiene muchas visitas y pocas compras por dudas con las tallas, y un pedido tardó tres semanas.",
+     "effect": "Se pierden ventas y la reputación sufre, porque un retraso de tres semanas contradice la promesa de autonomía y dignidad de la marca."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Sistema de pago por pieza que perjudica la calidad",
+     "evidence": "R2",
+     "cause": "Se paga COP 9 000 por pantalón y 6 000 por camisa, lo que incentiva coser rápido; el 9 % de las piezas sale con defectos.",
+     "effect": "Aumentan los costos de re-coser y las discusiones entre socias, baja la calidad percibida y se pierden ventas."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Rotación y falta de formación",
+     "evidence": "R2",
+     "cause": "Tres socias dejaron la cooperativa por sueldo fijo y seguro en una fábrica, y las que quedan quieren aprender patronaje adaptado y control de calidad pero no tienen formación.",
+     "effect": "Se pierde experiencia, baja la capacidad productiva y se retrasan pedidos (R6: tres semanas), lo que daña la misión."
+    },
+    {
+     "area": "Recursos humanos",
+     "challenge": "Poca participación en las decisiones y condiciones de trabajo",
+     "evidence": "R2",
+     "cause": "Los diseños llegan decididos desde la oficina y hay dolor de espalda por el mobiliario; las socias dicen que no se les consulta.",
+     "effect": "Baja la motivación y el compromiso, y se debilita el sentido de pertenencia que ha sido una fortaleza de la cooperativa."
+    }
+   ],
+   "model": "Un desafío de marketing es el precio alto percibido. El pantalón cuesta COP 120 000, frente a unos COP 70 000 de uno convencional (R1) y a COP 85 000 de una línea adaptada recién lanzada por una marca de ropa rápida (R4). Como los compradores son sobre todo cuidadores, que pagan con ingresos limitados, el 58 % de los encuestados considera que el precio es alto (R4), lo que reduce las compras y limita el número de personas que podrían ganar autonomía con la prenda. Un desafío de recursos humanos es el sistema de pago por pieza en la cooperativa. Como se paga COP 9 000 por pantalón, las socias se apresuran, y el 9 % de las piezas sale con defectos que obligan a re-coser (R2). Esto eleva los costos, causa discusiones entre las socias y puede dañar la calidad que justifica el precio, además de que tres socias se fueron a una fábrica con sueldo fijo.",
+   "mistakes": [
+    "Elegir dos desafíos de la misma área o de áreas distintas a las pedidas (por ejemplo, finanzas).",
+    "Citar la solución como si fuera el desafío («necesitan una máquina nueva»).",
+    "No relacionar el desafío con una evidencia concreta de R2, R4 o R6.",
+    "Quedarse en la causa sin llegar a la consecuencia para la empresa o para su misión."
+   ]
+  },
+  "q3": {
+   "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Libre Prenda llegar a más personas con movilidad reducida y mantener la sostenibilidad de la cooperativa. [17]",
+   "points": 17,
+   "criteria": [
+    {
+     "id": "A",
+     "max": 4
+    },
+    {
+     "id": "B",
+     "max": 4
+    },
+    {
+     "id": "C",
+     "max": 6
+    },
+    {
+     "id": "D",
+     "max": 3
+    }
+   ],
+   "resourceUse": {
+    "R1": "Define la misión y la necesidad de estima y autonomía (siete de cada diez necesitan ayuda para vestirse), y reconoce el precio alto: ancla el propósito del plan y justifica un posicionamiento de diferenciación con valor social.",
+    "R2": "Evidencia de motivación y de problemas de las socias: pago por pieza, 9 % de defectos, salida de 3 socias, deseo de formación, participación y mejores sillas. Fundamenta salario mixto, capacitación y mayor participación.",
+    "R3": "Estructura de costos y margen: contribución de COP 42 000 por pantalón, beneficio operativo de COP 12 millones en 2025, pago a 60 días y crédito al 21 %. Limita la inversión y exige gestionar el capital de trabajo.",
+    "R4": "Segmentación (70 % cuidadores), competencia (ropa rápida a COP 85 000), precio, tallas, diseño, canales (40 % en línea). Fundamenta las 4P y el desarrollo de un producto de entrada.",
+    "R5": "Las dos opciones y sus compensaciones (A: costo −25 % y capacidad ×3 pero pérdida de empleo y de la marca; B: más lento, inversión de COP 90 millones, pagos a 90 días y dependencia de pocos compradores).",
+    "R6": "Voces de usuarios y críticos: valoración emocional y de autonomía, demanda de tallas, colores y plazos, solicitud de una fundación (factura y precio por volumen). Sirve para diseñar productos, plazos y canal institucional."
+   },
+   "toolsExpected": [
+    "Maslow y Herzberg (núcleo): estima y autonomía de las usuarias; en las socias, factores de higiene (salario fijo, condiciones) y motivadores (reconocimiento, formación, participación).",
+    "Taylor: el pago por pieza refleja el enfoque de Taylor; valorar sus límites (calidad y clima) frente a un esquema mixto.",
+    "4P/7P y segmentación: producto (tallas, colores, línea de entrada), precio (versión accesible), plaza (distribuidores e institución) y promoción (historia de la cooperativa).",
+    "Estrategias genéricas de Porter (NS): diferenciación con enfoque en un nicho frente al liderazgo en costos de la opción A; riesgo de quedar «atrapado en el medio».",
+    "Flujo de caja y fuentes de financiación: cobros a 60-90 días frente a pagos inmediatos; crédito al 21 %, reinversión o subvención.",
+    "Partes interesadas, Ansoff y economías de escala como apoyo. Deci-Ryan (autonomía, competencia) solo como apoyo señalado NS."
+   ],
+   "areasToLink": [
+    "RR. HH. → operaciones → marketing: un salario mixto y capacitación bajan los defectos del 9 % y la rotación, lo que mejora la calidad y el plazo, lo cual refuerza la reputación y las ventas.",
+    "Marketing → finanzas: ampliar tallas y una línea de entrada aumenta la conversión en línea y las ventas a instituciones, que mejoran el beneficio de COP 12 millones.",
+    "Finanzas → RR. HH.: el pago a 60-90 días exige capital de trabajo; sin él, la cooperativa no puede pagar a las socias en la fecha y se repite la rotación.",
+    "Estrategia y propósito social: la opción A reduce costos pero destruye puestos de la cooperativa, así que mejora las finanzas a costa del propósito social y de la diferenciación."
+   ],
+   "modelPlan": {
+    "intro": "Se recomienda mantener la cooperativa (opción B) y crecer en etapas, empezando por la calidad y las personas, siguiendo con producto y precio, y después con alianzas institucionales y maquinaria. La opción A solo se usaría de forma limitada para prendas básicas si la demanda supera la capacidad, con garantías de empleo para las socias. De este modo se protege la necesidad de estima y autonomía de las personas usuarias sin sacrificar la diferenciación.",
+    "diagnosis": "Libre Prenda cubre una necesidad de autonomía y dignidad (R1, R6), pero con un margen casi nulo: COP 12 millones de beneficio sobre ventas de COP 690 millones en 2025 (R3). Su precio es alto (R4), los defectos llegan al 9 % y se fueron tres socias (R2), y la competencia ya entra con precios más bajos. La decisión de R5 enfrenta eficiencia y escala (A) contra identidad y empleo (B).",
+    "phases": [
+     {
+      "when": "Año 1",
+      "title": "Calidad y motivación de la cooperativa",
+      "actions": [
+       "Pasar de pago solo por pieza a salario base más bono por calidad (menos del 4 % de defectos).",
+       "Capacitar a las socias en control de calidad y patronaje adaptado; cambiar sillas y mesas.",
+       "Crear un comité de diseño con voto de socias y usuarios para elegir modelos y colores."
+      ],
+      "justification": "R2 muestra que el pago por pieza y la falta de voz generan defectos, rotación y desmotivación. Un salario base cubre factores de higiene (Herzberg) y el bono y la participación refuerzan el reconocimiento. Reducir defectos ahorra costos antes de invertir.",
+      "tool": "Taylor (límites del pago por pieza), Herzberg y Maslow",
+      "area": "Recursos humanos y operaciones",
+      "resource": "R2, R3",
+      "kpi": "Defectos del 9 % al 4 %; ninguna socia sale; horas de re-costura −50 %",
+      "risk": "El salario base sube los costos fijos; el bono mal diseñado puede ser injusto."
+     },
+     {
+      "when": "Año 2",
+      "title": "Producto, precio y comunicación",
+      "actions": [
+       "Ampliar tallas de XS a 3XL y sumar colores formales con diseño co-creado por usuarios.",
+       "Lanzar la línea «Esencial», un pantalón de entrada a COP 99 000 con menos extras, para no competir solo por precio.",
+       "Guía de tallas en línea y comunicación de la historia de la cooperativa y su efecto en la autonomía."
+      ],
+      "justification": "R4 y R6 muestran precio alto, diseño «de hospital» y tallas limitadas. Una línea de entrada reduce la brecha con la competencia (COP 85 000) sin abandonar el posicionamiento de diferenciación con enfoque en un nicho valioso. Reducir los defectos del Año 1 sostiene el margen.",
+      "tool": "4P/7P, segmentación y Porter (diferenciación con enfoque)",
+      "area": "Marketing",
+      "resource": "R1, R4, R6",
+      "kpi": "Conversión en línea +30 %; participación en línea mantenida en 40 % o más; devoluciones por talla −50 %",
+      "risk": "Una línea de entrada puede restar ventas del pantalón actual; además, con un costo variable de COP 78 000, un precio de COP 99 000 deja solo COP 21 000 de contribución (frente a 42 000), por lo que la línea debe abaratar el costo con menos extras y telas más sencillas."
+     },
+     {
+      "when": "Año 3",
+      "title": "Alianzas institucionales y caja",
+      "actions": [
+       "Acuerdos con dos entidades de salud y fundaciones de rehabilitación para unas 3 000 unidades con un 15 % de descuento.",
+       "Pedir anticipos del 30 % y usar una línea de crédito de capital de trabajo para cubrir los pagos a 60-90 días.",
+       "Mantener la facturación y plazos claros que pidió la Fundación Pasos Firmes."
+      ],
+      "justification": "R5 (opción B) abre un canal estable de volumen y R6 muestra demanda de fundaciones, aunque R3 advierte pagos a 60 días y crédito al 21 %. Los anticipos y el capital de trabajo evitan que el éxito comercial cree un déficit.",
+      "tool": "Flujo de caja, fuentes de financiación y partes interesadas",
+      "area": "Finanzas y marketing",
+      "resource": "R3, R5, R6",
+      "kpi": "3 000 unidades al año institucionales; saldo de caja mensual positivo todos los meses",
+      "risk": "Dependencia de pocos compradores institucionales y retrasos en pagos."
+     },
+     {
+      "when": "Año 4",
+      "title": "Capacidad y eficiencia",
+      "actions": [
+       "Comprar seis máquinas por COP 90 millones: 40 % con ahorros e incremento de utilidades, 40 % con crédito y 20 % con fondos de cooperación.",
+       "Contratar a cinco socias más con la capacitación del Año 1.",
+       "Si la demanda supera la capacidad, tercerizar solo las camisas básicas y con contrato que mantenga el empleo de las socias y el control de calidad."
+      ],
+      "justification": "La capacidad es el cuello de botella (R6: tres semanas). Invertir cuando hay demanda y caja evita el riesgo de la opción A y permite economías de escala. Tercerizar con límites es una compensación consciente.",
+      "tool": "Economías de escala, fuentes de financiación y Ansoff",
+      "area": "Operaciones y finanzas",
+      "resource": "R5, R3, R6",
+      "kpi": "Entrega de 10 días; costo variable −10 %; 19 socias",
+      "risk": "Deuda y sobrecapacidad si baja la demanda; riesgo de que la tercerización se extienda."
+     },
+     {
+      "when": "Año 5",
+      "title": "Nuevos mercados y rendición de cuentas",
+      "actions": [
+       "Entrar con distribuidores en Medellín y Cali (desarrollo de mercado).",
+       "Medir el impacto: autonomía percibida, satisfacción de socias y estabilidad laboral; informe anual público.",
+       "Decidir una segunda cooperativa o un taller de réplica según resultados."
+      ],
+      "justification": "Con calidad, producto, canal y capacidad ya consolidados, el crecimiento a otras ciudades es menos arriesgado. Medir el impacto social mantiene la confianza de clientes y entidades.",
+      "tool": "Ansoff, FODA y partes interesadas",
+      "area": "Marketing y todas las áreas",
+      "resource": "R1, R4, R5",
+      "kpi": "Ventas +50 % frente a 2025; margen operativo de al menos 8 %",
+      "risk": "Crecer demasiado rápido puede diluir la calidad y la cultura cooperativa."
+     }
+    ],
+    "impact": "Finanzas: menos defectos y más ventas institucionales elevarían el margen desde casi cero, pero el crédito y las máquinas exigen disciplina de caja. Marketing: más tallas, una línea de entrada y alianzas amplían el público. RR. HH.: salario base, formación y participación aumentan retención y orgullo. Operaciones: mayor capacidad y menos re-costura mejoran los plazos. Relaciones: la mejora de RR. HH. reduce los defectos, lo que baja los costos, permite el precio de la línea «Esencial» y aumenta las ventas, lo que financia la capacidad.",
+    "risks": "El plan es más lento que la opción A y su resultado depende de pocos compradores institucionales; el salario base eleva los costos fijos cuando el margen es mínimo; la competencia de ropa rápida podría bajar más los precios. Compensación central: se protege el empleo y la marca de la cooperativa, pero se renuncia a la rápida reducción de costos del 25 %.",
+    "conclusion": "Se recomienda la opción B reforzada: invertir primero en personas y calidad, luego en producto y precio, después en alianzas y capacidad, y por último en nuevas ciudades. Así Libre Prenda puede llegar a más personas con movilidad reducida, sosteniendo su necesidad de estima y autonomía, sin sacrificar a la cooperativa."
+   },
+   "criteriaNotes": {
+    "A": "Nivel alto (4): usa los seis recursos con una función clara y los combina (por ejemplo, R3 con R5 para fijar el límite de inversión, R2 con R6 para justificar la formación); no se limita a citar.",
+    "B": "Nivel alto (4): aplica con eficacia varias herramientas pertinentes (Maslow/Herzberg/Taylor, 4P, Porter genéricas, flujo de caja) con datos del caso; las herramientas de apoyo NS no sustituyen a las del núcleo.",
+    "C": "Nivel alto (6): evalúa el impacto en varias áreas y sus relaciones, compara las opciones A y B y justifica una decisión valorando riesgos, compensaciones y el efecto social y laboral.",
+    "D": "Nivel alto (3): orden lógico (personas y calidad → producto y precio → alianzas y caja → capacidad → nuevos mercados) con dependencias explicadas y una conclusión coherente."
+   },
+   "mistakes": [
+    "Recomendar la opción A o la B sin reconocer las compensaciones del otro camino.",
+    "Olvidar el efecto en la cooperativa (empleo, orgullo, identidad) cuando se elige reducir costos.",
+    "Proponer inversión de COP 90 millones sin decir cómo se financia ni cómo soporta el flujo de caja con pagos a 60-90 días.",
+    "Mencionar herramientas (Porter, Ansoff) sin vincularlas a datos del caso.",
+    "Una tabla de fases sin argumentos ni valoración del impacto, o con acciones no sustentadas en recursos."
+   ]
+  }
+ }
+]

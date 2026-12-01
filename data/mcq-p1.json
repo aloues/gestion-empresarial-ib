@@ -1,0 +1,2522 @@
+[
+ {
+  "id": "Q-P101-001",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 1–3"
+  ],
+  "stem": "Una panadería artesanal necesita S/ 20 000 para comprar un horno. Decide no pedir dinero a nadie y usa las ganancias que acumuló en los últimos tres años. ¿Qué fuente de financiación emplea?",
+  "options": [
+   "Préstamo bancario a largo plazo (fuente externa)",
+   "Emisión de nuevas acciones (fuente externa)",
+   "Beneficios retenidos (fuente interna)",
+   "Sobregiro bancario (fuente externa de corto plazo)"
+  ],
+  "answer": 2,
+  "explain": [
+   "El préstamo exige acudir a un banco y devolver el dinero con intereses; aquí no se pidió dinero a terceros.",
+   "Emitir acciones implica captar capital de nuevos socios, algo que la panadería no hizo.",
+   "Son ganancias que la empresa ya generó y decidió no repartir; el dinero viene de dentro del negocio, por eso es una fuente interna.",
+   "El sobregiro es un crédito del banco sobre la cuenta corriente; no se usó dinero propio acumulado."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-002",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "¿Cuál es la definición correcta de flujo neto de caja de un período?",
+  "options": [
+   "Diferencia entre las entradas y las salidas de efectivo del período",
+   "Diferencia entre las ventas y los costos totales del período",
+   "Total del dinero que la empresa tiene en el banco al cierre",
+   "Valor de todos los activos menos todos los pasivos"
+  ],
+  "answer": 0,
+  "explain": [
+   "El flujo neto de caja mide el efectivo que realmente entró menos el que realmente salió en ese período.",
+   "Eso se parece al beneficio; incluye ventas a crédito aún no cobradas y no se limita al efectivo.",
+   "Eso describe el saldo final de caja, no el flujo neto del período.",
+   "Es el patrimonio neto, un concepto del balance que no mide movimientos de efectivo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-003",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 2–4"
+  ],
+  "stem": "Una tienda cubre un faltante de efectivo de dos semanas dejando que su cuenta corriente quede en números rojos hasta cobrar a sus clientes. ¿Qué fuente de financiación es?",
+  "options": [
+   "Hipoteca sobre el local, fuente externa de largo plazo",
+   "Aportes adicionales del propietario, fuente interna",
+   "Venta de activos no utilizados, fuente interna",
+   "Sobregiro bancario, fuente externa de corto plazo"
+  ],
+  "answer": 3,
+  "explain": [
+   "La hipoteca es un préstamo a muchos años garantizado con un inmueble; aquí se trata de un ajuste de dos semanas.",
+   "El propietario no puso dinero propio; fue el banco quien permitió el saldo negativo.",
+   "No se vendió ningún bien; se usó un crédito bancario temporal.",
+   "Permite gastar más de lo que hay en la cuenta por un tiempo breve y se devuelve pronto, con un interés alto: es externa y de corto plazo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-004",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Distinguir",
+  "refs": [
+   "Clase de finanzas: gasto de ingreso y de capital (CAPEX/OPEX)"
+  ],
+  "stem": "Una empresa de limpieza compra una máquina industrial que usará ocho años y paga el sueldo mensual de su personal. ¿Cómo se clasifican estos dos pagos?",
+  "options": [
+   "Ambos son gastos de capital, porque son pagos importantes",
+   "La máquina es gasto de capital y los sueldos son gasto de ingreso",
+   "La máquina es gasto de ingreso y los sueldos son gasto de capital",
+   "Ambos son gastos de ingreso, porque salen de la caja"
+  ],
+  "answer": 1,
+  "explain": [
+   "El monto no define la categoría; los sueldos son un costo recurrente de operación.",
+   "El gasto de capital adquiere activos de larga duración; el de ingreso cubre el funcionamiento diario y se consume en el período.",
+   "Está invertido: el bien duradero es de capital y el pago periódico de personal es de ingreso.",
+   "Que ambos reduzcan la caja no los iguala; los distingue la duración del beneficio que generan."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-005",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Durante marzo, un taller recibió S/ 48 000 en cobros y pagó S/ 35 500 entre proveedores, sueldos y alquiler. ¿Cuál fue su flujo neto de caja de marzo?",
+  "options": [
+   "S/ 83 500",
+   "S/ 12 500",
+   "S/ 13 500",
+   "−S/ 12 500"
+  ],
+  "answer": 1,
+  "explain": [
+   "Se sumaron entradas y salidas; las salidas deben restarse de las entradas.",
+   "Flujo neto = entradas − salidas = 48 000 − 35 500 = 12 500; es positivo porque entró más efectivo del que salió.",
+   "Es un error de resta: 48 000 − 35 500 no da 13 500.",
+   "Se invirtió el orden de la resta; el resultado sería negativo solo si las salidas superaran a las entradas."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-006",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Una empresa inicia abril con un saldo de caja de S/ 6 000. En el mes recibe S/ 21 000 en cobros y paga S/ 24 500. ¿Cuál es el saldo final de caja de abril?",
+  "options": [
+   "−S/ 3 500",
+   "S/ 9 500",
+   "S/ 51 500",
+   "S/ 2 500"
+  ],
+  "answer": 3,
+  "explain": [
+   "Solo es el flujo neto del mes (21 000 − 24 500); falta sumar el saldo inicial de 6 000.",
+   "Resta el flujo negativo del saldo inicial en lugar de sumarlo (6 000 + 3 500); el flujo neto negativo reduce la caja.",
+   "Suma todas las cifras; las salidas deben restarse.",
+   "Saldo final = saldo inicial + entradas − salidas = 6 000 + 21 000 − 24 500 = 2 500."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-007",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Determinar",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Un estudio de diseño empieza enero con S/ 5 000 en caja. Sus flujos netos son: enero −S/ 2 000; febrero −S/ 4 500; marzo +S/ 3 000. ¿En qué mes termina con saldo negativo y de cuánto?",
+  "options": [
+   "Febrero, con un déficit de S/ 1 500",
+   "Enero, con un déficit de S/ 2 000",
+   "Marzo, con un déficit de S/ 1 500",
+   "Febrero, con un déficit de S/ 4 500"
+  ],
+  "answer": 0,
+  "explain": [
+   "Enero cierra en 5 000 − 2 000 = 3 000; febrero en 3 000 − 4 500 = −1 500 (déficit); marzo en −1 500 + 3 000 = 1 500.",
+   "En enero el saldo sigue siendo positivo (3 000); un flujo neto negativo no implica saldo negativo si el saldo inicial lo cubre.",
+   "En marzo el flujo neto es positivo y el saldo final es +1 500; el déficit apareció antes y ya se corrigió.",
+   "4 500 es solo el flujo neto de febrero; el saldo final se obtiene sumando el saldo arrastrado de enero."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-008",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Una constructora vende por S/ 80 000 a crédito (cobra a 90 días). En el mes paga en efectivo S/ 55 000 de costos y cobra S/ 20 000 de ventas de meses anteriores. ¿Qué afirmación describe correctamente su situación del mes?",
+  "options": [
+   "Tiene un beneficio de S/ 25 000 y un flujo neto de caja de S/ 25 000",
+   "Tiene pérdida porque el flujo neto de caja es negativo",
+   "Tiene un beneficio de S/ 25 000 pero un flujo neto de caja de −S/ 35 000",
+   "Tiene un flujo neto de S/ 25 000 porque las ventas superan los costos"
+  ],
+  "answer": 2,
+  "explain": [
+   "Confunde beneficio con caja: la venta a crédito aún no entró como efectivo.",
+   "Un flujo negativo no implica pérdida; aquí las ventas superan los costos y hay beneficio.",
+   "Beneficio = 80 000 − 55 000 = 25 000; flujo neto = 20 000 − 55 000 = −35 000. Puede ser rentable y aun así quedarse sin liquidez.",
+   "El flujo se calcula con cobros y pagos reales, no con ventas registradas; los cobros del mes fueron solo 20 000."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-009",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 5–7"
+  ],
+  "stem": "Una distribuidora necesita camiones nuevos, pero no quiere pagar un monto grande al inicio. Opta por un arrendamiento financiero (leasing). ¿Cuál es la ventaja principal que obtiene?",
+  "options": [
+   "Se vuelve dueña inmediata del camión sin pagar nada",
+   "No genera ningún costo financiero adicional",
+   "Evita un gran desembolso inicial y reparte el costo en cuotas",
+   "Recibe dinero líquido de libre disposición"
+  ],
+  "answer": 2,
+  "explain": [
+   "En el leasing se pagan cuotas y la propiedad depende de las condiciones del contrato.",
+   "Las cuotas incluyen un costo de financiación; en total puede salir más caro que comprar al contado.",
+   "El leasing permite usar el activo pagando cuotas periódicas, de modo que la caja no se descapitaliza de golpe.",
+   "El leasing financia un activo concreto; no entrega efectivo para usar a voluntad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-010",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 5–8"
+  ],
+  "stem": "Una empresa familiar considera emitir nuevas acciones para financiar su expansión. ¿Cuál es una consecuencia propia de esta fuente?",
+  "options": [
+   "No hay obligación de devolver el dinero, pero se diluye el control de los dueños actuales",
+   "Debe devolverse el capital en un plazo fijo, con intereses",
+   "Es una fuente interna, porque el dinero queda dentro de la empresa",
+   "Es una fuente de corto plazo que se cancela en un año"
+  ],
+  "answer": 0,
+  "explain": [
+   "Los nuevos accionistas aportan capital sin plazo de reembolso, pero ganan participación y voz en las decisiones.",
+   "Eso describe un préstamo; el capital accionario no se reembolsa en un plazo.",
+   "Es externa: el dinero proviene de nuevos inversores, no de beneficios retenidos.",
+   "El capital accionario es una fuente de largo plazo, sin vencimiento."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-011",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Sugerir",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 4–8"
+  ],
+  "stem": "Una librería tiene un faltante momentáneo porque varios clientes institucionales pagan con retraso. ¿Qué fuente de financiación se ajusta mejor al problema?",
+  "options": [
+   "Emitir acciones de forma permanente",
+   "Un sobregiro o crédito de corto plazo hasta que lleguen los cobros",
+   "Pedir una hipoteca a 20 años sobre el local",
+   "Vender el local y arrendarlo para siempre"
+  ],
+  "answer": 1,
+  "explain": [
+   "Es desproporcionada: compromete la propiedad para cubrir una necesidad pasajera.",
+   "El problema es temporal y de liquidez; una fuente de corto plazo cubre el desfase sin comprometer la estructura a largo plazo.",
+   "Financiar un desfase de semanas con deuda a 20 años desajusta el plazo de la fuente con el de la necesidad.",
+   "Es una medida extrema y costosa para un problema de cobros atrasados."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-012",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 5–9"
+  ],
+  "stem": "Una cervecera artesanal planea construir una planta que operará 15 años y necesita S/ 900 000. ¿Qué opción es coherente con el plazo y la naturaleza de la inversión?",
+  "options": [
+   "Un sobregiro renovado cada mes",
+   "Cobrar antes a clientes y retrasar pagos a proveedores",
+   "Usar la caja corriente destinada a sueldos",
+   "Un préstamo a largo plazo combinado con aportes de capital"
+  ],
+  "answer": 3,
+  "explain": [
+   "El sobregiro es caro y de corto plazo; renovarlo mes a mes expone a la empresa si el banco lo retira.",
+   "Mejora la caja a corto plazo, pero no reúne S/ 900 000 y daña la relación con proveedores.",
+   "Comprometer el efectivo operativo pone en riesgo el pago de salarios y las operaciones diarias.",
+   "Una inversión duradera debe financiarse con fuentes de largo plazo; así las cuotas se cubren con los ingresos que la planta genera durante su vida útil."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-013",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Hoja de actividad de financiación, pp. 8–10"
+  ],
+  "stem": "Para reunir efectivo rápido, una fábrica vende una máquina que usaba al 60 % de su capacidad. ¿Cuál es el principal riesgo de esta decisión?",
+  "options": [
+   "Perder capacidad productiva que podría necesitar si la demanda crece",
+   "Endeudarse con intereses que habrá que pagar",
+   "Diluir la propiedad entre nuevos accionistas",
+   "Depender del banco para renovar el crédito"
+  ],
+  "answer": 0,
+  "explain": [
+   "La venta de activos entrega dinero inmediato (fuente interna), pero reduce la capacidad futura de producir y responder a la demanda.",
+   "Vender un activo no genera deuda; es una fuente interna sin intereses.",
+   "La dilución ocurre al emitir acciones, no al vender activos propios.",
+   "No interviene ningún banco; la venta se hace con un tercero comprador."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-014",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Sugerir",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Una pastelería tiene flujo neto negativo tres meses seguidos porque da 60 días de crédito a sus clientes y paga a sus proveedores al contado. ¿Qué medida corrige la causa del problema y no solo el síntoma?",
+  "options": [
+   "Pedir un préstamo cada vez que la caja quede en rojo",
+   "Acortar el plazo de cobro y alargar el plazo de pago a proveedores",
+   "Aumentar el gasto en publicidad para vender más",
+   "Comprar maquinaria nueva para producir más rápido"
+  ],
+  "answer": 1,
+  "explain": [
+   "Financia el síntoma; el desfase se repite y la deuda se acumula.",
+   "Ataca el desfase entre cobros y pagos que origina el déficit y mejora la caja de forma sostenida.",
+   "Más ventas a 60 días ampliarían el desfase y la necesidad de efectivo.",
+   "Es una salida de caja de capital que empeora el déficit."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P101-015",
+  "block": "P1-01",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "stem": "Un gerente afirma: «La empresa gana dinero, así que no puede tener problemas de liquidez». ¿Qué respuesta rebate mejor su razonamiento?",
+  "options": [
+   "Si la empresa gana dinero, su saldo de caja es siempre positivo en todos los meses",
+   "La liquidez solo depende del valor de los activos fijos, no del efectivo disponible",
+   "El beneficio incluye ventas aún no cobradas; sin efectivo no puede pagar sus deudas a tiempo",
+   "El beneficio y el flujo de caja siempre coinciden en cada mes"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es justo la creencia errónea: el beneficio contable no garantiza efectivo disponible.",
+   "Los activos fijos no son efectivo; la liquidez depende de contar con fondos fácilmente disponibles.",
+   "Rentabilidad y liquidez son distintas: una empresa con beneficios puede quedarse sin caja si sus cobros llegan después de sus pagos.",
+   "Pueden acercarse a largo plazo, pero en cada período difieren por el momento de cobros y pagos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-001",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, p. 29"
+  ],
+  "stem": "En una imprenta, la gerente decide los turnos, los métodos y las tareas sin consultar al personal y supervisa de cerca que se cumplan. ¿Qué estilo de liderazgo practica?",
+  "options": [
+   "Democrático",
+   "Laissez-faire",
+   "Paternalista",
+   "Autocrático"
+  ],
+  "answer": 3,
+  "explain": [
+   "El democrático consulta al equipo y considera sus opiniones antes de decidir.",
+   "El laissez-faire delega casi todo y supervisa poco; aquí hay control estrecho.",
+   "El paternalista decide solo, pero explica y busca el bien del personal; el caso solo muestra mando y control.",
+   "El líder concentra las decisiones y da órdenes con poca o ninguna consulta, justo lo que describe el caso."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-002",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 2, p. 30"
+  ],
+  "stem": "¿Qué describe mejor el liderazgo laissez-faire?",
+  "options": [
+   "El líder toma todas las decisiones y las impone",
+   "El líder delega la toma de decisiones y deja que el equipo trabaje con mucha libertad",
+   "El líder consulta y decide con base en la votación del equipo",
+   "El líder decide solo y explica que lo hace por el bien de los empleados"
+  ],
+  "answer": 1,
+  "explain": [
+   "Es el estilo autocrático, el opuesto del laissez-faire.",
+   "Laissez-faire significa «dejar hacer»: el líder da autonomía y interviene poco.",
+   "Es una versión del estilo democrático.",
+   "Es el estilo paternalista."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-003",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 35–37"
+  ],
+  "stem": "Según la pirámide de Maslow, ¿qué necesidad ocupa el nivel más alto?",
+  "options": [
+   "Autorrealización",
+   "Seguridad",
+   "Pertenencia o sociales",
+   "Fisiológicas"
+  ],
+  "answer": 0,
+  "explain": [
+   "Es el nivel superior: desarrollar el potencial propio y lograr metas personales.",
+   "Es el segundo nivel desde la base, relacionado con estabilidad y protección.",
+   "Está en el nivel medio: afecto, amistad y sentido de grupo.",
+   "Es el nivel básico: alimento, descanso y sustento."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-004",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 2, pp. 37–38"
+  ],
+  "stem": "Según Herzberg, ¿cuál de estos elementos es un factor higiénico?",
+  "options": [
+   "Reconocimiento por un logro",
+   "Oportunidades de ascenso",
+   "Condiciones físicas del lugar de trabajo",
+   "Responsabilidad sobre un proyecto propio"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es un motivador: genera satisfacción y esfuerzo.",
+   "Los ascensos son un motivador ligado al crecimiento.",
+   "Los higiénicos (salario, condiciones, supervisión, políticas) evitan la insatisfacción, pero no motivan por sí solos.",
+   "Es un motivador: da sentido y autonomía al trabajo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-005",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Indicar",
+  "refs": [
+   "Unidad 2, pp. 35–36"
+  ],
+  "stem": "¿Cuál era la idea central de Taylor sobre cómo motivar a los trabajadores?",
+  "options": [
+   "La autorrealización es el motivador esencial",
+   "El reconocimiento y la responsabilidad son lo que más motiva",
+   "El dinero es el principal motivador, por lo que se debe pagar según la producción",
+   "Los trabajadores rinden más si deciden libremente sus tareas"
+  ],
+  "answer": 2,
+  "explain": [
+   "Esa es una idea asociada a Maslow, no a Taylor.",
+   "Es el enfoque de los motivadores de Herzberg.",
+   "Taylor pensaba que las personas trabajan sobre todo por la recompensa económica y que el trabajo debe organizarse científicamente.",
+   "Taylor defendía supervisión y tareas estandarizadas, no la libertad total."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-006",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 2, pp. 25–28"
+  ],
+  "stem": "Un grupo de investigación afirma: «Un gerente planifica y controla recursos; un líder inspira y orienta a las personas hacia una visión». ¿Qué diferencia refleja?",
+  "options": [
+   "La gestión se centra en procesos y recursos; el liderazgo, en influir e inspirar a las personas",
+   "La gestión es solo para empresas grandes y el liderazgo para pequeñas",
+   "El líder siempre tiene autoridad formal y el gerente no",
+   "Son sinónimos y no existe diferencia en la práctica"
+  ],
+  "answer": 0,
+  "explain": [
+   "Son funciones complementarias: gestionar es organizar y controlar; liderar es motivar y dar dirección.",
+   "El tamaño no distingue ambos conceptos; ambos existen en cualquier organización.",
+   "Un líder puede carecer de cargo formal y un gerente siempre lo tiene; la afirmación está invertida.",
+   "El curso los distingue por su foco: tareas y recursos frente a personas e inspiración."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-007",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, p. 30"
+  ],
+  "stem": "Un estudio de arquitectura debe elegir entre cuatro diseños para una propuesta. La directora reúne al equipo, escucha ideas y decide integrando varias de ellas. ¿Qué estilo muestra y qué desventaja suele tener?",
+  "options": [
+   "Autocrático; la decisión es muy lenta",
+   "Democrático; el proceso de decisión puede ser más lento",
+   "Laissez-faire; la desventaja es el exceso de control",
+   "Paternalista; la desventaja es la falta de comunicación"
+  ],
+  "answer": 1,
+  "explain": [
+   "El autocrático decide sin consultar y suele ser rápido; no es el caso.",
+   "Consultar mejora la motivación y las ideas, pero reunir opiniones toma más tiempo.",
+   "El laissez-faire implica poco control; además, aquí la directora conduce la decisión.",
+   "Aquí hay consulta amplia, lo que descarta el estilo paternalista."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-008",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 29–30"
+  ],
+  "stem": "El dueño de una ferretería decide solo cómo reorganizar la bodega, pero reúne al personal para explicarles que lo hace para reducir accidentes y cuidar su bienestar. ¿Qué estilo de liderazgo ejerce?",
+  "options": [
+   "Democrático",
+   "Laissez-faire",
+   "Autocrático puro",
+   "Paternalista"
+  ],
+  "answer": 3,
+  "explain": [
+   "No se consultó la opinión del personal antes de decidir.",
+   "El dueño no delega: decide él.",
+   "El autocrático impone sin explicar ni preocuparse por el bienestar; aquí hay explicación y cuidado.",
+   "Decide por sí mismo, pero explica sus razones y muestra preocupación por el bienestar, rasgos del estilo paternalista."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-009",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 2, pp. 35–37"
+  ],
+  "stem": "Una vendedora firmó contrato indefinido porque su mayor preocupación era la estabilidad de su ingreso. ¿Qué nivel de Maslow satisface principalmente esa medida?",
+  "options": [
+   "Autorrealización",
+   "Pertenencia",
+   "Fisiológicas",
+   "Seguridad"
+  ],
+  "answer": 3,
+  "explain": [
+   "Se satisface con retos y desarrollo del potencial, no con la estabilidad del contrato.",
+   "Se refiere a vínculos y compañerismo, que no se tocan en el caso.",
+   "Aunque el sueldo ayuda a lo básico, el foco del caso es la estabilidad, no la subsistencia inmediata.",
+   "La estabilidad laboral y de ingreso corresponde a la necesidad de seguridad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-010",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 2, pp. 37–38"
+  ],
+  "stem": "Una empresa subió salarios, pero sus empleados siguen desmotivados porque no reciben reconocimiento ni responsabilidades nuevas. ¿Cómo lo explica la teoría de Herzberg?",
+  "options": [
+   "El salario es el principal motivador, así que el aumento debió haber sido mayor para funcionar",
+   "El salario es un factor higiénico: evita la insatisfacción, pero la motivación exige reconocimiento y responsabilidad",
+   "Los empleados no pueden motivarse con ningún factor del trabajo, según Herzberg",
+   "Los factores higiénicos solo importan a los directivos y no a los demás trabajadores"
+  ],
+  "answer": 1,
+  "explain": [
+   "Herzberg sostiene que el salario no es un motivador principal.",
+   "Mejorar solo los higiénicos elimina quejas, pero no motiva; hacen falta motivadores.",
+   "La teoría afirma que sí es posible, mediante los motivadores.",
+   "Herzberg los considera relevantes para todos los trabajadores."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-011",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 2, pp. 49–50, 54"
+  ],
+  "stem": "Una fábrica paga a sus operarios por pieza producida (pago a destajo). ¿Cuál es un posible riesgo de esta forma de pago?",
+  "options": [
+   "Los ingresos no dependen del esfuerzo, así que baja la productividad",
+   "Los costos laborales son siempre fijos, aun sin producción",
+   "Los trabajadores pueden priorizar la cantidad y descuidar la calidad",
+   "Se elimina por completo la necesidad de supervisión"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es lo contrario: en el destajo el pago depende directamente de lo producido.",
+   "Con destajo parte del costo laboral varía con la producción.",
+   "El pago a destajo incentiva producir más, pero puede reducir la calidad y aumentar la presión.",
+   "Se necesita supervisar la calidad; el sistema no la reemplaza."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-012",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 2, pp. 29–30"
+  ],
+  "stem": "Un equipo de diseñadores de videojuegos con mucha experiencia y alta motivación necesita autonomía para crear. ¿Qué estilo de liderazgo es probablemente el más adecuado?",
+  "options": [
+   "Laissez-faire o democrático, que otorgan libertad e implicación",
+   "Autocrático, para controlar cada detalle",
+   "Autocrático, porque asegura el cumplimiento de plazos",
+   "Paternalista, porque protege a los empleados de decidir"
+  ],
+  "answer": 0,
+  "explain": [
+   "Un equipo experto y motivado rinde mejor con autonomía y participación en las decisiones.",
+   "Controlar en exceso a un equipo experto puede frenar la creatividad y la motivación.",
+   "El control estricto puede cumplir plazos, pero no aprovecha la experiencia ni la creatividad del equipo.",
+   "Proteger de las decisiones reduce la autonomía que este equipo necesita."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-013",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 2, pp. 37–38"
+  ],
+  "stem": "Tras aumentar sueldos, una empresa sigue con alta rotación. Las entrevistas de salida revelan supervisión hostil y tareas repetitivas sin crecimiento. ¿Qué conclusión es coherente con Herzberg?",
+  "options": [
+   "Debe subir aún más el sueldo, porque es el único motivador",
+   "Mejoró un factor higiénico, pero faltan buena supervisión y motivadores como logro y desarrollo",
+   "La rotación es normal en cualquier empresa y no tiene relación con la motivación del personal",
+   "El problema se resuelve eliminando la supervisión por completo, para que no haya hostilidad"
+  ],
+  "answer": 1,
+  "explain": [
+   "El sueldo es higiénico y por sí solo no motiva; seguir subiéndolo no resuelve la falta de crecimiento.",
+   "La supervisión es higiénica y el crecimiento es un motivador; ambos deben atenderse.",
+   "La rotación suele reflejar insatisfacción y falta de motivación.",
+   "Mejorar la supervisión no equivale a eliminarla; se necesita una supervisión de calidad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-014",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Unidad 2, pp. 35–37"
+  ],
+  "stem": "Un crítico dice que la pirámide de Maslow no siempre describe la conducta real. ¿Cuál es una limitación válida de esta teoría?",
+  "options": [
+   "Solo se aplica a trabajadores de empresas pequeñas, no a las grandes organizaciones",
+   "Afirma que el dinero es el único motivador de las personas en el trabajo",
+   "El orden de las necesidades no es igual para todos; varía según la persona y la cultura",
+   "Sostiene que las necesidades, una vez satisfechas, quedan cubiertas para siempre"
+  ],
+  "answer": 2,
+  "explain": [
+   "La teoría no depende del tamaño de la empresa.",
+   "Esa es la idea atribuida a Taylor, no a Maslow.",
+   "Maslow propone un orden fijo, pero la realidad es más flexible y depende de la persona y su contexto.",
+   "Maslow no dice que sean permanentes; la limitación real es la rigidez del orden."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P102-015",
+  "block": "P1-02",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 2, pp. 41–42"
+  ],
+  "stem": "Una cadena de cafeterías tiene una rotación anual del 60 % de su personal. ¿Cuál es un efecto directo para el negocio?",
+  "options": [
+   "Menores costos de contratación porque hay más candidatos",
+   "Mayor lealtad de los clientes, porque ven rostros nuevos",
+   "Menores costos de capacitación, porque los nuevos ya saben el oficio",
+   "Mayores costos de selección y capacitación, y pérdida de experiencia"
+  ],
+  "answer": 3,
+  "explain": [
+   "Contratar con frecuencia aumenta los costos, no los reduce.",
+   "La rotación suele afectar la calidad y la continuidad del servicio.",
+   "Los nuevos empleados necesitan formación en los procedimientos de la empresa.",
+   "Cada salida exige reclutar y formar a un reemplazo, y se pierde conocimiento acumulado."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-001",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 4, pp. 8–13"
+  ],
+  "stem": "¿Qué es la segmentación de mercado?",
+  "options": [
+   "Dividir el mercado total en grupos de consumidores con necesidades o características similares",
+   "Reducir el precio del producto para atraer a todos los clientes",
+   "Calcular el porcentaje de ventas que tiene la empresa en el mercado",
+   "Vender un mismo producto a todos con una única campaña"
+  ],
+  "answer": 0,
+  "explain": [
+   "La segmentación permite adaptar el marketing a cada grupo en lugar de tratar a todos igual.",
+   "Eso es una decisión de precio, no una forma de dividir el mercado.",
+   "Eso es la cuota de mercado.",
+   "Describe el marketing masivo, lo contrario de segmentar."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-002",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 4, pp. 14, 45–54"
+  ],
+  "stem": "¿Qué elemento de las 4P se refiere a los canales y puntos por los que el producto llega al cliente?",
+  "options": [
+   "Precio",
+   "Promoción",
+   "Plaza",
+   "Producto"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es el valor monetario que paga el cliente.",
+   "Son las comunicaciones para dar a conocer y estimular la compra.",
+   "La plaza incluye canales, ubicación y logística de entrega del producto.",
+   "Es el bien o servicio con sus características, marca y envase."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-003",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 4, pp. 8–13"
+  ],
+  "stem": "Una marca de ropa deportiva dirige su campaña a mujeres de 20 a 30 años con ingresos medios. ¿Qué tipo de segmentación usa?",
+  "options": [
+   "Geográfica",
+   "Demográfica",
+   "Conductual",
+   "Psicográfica"
+  ],
+  "answer": 1,
+  "explain": [
+   "La geográfica agrupa según ubicación (ciudad, región, clima).",
+   "Edad, sexo e ingresos son variables demográficas.",
+   "La conductual se basa en hábitos de uso o compra.",
+   "La psicográfica considera estilo de vida y valores; el caso solo cita edad, sexo e ingresos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-004",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 4, p. 8"
+  ],
+  "stem": "¿Qué se entiende por mercado objetivo?",
+  "options": [
+   "El mercado completo de todos los consumidores posibles",
+   "El conjunto de competidores del sector",
+   "El porcentaje de ventas que logra la empresa",
+   "El segmento o los segmentos a los que la empresa decide dirigir su marketing"
+  ],
+  "answer": 3,
+  "explain": [
+   "Ese es el mercado total, no el grupo elegido.",
+   "Los competidores no son el mercado objetivo.",
+   "Eso es la cuota de mercado.",
+   "Es la elección de a quién va dirigido el esfuerzo comercial."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-005",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "En un año, las ventas de una empresa de jugos fueron S/ 4 500 000 y las ventas totales del mercado, S/ 30 000 000. ¿Cuál es su cuota de mercado?",
+  "options": [
+   "6,7 %",
+   "1,5 %",
+   "85 %",
+   "15 %"
+  ],
+  "answer": 3,
+  "explain": [
+   "Resulta de invertir la división (30 ÷ 450 ≈ 0,067); la cuota se calcula como ventas de la empresa entre ventas del mercado.",
+   "Mueve mal la coma decimal: 4,5 ÷ 30 = 0,15, es decir, 15 %.",
+   "Es el porcentaje que corresponde al resto del mercado (100 − 15), no a la empresa.",
+   "Cuota de mercado = ventas de la empresa ÷ ventas totales del mercado × 100 = 4,5 ÷ 30 × 100 = 15 %."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-006",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "El valor de un mercado pasó de S/ 80 millones a S/ 92 millones en un año. ¿Cuál fue el crecimiento del mercado?",
+  "options": [
+   "13 %",
+   "15 %",
+   "12 %",
+   "115 %"
+  ],
+  "answer": 1,
+  "explain": [
+   "Resulta de dividir la variación entre el valor nuevo (12 ÷ 92); debe dividirse entre el valor inicial.",
+   "Crecimiento = (92 − 80) ÷ 80 × 100 = 12 ÷ 80 × 100 = 15 %.",
+   "Es la variación en millones, no el porcentaje de crecimiento.",
+   "Es el valor nuevo como porcentaje del antiguo; el crecimiento es solo el exceso sobre 100 %."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-007",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Determinar",
+  "refs": [
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Una empresa de calzado vendió 18 000 unidades y esto representa una cuota de mercado del 9 %. ¿Cuántas unidades se vendieron en total en el mercado?",
+  "options": [
+   "162 000 unidades",
+   "1 620 000 unidades",
+   "200 000 unidades",
+   "20 000 unidades"
+  ],
+  "answer": 2,
+  "explain": [
+   "Resulta de multiplicar 18 000 por 9; la cuota del 9 % exige dividir entre 0,09.",
+   "Multiplica 18 000 por 90; la cuota del 9 % implica dividir entre 0,09.",
+   "Mercado total = ventas de la empresa ÷ cuota = 18 000 ÷ 0,09 = 200 000.",
+   "Divide entre 0,9 en lugar de 0,09 por error con el 9 %."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-008",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE4",
+  "term": "Calcular",
+  "refs": [
+   "Unidad 4, pp. 45–54"
+  ],
+  "stem": "Un taller de bicicletas fija su precio con el método de «costo más margen». El costo de producir una bicicleta es S/ 40 y aplica un margen del 25 % sobre el costo. ¿Qué precio fija?",
+  "options": [
+   "S/ 50",
+   "S/ 65",
+   "S/ 30",
+   "S/ 45"
+  ],
+  "answer": 0,
+  "explain": [
+   "Margen = 25 % de 40 = 10; precio = 40 + 10 = 50.",
+   "Suma 25 al costo en lugar de aplicar el 25 %; el margen es un porcentaje sobre 40.",
+   "Resta el margen al costo, lo cual daría pérdida.",
+   "Aplica un margen de 5 en vez de 10; el 25 % de 40 es 10, no 5."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-009",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 4, pp. 45–54"
+  ],
+  "stem": "Una heladería anuncia «Compra uno y lleva otro gratis» durante el fin de semana. ¿A qué elemento del mix de marketing corresponde principalmente?",
+  "options": [
+   "Promoción",
+   "Producto",
+   "Plaza",
+   "Precio permanente"
+  ],
+  "answer": 0,
+  "explain": [
+   "Las ofertas temporales para estimular la compra son una herramienta de promoción.",
+   "El producto (helado) no cambia; lo que cambia es la forma de incentivar la compra.",
+   "No se modifica el canal de distribución.",
+   "La oferta es temporal; no equivale a rediseñar la política de precio."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-010",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 4, pp. 45–54"
+  ],
+  "stem": "Una productora de queso artesanal vende directamente a los consumidores desde su sitio web y envía por mensajería, sin pasar por supermercados. ¿Qué decisión de plaza ha tomado?",
+  "options": [
+   "Canal indirecto con mayorista y minorista",
+   "Distribución masiva en supermercados",
+   "Canal directo, sin intermediarios",
+   "Publicidad en medios masivos"
+  ],
+  "answer": 2,
+  "explain": [
+   "El indirecto utiliza intermediarios; aquí no los hay.",
+   "Es justo lo que la empresa evita.",
+   "Al vender de la empresa al consumidor sin intermediarios, usa un canal directo.",
+   "La publicidad pertenece a promoción, no a plaza."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-011",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 4, pp. 45–54"
+  ],
+  "stem": "Una marca lanza un reloj de lujo con materiales exclusivos y un precio muy alto, pero lo vende solo en tiendas de descuento con promociones constantes. ¿Qué problema muestra su mix de marketing?",
+  "options": [
+   "El precio es demasiado bajo para un producto de lujo con materiales exclusivos",
+   "El producto es de baja calidad y no justifica su precio de venta",
+   "La marca no ha definido cuál es su mercado objetivo ni su segmento",
+   "Incoherencia entre las 4P: el posicionamiento premium choca con la plaza y la promoción"
+  ],
+  "answer": 3,
+  "explain": [
+   "El enunciado dice que el precio es muy alto.",
+   "Se describe como de lujo; el conflicto está en los otros elementos.",
+   "No se afirma eso; el problema es la inconsistencia entre elementos.",
+   "Un mix eficaz requiere que producto, precio, plaza y promoción transmitan la misma idea al mercado objetivo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-012",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "El año pasado una empresa vendió S/ 6 millones en un mercado de S/ 40 millones. Este año vendió S/ 7,5 millones en un mercado de S/ 50 millones. ¿Qué conclusión es correcta?",
+  "options": [
+   "Su cuota subió porque sus ventas aumentaron de 6 a 7,5 millones",
+   "Sus ventas crecieron 25 %, pero su cuota se mantuvo en 15 %",
+   "Su cuota bajó porque el mercado creció más que sus ventas",
+   "No se puede calcular la cuota con los datos del enunciado"
+  ],
+  "answer": 1,
+  "explain": [
+   "Las ventas subieron, pero el mercado creció en la misma proporción, así que la cuota no varió.",
+   "Cuota inicial: 6 ÷ 40 = 15 %; cuota actual: 7,5 ÷ 50 = 15 %. Las ventas crecieron (7,5 − 6) ÷ 6 = 25 %, al mismo ritmo que el mercado.",
+   "El mercado creció (50 − 40) ÷ 40 = 25 %, igual que sus ventas; la cuota no bajó.",
+   "Con las ventas y el tamaño del mercado de cada año sí puede calcularse la cuota."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-013",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 4, pp. 2–7"
+  ],
+  "stem": "Un mercado crece 10 % en un año, mientras que las ventas de una empresa crecen solo 4 %. ¿Qué ocurre con su cuota de mercado y por qué?",
+  "options": [
+   "Sube, porque sus ventas aumentaron",
+   "Se mantiene, porque tanto las ventas como el mercado crecen",
+   "Baja, porque sus ventas crecen más lento que el mercado total",
+   "No puede saberse porque falta el precio de venta"
+  ],
+  "answer": 2,
+  "explain": [
+   "Que sus ventas crezcan no basta; hay que compararlas con el crecimiento del mercado.",
+   "Solo se mantendría si ambos crecieran al mismo ritmo.",
+   "Al crecer menos que el mercado, su proporción sobre el total disminuye.",
+   "Para juzgar la dirección de la cuota basta comparar los crecimientos de ventas y de mercado."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-014",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 4, pp. 8–13, 19"
+  ],
+  "stem": "Una cadena de gimnasios decide segmentar por objetivos (bajar de peso, ganar músculo, rehabilitación) y adaptar programas y precios a cada grupo. ¿Cuál es una limitación de esta estrategia?",
+  "options": [
+   "Reduce la satisfacción de los clientes al recibir ofertas demasiado específicas",
+   "Impide a la empresa conocer las necesidades de sus clientes",
+   "Elimina la competencia porque cada segmento queda cubierto",
+   "Puede aumentar los costos de diseño, comunicación y gestión"
+  ],
+  "answer": 3,
+  "explain": [
+   "Normalmente la mejora al ajustarse a sus necesidades.",
+   "Segmentar requiere conocer mejor a los clientes.",
+   "La segmentación no elimina competidores.",
+   "Atender segmentos distintos exige adaptar productos y mensajes, lo que suele costar más que una oferta única."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P103-015",
+  "block": "P1-03",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Sugerir",
+  "refs": [
+   "Unidad 4, pp. 8–13, 45–54"
+  ],
+  "stem": "Una app de ahorro para jubilados, con mayoría de usuarios mayores de 65 años, pretende promocionarse solo con desafíos virales en una red social de adolescentes. ¿Qué recomendación corrige mejor el desajuste?",
+  "options": [
+   "Elegir medios que use el mercado objetivo, como radio, televisión o talleres presenciales",
+   "Mantener la campaña, porque las redes sociales son baratas y llegan a mucha gente",
+   "Bajar el precio de la app a cero para que todos los segmentos la descarguen",
+   "Eliminar la promoción y confiar en que la plaza atraiga a los usuarios"
+  ],
+  "answer": 0,
+  "explain": [
+   "La promoción debe llegar al segmento elegido por los canales que realmente usa.",
+   "El bajo costo no compensa que el mensaje no llegue al público objetivo.",
+   "No resuelve el problema de comunicación con el segmento objetivo.",
+   "La plaza no sustituye la promoción; el problema es el canal de comunicación."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-001",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, pp. 2, 12; Unidad 1, pp. 54–58"
+  ],
+  "stem": "En un análisis FODA, ¿qué factores se consideran internos a la empresa?",
+  "options": [
+   "Oportunidades y amenazas",
+   "Fortalezas y debilidades",
+   "Fortalezas y oportunidades",
+   "Debilidades y amenazas"
+  ],
+  "answer": 1,
+  "explain": [
+   "Son factores externos del entorno que la empresa no controla.",
+   "Son características propias de la organización (recursos, capacidades, procesos) que ella puede controlar.",
+   "Las oportunidades son externas; solo las fortalezas son internas.",
+   "Las amenazas son externas; solo las debilidades son internas."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-002",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, p. 3; Unidad 1, pp. 49, 65–68"
+  ],
+  "stem": "Una nueva ley obliga a las embotelladoras a usar un 30 % de plástico reciclado. ¿En qué categoría del STEEPLE se clasifica principalmente este factor?",
+  "options": [
+   "Social",
+   "Tecnológico",
+   "Económico",
+   "Legal"
+  ],
+  "answer": 3,
+  "explain": [
+   "Lo social se refiere a cambios en valores, estilos de vida y población.",
+   "Lo tecnológico se refiere a innovaciones y nuevas formas de producir.",
+   "Lo económico se refiere a inflación, tasas de interés, tipo de cambio y crecimiento.",
+   "Es una norma emitida por el Estado que obliga a las empresas, es decir, un factor legal."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-003",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, p. 3; Unidad 1, pp. 65–68"
+  ],
+  "stem": "¿Cuál de los siguientes es un factor del análisis STEEPLE?",
+  "options": [
+   "La experiencia del equipo directivo",
+   "El nivel de endeudamiento de la empresa",
+   "La tasa de inflación del país",
+   "La calidad de la maquinaria propia"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es un factor interno, propio del análisis de fortalezas y debilidades.",
+   "Es una característica interna de la empresa.",
+   "La inflación es un factor económico externo, una de las dimensiones del STEEPLE.",
+   "Es un recurso interno, no un factor del macroentorno."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-004",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, p. 6; Unidad 4, pp. 77–78"
+  ],
+  "stem": "En la matriz de Ansoff, ¿qué estrategia consiste en vender más de los productos actuales en los mercados actuales?",
+  "options": [
+   "Penetración de mercado",
+   "Desarrollo de mercado",
+   "Desarrollo de producto",
+   "Diversificación"
+  ],
+  "answer": 0,
+  "explain": [
+   "Se busca aumentar ventas con lo que ya se tiene, sin cambiar producto ni mercado.",
+   "Mantiene el producto, pero lo lleva a mercados nuevos.",
+   "Mantiene el mercado, pero lanza productos nuevos.",
+   "Cambia producto y mercado a la vez."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-005",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Herramientas, p. 6; Unidad 4, p. 85"
+  ],
+  "stem": "Una fábrica de calzado decide abrir una línea de turismo de aventura. ¿Qué estrategia de Ansoff aplica?",
+  "options": [
+   "Diversificación",
+   "Penetración de mercado",
+   "Desarrollo de producto",
+   "Desarrollo de mercado"
+  ],
+  "answer": 0,
+  "explain": [
+   "Entra con un producto nuevo en un mercado nuevo, lo que define la diversificación.",
+   "Requeriría seguir vendiendo calzado a los mismos clientes.",
+   "Implicaría nuevos productos, pero para el mismo mercado.",
+   "Implicaría vender calzado a mercados nuevos."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-006",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 2, 12"
+  ],
+  "stem": "Una tienda de café analiza su situación. ¿Cuál de estos factores es una oportunidad (externa) y no una fortaleza?",
+  "options": [
+   "Baristas con formación y varios años de experiencia",
+   "Un local propio en una esquina comercial de alto tránsito",
+   "Un aumento del turismo que eleva la demanda de cafeterías",
+   "Una receta exclusiva de la casa, difícil de imitar"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es un recurso interno, es decir, una fortaleza.",
+   "Es un activo de la empresa, una fortaleza.",
+   "Es un cambio del entorno que la empresa puede aprovechar, no una característica propia.",
+   "Es un activo propio, una fortaleza."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-007",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, p. 6; Unidad 4, pp. 77–78"
+  ],
+  "stem": "Una panadería de barrio abre una sucursal en una ciudad vecina para vender sus mismos panes a nuevos clientes. ¿Qué estrategia de Ansoff representa?",
+  "options": [
+   "Penetración de mercado",
+   "Desarrollo de producto",
+   "Diversificación",
+   "Desarrollo de mercado"
+  ],
+  "answer": 3,
+  "explain": [
+   "La penetración se enfoca en vender más en el mercado actual.",
+   "No se crea un producto nuevo; el pan es el mismo.",
+   "Solo cambia el mercado; el producto sigue igual, por lo que no es diversificación.",
+   "Mantiene el producto y busca un mercado nuevo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-008",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, p. 6; Unidad 4, pp. 77–78"
+  ],
+  "stem": "Una marca de yogures lanza una línea de yogures veganos para sus clientes actuales. ¿Qué estrategia de Ansoff aplica?",
+  "options": [
+   "Penetración de mercado",
+   "Desarrollo de producto",
+   "Desarrollo de mercado",
+   "Diversificación"
+  ],
+  "answer": 1,
+  "explain": [
+   "Se mantendría el mismo producto y el mismo mercado.",
+   "Ofrece un producto nuevo al mismo mercado.",
+   "Cambiaría el mercado, no el producto.",
+   "Habría producto y mercado nuevos; aquí el mercado es el actual."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-009",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, p. 3; Unidad 1, pp. 49, 65–68"
+  ],
+  "stem": "Un informe demográfico estatal proyecta que la población mayor de 60 años crecerá con rapidez. Una clínica geriátrica ve en ello una oportunidad. ¿Qué factor STEEPLE es este?",
+  "options": [
+   "Político",
+   "Social",
+   "Ecológico",
+   "Tecnológico"
+  ],
+  "answer": 1,
+  "explain": [
+   "Lo político se refiere a políticas públicas y estabilidad del gobierno; aquí se trata de un dato poblacional, no de una decisión política.",
+   "El envejecimiento de la población es un cambio demográfico y social.",
+   "Lo ecológico se refiere al medio ambiente.",
+   "No se menciona una innovación técnica."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-010",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Herramientas, pp. 2–3, 12"
+  ],
+  "stem": "¿Cuál es la diferencia principal entre el análisis FODA y el STEEPLE?",
+  "options": [
+   "El FODA analiza solo factores externos y el STEEPLE solo internos",
+   "Ambos analizan únicamente factores internos de la empresa",
+   "El STEEPLE se usa solo en empresas grandes y el FODA en pequeñas",
+   "El FODA combina factores internos y externos; el STEEPLE analiza solo el macroentorno externo"
+  ],
+  "answer": 3,
+  "explain": [
+   "Está invertido: el STEEPLE es externo y el FODA incluye lo interno.",
+   "El STEEPLE no analiza lo interno.",
+   "El tamaño de la empresa no distingue ambas herramientas.",
+   "El STEEPLE alimenta las oportunidades y amenazas del FODA con información del entorno."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-011",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Herramientas, p. 6; Unidad 4, pp. 77–78, 85"
+  ],
+  "stem": "¿Por qué la diversificación suele considerarse la estrategia de Ansoff de mayor riesgo?",
+  "options": [
+   "Porque combina producto nuevo y mercado nuevo, donde la empresa tiene menos experiencia",
+   "Porque siempre exige más inversión que cualquier otra de las estrategias",
+   "Porque solo puede aplicarse con los productos que la empresa ya vende",
+   "Porque la penetración de mercado no tiene ningún riesgo para la empresa"
+  ],
+  "answer": 0,
+  "explain": [
+   "Al no conocer ni producto ni mercado, aumentan la incertidumbre y las probabilidades de error.",
+   "Suele ser costosa, pero la razón del riesgo es la falta de experiencia en producto y mercado.",
+   "Es lo contrario: la diversificación cambia producto y mercado.",
+   "Todas las estrategias tienen riesgo, aunque la penetración suele ser la menor."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-012",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Herramientas, pp. 2, 12"
+  ],
+  "stem": "Un FODA presenta 25 factores sin ordenar. ¿Cuál es una limitación de la herramienta que se evidencia aquí?",
+  "options": [
+   "Solo sirve para empresas que no tienen competidores en su mercado",
+   "No permite incluir factores externos al funcionamiento de la empresa",
+   "No prioriza los factores ni indica qué hacer; depende del juicio de quien la elabora",
+   "Siempre da una única conclusión objetiva, sin importar quién la elabore"
+  ],
+  "answer": 2,
+  "explain": [
+   "Se aplica a empresas con y sin competidores.",
+   "Incluye oportunidades y amenazas, que son externas.",
+   "El FODA es una lista descriptiva; para decidir hay que priorizar, relacionar y justificar.",
+   "Al depender del juicio del analista, puede variar según quién la haga."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P104-013",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 26–27; Unidad 4, p. 20"
+  ],
+  "stem": "Una aerolínea de bajo costo vende pasajes al menor precio en todo el mercado, recorta servicios y estandariza sus procesos para tener los costos más bajos. Según las estrategias genéricas de Porter, ¿cuál sigue?",
+  "options": [
+   "Diferenciación",
+   "Enfoque de diferenciación",
+   "Atrapado en el medio",
+   "Liderazgo en costos"
+  ],
+  "answer": 3,
+  "explain": [
+   "Buscaría una oferta percibida como única, no el menor precio.",
+   "Se dirigiría a un nicho con una oferta distintiva.",
+   "Ocurre cuando no se logra ni costos bajos ni diferenciación; aquí hay una estrategia clara.",
+   "Compite con el precio más bajo apoyado en la reducción de costos en un mercado amplio."
+  ],
+  "school": true
+ },
+ {
+  "id": "Q-P104-014",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Herramientas, pp. 26–27; Unidad 4, p. 20"
+  ],
+  "stem": "Una joyería ofrece piezas de diseño exclusivo solo a coleccionistas de arte, con precios altos y atención personalizada. Según Porter, ¿qué estrategia genérica aplica?",
+  "options": [
+   "Enfoque de diferenciación",
+   "Liderazgo en costos",
+   "Enfoque en costos",
+   "Diferenciación amplia"
+  ],
+  "answer": 0,
+  "explain": [
+   "Se dirige a un segmento reducido con una oferta distintiva y premium.",
+   "No busca el precio más bajo.",
+   "Un nicho con precios bajos sería esta estrategia; aquí el rasgo es la exclusividad.",
+   "Atendería a un mercado amplio; la joyería se concentra en un nicho de coleccionistas."
+  ],
+  "school": true
+ },
+ {
+  "id": "Q-P104-015",
+  "block": "P1-04",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Herramientas, pp. 3, 6; Unidad 1, pp. 65–68"
+  ],
+  "stem": "Un análisis STEEPLE revela que el consumo interno de un país cae por una crisis económica. Una empresa de muebles busca crecer. ¿Qué estrategia de Ansoff es coherente con esa información?",
+  "options": [
+   "Penetración de mercado, vendiendo más en el mismo mercado en recesión",
+   "Desarrollo de mercado: exportar sus muebles a otros países con demanda estable",
+   "Mantener todo igual para no arriesgar",
+   "Eliminar la producción y cerrar la empresa"
+  ],
+  "answer": 1,
+  "explain": [
+   "La demanda del mercado actual cae, así que intensificar ahí tiene un techo bajo.",
+   "Si el mercado actual se contrae, buscar nuevos mercados mantiene el crecimiento.",
+   "No responde al problema que revela el STEEPLE.",
+   "Es una reacción extrema, no una opción de crecimiento de Ansoff."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-001",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "¿Qué es el crecimiento interno (orgánico) de una empresa?",
+  "options": [
+   "Expansión mediante la compra de otra empresa del mismo sector",
+   "Unión de dos empresas existentes para formar una nueva entidad",
+   "Expansión con sus propios recursos, por ejemplo nuevos productos o más sucursales",
+   "Venta de la empresa a un inversionista que asume su control"
+  ],
+  "answer": 2,
+  "explain": [
+   "Es crecimiento externo (adquisición).",
+   "Es una fusión, una forma de crecimiento externo.",
+   "Es el crecimiento que la empresa genera por sí misma, sin comprar ni unirse a otra.",
+   "No es crecimiento; es un cambio de propiedad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-002",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "¿Qué es una fusión?",
+  "options": [
+   "La unión de dos empresas, normalmente por acuerdo, para formar una única entidad",
+   "La compra de la mayoría de las acciones de una empresa contra su voluntad",
+   "Un acuerdo temporal para realizar un proyecto conjunto",
+   "La concesión del derecho a usar una marca a cambio de un pago"
+  ],
+  "answer": 0,
+  "explain": [
+   "Las empresas se combinan y comparten propiedad y gestión.",
+   "Describe una adquisición hostil, no una fusión.",
+   "Describe una empresa conjunta (joint venture).",
+   "Describe una franquicia."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-003",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "Una cadena de tiendas compra el 100 % de las acciones de un competidor más pequeño y pasa a controlarlo. ¿Qué forma de crecimiento es?",
+  "options": [
+   "Crecimiento interno",
+   "Franquicia",
+   "Fusión por mutuo acuerdo",
+   "Adquisición (takeover)"
+  ],
+  "answer": 3,
+  "explain": [
+   "No creció con recursos propios, sino comprando otra empresa.",
+   "Una franquicia concede derechos de uso de marca, no compra la empresa.",
+   "En una fusión ambas se integran como iguales; aquí una compra a la otra.",
+   "Una empresa toma el control de otra comprando su propiedad."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-004",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 65, 69–73, 85"
+  ],
+  "stem": "¿Qué son las economías de escala?",
+  "options": [
+   "El aumento del costo medio al producir más",
+   "Reducción del costo medio por unidad al aumentar el volumen producido",
+   "El aumento de precios cuando crece la demanda",
+   "La reducción del número de empleados de una empresa"
+  ],
+  "answer": 1,
+  "explain": [
+   "Eso describe las deseconomías de escala.",
+   "Al producir más, los costos fijos se reparten y se obtienen ventajas de compra y de proceso.",
+   "Es una relación de mercado, no de costos.",
+   "Es una medida de personal, no una definición de economías de escala."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-005",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "¿Qué caracteriza a una franquicia?",
+  "options": [
+   "Dos empresas se unen para formar una sola entidad nueva",
+   "El franquiciador cede su marca y modelo de negocio a cambio de pagos",
+   "Una empresa compra a otra para quedarse con su control",
+   "La empresa abre locales propios financiados con sus ahorros"
+  ],
+  "answer": 1,
+  "explain": [
+   "Eso es una fusión.",
+   "El franquiciado opera con la marca y paga cuotas o regalías al franquiciador.",
+   "Eso es una adquisición.",
+   "Eso es crecimiento interno."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-006",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "¿Cuál es la diferencia principal entre una fusión y una adquisición?",
+  "options": [
+   "La fusión es siempre hostil y la adquisición es siempre amistosa",
+   "La fusión solo ocurre entre empresas de países distintos, la adquisición no",
+   "No existe ninguna diferencia: son dos nombres para el mismo proceso",
+   "La fusión es un acuerdo de integración; en la adquisición una empresa toma el control de otra"
+  ],
+  "answer": 3,
+  "explain": [
+   "Está invertida y es falsa: una adquisición puede ser hostil, y la fusión suele ser pactada.",
+   "El país no define la diferencia.",
+   "Se diferencian por la forma de integración y el control.",
+   "La fusión suele ser un acuerdo entre iguales; en la adquisición una compra a la otra, aunque no siempre sea hostil."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-007",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 1, pp. 65, 69–73"
+  ],
+  "stem": "Una distribuidora de alimentos duplica sus compras a un proveedor y consigue un descuento del 10 % por volumen en cada unidad. ¿Qué tipo de economía de escala es?",
+  "options": [
+   "Economía de compra (o de adquisición)",
+   "Economía de comercialización",
+   "Deseconomía de escala por comunicación",
+   "Economía financiera"
+  ],
+  "answer": 0,
+  "explain": [
+   "El mayor volumen de compra le da poder de negociación para bajar el precio por unidad.",
+   "Se refiere al ahorro en publicidad y distribución al vender más.",
+   "No hay problemas de comunicación; hay un descuento de compra.",
+   "Se refiere a mejores condiciones de crédito, no a descuentos de proveedores."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-008",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 1, pp. 76–78, 81, 85"
+  ],
+  "stem": "Una empresa creció tanto que las decisiones tardan semanas, hay duplicidad de tareas y los empleados sienten distancia con la dirección. ¿Qué problema muestra?",
+  "options": [
+   "Economías de escala por compras en grandes volúmenes",
+   "Un crecimiento interno todavía insuficiente para su tamaño",
+   "Deseconomías de escala, por problemas de comunicación y coordinación",
+   "Una estrategia de penetración de mercado mal ejecutada"
+  ],
+  "answer": 2,
+  "explain": [
+   "Son ventajas de costo, no problemas de coordinación.",
+   "El caso muestra exceso de tamaño, no escasez.",
+   "Al crecer demasiado, el costo medio sube por ineficiencias administrativas.",
+   "No se habla de ventas ni de mercados."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-009",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "Una empresa de software y otra de hardware crean una empresa conjunta (joint venture) para lanzar un producto en Asia. ¿Cuál es una ventaja de esta forma de crecimiento?",
+  "options": [
+   "Cada socio conserva el control total del proyecto",
+   "Se eliminan los desacuerdos entre las empresas",
+   "Comparten riesgos, costos y conocimiento del mercado local",
+   "No se necesita ningún acuerdo legal"
+  ],
+  "answer": 2,
+  "explain": [
+   "El control suele compartirse, lo que puede generar conflictos.",
+   "Los desacuerdos son un riesgo frecuente.",
+   "Cada socio aporta recursos y experiencia, y reparte el riesgo.",
+   "Se requiere un acuerdo legal que defina aportes y reparto de resultados."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-010",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 65, 74–81"
+  ],
+  "stem": "¿Cuál es una ventaja del crecimiento interno frente al crecimiento externo?",
+  "options": [
+   "La empresa mantiene el control y evita conflictos culturales y de integración",
+   "Es siempre más rápido que comprar otra empresa ya establecida",
+   "Requiere menos tiempo y menos inversión que adquirir una empresa",
+   "Garantiza un mayor poder de mercado de forma inmediata"
+  ],
+  "answer": 0,
+  "explain": [
+   "Al crecer con sus propios medios, no debe integrar otra organización.",
+   "Lo habitual es lo contrario: suele ser más lento.",
+   "Puede ser lento y, aun así, exigir inversiones continuas.",
+   "El poder de mercado inmediato se logra con más facilidad por adquisición."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-011",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 74, 82–85"
+  ],
+  "stem": "Una marca de electrodomésticos instala fábricas en varios países y se convierte en multinacional. ¿Cuál es una razón comercial habitual de esta decisión?",
+  "options": [
+   "Evitar toda competencia, porque en el extranjero no hay competidores",
+   "Acceder a nuevos mercados y aprovechar costos de producción o de transporte más bajos",
+   "Evitar cualquier riesgo político o cambiario, porque diversifica sus operaciones",
+   "Eliminar la necesidad de adaptarse a las culturas locales"
+  ],
+  "answer": 1,
+  "explain": [
+   "En otros países también existen competidores locales e internacionales.",
+   "Producir cerca de los clientes y en lugares con menores costos mejora la competitividad y amplía las ventas.",
+   "Operar en varios países añade riesgos propios (tipo de cambio, normas, política local); no los elimina.",
+   "Operar en varios países exige adaptarse a normas, gustos y costumbres locales."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-012",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE4",
+  "term": "Determinar",
+  "refs": [
+   "Unidad 1, pp. 65, 69–73"
+  ],
+  "stem": "Una fábrica produce 4 000 unidades con un costo total de S/ 120 000. Tras ampliar su planta, produce 6 000 unidades con un costo total de S/ 150 000. ¿Qué ocurrió con el costo medio por unidad?",
+  "options": [
+   "Subió de S/ 25 a S/ 30, evidenciando deseconomías de escala",
+   "Se mantuvo en S/ 30 porque aumentó el costo total",
+   "Aumentó porque el costo total creció en S/ 30 000",
+   "Bajó de S/ 30 a S/ 25, evidenciando economías de escala"
+  ],
+  "answer": 3,
+  "explain": [
+   "Se invirtieron los valores; el costo medio disminuyó.",
+   "El costo total subió, pero el costo por unidad bajó.",
+   "Que el costo total suba no implica que suba el costo medio, si la producción crece más.",
+   "30 = 120 000 ÷ 4 000 y 25 = 150 000 ÷ 6 000: al producir más, el costo unitario disminuyó."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-013",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 1, pp. 74–81"
+  ],
+  "stem": "Dos empresas se fusionan: una tiene una cultura jerárquica y la otra informal y participativa. Dos años después, aumentan las renuncias y bajan las ventas. ¿Qué riesgo del crecimiento externo se manifestó?",
+  "options": [
+   "Choque de culturas, que desmotiva al personal y provoca pérdida de talento",
+   "Falta de poder de negociación frente a los proveedores",
+   "Falta de recursos financieros para completar la integración",
+   "Exceso de crecimiento interno por abrir demasiadas sucursales"
+  ],
+  "answer": 0,
+  "explain": [
+   "Integrar culturas distintas es una de las causas frecuentes de fracaso de fusiones.",
+   "No hay datos sobre proveedores; el caso describe un problema humano.",
+   "El caso describe un problema humano, no financiero.",
+   "La fusión es crecimiento externo; el problema es cultural."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-014",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 1, pp. 74–81"
+  ],
+  "stem": "Una cadena de cafés quiere entrar con rapidez a un país donde un competidor local domina, y tiene caja suficiente. ¿Qué estrategia de crecimiento se ajusta mejor a la urgencia?",
+  "options": [
+   "Crecimiento interno, abriendo un solo local nuevo cada año",
+   "Adquirir un competidor local para tener marca y clientes desde el inicio",
+   "Esperar a que el competidor local pierda fuerza por sí solo",
+   "Reducir los precios en el mercado de origen para ganar caja"
+  ],
+  "answer": 1,
+  "explain": [
+   "Es lento y no responde a la urgencia.",
+   "La adquisición da acceso rápido al mercado y evita construir todo desde cero.",
+   "Es pasivo y no garantiza resultados.",
+   "No resuelve la entrada a otro país."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P105-015",
+  "block": "P1-05",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 74–81"
+  ],
+  "stem": "Un emprendedor evalúa vender franquicias de su restaurante. ¿Cuál es una desventaja para él como franquiciador?",
+  "options": [
+   "Debe asumir toda la inversión de cada nuevo local",
+   "No recibe ningún ingreso de los locales",
+   "Pierde parte del control de la calidad y la imagen de marca en cada local",
+   "No puede expandirse a otras ciudades"
+  ],
+  "answer": 2,
+  "explain": [
+   "Una ventaja de la franquicia es que el franquiciado aporta capital.",
+   "Recibe pagos iniciales y regalías.",
+   "Los franquiciados operan los locales, y un mal desempeño puede dañar la marca.",
+   "La franquicia justamente facilita expandirse."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-001",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 14, 34–37, 59–66"
+  ],
+  "stem": "¿Qué son las partes interesadas (stakeholders) de una empresa?",
+  "options": [
+   "Solo los dueños y accionistas, que son quienes aportan el capital",
+   "Únicamente los clientes que compran de forma regular a la empresa",
+   "Las empresas que compiten con ella en el mismo sector o mercado",
+   "Los individuos o grupos que afectan o son afectados por las actividades de la empresa"
+  ],
+  "answer": 3,
+  "explain": [
+   "Son solo una parte; hay muchos más grupos interesados.",
+   "Los clientes son un grupo más.",
+   "Los competidores influyen, pero no son la definición general.",
+   "Incluyen empleados, clientes, proveedores, comunidad, gobierno y dueños."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-002",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 1, pp. 34–37, 42–43"
+  ],
+  "stem": "¿Cuál de estas es una parte interesada interna de una empresa?",
+  "options": [
+   "Los proveedores",
+   "Los empleados",
+   "El gobierno local",
+   "La comunidad vecina"
+  ],
+  "answer": 1,
+  "explain": [
+   "Son externos: abastecen a la empresa desde fuera.",
+   "Trabajan dentro de la organización y se ven directamente afectados por sus decisiones.",
+   "Es externo: regula y cobra impuestos.",
+   "Es externa: se ve afectada por la actividad, pero no pertenece a la empresa."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-003",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 50–53"
+  ],
+  "stem": "¿Qué es la responsabilidad social empresarial (RSE)?",
+  "options": [
+   "El compromiso de actuar en beneficio de la sociedad y el medio ambiente, más allá de lo que exige la ley",
+   "La obligación de maximizar el beneficio sin considerar su impacto en terceros",
+   "El cumplimiento estricto de todas las leyes que regulan a la empresa",
+   "Una estrategia de publicidad para mejorar la imagen de la marca"
+  ],
+  "answer": 0,
+  "explain": [
+   "Implica considerar los efectos sociales y ambientales de las decisiones.",
+   "Eso ignora el impacto social y ambiental.",
+   "La RSE va más allá de lo legal.",
+   "Puede usarse en publicidad, pero se trata de acciones reales."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-004",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Definir",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46"
+  ],
+  "stem": "¿Qué se entiende por ética empresarial?",
+  "options": [
+   "El conjunto de leyes y reglamentos que la empresa debe cumplir",
+   "Las normas de calidad que deben cumplir sus productos y servicios",
+   "Principios morales que guían las decisiones de la empresa sobre lo correcto y lo incorrecto",
+   "La política de precios y descuentos que aplica la empresa"
+  ],
+  "answer": 2,
+  "explain": [
+   "Eso es el marco legal.",
+   "Eso corresponde a estándares de calidad.",
+   "Orienta decisiones aunque la ley no las exija.",
+   "Eso es parte del marketing, no de la ética."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-005",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 1,
+  "diff": 1,
+  "oe": "OE1",
+  "term": "Identificar",
+  "refs": [
+   "Unidad 1, pp. 34–37, 59–66"
+  ],
+  "stem": "¿Qué interés suele tener el gobierno como parte interesada externa de una empresa?",
+  "options": [
+   "Que los precios de venta sean lo más altos posible",
+   "Que los empleados reciban el menor salario posible",
+   "Que cumpla las leyes, pague impuestos y genere empleo",
+   "Que la empresa reduzca su actividad"
+  ],
+  "answer": 2,
+  "explain": [
+   "Eso interesa más a los dueños; el gobierno suele cuidar la competencia y al consumidor.",
+   "No es un interés del gobierno; suele proteger salarios mínimos.",
+   "Son sus intereses: recaudación, cumplimiento y desarrollo económico.",
+   "El gobierno normalmente quiere empresas activas que generen empleo."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-006",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 1, pp. 51–52, 59–66"
+  ],
+  "stem": "Los accionistas de una textil quieren repartir más dividendos, mientras el sindicato exige aumento salarial. ¿Qué situación se presenta?",
+  "options": [
+   "Un conflicto de intereses entre partes interesadas",
+   "Una economía de escala",
+   "Una estrategia de diversificación",
+   "Un caso de segmentación demográfica"
+  ],
+  "answer": 0,
+  "explain": [
+   "Cada grupo busca un objetivo distinto que compite por los mismos recursos.",
+   "Es un tema de costos, no de intereses.",
+   "No se habla de nuevos productos o mercados.",
+   "No se habla de grupos de consumidores."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-007",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 58"
+  ],
+  "stem": "Una empresa descubre que un lote de juguetes tiene piezas que podrían ahogar a niños, pero retirarlo costaría mucho. Decide venderlo igualmente porque la ley no lo prohíbe expresamente. ¿Cómo califica esta decisión?",
+  "options": [
+   "Ética, porque cumple la ley",
+   "Legal pero poco ética, porque pone en riesgo a los clientes",
+   "Ilegal y por eso poco ética",
+   "Éticamente neutra, porque ahorra costos"
+  ],
+  "answer": 1,
+  "explain": [
+   "Cumplir la ley es insuficiente si se ponen en riesgo personas.",
+   "Cumplir la ley no garantiza que la decisión sea ética.",
+   "El enunciado indica que la ley no lo prohíbe expresamente.",
+   "Ahorrar costos no vuelve neutral una decisión que pone en riesgo a otros."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-008",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Distinguir",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46"
+  ],
+  "stem": "¿Cuál es la diferencia entre una decisión legal y una ética?",
+  "options": [
+   "Son siempre idénticas: lo legal y lo ético coinciden en toda situación",
+   "Lo legal depende de la moral y lo ético depende de la ley",
+   "Las decisiones éticas son siempre más baratas que las legales",
+   "Lo legal cumple las normas; lo ético considera además lo moralmente correcto"
+  ],
+  "answer": 3,
+  "explain": [
+   "No siempre coinciden.",
+   "Está invertido: la ley es una norma jurídica y la ética es un criterio moral.",
+   "El costo no define lo ético.",
+   "Algo puede ser legal y aun así ser éticamente cuestionable."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-009",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 50–53"
+  ],
+  "stem": "Una empresa de cosméticos deja de probar productos en animales y lo comunica. ¿Cuál es un posible beneficio comercial de su RSE?",
+  "options": [
+   "Reduce automáticamente todos sus costos",
+   "Elimina la competencia en el sector",
+   "Garantiza mayores beneficios en el corto plazo",
+   "Mejora su reputación y puede aumentar la lealtad de los clientes"
+  ],
+  "answer": 3,
+  "explain": [
+   "La RSE puede aumentar costos.",
+   "No elimina competidores.",
+   "No hay garantía inmediata.",
+   "Los consumidores valoran empresas coherentes con sus valores."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-010",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Explicar",
+  "refs": [
+   "Unidad 1, pp. 50–53"
+  ],
+  "stem": "¿Qué costo o desventaja puede traer una política de RSE a una empresa?",
+  "options": [
+   "Pérdida automática de todos los clientes",
+   "Mayores costos, que pueden reducir el beneficio a corto plazo",
+   "Prohibición de obtener beneficios",
+   "Eliminación de la responsabilidad legal"
+  ],
+  "answer": 1,
+  "explain": [
+   "No ocurre automáticamente.",
+   "Invertir en prácticas sostenibles o justas puede elevar los costos.",
+   "La RSE no prohíbe tener beneficios.",
+   "La RSE no sustituye las obligaciones legales."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-011",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 2,
+  "diff": 2,
+  "oe": "OE2",
+  "term": "Aplicar",
+  "refs": [
+   "Unidad 1, pp. 59–66"
+  ],
+  "stem": "Un grupo vecinal tiene mucho interés en los vertidos de una planta y puede organizar protestas y denuncias que afecten la imagen de la empresa. En un mapa de interés e influencia, ¿cómo conviene tratarlo?",
+  "options": [
+   "Como una parte de bajo interés, solo vigilándola",
+   "Como una parte sin influencia que puede ignorarse",
+   "Como parte de alto interés e influencia, gestionada de cerca mediante el diálogo",
+   "Como una parte que solo necesita información ocasional"
+  ],
+  "answer": 2,
+  "explain": [
+   "Su interés es alto, no bajo.",
+   "Su capacidad de protestar le da influencia.",
+   "Ignorarla puede generar conflictos; debe consultarse y atenderse.",
+   "Con alta influencia no basta informarla de forma ocasional."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-012",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 1, pp. 59–66"
+  ],
+  "stem": "Una fábrica anuncia el cierre de su planta en un pueblo para trasladarse a un país con costos laborales menores. ¿Qué análisis describe mejor los efectos en las partes interesadas?",
+  "options": [
+   "Los accionistas podrían ganar con costos menores; empleados y comunidad perderían empleo e ingresos",
+   "Todas las partes interesadas se benefician por igual con el traslado de la fábrica",
+   "Solo los clientes resultan afectados, porque cambian los precios de venta",
+   "Nadie se ve afectado, porque la decisión es interna de la empresa"
+  ],
+  "answer": 0,
+  "explain": [
+   "El cierre favorece a unos y perjudica a otros, lo que genera un dilema ético.",
+   "Los empleados y la comunidad sufren un perjuicio evidente.",
+   "Los empleados y la comunidad también lo son.",
+   "Una decisión interna afecta a empleados, comunidad y proveedores."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-013",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 58"
+  ],
+  "stem": "Una empresa de ropa publica anuncios sobre su compromiso verde, pero sigue contaminando ríos con sus tintes. ¿Qué riesgo corre?",
+  "options": [
+   "Ninguno, porque lo que importa ante el público es el mensaje",
+   "Pérdida de credibilidad si se descubre que sus actos contradicen el discurso",
+   "Mayores ventas garantizadas gracias a la imagen verde que proyecta",
+   "La desaparición de sus competidores en el mercado de la ropa"
+  ],
+  "answer": 1,
+  "explain": [
+   "La brecha entre discurso y hechos puede dañar la reputación.",
+   "La RSE debe reflejarse en acciones reales; de lo contrario, puede percibirse como engaño.",
+   "No hay garantía; puede ocurrir lo contrario.",
+   "No tiene relación con la competencia."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-014",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Analizar",
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 50–53"
+  ],
+  "stem": "Una empresa descubre que un proveedor emplea a menores de edad en condiciones peligrosas. ¿Cuál es la respuesta más coherente con la responsabilidad ética de la empresa?",
+  "options": [
+   "Ignorarlo, porque el proveedor es una empresa independiente de la suya",
+   "Seguir comprando con normalidad para mantener bajos los costos",
+   "Exigir al proveedor que cambie sus prácticas y estar dispuesta a cambiar de proveedor",
+   "Ocultar la información a los clientes para proteger su reputación"
+  ],
+  "answer": 2,
+  "explain": [
+   "La empresa comparte responsabilidad por lo que ocurre en su cadena de suministro.",
+   "Prioriza el costo sobre el daño a menores.",
+   "La empresa responde por su cadena de suministro y su reputación depende de ello.",
+   "Ocultarla agrava el problema ético."
+  ],
+  "school": false
+ },
+ {
+  "id": "Q-P106-015",
+  "block": "P1-06",
+  "paper": "P1",
+  "type": "mcq",
+  "level": 3,
+  "diff": 3,
+  "oe": "OE2",
+  "term": "Comentar",
+  "refs": [
+   "Unidad 1, pp. 42, 50–53"
+  ],
+  "stem": "Una microempresa con pocos recursos quiere ser socialmente responsable. ¿Qué enfoque es más viable?",
+  "options": [
+   "Posponerla hasta que la empresa sea grande y tenga más recursos",
+   "Hacer una gran inversión inicial aunque ponga en riesgo la empresa",
+   "Declarar que ya es responsable sin cambiar ninguna práctica",
+   "Acciones pequeñas y sostenibles, como reducir desperdicios y pagar de forma justa"
+  ],
+  "answer": 3,
+  "explain": [
+   "Es posible actuar desde pequeño.",
+   "Una inversión excesiva pone en peligro su continuidad.",
+   "Sin acciones reales, la RSE carece de valor.",
+   "La RSE debe ser realista y adaptarse a los recursos disponibles."
+  ],
+  "school": false
+ }
+]

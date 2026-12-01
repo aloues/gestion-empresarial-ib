@@ -1,0 +1,3160 @@
+[
+ {
+  "id": "P3-01",
+  "paper": "P3",
+  "title": "Maslow, Herzberg y Taylor",
+  "icon": "brain",
+  "thirty": "Maslow, Herzberg y Taylor son tres formas de explicar por qué las personas hacen (o dejan de hacer) su trabajo. Maslow ordena las necesidades humanas en niveles; Herzberg separa lo que evita la insatisfacción de lo que realmente motiva; Taylor propone motivar con dinero y eficiencia. En la Prueba 3 te sirven para dar nombre preciso a la necesidad humana de la Pregunta 1 y para explicar problemas de motivación en la Pregunta 2.",
+  "refs": [
+   "Unidad 2, pp. 35–37",
+   "Unidad 2, pp. 37–38",
+   "Unidad 2, pp. 38–40 (NS)",
+   "Clase RR. HH.: Teorías de motivación",
+   "Guía de la Prueba 3 (clase)"
+  ],
+  "lessons": [
+   {
+    "id": "P3-01-L1",
+    "title": "Tres preguntas distintas que no debes mezclar",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "En la Prueba 3 aparecen tres ideas que los estudiantes suelen confundir. Separarlas es el primer paso para ganar puntos fáciles en la Pregunta 1 y no perderlos en la Pregunta 2."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Idea",
+       "Pregunta que responde",
+       "Ejemplo (caso inventado: «Luzandina», lámparas solares para aldeas sin electricidad)"
+      ],
+      "rows": [
+       [
+        "**Necesidad humana**",
+        "¿Qué carencia sufren las personas?",
+        "Las familias sin luz no pueden estudiar de noche ni sentirse seguras (seguridad y desarrollo)."
+       ],
+       [
+        "**Misión o producto de la empresa**",
+        "¿Qué ofrece la organización para resolver esa carencia?",
+        "Lámparas solares de bajo costo vendidas a plazos."
+       ],
+       [
+        "**Problema de motivación laboral**",
+        "¿Por qué los empleados trabajan bien o mal?",
+        "Los técnicos de instalación están desmotivados porque cobran por lámpara instalada y no tienen formación."
+       ]
+      ],
+      "caption": "Tres niveles de análisis dentro de un mismo caso"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Dónde se usa cada una",
+      "x": "La **Pregunta 1** [2] pide una necesidad humana de los clientes o beneficiarios. La **Pregunta 2** [6] puede pedir un desafío de recursos humanos, y ahí sí hablas de motivación laboral. En la **Pregunta 3** [17] usas las teorías como herramienta (criterio B) para justificar acciones."
+     },
+     {
+      "t": "example",
+      "title": "Mismo caso, tres respuestas distintas",
+      "x": "Necesidad: «las familias de la sierra necesitan iluminación segura para estudiar y moverse de noche». Producto: «la lámpara Luzandina». Problema laboral: «la rotación de técnicos subió del 12 % al 30 % porque el pago por pieza no reconoce el esfuerzo de viajar a zonas remotas». Si en la Pregunta 1 escribes «vender más lámparas», has dado un objetivo de la empresa, no una necesidad humana."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Una necesidad es una **carencia de personas**, no una meta de ventas.",
+       "El producto es el **medio** para atenderla.",
+       "La motivación laboral habla de **empleados y voluntarios**, no de clientes (aunque a veces las personas coinciden)."
+      ]
+     }
+    ],
+    "limits": "Una misma persona puede estar en dos categorías (un voluntario es a la vez beneficiario). Lo importante es que indiques claramente desde qué rol hablas y uses evidencia del recurso.",
+    "check": [
+     {
+      "q": "En un caso de filtros de agua para comunidades rurales, ¿cuál es una necesidad humana?",
+      "options": [
+       "Aumentar las ventas de filtros un 20 %",
+       "Acceso a agua potable segura",
+       "Fabricar filtros más baratos",
+       "Abrir una segunda fábrica"
+      ],
+      "answer": 1,
+      "why": "La carencia de las personas es el agua segura. Las otras opciones son objetivos o decisiones de la empresa."
+     },
+     {
+      "q": "Un recurso dice que los repartidores de una empresa social renuncian por falta de reconocimiento. ¿Qué tipo de idea es?",
+      "options": [
+       "Una necesidad humana de los clientes",
+       "Un producto",
+       "Un problema de motivación laboral",
+       "Un objetivo de marketing"
+      ],
+      "answer": 2,
+      "why": "Habla de por qué los empleados se desmotivan; es un problema de RR. HH. que se explica con Herzberg o Maslow."
+     }
+    ]
+   },
+   {
+    "id": "P3-01-L2",
+    "title": "Maslow: la jerarquía de necesidades",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Abraham Maslow propuso que las personas tienen **necesidades organizadas en cinco niveles**. Las necesidades de abajo deben estar razonablemente cubiertas antes de que las de arriba se vuelvan una prioridad. Es la teoría más útil para nombrar la necesidad humana de la Pregunta 1."
+     },
+     {
+      "t": "diagram",
+      "id": "maslow"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nivel",
+       "Qué significa",
+       "Señal típica en un caso de iniciativa social"
+      ],
+      "rows": [
+       [
+        "Fisiológicas",
+        "Comida, agua, abrigo, descanso, salud básica",
+        "Familias sin agua potable, niños con hambre"
+       ],
+       [
+        "Seguridad",
+        "Protección, empleo estable, ingreso seguro, vivienda",
+        "Trabajadores informales sin contrato; calles oscuras"
+       ],
+       [
+        "Sociales (pertenencia)",
+        "Amistad, aceptación, ser parte de un grupo",
+        "Personas aisladas, migrantes sin red de apoyo"
+       ],
+       [
+        "Estima",
+        "Respeto, reconocimiento, logro",
+        "Artesanas sin crédito por su trabajo; jóvenes sin oportunidades"
+       ],
+       [
+        "Autorrealización",
+        "Desarrollar el propio potencial, creatividad",
+        "Formación avanzada, emprendimiento propio"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Cómo nombrar la necesidad con precisión",
+      "x": "Fórmula útil: «La iniciativa atiende la necesidad de **[carencia concreta]** de **[quiénes]**, que Maslow ubica en el nivel de **[nivel]**; el recurso X lo muestra porque **[dato]**.» Elige el nivel que mejor encaje; algunas necesidades pueden defenderse en dos niveles si lo justificas."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "«Brisa Escolar» entrega almuerzos nutritivos a escuelas de un distrito costero. Respuesta de Pregunta 1 [2]: «Brisa Escolar atiende la necesidad de alimentación de niños de familias de bajos ingresos, una necesidad fisiológica en la jerarquía de Maslow. El recurso 1 indica que uno de cada tres alumnos llega a clase sin desayunar, lo que reduce su concentración.»"
+     },
+     {
+      "t": "proscons",
+      "title": "Maslow como herramienta",
+      "pros": [
+       "Da un vocabulario claro y reconocible para nombrar necesidades.",
+       "Ayuda a priorizar: primero lo básico, luego lo social y lo personal.",
+       "Sirve tanto para clientes como para empleados."
+      ],
+      "cons": [
+       "Los niveles no siempre son tan rígidos: alguien puede buscar estima con hambre.",
+       "No mide cuánto está cubierta cada necesidad.",
+       "Las culturas pueden ordenar las necesidades de otra manera."
+      ]
+     }
+    ],
+    "limits": "Maslow describe necesidades, no garantiza que una persona se motive de una forma concreta. En un caso real, varios niveles conviven; no los trates como escalones que se cierran del todo.",
+    "check": [
+     {
+      "q": "Un taller social emplea a mujeres cabeza de familia para que tengan un ingreso estable y un contrato. ¿Qué nivel de Maslow describe mejor esa necesidad?",
+      "options": [
+       "Fisiológicas",
+       "Seguridad",
+       "Autorrealización",
+       "Ninguno, porque es un problema de marketing"
+      ],
+      "answer": 1,
+      "why": "Un ingreso estable y un contrato responden a la necesidad de seguridad económica y laboral."
+     },
+     {
+      "q": "¿Cuál es una limitación de Maslow?",
+      "options": [
+       "Solo sirve para empresas grandes",
+       "Los niveles no siempre se cumplen en orden y varían según la cultura",
+       "No habla de necesidades humanas",
+       "Exige pagar siempre más dinero"
+      ],
+      "answer": 1,
+      "why": "La jerarquía es una guía, no una ley exacta; personas y culturas priorizan de forma distinta."
+     }
+    ]
+   },
+   {
+    "id": "P3-01-L3",
+    "title": "Herzberg: higiene y motivadores",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Frederick Herzberg estudió qué hace que las personas estén **satisfechas o insatisfechas en el trabajo** y concluyó que son dos factores distintos, no los extremos de una misma escala."
+     },
+     {
+      "t": "diagram",
+      "id": "herzberg"
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Factores de higiene",
+       "items": [
+        "Salario y condiciones de trabajo",
+        "Seguridad laboral y políticas de la empresa",
+        "Supervisión y relaciones con los compañeros",
+        "Si faltan: aparece la **insatisfacción**",
+        "Si están bien: solo se evita la queja; no motivan por sí solos"
+       ]
+      },
+      "b": {
+       "title": "Factores motivadores",
+       "items": [
+        "Logro y reconocimiento",
+        "El trabajo en sí (interesante, con sentido)",
+        "Responsabilidad y autonomía",
+        "Ascenso y desarrollo personal",
+        "Si están presentes: aumentan la **motivación** y el compromiso"
+       ]
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Subir el sueldo no siempre motiva",
+      "x": "Para Herzberg, mejorar solo los factores de higiene evita quejas, pero no genera entusiasmo duradero. Si un recurso dice que la rotación sigue alta aunque los salarios subieron, la causa probable es la falta de motivadores (reconocimiento, autonomía, sentido)."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Panadería «Maíz y Luna»",
+      "x": "Una panadería social capacita a jóvenes en riesgo. Los jóvenes cobran un sueldo justo (higiene cubierta), pero el dueño decide todo, no reconoce logros y nunca les da responsabilidades. Aparece rotación del 28 %. Con Herzberg: **la higiene está cubierta, faltan motivadores**: no hay reconocimiento, autonomía ni crecimiento. La consecuencia es que el negocio gasta en formar a quienes luego se van."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Higiene = evita el malestar. Motivadores = generan el compromiso.",
+       "Pregunta clave ante un recurso: «¿esto es una condición básica o un motivo para esforzarse?»"
+      ]
+     }
+    ],
+    "limits": "Herzberg se basó en entrevistas con empleados de oficina y los factores no pesan igual en todos los contextos (por ejemplo, el salario puede ser decisivo cuando la persona vive en pobreza). Es una guía, no una receta.",
+    "check": [
+     {
+      "q": "Una empleada dice que nunca recibe reconocimiento por sus ideas, aunque su sueldo es justo. Según Herzberg, ¿qué falta?",
+      "options": [
+       "Un factor de higiene",
+       "Un motivador",
+       "Una condición física",
+       "Una política de la empresa"
+      ],
+      "answer": 1,
+      "why": "El reconocimiento es un motivador. El sueldo justo (higiene) ya está, pero no basta para motivar."
+     },
+     {
+      "q": "Un recurso cuenta que los voluntarios abandonan por el desorden de horarios y la mala supervisión. ¿Qué tipo de factor es?",
+      "options": [
+       "Motivador",
+       "Autorrealización",
+       "Higiene",
+       "Necesidad social de clientes"
+      ],
+      "answer": 2,
+      "why": "Supervisión y organización del trabajo son factores de higiene; su mala calidad provoca insatisfacción."
+     }
+    ]
+   },
+   {
+    "id": "P3-01-L4",
+    "title": "Taylor: dirección científica y dinero como motivación",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Frederick W. Taylor sostenía que los trabajadores se motivan principalmente por **dinero** y que la empresa gana si estudia el trabajo y lo organiza de la forma más eficiente. Es la teoría más «mecánica» de las tres y aparece cuando un caso habla de pago por pieza, tiempos y control."
+     },
+     {
+      "t": "diagram",
+      "id": "taylor"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Estudio de tiempos y movimientos** para encontrar el método más rápido.",
+       "**División del trabajo**: tareas simples y repetidas, con supervisores que controlan.",
+       "**Pago a destajo** (por unidad producida): más producción, más sueldo.",
+       "**Selección y formación** para cada tarea concreta."
+      ]
+     },
+     {
+      "t": "proscons",
+      "title": "Taylor en una microempresa social",
+      "pros": [
+       "Aumenta la productividad y el volumen de producción.",
+       "Es fácil de entender: el trabajador sabe cuánto gana por pieza.",
+       "Facilita medir y comparar el rendimiento."
+      ],
+      "cons": [
+       "Ignora necesidades sociales, de reconocimiento y de autonomía.",
+       "Puede bajar la calidad: se trabaja rápido, no bien.",
+       "Puede generar rotación y desmotivación (Herzberg diría: falta de motivadores)."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Telares «Wayra»",
+      "x": "Una cooperativa textil paga por poncho tejido. La producción sube 35 % en un trimestre (Taylor funciona), pero las tejedoras mayores, más lentas, ganan menos y se van; aumentan los defectos. Conclusión: el pago a destajo mejora el volumen a corto plazo, pero puede dañar la calidad y la retención, que son esenciales para una marca artesanal con fin social."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Cómo conectar Taylor con Maslow y Herzberg",
+      "x": "Taylor atiende sobre todo necesidades fisiológicas y de seguridad (el sueldo) y los factores de higiene. Si el caso muestra que el pago por unidad no frena la rotación, puedes razonar que **faltan necesidades sociales y de estima (Maslow) y motivadores (Herzberg)**."
+     }
+    ],
+    "limits": "Taylor funciona mejor en tareas simples y repetitivas. En organizaciones sociales con voluntarios o trabajos creativos, depender solo del dinero suele ser insuficiente y hasta contraproducente.",
+    "check": [
+     {
+      "q": "¿Cuál de estas medidas refleja el enfoque de Taylor?",
+      "options": [
+       "Dar autonomía a los empleados para diseñar sus tareas",
+       "Pagar por unidad producida y estudiar los tiempos de cada tarea",
+       "Organizar reuniones para que todos opinen",
+       "Ofrecer reconocimiento público sin cambio de salario"
+      ],
+      "answer": 1,
+      "why": "El pago a destajo y el estudio de tiempos son la base de la dirección científica de Taylor."
+     },
+     {
+      "q": "Una cooperativa paga por pieza y la rotación sigue subiendo. ¿Qué explicación encaja mejor?",
+      "options": [
+       "El dinero es lo único que motiva, así que hay que pagar menos",
+       "Faltan motivadores como reconocimiento y autonomía",
+       "Los clientes no tienen necesidades",
+       "El producto es demasiado barato"
+      ],
+      "answer": 1,
+      "why": "Taylor se queda corto: el dinero no cubre necesidades sociales, de estima ni motivadores de Herzberg."
+     }
+    ]
+   },
+   {
+    "id": "P3-01-L5",
+    "title": "Cómo aplicar las tres teorías en el examen",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Saber las teorías no basta: la corrección premia que las **apliques con evidencia del caso**. Usa este método en cualquier recurso."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Subraya en el recurso la **carencia o el problema** (qué falta, qué ocurre).",
+       "Decide **quién** lo sufre: beneficiarios (necesidad humana) o personal (motivación).",
+       "Elige la teoría que mejor lo nombre y justifica por qué.",
+       "Cita el recurso con un dato concreto.",
+       "Cierra con la consecuencia para la empresa o la comunidad."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Si el recurso muestra…",
+       "Teoría útil",
+       "Nombre que puedes dar"
+      ],
+      "rows": [
+       [
+        "Niños sin desayuno",
+        "Maslow",
+        "Necesidad fisiológica"
+       ],
+       [
+        "Empleados con buen sueldo pero sin reconocimiento y con alta rotación",
+        "Herzberg",
+        "Faltan motivadores"
+       ],
+       [
+        "Pago por pieza, medición constante y baja calidad",
+        "Taylor",
+        "Enfoque de dirección científica con límites"
+       ],
+       [
+        "Jóvenes sin red de apoyo que buscan pertenecer",
+        "Maslow",
+        "Necesidad social"
+       ],
+       [
+        "Un jefe que decide todo y los empleados piden autonomía",
+        "Herzberg (+ Deci y Ryan, NS)",
+        "Faltan responsabilidad y autonomía"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Plantilla para la Pregunta 1 [2]",
+      "x": "«[Organización] atiende la necesidad de **[carencia]** de **[personas]**, que según **[teoría]** corresponde a **[nivel o factor]**. El recurso **[n]** lo muestra porque **[dato]**.» Un punto es la teoría adecuada y otro la descripción con evidencia."
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo completo",
+      "x": "Caso inventado: «Bici Andina» arrienda bicicletas baratas a vecinos de barrios sin transporte público. Recurso 2: «Un 40 % de los trabajadores del barrio pierde su empleo por llegar tarde». Respuesta: «Bici Andina atiende la necesidad de transporte seguro y asequible para llegar al trabajo, ligada a la seguridad económica (nivel de seguridad de Maslow); el recurso 2 indica que el 40 % de los trabajadores pierde su empleo por llegar tarde.»"
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Respeta lo que pide el enunciado",
+      "x": "Si la pregunta dice «sin usar la jerarquía de Maslow» o limita la teoría, no la uses. No impongas una teoría que el enunciado excluye."
+     }
+    ],
+    "limits": "Una teoría no se debe «forzar». Si un recurso no encaja claramente con ninguna, descríbelo con tus propias palabras y usa la teoría más cercana explicando el ajuste parcial.",
+    "check": [
+     {
+      "q": "En la Pregunta 1, ¿qué te da el primer punto en un esquema típico?",
+      "options": [
+       "Copiar un párrafo largo del recurso",
+       "Identificar una teoría de gestión adecuada",
+       "Hablar de las ventas de la empresa",
+       "Nombrar al fundador"
+      ],
+      "answer": 1,
+      "why": "El esquema reparte 1 punto por usar una teoría adecuada y 1 por describir la necesidad con evidencia."
+     },
+     {
+      "q": "El enunciado dice «Utilizando una teoría de motivación adecuada…». ¿Qué haces?",
+      "options": [
+       "Ignoras la teoría",
+       "Usas Maslow, Herzberg u otra pertinente y la conectas con el recurso",
+       "Escribes todas las teorías que conoces",
+       "Citas solo a Taylor sin explicar"
+      ],
+      "answer": 1,
+      "why": "Eliges la que mejor encaje y la conectas con evidencia; no hace falta enumerar todas."
+     }
+    ]
+   },
+   {
+    "id": "P3-01-L6",
+    "title": "Teorías de apoyo NS: McClelland, Deci y Ryan, Adams",
+    "level": "ns",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "callout",
+      "kind": "ns",
+      "title": "Contenido de ampliación NS: solo apoyo",
+      "x": "Estas teorías pueden enriquecer una respuesta de la Prueba 3, pero **nunca desplazan a Maslow, Herzberg y Taylor**. Úsalas cuando el recurso encaje claramente."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Teoría",
+       "Idea esencial",
+       "Señal en el caso"
+      ],
+      "rows": [
+       [
+        "McClelland (necesidades adquiridas)",
+        "Las personas buscan logro, afiliación o poder en distintos grados",
+        "Un empleado que busca metas desafiantes (logro) o pertenecer al equipo (afiliación)"
+       ],
+       [
+        "Deci y Ryan (autodeterminación)",
+        "Se motivan más con autonomía, competencia y relación con otros",
+        "Un jefe que decide todo reduce la autonomía"
+       ],
+       [
+        "Equidad de Adams",
+        "Las personas comparan lo que aportan y reciben con lo de otros",
+        "Dos empleados con el mismo trabajo y sueldos distintos"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original",
+      "x": "En «Huerto Vivo», los voluntarios notan que los coordinadores reciben una comida gratis y ellos no, pese a trabajar las mismas horas. Con Adams: percepción de **injusticia**, que baja el compromiso. Con Herzberg: es un problema de higiene (políticas y condiciones) que genera insatisfacción."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Usa la teoría NS **solo si añade precisión** a lo que ya dijiste con Maslow o Herzberg.",
+       "Nómbrala claramente y no la mezcles con otra."
+      ]
+     }
+    ],
+    "limits": "Son teorías de ampliación; el material del curso las trata con menos profundidad. No sobrecargues tu respuesta con muchas teorías: es mejor una bien aplicada que cuatro nombradas.",
+    "check": [
+     {
+      "q": "Dos voluntarios hacen el mismo trabajo, pero uno recibe transporte pagado y el otro no, y el segundo protesta. ¿Qué teoría de apoyo NS lo explica?",
+      "options": [
+       "Equidad de Adams",
+       "Jerarquía de Maslow, nivel de autorrealización",
+       "Dirección científica de Taylor",
+       "Matriz de Ansoff"
+      ],
+      "answer": 0,
+      "why": "Adams trata la percepción de justicia al comparar aportes y recompensas con los de otros."
+     },
+     {
+      "q": "¿Cuál es la regla de uso de las teorías NS en la Prueba 3?",
+      "options": [
+       "Siempre sustituyen a Maslow",
+       "Son solo apoyo contextual cuando el caso encaja",
+       "Están prohibidas",
+       "Solo valen en la Pregunta 1"
+      ],
+      "answer": 1,
+      "why": "Aportan matices, pero la prioridad sigue siendo Maslow, Herzberg y Taylor."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que la cooperativa «Telares Wayra» está atendiendo. [2]",
+   "weak": "Telares Wayra quiere vender más ponchos y crecer en el mercado. Maslow habla de necesidades humanas y es muy importante.",
+   "strong": "Telares Wayra atiende la necesidad de seguridad económica de mujeres artesanas de zonas rurales, que Maslow ubica en el nivel de seguridad. El recurso 1 indica que antes de la cooperativa ganaban menos de la mitad del sueldo mínimo y sin contrato estable.",
+   "why": [
+    "La respuesta débil da un objetivo de ventas, no una carencia de personas.",
+    "Nombra a Maslow sin conectarla con el caso: no gana el punto de teoría ni el de descripción.",
+    "La mejorada nombra la carencia, a quiénes afecta, el nivel de Maslow y un dato de un recurso.",
+    "Así obtiene 1 punto por teoría adecuada y 1 por describir con evidencia."
+   ]
+  },
+  "typical2": {
+   "question": "Explique un desafío de recursos humanos que enfrenta «Telares Wayra». [3]",
+   "weak": "Hay desmotivación en el personal porque no están contentos.",
+   "strong": "Un desafío de recursos humanos es la alta rotación de tejedoras. El recurso 2 muestra que pasó del 10 % al 26 % en un año. Esto ocurre porque el pago a destajo (Taylor) cubre el sueldo, pero no el reconocimiento ni la autonomía (motivadores de Herzberg). Por eso la cooperativa pierde artesanas ya formadas y baja la calidad de sus ponchos.",
+   "why": [
+    "La débil nombra una emoción sin dato ni causa.",
+    "La mejorada sigue la cadena desafío, evidencia, causa y consecuencia.",
+    "Usa Taylor y Herzberg para explicar la causa, no solo nombrarlas."
+   ]
+  },
+  "memo": [
+   "Necesidad humana = carencia de personas, no meta de ventas.",
+   "Misión o producto = medio; necesidad = fin.",
+   "Maslow: fisiológicas, seguridad, sociales, estima, autorrealización.",
+   "Herzberg: higiene evita insatisfacción; motivadores generan compromiso.",
+   "Taylor: dinero, eficiencia, estudio de tiempos, pago a destajo.",
+   "Higiene cubierta no equivale a motivación.",
+   "P1 [2]: 1 teoría adecuada + 1 descripción con evidencia.",
+   "Cita siempre el recurso con un dato concreto.",
+   "McClelland, Deci y Ryan, Adams: NS, solo apoyo.",
+   "Si el enunciado excluye una teoría, no la uses."
+  ],
+  "mistakes": [
+   "Escribir un objetivo de ventas («vender más») como necesidad humana.",
+   "Confundir el producto con la necesidad.",
+   "Nombrar una teoría sin conectarla con evidencia del caso.",
+   "Copiar el recurso sin decir qué necesidad muestra.",
+   "Decir que Herzberg dice que el sueldo no importa (es un factor de higiene necesario).",
+   "Usar Taylor para explicar motivación de voluntarios sin discutir límites.",
+   "Mezclar la necesidad de los clientes con la motivación de los empleados.",
+   "Usar una teoría que el enunciado excluye."
+  ],
+  "links": [
+   {
+    "to": "P3-02",
+    "why": "La motivación laboral es la fuente de muchos desafíos de RR. HH. de la Pregunta 2."
+   },
+   {
+    "to": "P3-05",
+    "why": "Las teorías sirven para valorar el impacto de un plan sobre personas y partes interesadas."
+   },
+   {
+    "to": "P3-04",
+    "why": "Las acciones de RR. HH. del plan se justifican con Herzberg y Maslow."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Necesidad humana",
+    "b": "Carencia de personas (agua, seguridad, pertenencia…), no una meta de ventas."
+   },
+   {
+    "f": "¿Producto o necesidad? Filtro de agua",
+    "b": "El filtro es el producto; la necesidad es acceso a agua segura."
+   },
+   {
+    "f": "Los 5 niveles de Maslow",
+    "b": "Fisiológicas, seguridad, sociales, estima, autorrealización."
+   },
+   {
+    "f": "Niños sin desayuno en Maslow",
+    "b": "Necesidad fisiológica (alimentación)."
+   },
+   {
+    "f": "Factores de higiene (Herzberg)",
+    "b": "Salario, condiciones, supervisión, políticas. Evitan insatisfacción."
+   },
+   {
+    "f": "Factores motivadores (Herzberg)",
+    "b": "Logro, reconocimiento, responsabilidad, ascenso, trabajo con sentido."
+   },
+   {
+    "f": "Idea central de Taylor",
+    "b": "Los trabajadores se motivan sobre todo por dinero; hay que organizar el trabajo con eficiencia."
+   },
+   {
+    "f": "Pago a destajo",
+    "b": "Pago por unidad producida; típico de Taylor."
+   },
+   {
+    "f": "Límite principal de Taylor",
+    "b": "Ignora necesidades sociales y de estima; puede bajar la calidad y la retención."
+   },
+   {
+    "f": "Puntuación de la Pregunta 1",
+    "b": "1 teoría adecuada + 1 descripción de la necesidad con evidencia."
+   },
+   {
+    "f": "¿Subir el sueldo elimina la desmotivación (Herzberg)?",
+    "b": "No necesariamente: evita la queja, pero faltan motivadores."
+   },
+   {
+    "f": "McClelland (NS)",
+    "b": "Necesidades adquiridas de logro, afiliación y poder."
+   },
+   {
+    "f": "Deci y Ryan (NS)",
+    "b": "Autonomía, competencia y relación como base de la motivación."
+   },
+   {
+    "f": "Equidad de Adams (NS)",
+    "b": "Comparar aportes y recompensas con los de otros; la injusticia desmotiva."
+   }
+  ]
+ },
+ {
+  "id": "P3-02",
+  "paper": "P3",
+  "title": "Identificación y explicación de desafíos",
+  "icon": "search",
+  "thirty": "Un desafío es un problema o dificultad real que frena a la organización. En la Pregunta 2 no basta nombrarlo: debes identificarlo, apoyarlo con evidencia de un recurso y explicar su causa y su consecuencia para la empresa. Si el enunciado fija las áreas (por ejemplo, RR. HH. y marketing), cada desafío debe ser de un área distinta.",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Unidad 2, pp. 41–42",
+   "Unidad 4, pp. 2–7, 52–56",
+   "Unidad 1, pp. 34–37",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "lessons": [
+   {
+    "id": "P3-02-L1",
+    "title": "Qué es un desafío y qué pide la Pregunta 2",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "La Pregunta 2 vale **6 puntos** y casi siempre pide **«explique dos desafíos»**. «Explicar» (OE2) significa exponer **razones o causas**. Por eso un desafío es útil cuando puedes decir **por qué ocurre** y **qué provoca**."
+     },
+     {
+      "t": "diagram",
+      "id": "cause-effect"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Parte de la respuesta",
+       "Qué hace",
+       "Punto que suele ganar"
+      ],
+      "rows": [
+       [
+        "Identificar",
+        "Nombrar con un término del curso (rotación, caída de cuota, falta de liquidez…)",
+        "1"
+       ],
+       [
+        "Explicar",
+        "Decir la causa y la consecuencia para la empresa",
+        "1"
+       ],
+       [
+        "Aplicar",
+        "Usar un dato concreto del recurso",
+        "1"
+       ]
+      ],
+      "caption": "Reparto habitual por desafío: 3 + 3 = 6 puntos"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Dos desafíos, no cuatro a medias",
+      "x": "Seis puntos equivalen a **dos desafíos bien explicados**. Tres o cuatro desafíos superficiales no suman más. La calidad supera a la cantidad."
+     },
+     {
+      "t": "example",
+      "title": "Un desafío con sus tres partes (caso inventado «Cántaro Verde», agua en aldeas)",
+      "x": "Identificación: caída de la cuota de mercado. Aplicación: el recurso 3 indica que bajó del 22 % al 15 %. Explicación: otro competidor lanzó un filtro más barato y Cántaro Verde casi no hace promoción; por eso perdió ventas frente al mercado, que creció, y tiene menos ingresos para su misión."
+     }
+    ],
+    "limits": "No existe un único desafío «correcto»: el esquema acepta cualquier desafío pertinente respaldado por el caso. Lo que no se acepta es un desafío inventado sin evidencia.",
+    "check": [
+     {
+      "q": "¿Qué significa «explique» en la Pregunta 2?",
+      "options": [
+       "Listar problemas sin detalle",
+       "Exponer razones o causas con evidencia",
+       "Dar una opinión personal",
+       "Proponer un plan de cinco años"
+      ],
+      "answer": 1,
+      "why": "Explicar exige causa y consecuencia, no solo nombrar."
+     },
+     {
+      "q": "¿Cuántos puntos vale cada desafío bien desarrollado en una Pregunta 2 de 6 puntos con dos desafíos?",
+      "options": [
+       "1",
+       "2",
+       "3",
+       "6"
+      ],
+      "answer": 2,
+      "why": "El reparto habitual es 3 por desafío: identificar, explicar y aplicar."
+     }
+    ]
+   },
+   {
+    "id": "P3-02-L2",
+    "title": "Áreas funcionales y desafíos típicos",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Para detectar desafíos con rapidez, revisa el caso **por áreas**. Cada área tiene problemas típicos que puedes reconocer en los recursos."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Área",
+       "Desafíos típicos",
+       "Pistas en los recursos"
+      ],
+      "rows": [
+       [
+        "Recursos humanos",
+        "Rotación, desmotivación, estilo de liderazgo autocrático, falta de formación, conflictos con voluntarios",
+        "Renuncias, quejas del equipo, jefe que decide todo"
+       ],
+       [
+        "Marketing",
+        "Caída de cuota de mercado, dependencia de un solo grupo de clientes, marca poco conocida, promoción débil, precio inadecuado",
+        "Ventas que bajan en relación con el mercado, comentarios de clientes en redes"
+       ],
+       [
+        "Finanzas",
+        "Déficit de flujo de caja, dependencia de donaciones, costos que suben, financiación insuficiente",
+        "Saldo negativo, retrasos de cobro, gastos mayores que ingresos"
+       ],
+       [
+        "Operaciones",
+        "Capacidad insuficiente, calidad irregular, proveedores poco fiables, costos de transporte altos",
+        "Retrasos de entrega, devoluciones, escasez de materia prima"
+       ],
+       [
+        "Externos",
+        "Cambios legales, competidores, crisis económica (STEEPLE)",
+        "Nueva ley, un competidor que baja precios"
+       ]
+      ]
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Un mismo hecho puede esconder dos áreas: «los clientes se quejan de los retrasos» puede ser de **operaciones** (causa) y de **marketing** (efecto en la reputación). Elige un área y explícala con claridad.",
+       "Cuando el enunciado dice «un desafío de RR. HH. y otro de marketing», clasifica antes de escribir."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "«Si los dos son de RR. HH., uno vale cero»",
+      "x": "Si la pregunta pide áreas distintas y tus dos desafíos son del mismo tipo, solo se puntúa uno. Antes de escribir, anota junto a cada desafío su área. Si la pregunta no fija áreas, puedes elegir libremente, pero conviene variar para demostrar amplitud."
+     },
+     {
+      "t": "example",
+      "title": "Clasificación rápida",
+      "x": "Recurso 4: «Los vendedores de la tienda escolar renunciaron este mes y las ventas a colegios bajaron un 18 %». Dos hechos: la renuncia es **RR. HH.**; la baja de ventas a colegios puede ser **marketing** (cuota o mercado objetivo). Tienes un desafío para cada área, si el enunciado lo exige."
+     }
+    ],
+    "limits": "La frontera entre áreas es difusa. Si hay duda, justifica brevemente por qué lo clasificas así; una explicación clara suele aceptarse.",
+    "check": [
+     {
+      "q": "Una iniciativa tiene saldo de caja negativo tres meses seguidos. ¿A qué área pertenece principalmente el desafío?",
+      "options": [
+       "Recursos humanos",
+       "Marketing",
+       "Finanzas",
+       "Operaciones"
+      ],
+      "answer": 2,
+      "why": "El flujo de caja negativo es un problema financiero (liquidez)."
+     },
+     {
+      "q": "El enunciado pide un desafío de RR. HH. y otro de marketing. Un alumno escribe rotación alta y falta de formación. ¿Qué ocurre?",
+      "options": [
+       "Recibe todos los puntos",
+       "Solo se puntúa un desafío porque son de la misma área",
+       "Se le puntúan ambos si están bien explicados",
+       "Se anula la pregunta"
+      ],
+      "answer": 1,
+      "why": "Los dos son de RR. HH.; el segundo no cumple el área pedida y vale cero."
+     }
+    ]
+   },
+   {
+    "id": "P3-02-L3",
+    "title": "Seleccionar evidencia y distinguir hechos de opiniones",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Los recursos de la Prueba 3 mezclan **hechos** (cifras, fechas, tablas) y **opiniones** (un correo enojado, un comentario en redes). Ambos sirven, pero hay que tratarlos con criterio."
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Hechos",
+       "items": [
+        "Cifras de una tabla (cuota, rotación, saldo)",
+        "Fechas y secuencias",
+        "Decisiones ya tomadas",
+        "Se usan para **aplicar** con precisión"
+       ]
+      },
+      "b": {
+       "title": "Opiniones",
+       "items": [
+        "Quejas de clientes o empleados",
+        "Valoraciones del fundador",
+        "Comentarios en redes",
+        "Se usan como **indicio**; conviene decir quién opina y por qué podría tener sesgo"
+       ]
+      }
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Lee el recurso y **subraya** hechos que muestren un problema.",
+       "Pregúntate: ¿qué cambió? ¿cuánto? ¿desde cuándo?",
+       "Elige el dato **más fuerte** (cifra clara, fuente fiable).",
+       "Usa solo el dato que necesitas; no copies el párrafo."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: «Almuerzo Comunitario Quilla»",
+      "x": "R2 (informe interno): «Los voluntarios activos bajaron de 80 a 44 en doce meses». R3 (comentario en redes): «Siempre llego y nadie me dice qué hacer». El dato de R2 es un **hecho**; el comentario de R3 es una **opinión** que explica una posible causa (mala organización). Una buena respuesta cita la cifra y apoya la causa con la opinión, aclarando que es una percepción de un voluntario."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Cálculos antes de escribir",
+      "x": "A veces el examen te pide calcular antes de redactar (por ejemplo, la cuota de mercado = ventas de la empresa ÷ ventas del mercado × 100). Calcula en la hoja de lectura y úsalo como dato en tu explicación. Una cuota puede bajar aunque las ventas suban, si el mercado crece más rápido."
+     }
+    ],
+    "limits": "Una opinión aislada no demuestra un problema general. Si solo hay una opinión, redáctalo con cautela («según un voluntario…») y busca un hecho que la respalde en otro recurso.",
+    "check": [
+     {
+      "q": "¿Cuál de estos es un hecho?",
+      "options": [
+       "«La marca es horrible»",
+       "«Las ventas cayeron de 120 000 a 96 000 soles en 2025»",
+       "«Creo que los clientes nos odian»",
+       "«Seguro que el año que viene será mejor»"
+      ],
+      "answer": 1,
+      "why": "Es una cifra verificable. Los demás son juicios personales."
+     },
+     {
+      "q": "Una empresa vende un 8 % más, pero el mercado creció un 20 %. ¿Qué pasa con su cuota de mercado?",
+      "options": [
+       "Sube",
+       "Se mantiene exactamente igual",
+       "Baja",
+       "No se puede saber nunca"
+      ],
+      "answer": 2,
+      "why": "Crece menos que el mercado, así que su participación relativa baja."
+     }
+    ]
+   },
+   {
+    "id": "P3-02-L4",
+    "title": "La cadena desafío → evidencia → causa → consecuencia",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Este es el motor de la Pregunta 2. Cada desafío debe recorrer cuatro pasos, en este orden."
+     },
+     {
+      "t": "diagram",
+      "id": "cause-effect"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Desafío:** nombre con un término del curso.",
+       "**Evidencia:** recurso y dato.",
+       "**Causa:** por qué ocurre (teoría o concepto).",
+       "**Consecuencia:** qué le pasa a la organización o a su misión social."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Plantilla lista para usar",
+      "x": "«Un desafío de **[área]** es **[nombre]**. El recurso **[n]** muestra que **[dato]**. Esto ocurre porque **[causa con concepto]**, por lo que **[organización]** **[consecuencia]**.»"
+     },
+     {
+      "t": "example",
+      "title": "Plantilla completa: «Cántaro Verde»",
+      "x": "«Un desafío de marketing es la caída de la cuota de mercado. El recurso 3 muestra que bajó del 22 % al 15 %. Esto ocurre porque un competidor ofrece un filtro más barato y Cántaro Verde casi no hace promoción en radios locales, por lo que menos familias conocen el producto y la organización llega a menos hogares con agua segura.»"
+     },
+     {
+      "t": "example",
+      "title": "Plantilla completa: RR. HH.",
+      "x": "«Un desafío de recursos humanos es la alta rotación de instaladores. El recurso 2 indica que pasó del 12 % al 25 %. Esto ocurre porque el jefe técnico decide todo (estilo autocrático) y los instaladores no tienen autonomía ni reconocimiento (motivadores de Herzberg), por lo que la empresa pierde personal formado, retrasa las instalaciones y recibe más quejas.»"
+     },
+     {
+      "t": "proscons",
+      "title": "Respuesta con cadena vs. lista de problemas",
+      "pros": [
+       "Demuestra comprensión y gana el punto de explicación.",
+       "Puedes reutilizar el razonamiento en el plan de la Pregunta 3."
+      ],
+      "cons": [
+       "Toma más tiempo: ~7 minutos por desafío.",
+       "Hay que elegir bien el dato; un dato débil debilita toda la cadena."
+      ]
+     }
+    ],
+    "limits": "No uses la misma causa para todo («falta de dinero»). Si cada cadena termina igual, parece memorizada. Sé específico con la causa del caso.",
+    "check": [
+     {
+      "q": "¿Cuál es el orden correcto de la cadena?",
+      "options": [
+       "Consecuencia, causa, desafío, evidencia",
+       "Desafío, evidencia, causa, consecuencia",
+       "Evidencia, desafío, consecuencia, causa",
+       "Causa, consecuencia, desafío, evidencia"
+      ],
+      "answer": 1,
+      "why": "Se identifica el desafío, se prueba con evidencia, se explica la causa y se concluye con la consecuencia."
+     },
+     {
+      "q": "¿Cuál de estas frases es la consecuencia?",
+      "options": [
+       "La rotación pasó del 12 % al 25 %",
+       "Hay un jefe autocrático",
+       "La empresa pierde personal formado y retrasa sus entregas",
+       "Es un desafío de RR. HH."
+      ],
+      "answer": 2,
+      "why": "Una consecuencia es lo que sufre la organización por el problema; las otras opciones son evidencia, causa y etiqueta."
+     }
+    ]
+   },
+   {
+    "id": "P3-02-L5",
+    "title": "Errores habituales y cómo revisar tu respuesta",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "Antes de pasar a la Pregunta 3, dedica un minuto a revisar. Estos son los fallos que más puntos cuestan."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Error",
+       "Por qué cuesta puntos",
+       "Cómo corregirlo"
+      ],
+      "rows": [
+       [
+        "Nombrar el problema sin explicarlo",
+        "Solo hay identificación; falta causa y consecuencia",
+        "Añade «esto ocurre porque…, por lo que…»"
+       ],
+       [
+        "Dos desafíos de la misma área cuando se piden áreas distintas",
+        "Uno vale cero",
+        "Anota el área junto a cada desafío"
+       ],
+       [
+        "Copiar el recurso sin interpretarlo",
+        "No hay aplicación ni análisis",
+        "Usa una cifra y di qué demuestra"
+       ],
+       [
+        "Dato sin recurso",
+        "No se sabe de dónde sale",
+        "Cita el recurso («en el recurso 3…»)"
+       ],
+       [
+        "Soluciones en lugar de problemas",
+        "La Pregunta 2 pide desafíos, no el plan",
+        "Guarda las soluciones para la Pregunta 3"
+       ],
+       [
+        "Desafío sin vínculo con la misión",
+        "La consecuencia queda vaga",
+        "Termina diciendo qué pasa con la necesidad humana"
+       ]
+      ]
+     },
+     {
+      "t": "ol",
+      "items": [
+       "¿Mis dos desafíos son de las áreas pedidas?",
+       "¿Cada uno tiene dato y recurso?",
+       "¿Expliqué la causa con un concepto del curso?",
+       "¿La consecuencia afecta a la empresa o a su misión social?"
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Tiempo",
+      "x": "Reserva **~15 minutos** para la Pregunta 2 (6 puntos): ~2 min de elección de desafíos, ~10 de redacción y ~3 de revisión."
+     },
+     {
+      "t": "example",
+      "title": "Revisión de una respuesta",
+      "x": "Respuesta del alumno: «Un desafío es la falta de dinero. Otro es que hay pocos clientes.» Problemas: no hay áreas claras, ni recursos, ni causas. Reescritura breve: «Un desafío de finanzas es el déficit de caja del trimestre (R4: −S/ 6 500) porque los clientes pagan a 60 días mientras la empresa paga a proveedores a 15, por lo que no puede comprar materia prima.»"
+     }
+    ],
+    "limits": "Revisar no sustituye entender el caso. Si no leíste bien los recursos, ninguna plantilla salvará la respuesta.",
+    "check": [
+     {
+      "q": "Un alumno escribe: «El desafío es que la empresa debe subir las ventas». ¿Qué le falta?",
+      "options": [
+       "Nada, es perfecto",
+       "Evidencia, causa y consecuencia",
+       "Un plan de cinco años",
+       "Más adjetivos"
+      ],
+      "answer": 1,
+      "why": "Es un objetivo, no un desafío explicado: faltan datos del recurso y cadena causal."
+     },
+     {
+      "q": "¿Qué debe guardarse para la Pregunta 3 y no usarse en la Pregunta 2?",
+      "options": [
+       "Las causas de los desafíos",
+       "Las soluciones y el plan de acción",
+       "Los datos de los recursos",
+       "Las teorías de motivación"
+      ],
+      "answer": 1,
+      "why": "La Pregunta 2 diagnostica; las soluciones corresponden al plan de la Pregunta 3."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Explique dos desafíos que enfrenta «Cántaro Verde»: uno de recursos humanos y otro de marketing. [6]",
+   "weak": "Cántaro Verde tiene problemas de personal porque los empleados están mal. También tiene problemas de marketing porque no vende lo suficiente. Debería contratar a más gente y hacer publicidad.",
+   "strong": "Un desafío de recursos humanos es la alta rotación de instaladores. El recurso 2 indica que subió del 12 % al 25 % en un año. Esto ocurre porque el jefe técnico decide todo, lo que limita la autonomía y el reconocimiento (motivadores de Herzberg), por lo que la empresa pierde personal formado y retrasa instalaciones. Un desafío de marketing es la caída de la cuota de mercado. El recurso 3 muestra que bajó del 22 % al 15 %. Esto ocurre porque un competidor lanzó un filtro más barato y Cántaro Verde casi no se promociona, por lo que menos familias conocen el producto y la organización llega a menos hogares con agua segura.",
+   "why": [
+    "La débil no usa evidencia, no cita recursos y propone soluciones en lugar de explicar causas.",
+    "La mejorada ordena la cadena: desafío, evidencia, causa, consecuencia.",
+    "Cada desafío es de un área distinta, como pide el enunciado.",
+    "Termina cada desafío con una consecuencia ligada a la misión social."
+   ]
+  },
+  "typical2": {
+   "question": "Explique dos desafíos de finanzas y operaciones que enfrenta «Almuerzo Comunitario Quilla». [6]",
+   "weak": "Quilla tiene poco dinero y no hay suficiente comida. Esto es un problema grave para todos.",
+   "strong": "Un desafío de finanzas es la dependencia de donaciones. El recurso 1 muestra que el 85 % de los ingresos viene de tres donantes. Esto ocurre porque casi no tiene ventas propias, por lo que, si un donante se retira, Quilla pierde fondos y reduce los almuerzos. Un desafío de operaciones es la capacidad insuficiente de su cocina. El recurso 4 indica que prepara 300 almuerzos diarios, pero la demanda es de 450. Esto ocurre porque usa una sola cocina pequeña, por lo que deja a 150 personas sin comida y aumenta la lista de espera.",
+   "why": [
+    "La débil no distingue áreas ni cita datos.",
+    "La mejorada usa cifras de recursos distintos.",
+    "Cada desafío conecta causa y consecuencia con la misión."
+   ]
+  },
+  "memo": [
+   "Pregunta 2: explicar dos desafíos, 6 puntos, ~15 min.",
+   "Cadena: desafío, evidencia, causa, consecuencia.",
+   "Reparto por desafío: 1 identificar + 1 explicar + 1 aplicar.",
+   "Si el enunciado fija áreas, cada desafío debe ser de un área distinta.",
+   "Si los dos son de la misma área, uno vale cero.",
+   "Hechos (cifras) = evidencia fuerte; opiniones = indicio, con cautela.",
+   "Cuota de mercado = ventas de la empresa ÷ ventas del mercado × 100.",
+   "La cuota puede bajar aunque las ventas suban.",
+   "No propongas soluciones en la Pregunta 2.",
+   "Cierra cada desafío con una consecuencia para la misión social.",
+   "Cita el recurso: «en el recurso 3…»."
+  ],
+  "mistakes": [
+   "Nombrar el problema sin explicar causa ni consecuencia.",
+   "Dos desafíos de la misma área cuando se piden áreas distintas.",
+   "No citar el recurso o no usar un dato.",
+   "Copiar un párrafo del recurso sin interpretarlo.",
+   "Proponer soluciones en lugar de explicar desafíos.",
+   "Usar la misma causa genérica en ambos desafíos.",
+   "Presentar una opinión como si fuera un hecho.",
+   "Elegir un desafío sin vínculo con el caso."
+  ],
+  "links": [
+   {
+    "to": "P3-01",
+    "why": "Las teorías de motivación explican la causa de los desafíos de RR. HH."
+   },
+   {
+    "to": "P3-03",
+    "why": "Las herramientas (FODA, STEEPLE) ayudan a detectar y ordenar desafíos."
+   },
+   {
+    "to": "P3-04",
+    "why": "Cada desafío identificado debería recibir una acción en el plan."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Desafío (en la Prueba 3)",
+    "b": "Problema o dificultad real del caso que frena a la organización y se prueba con evidencia."
+   },
+   {
+    "f": "«Explicar» (OE2)",
+    "b": "Exponer razones o causas, no solo nombrar."
+   },
+   {
+    "f": "Cadena de la Pregunta 2",
+    "b": "Desafío → evidencia → causa → consecuencia."
+   },
+   {
+    "f": "Reparto de 3 puntos por desafío",
+    "b": "1 identificar, 1 explicar, 1 aplicar con evidencia."
+   },
+   {
+    "f": "«Si los dos son de RR. HH., uno vale cero»",
+    "b": "Si piden áreas distintas, cada desafío debe ser de un área distinta."
+   },
+   {
+    "f": "Desafíos típicos de RR. HH.",
+    "b": "Rotación, desmotivación, liderazgo autocrático, falta de formación."
+   },
+   {
+    "f": "Desafíos típicos de marketing",
+    "b": "Caída de cuota, mercado objetivo reducido, marca débil, promoción pobre."
+   },
+   {
+    "f": "Desafíos típicos de finanzas",
+    "b": "Déficit de caja, dependencia de donaciones, costos que suben."
+   },
+   {
+    "f": "Desafíos típicos de operaciones",
+    "b": "Capacidad insuficiente, calidad irregular, proveedores poco fiables."
+   },
+   {
+    "f": "Hecho vs. opinión",
+    "b": "Hecho: cifra o fecha verificable. Opinión: juicio personal; úsala con cautela."
+   },
+   {
+    "f": "Cuota de mercado",
+    "b": "Ventas de la empresa ÷ ventas del mercado × 100."
+   },
+   {
+    "f": "¿Puede bajar la cuota si suben las ventas?",
+    "b": "Sí, si el mercado crece más rápido."
+   },
+   {
+    "f": "¿Soluciones en la Pregunta 2?",
+    "b": "No; se guardan para el plan de la Pregunta 3."
+   },
+   {
+    "f": "Tiempo sugerido para la Pregunta 2",
+    "b": "~15 minutos."
+   }
+  ]
+ },
+ {
+  "id": "P3-03",
+  "paper": "P3",
+  "title": "Herramientas empresariales y su aplicación",
+  "icon": "tools",
+  "thirty": "Una herramienta empresarial (FODA, STEEPLE, Ansoff, 4P, partes interesadas, flujo de caja…) ordena la información del caso para tomar decisiones. En la Prueba 3 el criterio B premia elegir la herramienta adecuada, construirla con datos de los recursos y, sobre todo, extraer implicaciones que sustenten tu plan. Insertar una matriz sin conclusiones no gana puntos.",
+  "refs": [
+   "Herramientas, pp. 2–6, 12, 26–27",
+   "Unidad 1, pp. 49, 54–58, 65–68",
+   "Unidad 4, pp. 14, 20, 39, 45–54, 77–78",
+   "Unidad 2, pp. 25–33",
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "lessons": [
+   {
+    "id": "P3-03-L1",
+    "title": "Elegir la herramienta adecuada y qué exige el criterio B",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "El criterio B (4 puntos) pregunta si aplicas **de manera eficaz las herramientas y teorías adecuadas**. Adecuada significa que encaja con el problema del caso. Eficaz significa que la usas con datos y llegas a una conclusión."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Si el caso plantea…",
+       "Herramienta posible",
+       "Qué ayuda a decidir"
+      ],
+      "rows": [
+       [
+        "Una visión general de situación interna y externa",
+        "FODA",
+        "Qué aprovechar, corregir o vigilar"
+       ],
+       [
+        "Cambios legales, económicos, sociales o ambientales",
+        "STEEPLE",
+        "Qué factores externos afectan a la organización"
+       ],
+       [
+        "Crecer con nuevos productos o mercados",
+        "Ansoff",
+        "Qué estrategia de crecimiento es más arriesgada o más adecuada"
+       ],
+       [
+        "Cómo competir en un mercado",
+        "Porter genéricas (NS)",
+        "Costos o diferenciación"
+       ],
+       [
+        "Producto, precio, distribución y promoción",
+        "4P / 7P",
+        "Qué ajustar en el marketing"
+       ],
+       [
+        "Intereses opuestos entre grupos",
+        "Partes interesadas",
+        "Quién tiene poder e interés y a quién priorizar"
+       ],
+       [
+        "Falta de dinero o decisiones de inversión",
+        "Flujo de caja y fuentes de financiación",
+        "Cómo cubrir déficits y cuándo"
+       ],
+       [
+        "Equipo desmotivado o mal liderado",
+        "Maslow, Herzberg, Taylor, estilos de liderazgo",
+        "Qué cambiar en la gestión de personas"
+       ],
+       [
+        "Costos por unidad al crecer",
+        "Economías de escala",
+        "Si crecer reduce o aumenta el costo medio"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "No uses todas las herramientas",
+      "x": "Dos herramientas bien aplicadas valen más que cinco enumeradas. Elige las que respondan a **los desafíos y decisiones del caso**."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Detecta el problema principal del caso.",
+       "Elige la herramienta que mejor lo ordena.",
+       "Constrúyela con datos de los recursos.",
+       "Extrae al menos una **implicación**.",
+       "Conecta la implicación con una acción del plan."
+      ]
+     }
+    ],
+    "limits": "Ninguna herramienta decide por sí sola: sirven para ordenar la información. Dependen de la calidad de los datos del caso y no sustituyen al juicio.",
+    "check": [
+     {
+      "q": "Un caso trata sobre un gerente que decide si abrir una segunda sede o lanzar un producto nuevo. ¿Qué herramienta ayuda a comparar riesgos de crecimiento?",
+      "options": [
+       "Maslow",
+       "Ansoff",
+       "Flujo de caja",
+       "STEEPLE"
+      ],
+      "answer": 1,
+      "why": "Ansoff clasifica las opciones de crecimiento según producto y mercado nuevos o existentes, con distinto riesgo."
+     },
+     {
+      "q": "¿Qué se evalúa en el criterio B?",
+      "options": [
+       "La cantidad de herramientas nombradas",
+       "Que se apliquen eficazmente herramientas y teorías adecuadas",
+       "La extensión del plan",
+       "El orden cronológico"
+      ],
+      "answer": 1,
+      "why": "Importa la adecuación y la eficacia; la cantidad no suma puntos."
+     }
+    ]
+   },
+   {
+    "id": "P3-03-L2",
+    "title": "FODA y STEEPLE: del diagnóstico a la decisión",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "El **FODA** (SWOT) ordena fortalezas y debilidades (internas) y oportunidades y amenazas (externas). **STEEPLE** amplía el entorno externo: Social, Tecnológico, Económico, Ecológico, Político, Legal y Ético."
+     },
+     {
+      "t": "diagram",
+      "id": "swot"
+     },
+     {
+      "t": "diagram",
+      "id": "steeple"
+     },
+     {
+      "t": "example",
+      "title": "FODA original: «Estufas Inti», cocinas eficientes para familias andinas",
+      "x": "Fortalezas: producto que reduce el humo y el uso de leña; alianza con una ONG. Debilidades: un solo taller de fabricación, financiación basada en donaciones. Oportunidades: programa estatal que subsidia estufas limpias; interés creciente por salud respiratoria. Amenazas: competidor chino con estufas más baratas; aumento del precio del acero. **Implicación:** aprovechar el subsidio (O) con la ONG (F) requiere ampliar la capacidad (D); además hay que proteger el margen frente al acero (A)."
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "La frase que convierte el FODA en puntos",
+      "x": "Después de la matriz escribe: «Por tanto, la organización debería **[acción]** porque **[factor del FODA con dato del recurso]**.» Sin esta frase, la matriz solo es una lista."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Cada elemento debe llevar **un dato** o recurso, no una idea genérica.",
+       "Interno = bajo control de la empresa; externo = no controlable.",
+       "Un factor puede ser oportunidad para una empresa y amenaza para otra."
+      ]
+     }
+    ],
+    "limits": "El FODA es subjetivo y estático: refleja un momento. STEEPLE no prioriza qué factor importa más; hay que valorarlo con el caso.",
+    "check": [
+     {
+      "q": "Un nuevo impuesto a los plásticos aumenta los costos de los envases de una empresa. ¿Cómo se clasifica?",
+      "options": [
+       "Fortaleza",
+       "Debilidad",
+       "Amenaza (factor político-legal)",
+       "Oportunidad interna"
+      ],
+      "answer": 2,
+      "why": "Es un factor externo y negativo; en STEEPLE es político-legal."
+     },
+     {
+      "q": "¿Qué debe aparecer siempre después de construir un FODA en la Pregunta 3?",
+      "options": [
+       "Una lista más larga",
+       "Una implicación o decisión que se derive de él",
+       "Otra herramienta sin relación",
+       "El logotipo de la empresa"
+      ],
+      "answer": 1,
+      "why": "El valor está en las conclusiones que sustentan el plan."
+     }
+    ]
+   },
+   {
+    "id": "P3-03-L3",
+    "title": "Ansoff, Porter genéricas, 4P/7P y partes interesadas",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "diagram",
+      "id": "ansoff"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Estrategia de Ansoff",
+       "Producto",
+       "Mercado",
+       "Riesgo"
+      ],
+      "rows": [
+       [
+        "Penetración de mercado",
+        "Existente",
+        "Existente",
+        "Bajo"
+       ],
+       [
+        "Desarrollo de mercado",
+        "Existente",
+        "Nuevo",
+        "Medio"
+       ],
+       [
+        "Desarrollo de producto",
+        "Nuevo",
+        "Existente",
+        "Medio"
+       ],
+       [
+        "Diversificación",
+        "Nuevo",
+        "Nuevo",
+        "Alto"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "ns",
+      "title": "Porter: estrategias genéricas (solo NS)",
+      "x": "Liderazgo en costos, diferenciación, enfoque en costos y enfoque de diferenciación; «atrapado en el medio» ocurre si no se elige ninguna. En una iniciativa social, la diferenciación suele apoyarse en el propósito, la calidad o la cercanía a la comunidad."
+     },
+     {
+      "t": "diagram",
+      "id": "porter"
+     },
+     {
+      "t": "diagram",
+      "id": "mix4p"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**4P:** producto, precio, plaza (distribución) y promoción; **7P** añade personas, procesos y evidencia física (servicios).",
+       "Revisa si las P son coherentes con el **mercado objetivo** y con la necesidad humana."
+      ]
+     },
+     {
+      "t": "diagram",
+      "id": "stakeholders"
+     },
+     {
+      "t": "example",
+      "title": "Partes interesadas original: «Biblioteca Móvil Chasqui»",
+      "x": "Alto poder y alto interés: municipalidad que cede el bus (gestionar de cerca). Alto interés, poco poder: voluntarios y familias lectoras (mantener informados). Alto poder, poco interés: una empresa donante (mantener satisfecha). **Implicación:** el plan debe asegurar un compromiso formal con la municipalidad antes de ampliar rutas."
+     }
+    ],
+    "limits": "Ansoff no mide el riesgo real, solo lo clasifica. Las 4P no analizan al competidor. Partes interesadas cambian en el tiempo; el mapa es una foto. Porter es NS y no debe imponerse a un enunciado que no lo requiera.",
+    "check": [
+     {
+      "q": "Una cooperativa vende sus mochilas actuales a un país vecino. ¿Qué estrategia de Ansoff es?",
+      "options": [
+       "Penetración de mercado",
+       "Desarrollo de mercado",
+       "Desarrollo de producto",
+       "Diversificación"
+      ],
+      "answer": 1,
+      "why": "Mismo producto, mercado nuevo: desarrollo de mercado."
+     },
+     {
+      "q": "Un grupo con mucho poder y poco interés en el proyecto, según el mapa interés/influencia, requiere…",
+      "options": [
+       "Ignorarlo",
+       "Mantenerlo satisfecho",
+       "Solo informarlo por correo",
+       "Eliminarlo del análisis"
+      ],
+      "answer": 1,
+      "why": "Tiene poder para ayudar o frenar; conviene mantenerlo satisfecho sin sobrecargarlo."
+     }
+    ]
+   },
+   {
+    "id": "P3-03-L4",
+    "title": "Finanzas, liderazgo y escala: las herramientas del interior",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Estas herramientas responden a tres preguntas internas: ¿cuenta la empresa con dinero? ¿cómo se dirige a las personas? ¿cuánto cuesta producir al crecer?"
+     },
+     {
+      "t": "diagram",
+      "id": "cashflow"
+     },
+     {
+      "t": "p",
+      "x": "**Flujo de caja** = entradas de efectivo − salidas de efectivo. El saldo final de un mes es el saldo inicial del siguiente. Un déficit significa que la organización puede quedarse sin liquidez aunque tenga beneficios en papel."
+     },
+     {
+      "t": "diagram",
+      "id": "finance-sources"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Situación",
+       "Fuente posible",
+       "Por qué"
+      ],
+      "rows": [
+       [
+        "Déficit pasajero por pagos atrasados",
+        "Sobregiro o crédito de proveedores (corto plazo, externa)",
+        "Cubre un desfase breve"
+       ],
+       [
+        "Comprar maquinaria",
+        "Préstamo bancario o subvención (largo plazo, externa)",
+        "Inversión que se paga con el tiempo"
+       ],
+       [
+        "Ampliar sin deuda",
+        "Reinversión de beneficios (interna)",
+        "No crea obligaciones pero es lenta"
+       ]
+      ]
+     },
+     {
+      "t": "diagram",
+      "id": "leadership"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Autocrático:** decide el jefe, rápido pero con baja participación.",
+       "**Democrático:** se consulta al equipo, más lento pero con compromiso.",
+       "**Laissez-faire:** gran libertad; funciona con equipos expertos.",
+       "**Paternalista:** decide el jefe pero explica y cuida al personal."
+      ]
+     },
+     {
+      "t": "diagram",
+      "id": "scale"
+     },
+     {
+      "t": "example",
+      "title": "Interpretar un flujo de caja original (S/)",
+      "x": "«Tejidos Sol»: saldo inicial de marzo S/ 1 000; entradas S/ 3 200; salidas S/ 4 700. Flujo neto: −1 500; saldo final: −500. **Interpretación:** necesita liquidez pronto; una opción es acelerar cobros o negociar un crédito de proveedores de 30 días (corto plazo, externo)."
+     }
+    ],
+    "limits": "Un flujo de caja es una previsión; si las estimaciones son erróneas, el saldo también. Las economías de escala no son automáticas: crecer demasiado trae deseconomías (coordinación, comunicación). Un estilo de liderazgo no es «bueno» o «malo» en abstracto; depende del contexto y del equipo.",
+    "check": [
+     {
+      "q": "Un negocio tiene saldo inicial de S/ 500, entradas de S/ 2 000 y salidas de S/ 2 800. ¿Cuál es el saldo final?",
+      "options": [
+       "S/ −300",
+       "S/ −800",
+       "S/ 300",
+       "S/ 4 300"
+      ],
+      "answer": 0,
+      "why": "500 + 2 000 − 2 800 = −300."
+     },
+     {
+      "q": "Un equipo experto y creativo sin necesidad de supervisión cercana suele funcionar mejor con liderazgo…",
+      "options": [
+       "Autocrático",
+       "Laissez-faire o democrático",
+       "Ninguno",
+       "Solo paternalista"
+      ],
+      "answer": 1,
+      "why": "La libertad y la participación aprovechan el conocimiento del equipo, aunque requieren coordinación."
+     }
+    ]
+   },
+   {
+    "id": "P3-03-L5",
+    "title": "Extraer implicaciones y no insertar una matriz vacía",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "La diferencia entre una respuesta de nivel medio y una de nivel alto en el criterio B está en las **implicaciones**: qué te dice la herramienta y qué decisión sostiene."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Matriz sin conclusión (insuficiente)",
+       "Matriz con implicación (mejor)"
+      ],
+      "rows": [
+       [
+        "Se dibuja un FODA con cuatro cuadros genéricos.",
+        "Se explica que, con la oportunidad del subsidio y la debilidad de un solo taller, el Año 1 debe invertir en capacidad."
+       ],
+       [
+        "Se menciona Ansoff y se nombran las cuatro estrategias.",
+        "Se elige desarrollo de mercado hacia el norte por riesgo medio y se justifica con el recurso 4."
+       ],
+       [
+        "Se dibuja el mapa de partes interesadas.",
+        "Se prioriza el diálogo con la municipalidad (poder alto) antes de abrir una nueva ruta."
+       ]
+      ]
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Construye** la herramienta con datos del caso.",
+       "**Interpreta**: ¿qué patrón o conflicto revela?",
+       "**Decide**: ¿qué acción concreta sugiere?",
+       "**Conecta** con otra área: ¿qué efecto tendrá en finanzas, personal o marketing?",
+       "**Reconoce** un límite de la herramienta."
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Fórmula en tres pasos",
+      "x": "«El [herramienta] muestra que [patrón con dato]. Por tanto, el plan debería [acción]. Aunque la herramienta no considera [límite], esta decisión es adecuada porque [razón].»"
+     },
+     {
+      "t": "example",
+      "title": "Ejemplo original: Ansoff en «Estufas Inti»",
+      "x": "«Estufas Inti vende estufas básicas en el Cusco (penetración). El recurso 5 revela una oportunidad en Puno. Con Ansoff, la expansión a Puno es **desarrollo de mercado**, de riesgo medio, adecuada porque el producto ya está probado. Esto requiere financiar un segundo taller (flujo de caja) y formar a un vendedor local (RR. HH.), por lo que la implicación se extiende a varias áreas.»"
+     }
+    ],
+    "limits": "Si la información del caso es escasa, una herramienta detallada puede forzar datos que no existen. No inventes cifras: usa solo lo que el recurso afirma o aproxima con cautela.",
+    "check": [
+     {
+      "q": "¿Qué convierte un FODA en una herramienta útil en la Prueba 3?",
+      "options": [
+       "Que tenga muchos elementos",
+       "Que se extraiga una implicación y una decisión",
+       "Que se dibuje con colores",
+       "Que se mencione solo en la introducción"
+      ],
+      "answer": 1,
+      "why": "Sin implicaciones, la matriz no sustenta el plan."
+     },
+     {
+      "q": "Un alumno dibuja un FODA completo pero no lo conecta con el plan. ¿Qué criterio se resiente más?",
+      "options": [
+       "A",
+       "B",
+       "D",
+       "Ninguno"
+      ],
+      "answer": 1,
+      "why": "El criterio B exige aplicación eficaz; una matriz sin conclusiones es aplicación limitada."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Utilizando el FODA u otra herramienta adecuada, justifique una decisión de «Estufas Inti» para el Año 1 de su plan. [4]",
+   "weak": "El FODA de Estufas Inti: fortalezas: buen producto. Debilidades: poco dinero. Oportunidades: mercado. Amenazas: competencia. Con esto se ve que la empresa debe mejorar.",
+   "strong": "El FODA muestra que la oportunidad (programa estatal que subsidia estufas limpias, recurso 3) coincide con una debilidad grave: un solo taller que produce 200 estufas al mes frente a 500 de demanda potencial (recurso 4). Por tanto, el Año 1 debería destinar el subsidio y un préstamo a largo plazo a un segundo taller. Aunque el FODA no mide el costo del préstamo, esta decisión protege la misión: más familias con estufas seguras.",
+   "why": [
+    "La débil enumera ideas genéricas sin datos ni recursos.",
+    "La mejorada cruza una oportunidad con una debilidad usando cifras.",
+    "Termina con una decisión y un límite de la herramienta."
+   ]
+  },
+  "typical2": {
+   "question": "Con la matriz de partes interesadas, explique qué priorizar en «Biblioteca Móvil Chasqui». [4]",
+   "weak": "Hay muchos grupos, como la municipalidad, los voluntarios y las familias. Todos son importantes.",
+   "strong": "La municipalidad tiene alto poder e interés porque cede el bus (recurso 2), por lo que debe gestionarse de cerca antes de abrir nuevas rutas. Los voluntarios tienen alto interés pero poco poder; basta mantenerlos informados. Esta priorización reduce el riesgo de perder el vehículo y permite crecer sin sorpresas.",
+   "why": [
+    "La débil no clasifica ni decide.",
+    "La mejorada asigna posiciones, cita un recurso y concluye con la decisión."
+   ]
+  },
+  "memo": [
+   "Criterio B: herramientas y teorías adecuadas y aplicadas eficazmente.",
+   "Elige herramientas según el problema, no por moda.",
+   "FODA: F y D internas; O y A externas.",
+   "STEEPLE: social, tecnológico, económico, ecológico, político, legal, ético.",
+   "Ansoff: penetración, desarrollo de mercado, de producto, diversificación.",
+   "Porter genéricas (NS): costos, diferenciación, enfoques; atrapado en el medio.",
+   "4P: producto, precio, plaza, promoción; 7P añade personas, procesos, evidencia física.",
+   "Partes interesadas: poder e interés definen la prioridad.",
+   "Flujo neto = entradas − salidas; saldo final = inicial + neto.",
+   "Toda herramienta debe terminar en una implicación y una acción.",
+   "Dos herramientas bien aplicadas valen más que cinco enumeradas."
+  ],
+  "mistakes": [
+   "Insertar una matriz sin extraer conclusiones.",
+   "Elegir una herramienta que no responde al problema.",
+   "Nombrar muchas herramientas sin aplicarlas.",
+   "Llenar el FODA con ideas genéricas sin datos del caso.",
+   "Confundir factores internos con externos.",
+   "Usar Porter u otra herramienta NS cuando el enunciado la excluye.",
+   "Inventar cifras que no están en los recursos.",
+   "No mencionar los límites de la herramienta."
+  ],
+  "links": [
+   {
+    "to": "P3-02",
+    "why": "Las herramientas ayudan a detectar y ordenar los desafíos."
+   },
+   {
+    "to": "P3-04",
+    "why": "Las conclusiones de las herramientas se convierten en acciones secuenciadas."
+   },
+   {
+    "to": "P3-05",
+    "why": "La evaluación del plan se apoya en las herramientas (riesgos, partes interesadas, flujo de caja)."
+   },
+   {
+    "to": "P3-01",
+    "why": "Maslow, Herzberg y Taylor son herramientas de teoría para el criterio B."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Criterio B",
+    "b": "Aplicación eficaz de herramientas y teorías adecuadas (4 puntos)."
+   },
+   {
+    "f": "FODA",
+    "b": "Fortalezas y debilidades (internas), oportunidades y amenazas (externas)."
+   },
+   {
+    "f": "STEEPLE",
+    "b": "Social, tecnológico, económico, ecológico, político, legal, ético."
+   },
+   {
+    "f": "Ansoff: producto nuevo, mercado nuevo",
+    "b": "Diversificación (riesgo alto)."
+   },
+   {
+    "f": "Ansoff: mismo producto, mercado nuevo",
+    "b": "Desarrollo de mercado."
+   },
+   {
+    "f": "Porter genéricas (NS)",
+    "b": "Liderazgo en costos, diferenciación, enfoque en costos, enfoque de diferenciación."
+   },
+   {
+    "f": "4P",
+    "b": "Producto, precio, plaza, promoción."
+   },
+   {
+    "f": "Mapa de partes interesadas",
+    "b": "Clasifica por poder e interés para priorizar."
+   },
+   {
+    "f": "Flujo neto de caja",
+    "b": "Entradas de efectivo − salidas de efectivo."
+   },
+   {
+    "f": "Saldo final de caja",
+    "b": "Saldo inicial + flujo neto."
+   },
+   {
+    "f": "Fuente a corto plazo, externa",
+    "b": "Sobregiro o crédito de proveedores."
+   },
+   {
+    "f": "Estilos de liderazgo",
+    "b": "Autocrático, paternalista, democrático, laissez-faire."
+   },
+   {
+    "f": "Economías de escala",
+    "b": "El costo medio baja al producir más; si se crece demasiado, puede subir (deseconomías)."
+   },
+   {
+    "f": "¿Qué hace valiosa una matriz?",
+    "b": "La implicación y la decisión que se extraen de ella."
+   }
+  ]
+ },
+ {
+  "id": "P3-04",
+  "paper": "P3",
+  "title": "Elaboración de un plan de acción a cinco años",
+  "icon": "map",
+  "thirty": "La Pregunta 3 (17 puntos) pide recomendar un plan de acción para cinco años usando todos los recursos y los conocimientos del curso. Un buen plan responde a los desafíos y a la necesidad humana, ordena las acciones en el tiempo, las justifica con evidencia y herramientas, y reconoce riesgos. No es una tabla cronológica: es un argumento con secuencia.",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3 (muestra): criterios A–D",
+   "Herramientas, pp. 2–6",
+   "Unidad 2, pp. 25–33, 35–42",
+   "Unidad 4, pp. 45–54, 77–78"
+  ],
+  "lessons": [
+   {
+    "id": "P3-04-L1",
+    "title": "Qué es la Pregunta 3 y cómo se corrige",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "La Pregunta 3 es un **documento de toma de decisiones**. Recomiendas qué debe hacer la organización durante cinco años y lo defiendes. Vale 17 de 25 puntos (68 %), así que merece unos **45 minutos**."
+     },
+     {
+      "t": "diagram",
+      "id": "criteria"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Máx.",
+       "Pregunta que se hace el corrector",
+       "En palabras simples"
+      ],
+      "rows": [
+       [
+        "A. Uso del material",
+        "4",
+        "¿Respaldas el plan con todo el material?",
+        "Usa todos los recursos (R1…R5 o R6) y di qué prueba cada uno."
+       ],
+       [
+        "B. Herramientas y teorías",
+        "4",
+        "¿Aplicas las herramientas adecuadas con eficacia?",
+        "Elige herramientas, constrúyelas con datos y saca conclusiones."
+       ],
+       [
+        "C. Evaluación",
+        "6",
+        "¿Evalúas el impacto en las áreas y sus relaciones?",
+        "Explica qué pasa en finanzas, RR. HH., marketing… y cómo se afectan entre sí."
+       ],
+       [
+        "D. Secuenciación",
+        "3",
+        "¿Presentas ideas y plan con claridad?",
+        "Orden lógico, fases claras, dependencias."
+       ]
+      ],
+      "caption": "Los cuatro criterios suman 17 puntos"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "La Pregunta 3 no usa las bandas de la Prueba 1",
+      "x": "No hay bandas globales. Cada criterio se puntúa por separado. El criterio C pesa más (6 puntos): ahí ganas o pierdes."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "El examen no pide KPI, responsables ni cuadros de control. Si los usas, son **recursos tuyos de planificación**: solo ayudan si fortalecen la justificación.",
+       "Una tabla vacía de años no suma: el plan debe tener razones, evidencia e impacto."
+      ]
+     }
+    ],
+    "limits": "No existe un plan «correcto». Hay opciones razonables y distintas. La corrección valora la calidad del razonamiento, no que coincidas con un plan único.",
+    "check": [
+     {
+      "q": "¿Qué criterio tiene mayor peso en la Pregunta 3?",
+      "options": [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "answer": 2,
+      "why": "La evaluación (C) vale 6 puntos, el máximo entre los cuatro criterios."
+     },
+     {
+      "q": "¿Cuánto tiempo aproximado se recomienda dedicar a la Pregunta 3 en un examen de 75 minutos?",
+      "options": [
+       "~10 minutos",
+       "~25 minutos",
+       "~45 minutos",
+       "~70 minutos"
+      ],
+      "answer": 2,
+      "why": "Vale el 68 % de los puntos; se sugiere ~5 + ~15 + ~45 y una revisión breve."
+     }
+    ]
+   },
+   {
+    "id": "P3-04-L2",
+    "title": "La rúbrica A–D explicada en lenguaje simple",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Estos son los niveles de los descriptores (parafraseados). Úsalos para auto-evaluar tus planes."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Nivel bajo",
+       "Nivel medio",
+       "Nivel alto"
+      ],
+      "rows": [
+       [
+        "A. Uso del material (0–4)",
+        "1: casi no usas los recursos, o los usas sin que apoyen el plan",
+        "2: usas algunos de forma superficial; 3: usas la mayoría para respaldar el plan",
+        "4: usas todos los recursos y cada uno respalda con eficacia una decisión"
+       ],
+       [
+        "B. Herramientas y teorías (0–4)",
+        "1: aplicación limitada: nombres sin uso",
+        "2: aplicación superficial; 3: aplicación satisfactoria",
+        "4: aplicación eficaz: herramientas adecuadas, con datos e implicaciones"
+       ],
+       [
+        "C. Evaluación (0–6)",
+        "1–2: mayormente descriptivo, poca evaluación y pocas áreas",
+        "3–4: analizas el impacto con alguna referencia a áreas; hay indicios de evaluación sin sostener",
+        "5–6: evalúas con eficacia el impacto esperado y consideras relaciones entre áreas"
+       ],
+       [
+        "D. Secuenciación (0–3)",
+        "1: secuencia limitada",
+        "2: hay ideas y plan, pero no siempre en secuencia clara",
+        "3: ideas y plan adecuados en secuencia clara y coherente"
+       ]
+      ],
+      "caption": "Descriptores del esquema de muestra, parafraseados"
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Lectura rápida",
+      "x": "**A** = ¿usaste todo el material? **B** = ¿usaste bien las herramientas? **C** = ¿evaluaste el impacto y las conexiones entre áreas? **D** = ¿se entiende el orden de tu plan?"
+     },
+     {
+      "t": "example",
+      "title": "Auto-evaluación original",
+      "x": "Un alumno escribe un plan para «Estufas Inti» que cita R1, R2 y R3, pero no usa R4 ni R5 (A = 3 como máximo). Presenta un FODA con implicaciones (B = 3 o 4). Describe qué hará cada año, pero casi no valora consecuencias (C = 1–2). Tiene años claros, pero sin dependencias (D = 2). Total aproximado: 9–11 de 17. Para mejorar: usar R4 y R5, y añadir cadenas «esto provoca… lo que a su vez…»."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "No se otorgan puntos por **cantidad** de palabras.",
+       "Un recurso mencionado sin explicar qué aporta es referencia pobre.",
+       "La evaluación (C) exige **conexión entre áreas**."
+      ]
+     }
+    ],
+    "limits": "Esta lectura simplificada no sustituye el descriptor completo ni predice una nota oficial. Es una guía de práctica.",
+    "check": [
+     {
+      "q": "Una respuesta menciona R1–R5, pero solo para decir «el recurso 3 habla de ventas». ¿Qué le falta?",
+      "options": [
+       "Explicar qué prueba o aporta cada recurso al plan",
+       "Más recursos",
+       "Un título",
+       "Una tabla de KPI"
+      ],
+      "answer": 0,
+      "why": "Referenciar no es respaldar: hay que explicar qué dato prueba qué decisión."
+     },
+     {
+      "q": "Un plan casi no evalúa consecuencias y solo describe acciones año a año. ¿Qué nivel de criterio C es más probable?",
+      "options": [
+       "1–2",
+       "3–4",
+       "5–6",
+       "0"
+      ],
+      "answer": 0,
+      "why": "Si es mayormente descriptivo con poca evaluación, corresponde al nivel bajo de C."
+     }
+    ]
+   },
+   {
+    "id": "P3-04-L3",
+    "title": "Diseñar un plan realista: de los desafíos a las acciones",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Un plan sólido nace del diagnóstico. Cada acción debe responder a un **desafío**, a una **oportunidad** o a un **riesgo** que aparezca en los recursos."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Haz una lista breve de **desafíos** (finanzas, RR. HH., marketing, operaciones) con su recurso.",
+       "Identifica la **opción estratégica** del caso (a menudo hay dos y se debe elegir con razones).",
+       "Define el **objetivo central** que protege la necesidad humana.",
+       "Diseña **acciones** que lo logren (qué, quién propone, con qué recursos).",
+       "Comprueba **viabilidad**: ¿puede financiarse? ¿hay personal? ¿hay tiempo?",
+       "Prevé **riesgos y contingencias**."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Elemento",
+       "Qué contestar",
+       "Ejemplo («Biblioteca Móvil Chasqui»)"
+      ],
+      "rows": [
+       [
+        "Acción",
+        "¿Qué se hace?",
+        "Comprar un segundo bus usado"
+       ],
+       [
+        "Justificación",
+        "¿Por qué, con qué evidencia?",
+        "R2: 180 niños en lista de espera; R4: el bus actual funciona al 100 %"
+       ],
+       [
+        "Dependencia",
+        "¿Qué debe ocurrir antes?",
+        "Asegurar financiación y permiso municipal"
+       ],
+       [
+        "Responsable propuesto",
+        "¿Quién la lidera?",
+        "Coordinadora de proyectos (propuesta del alumno)"
+       ],
+       [
+        "Recursos",
+        "¿Qué se necesita?",
+        "S/ 85 000, un conductor, voluntarios"
+       ],
+       [
+        "Indicador",
+        "¿Cómo sabremos que funciona?",
+        "Niños atendidos por mes (indicador propuesto)"
+       ],
+       [
+        "Contingencia",
+        "¿Qué si falla?",
+        "Alquilar el bus con opción de compra"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Realismo",
+      "x": "No propongas gastos que el caso no permite (por ejemplo, abrir cinco sedes con una caja negativa) ni acciones imposibles sin explicar cómo se financian. Usa solo cifras del caso o aproximaciones prudentes."
+     },
+     {
+      "t": "proscons",
+      "title": "Planes ambiciosos vs. planes prudentes",
+      "pros": [
+       "Un plan ambicioso llega a más personas y puede atraer apoyo.",
+       "Un plan prudente protege la liquidez y es más fácil de justificar."
+      ],
+      "cons": [
+       "El ambicioso puede ahogar la caja y el personal.",
+       "El prudente puede dejar pasar oportunidades limitadas en el tiempo."
+      ]
+     }
+    ],
+    "limits": "Los responsables, KPI y presupuestos son ayudas de planificación; no inventes datos exactos si el caso no los da. Usa rangos y justificaciones.",
+    "check": [
+     {
+      "q": "¿Cuál de estas acciones tiene mejor justificación?",
+      "options": [
+       "Abrir tres sedes porque sí",
+       "Contratar un segundo instructor porque el recurso 3 muestra una lista de espera de 90 niños",
+       "Hacer publicidad en todos los medios",
+       "Mejorar todo"
+      ],
+      "answer": 1,
+      "why": "Relaciona la acción con un dato concreto del recurso."
+     },
+     {
+      "q": "¿Qué significa «dependencia» en un plan?",
+      "options": [
+       "Algo que debe ocurrir antes de poder hacer otra acción",
+       "Un gasto fijo",
+       "Un tipo de cliente",
+       "Un impuesto"
+      ],
+      "answer": 0,
+      "why": "Por ejemplo, conseguir la financiación antes de comprar un vehículo."
+     }
+    ]
+   },
+   {
+    "id": "P3-04-L4",
+    "title": "Secuenciar por años o fases (criterio D)",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "La secuencia muestra **por qué una acción va antes que otra**. Puedes organizar por años (Año 1…5) o por fases (por ejemplo, fase 1: Años 1–2; fase 2: Años 3–5)."
+     },
+     {
+      "t": "diagram",
+      "id": "timeline5"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Año o fase",
+       "Idea central",
+       "Por qué en este momento"
+      ],
+      "rows": [
+       [
+        "Año 1: estabilizar",
+        "Resolver el desafío más urgente (caja, personal clave)",
+        "Sin liquidez ni equipo, nada más es posible"
+       ],
+       [
+        "Año 2: consolidar",
+        "Mejorar operaciones, marca y formación",
+        "Con una base estable se puede crecer sin romper"
+       ],
+       [
+        "Año 3: crecer",
+        "Probar un nuevo mercado o servicio",
+        "Requiere caja y equipo preparados"
+       ],
+       [
+        "Año 4: ampliar impacto",
+        "Alianzas, escala, financiación externa",
+        "Se apoya en resultados de Año 3"
+       ],
+       [
+        "Año 5: sostener",
+        "Diversificar ingresos y transferir conocimiento",
+        "Asegura que el impacto social continúe"
+       ]
+      ],
+      "caption": "Una secuencia posible (ejemplo)"
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Conectores que muestran secuencia",
+      "x": "«Primero…, una vez conseguido esto…, por lo que en el Año 3…», «Esto es necesario antes de…», «Solo si los resultados del Año 2 son… se avanzará a…»."
+     },
+     {
+      "t": "example",
+      "title": "Mal y bien secuenciado",
+      "x": "Mal: «Año 1: abrir tres sedes. Año 2: formar al personal.» Si el personal aún no está formado, las sedes fracasarán. Mejor: «Año 1: formar y retener al personal clave. Año 2: abrir una sede piloto. Año 3: si el piloto es rentable, ampliar.»"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Orden del documento (criterio D)",
+      "x": "Recomendación breve, diagnóstico con evidencia, plan por fases, evaluación del impacto, riesgos y límites, y cierre con la recomendación final."
+     }
+    ],
+    "limits": "Una secuencia rígida no prevé imprevistos. Menciona cómo se ajustará el plan si una condición no se cumple.",
+    "check": [
+     {
+      "q": "¿Cuál es un buen motivo para poner la formación del personal en el Año 1?",
+      "options": [
+       "Es más barato siempre",
+       "Es una condición necesaria para ejecutar bien las acciones posteriores",
+       "Los años pares son mejores",
+       "Porque lo dice la ley"
+      ],
+      "answer": 1,
+      "why": "Es una dependencia: sin personal preparado, las acciones siguientes fallan."
+     },
+     {
+      "q": "¿Qué evita una tabla cronológica «vacía»?",
+      "options": [
+       "Poner más filas",
+       "Añadir razones, evidencia e impacto en cada fase",
+       "Quitar los recursos",
+       "Usar solo viñetas"
+      ],
+      "answer": 1,
+      "why": "La corrección premia el argumento, no el formato."
+     }
+    ]
+   },
+   {
+    "id": "P3-04-L5",
+    "title": "Usar todo el material con eficacia (criterio A)",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "El criterio A premia usar **todos** los recursos, pero cada uno debe **aportar algo concreto**. No basta con escribir «según R3»."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Antes de escribir, haz una **tabla de recursos**: qué dato aporta, qué desafío o decisión respalda, dónde lo usarás.",
+       "Marca cuáles son hechos, opiniones y opciones.",
+       "Asigna cada recurso a una parte del plan (diagnóstico, acción o riesgo).",
+       "Revisa al final: ¿falta algún recurso sin usar?"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Recurso (ejemplo)",
+       "Aporta",
+       "Se usa en"
+      ],
+      "rows": [
+       [
+        "R1 Introducción",
+        "Necesidad y misión",
+        "Objetivo del plan"
+       ],
+       [
+        "R2 Informe de RR. HH.",
+        "Rotación del 24 %",
+        "Año 1: retener personal"
+       ],
+       [
+        "R3 Informe de marketing",
+        "Cuota baja",
+        "Año 2: promoción"
+       ],
+       [
+        "R4 Informe financiero",
+        "Déficit de caja",
+        "Año 1: financiación"
+       ],
+       [
+        "R5 Entrevista con dos opciones",
+        "Alternativas estratégicas",
+        "Decisión central del Año 3"
+       ]
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Usar un dato no es copiarlo",
+      "x": "Débil: «En el recurso 3 dice que la cuota bajó.» Mejor: «El recurso 3 muestra que la cuota cayó del 25 % al 17 %; como el mercado creció más rápido y la promoción es escasa, el Año 2 destinará fondos a radio comunitaria para recuperar visibilidad.»"
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Cuidado con los recursos opuestos",
+      "x": "Si dos recursos se contradicen (un fundador optimista y un informe negativo), menciona la tensión y explica a cuál das más peso y por qué. Eso demuestra evaluación del material."
+     }
+    ],
+    "limits": "Si un recurso aporta poco, debes igualmente usarlo con honestidad (por ejemplo, como contexto o riesgo). Forzar una interpretación irreal resta credibilidad.",
+    "check": [
+     {
+      "q": "¿Cuál es la mejor forma de asegurarte de usar todo el material?",
+      "options": [
+       "Citar los recursos al azar",
+       "Hacer una tabla recurso → aporte → uso antes de escribir",
+       "Copiar un párrafo de cada uno",
+       "Ignorar los recursos de opinión"
+      ],
+      "answer": 1,
+      "why": "La tabla evita olvidos y asigna una función a cada recurso."
+     },
+     {
+      "q": "Un recurso es un correo con quejas de un cliente. ¿Cómo lo tratas?",
+      "options": [
+       "Como hecho absoluto",
+       "Como opinión que indica un posible problema, apoyándote en otros datos",
+       "Lo ignoras",
+       "Lo copias completo"
+      ],
+      "answer": 1,
+      "why": "Es una percepción útil como indicio, pero conviene contrastarla con datos."
+     }
+    ]
+   },
+   {
+    "id": "P3-04-L6",
+    "title": "Plan modelo breve y checklist de redacción",
+    "level": "core",
+    "minutes": 9,
+    "content": [
+     {
+      "t": "p",
+      "x": "Caso inventado: **«Estufas Inti»** (cooperativa que fabrica estufas eficientes para familias andinas). R1: la necesidad (aire limpio y ahorro de leña, 600 familias atendidas). R2: rotación de artesanos del 12 % al 25 %. R3: cuota de mercado del 30 % al 22 %. R4: caja con déficit de S/ 18 000. R5: dos opciones: abrir un segundo taller o vender mediante distribuidores."
+     },
+     {
+      "t": "diagram",
+      "id": "timeline5"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Año",
+       "Acción y justificación",
+       "Evidencia y herramienta",
+       "Área relacionada"
+      ],
+      "rows": [
+       [
+        "1",
+        "Reestructurar pagos y dar autonomía a los artesanos para frenar la rotación",
+        "R2; Herzberg (motivadores)",
+        "RR. HH. → calidad → ventas"
+       ],
+       [
+        "1",
+        "Negociar crédito de proveedores y subsidio para cubrir el déficit",
+        "R4; flujo de caja",
+        "Finanzas → capacidad de producir"
+       ],
+       [
+        "2",
+        "Elegir distribuidores en lugar de segundo taller (menor inversión)",
+        "R5; economías de escala, FODA",
+        "Finanzas → marketing → alcance"
+       ],
+       [
+        "3",
+        "Campaña de promoción en radios rurales y ferias",
+        "R3; 4P (promoción)",
+        "Marketing → cuota → ingresos"
+       ],
+       [
+        "4",
+        "Segmentar por altitud y vender a municipios",
+        "R3, R1; segmentación, Ansoff (desarrollo de mercado)",
+        "Marketing → finanzas"
+       ],
+       [
+        "5",
+        "Fondo de reserva y formación continua para sostener el impacto",
+        "R1, R4; partes interesadas",
+        "Finanzas → RR. HH. → misión"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "**Evaluación breve:** frenar la rotación (Año 1) mejora la calidad, lo que en el Año 3 hace que la promoción tenga producto fiable; esto aumenta ingresos, lo que a su vez permite el fondo de reserva del Año 5. **Riesgo:** los distribuidores pueden vender marcas rivales; contingencia: contratos de exclusividad parcial."
+     },
+     {
+      "t": "diagram",
+      "id": "cause-effect"
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Checklist final antes de entregar",
+      "x": "¿Mencioné la necesidad humana? ¿Usé todos los recursos con un dato y un propósito? ¿Apliqué al menos dos herramientas con implicaciones? ¿Evalué el impacto en más de una área y conecté áreas? ¿El orden es claro? ¿Hay riesgos y una recomendación final?"
+     }
+    ],
+    "limits": "El plan modelo es una ilustración; en el examen elegirás tus propias decisiones según el caso. No memorices un plan para reutilizarlo: no encajará con otro caso.",
+    "check": [
+     {
+      "q": "En el plan modelo, ¿por qué se frena la rotación antes de lanzar la promoción?",
+      "options": [
+       "Porque es más barato",
+       "Porque una promoción sin producto fiable ni equipo estable puede fracasar",
+       "Porque la ley lo exige",
+       "Porque no hay recursos"
+      ],
+      "answer": 1,
+      "why": "Es una dependencia: la calidad y la estabilidad del personal sustentan el éxito comercial."
+     },
+     {
+      "q": "¿Qué debe cerrar un plan bien redactado?",
+      "options": [
+       "Una lista de nombres",
+       "Una recomendación final que explique cómo sostener el impacto social",
+       "Un cuadro vacío",
+       "Una nueva pregunta"
+      ],
+      "answer": 1,
+      "why": "La recomendación final concluye y conecta con la misión social."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años para «Estufas Inti» que le permita seguir atendiendo la necesidad humana identificada. [17] (muestra: fragmento del Año 1)",
+   "weak": "Año 1: contratar más personal y mejorar. Año 2: hacer publicidad. Año 3: abrir otra sede. Año 4: vender más. Año 5: seguir creciendo. Esto ayudará a la empresa porque tendrá más ventas.",
+   "strong": "El recurso 2 muestra que la rotación de artesanos subió del 12 % al 25 %. En el Año 1 se propone dar autonomía en el diseño de las estufas y reconocimiento público a los artesanos más productivos (motivadores de Herzberg), porque con el pago a destajo (Taylor) solo se cubre el sueldo, no la motivación. Esto reduciría la pérdida de personal formado, lo que a su vez mejora la calidad y la capacidad de producción necesarias para la campaña del Año 3. Sin embargo, mejorar la motivación tiene un costo y el recurso 4 muestra un déficit de S/ 18 000; por eso se negociará crédito de proveedores como medida de corto plazo.",
+   "why": [
+    "La débil es una lista de deseos sin evidencia, herramientas ni evaluación.",
+    "La mejorada usa un dato, una teoría, una consecuencia y una conexión entre áreas.",
+    "Reconoce un límite (el costo) y propone una medida realista.",
+    "Gana puntos en A (uso del recurso), B (Herzberg y Taylor), C (conexión entre áreas) y D (secuencia)."
+   ]
+  },
+  "typical2": {
+   "question": "Explique cómo organizaría la secuencia de los cinco años de un plan para «Biblioteca Móvil Chasqui» y justifique el orden. [respuesta modelo breve]",
+   "weak": "Primero hacemos todo lo posible y después vemos qué pasa.",
+   "strong": "El Año 1 se dedicará a asegurar el permiso municipal y la financiación del segundo bus (recursos 2 y 4), porque sin ellos no se puede ampliar. En el Año 2 se formará a los voluntarios, ya que necesitan preparación antes de duplicar rutas. El Año 3 se abrirán dos rutas nuevas si los resultados del Año 2 son positivos. En los Años 4 y 5 se diversificarán los ingresos con alianzas con editoriales, para no depender de donantes.",
+   "why": [
+    "La débil no tiene orden ni razones.",
+    "La mejorada explica dependencias y condiciones de avance.",
+    "Muestra un plan realista y flexible."
+   ]
+  },
+  "memo": [
+   "Pregunta 3 = 17 puntos, ~45 min, documento de decisión.",
+   "A: uso del material (4), B: herramientas y teorías (4), C: evaluación (6), D: secuenciación (3).",
+   "Sin bandas; se puntúa criterio por criterio.",
+   "Usa todos los recursos y di qué prueba cada uno.",
+   "Cada acción: justificación, evidencia, herramienta, impacto.",
+   "Responsables y KPI son ayudas, no requisitos IB.",
+   "Secuencia: estabilizar, consolidar, crecer, ampliar, sostener.",
+   "Dependencia = lo que debe ocurrir antes.",
+   "Evalúa con cadenas: «esto provoca…, lo que a su vez…».",
+   "No premian tablas vacías ni listas de deseos.",
+   "Incluye riesgos, contingencias y recomendación final.",
+   "Plan realista: coherente con la caja y el personal del caso."
+  ],
+  "mistakes": [
+   "Una tabla cronológica sin justificación ni evidencia.",
+   "Olvidar uno o más recursos.",
+   "Mencionar «R3» sin explicar qué prueba.",
+   "Proponer acciones imposibles de financiar según el caso.",
+   "No conectar el plan con la necesidad humana.",
+   "Secuencia incoherente (ampliar antes de estabilizar).",
+   "No evaluar el impacto de cada acción.",
+   "Inventar datos que el caso no ofrece."
+  ],
+  "links": [
+   {
+    "to": "P3-02",
+    "why": "Los desafíos de la Pregunta 2 se convierten en acciones del plan."
+   },
+   {
+    "to": "P3-03",
+    "why": "Las herramientas dan la justificación del criterio B."
+   },
+   {
+    "to": "P3-05",
+    "why": "La evaluación del plan (criterio C) completa el documento."
+   },
+   {
+    "to": "P3-01",
+    "why": "Las teorías de motivación fundamentan las acciones de RR. HH."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Pregunta 3: puntos y tiempo",
+    "b": "17 puntos; ~45 minutos."
+   },
+   {
+    "f": "Criterio A",
+    "b": "Uso del material de consulta (4)."
+   },
+   {
+    "f": "Criterio B",
+    "b": "Herramientas y teorías (4)."
+   },
+   {
+    "f": "Criterio C",
+    "b": "Evaluación del impacto en áreas y sus relaciones (6)."
+   },
+   {
+    "f": "Criterio D",
+    "b": "Secuenciación de ideas y plan (3)."
+   },
+   {
+    "f": "¿Bandas en la Pregunta 3?",
+    "b": "No; se puntúa por criterios A–D."
+   },
+   {
+    "f": "Estructura del documento",
+    "b": "Recomendación, diagnóstico, plan por fases, impacto, riesgos, cierre."
+   },
+   {
+    "f": "Dependencia",
+    "b": "Lo que debe ocurrir antes de poder hacer otra acción."
+   },
+   {
+    "f": "Plan realista",
+    "b": "Coherente con la caja, el personal y el tiempo del caso."
+   },
+   {
+    "f": "KPI y responsables",
+    "b": "Ayudas pedagógicas, no requisitos IB."
+   },
+   {
+    "f": "Usar un recurso con eficacia",
+    "b": "Citar el dato y explicar qué decisión respalda."
+   },
+   {
+    "f": "Secuencia típica",
+    "b": "Estabilizar, consolidar, crecer, ampliar, sostener."
+   },
+   {
+    "f": "Qué hacer con recursos que se contradicen",
+    "b": "Mencionar la tensión y justificar a cuál das más peso."
+   },
+   {
+    "f": "Cierre del plan",
+    "b": "Recomendación final y cómo sostener el impacto social."
+   }
+  ]
+ },
+ {
+  "id": "P3-05",
+  "paper": "P3",
+  "title": "Conclusiones y evaluación de propuestas",
+  "icon": "scale",
+  "thirty": "Evaluar un plan es valorar sus consecuencias: qué ganan y qué pierden las distintas áreas y partes interesadas, qué riesgos existen, qué límites tiene tu análisis y cómo se sostiene el impacto social. El criterio C (6 puntos) premia las cadenas «esto provoca… lo que a su vez…», la comparación de opciones y una recomendación final justificada y equilibrada.",
+  "refs": [
+   "Guía de la Prueba 3 (clase)",
+   "Prueba 3 (muestra): criterio C",
+   "Unidad 1, pp. 34–37, 42–43, 51–52",
+   "Herramientas, pp. 2, 12",
+   "Glosario de términos de instrucción: Evaluar, Recomendar, Discutir"
+  ],
+  "lessons": [
+   {
+    "id": "P3-05-L1",
+    "title": "Evaluar no es describir: qué pide el criterio C",
+    "level": "core",
+    "minutes": 7,
+    "content": [
+     {
+      "t": "p",
+      "x": "Según el glosario oficial, **evaluar** es realizar una valoración de los puntos fuertes y débiles (en la práctica, llegando a un juicio fundamentado). Describir un plan no es evaluarlo. En la Prueba 3, evaluar es valorar el **impacto esperado** del plan en las **áreas pertinentes** y **las relaciones entre ellas**."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nivel del criterio C",
+       "Cómo se ve en tu texto"
+      ],
+      "rows": [
+       [
+        "1–2",
+        "«Año 2: mejorar la marca. Esto será bueno para la empresa.» (descriptivo)"
+       ],
+       [
+        "3–4",
+        "«La promoción aumentará las ventas, pero cuesta dinero.» (hay análisis, falta sostener la evaluación)"
+       ],
+       [
+        "5–6",
+        "«La promoción aumentará la cuota de mercado, lo que a su vez mejorará la caja y permitirá pagar mejor a los artesanos, reduciendo la rotación; sin embargo, si las ventas no suben, la caja se tensa y el equipo podría sentir inseguridad.» (cadena, múltiples áreas, juicio)"
+       ]
+      ],
+      "caption": "Descriptores de C parafraseados con ejemplos"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Ingredientes de una evaluación fuerte",
+      "x": "1) Impacto en **más de un área**. 2) **Relación** entre áreas. 3) **Ventajas y riesgos** equilibrados. 4) **Evidencia** del caso. 5) **Juicio**: ¿merece la pena? ¿bajo qué condiciones?"
+     },
+     {
+      "t": "example",
+      "title": "Original: «Biblioteca Móvil Chasqui»",
+      "x": "Plan: segundo bus. Finanzas: costo de S/ 85 000 y mantenimiento. Operaciones: duplica las rutas. RR. HH.: exige conductor y más voluntarios. Marketing: mayor visibilidad. Evaluación: la inversión es viable solo si la municipalidad aporta el combustible (R3); de lo contrario, la caja no soporta los costos operativos."
+     }
+    ],
+    "limits": "Evaluar no es predecir con certeza. Tu juicio debe reconocer incertidumbre y datos que faltan en el caso.",
+    "check": [
+     {
+      "q": "¿Cuál de estas frases es una evaluación (y no solo una descripción)?",
+      "options": [
+       "En el Año 2 contrataremos a dos vendedores",
+       "Contratar vendedores aumentará las ventas, pero eleva los costos fijos y puede tensar la caja si las ventas tardan en subir",
+       "El Año 2 es después del Año 1",
+       "La empresa tendrá más ventas"
+      ],
+      "answer": 1,
+      "why": "Valora consecuencias positivas y negativas y las relaciona."
+     },
+     {
+      "q": "¿Qué suele distinguir el nivel más alto del criterio C?",
+      "options": [
+       "Más palabras",
+       "Considerar las relaciones entre áreas",
+       "Usar muchas siglas",
+       "Citar solo hechos"
+      ],
+      "answer": 1,
+      "why": "El descriptor alto exige evaluar el impacto y las relaciones entre las áreas."
+     }
+    ]
+   },
+   {
+    "id": "P3-05-L2",
+    "title": "Cadenas «esto provoca… lo que a su vez…»",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Las cadenas conectan una decisión con efectos sucesivos en distintas áreas. Son la herramienta más rápida para obtener los niveles altos del criterio C."
+     },
+     {
+      "t": "diagram",
+      "id": "cause-effect"
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Parte de una **acción** concreta del plan.",
+       "Indica el **primer efecto** (en el área donde ocurre).",
+       "Conecta con el **segundo efecto** en otra área («lo que a su vez…»).",
+       "Cierra con la **consecuencia final** para la misión social o la rentabilidad.",
+       "Añade un **límite**: qué podría romper la cadena."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Cadena original: «Estufas Inti»",
+      "x": "«Dar autonomía a los artesanos (RR. HH.) reduce la rotación; esto provoca menos defectos y entregas más puntuales (operaciones), lo que a su vez mejora la reputación (marketing) y aumenta la cuota de mercado, por lo que entran más ingresos (finanzas) para ampliar la cobertura a familias sin estufa (misión social). Si los artesanos piden salarios más altos antes de ver resultados, la cadena se tensa.»"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Si cambia…",
+       "provoca…",
+       "lo que a su vez…"
+      ],
+      "rows": [
+       [
+        "La formación del personal",
+        "Mejor atención al cliente",
+        "Mayor fidelidad y ventas repetidas"
+       ],
+       [
+        "La financiación externa",
+        "Más capacidad de producción",
+        "Menos costo por unidad (economías de escala)"
+       ],
+       [
+        "La promoción local",
+        "Más conocimiento de la marca",
+        "Mayor cuota y, con ello, más ingresos"
+       ],
+       [
+        "Una alianza con una ONG",
+        "Credibilidad ante donantes",
+        "Menos dependencia de un solo financiador"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "warn",
+      "title": "Cuidado con las cadenas ficticias",
+      "x": "Una cadena debe estar apoyada en el caso. Si dices «aumentará las ventas un 50 %» sin base, pierdes credibilidad. Usa verbos prudentes: «es probable que», «podría»."
+     }
+    ],
+    "limits": "Las cadenas largas pueden volverse especulativas. Es mejor una cadena de 3–4 eslabones con evidencia que una de 8 sin respaldo.",
+    "check": [
+     {
+      "q": "¿Qué conector expresa mejor un efecto en otra área?",
+      "options": [
+       "lo que a su vez",
+       "por otro lado, sin relación",
+       "además",
+       "en fin"
+      ],
+      "answer": 0,
+      "why": "«Lo que a su vez» encadena un efecto con el siguiente."
+     },
+     {
+      "q": "Una cadena fuerte en la Prueba 3…",
+      "options": [
+       "Pasa por varias áreas y se apoya en datos",
+       "Usa solo una área",
+       "No incluye riesgos",
+       "Dura una línea"
+      ],
+      "answer": 0,
+      "why": "Muestra relaciones entre áreas con evidencia."
+     }
+    ]
+   },
+   {
+    "id": "P3-05-L3",
+    "title": "Comparar opciones y recomendar: criterios de decisión",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Muchos casos incluyen **dos opciones estratégicas** (por ejemplo, abrir un taller propio o trabajar con distribuidores). Evaluarlas bien implica compararlas con **criterios** claros y decidir."
+     },
+     {
+      "t": "diagram",
+      "id": "criteria"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Opción A: segundo taller",
+       "Opción B: distribuidores"
+      ],
+      "rows": [
+       [
+        "Costo inicial",
+        "Alto (S/ 120 000)",
+        "Bajo"
+       ],
+       [
+        "Control de calidad",
+        "Alto",
+        "Medio: depende de terceros"
+       ],
+       [
+        "Rapidez de llegada al mercado",
+        "Lenta (Año 2)",
+        "Rápida (Año 1)"
+       ],
+       [
+        "Riesgo financiero",
+        "Alto con caja débil",
+        "Bajo"
+       ],
+       [
+        "Impacto social",
+        "Más empleo local",
+        "Más alcance geográfico"
+       ]
+      ]
+     },
+     {
+      "t": "ol",
+      "items": [
+       "Define 3–4 **criterios** relevantes (costo, riesgo, impacto social, rapidez, control).",
+       "Evalúa cada opción en cada criterio con evidencia.",
+       "**Pondera** qué criterio pesa más en este caso.",
+       "**Decide** y explica por qué la opción elegida gana y qué sacrificas.",
+       "Indica **condiciones** que cambiarían tu decisión."
+      ]
+     },
+     {
+      "t": "compare",
+      "a": {
+       "title": "Recomendar sin justificar",
+       "items": [
+        "«La mejor opción es B.»",
+        "No compara con A.",
+        "No menciona riesgos."
+       ]
+      },
+      "b": {
+       "title": "Recomendar con justificación",
+       "items": [
+        "«Recomiendo B porque su costo (S/ 15 000) es viable con la caja actual (R4) y alcanza más familias.»",
+        "Compara con A y reconoce su ventaja de control.",
+        "Indica la condición: si los distribuidores incumplen, se revisará."
+       ]
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "No hay opción correcta única",
+      "x": "Lo que importa es la **calidad del razonamiento**. Elige una opción y defiéndela con evidencia. También puedes proponer una **combinación por fases**, si lo justificas."
+     }
+    ],
+    "limits": "Si el caso no da cifras para cada criterio, no las inventes: evalúa cualitativamente o con ratios que sí figuren en los recursos.",
+    "check": [
+     {
+      "q": "¿Qué hace más sólida una recomendación entre dos opciones?",
+      "options": [
+       "Elegir una sin comparar",
+       "Comparar con criterios, decidir y reconocer condiciones que cambiarían la decisión",
+       "Elegir siempre la más barata",
+       "Elegir la que sugiere el fundador"
+      ],
+      "answer": 1,
+      "why": "La comparación estructurada y las condiciones demuestran evaluación."
+     },
+     {
+      "q": "Una empresa con caja negativa considera una inversión grande. ¿Qué criterio debería pesar más?",
+      "options": [
+       "Prestigio",
+       "Riesgo financiero y viabilidad",
+       "Color de la marca",
+       "Preferencia personal"
+      ],
+      "answer": 1,
+      "why": "La caja débil hace que la viabilidad sea la restricción central."
+     }
+    ]
+   },
+   {
+    "id": "P3-05-L4",
+    "title": "Partes interesadas, riesgos y límites del análisis",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "Un buen plan afecta a **personas distintas** de manera distinta. Evaluar significa reconocer quiénes ganan, quiénes pierden y qué podría salir mal."
+     },
+     {
+      "t": "diagram",
+      "id": "stakeholders"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Parte interesada",
+       "Posible efecto positivo",
+       "Posible efecto negativo o riesgo"
+      ],
+      "rows": [
+       [
+        "Beneficiarios",
+        "Más acceso al producto o servicio",
+        "Cambios de precio pueden excluir a los más pobres"
+       ],
+       [
+        "Empleados y voluntarios",
+        "Más formación y estabilidad",
+        "Más carga de trabajo si el crecimiento es rápido"
+       ],
+       [
+        "Donantes",
+        "Resultados visibles",
+        "Pueden retirarse si cambia la misión"
+       ],
+       [
+        "Comunidad y gobierno",
+        "Empleo local, cumplimiento legal",
+        "Conflicto si hay impacto ambiental"
+       ],
+       [
+        "Competidores",
+        "—",
+        "Pueden reaccionar bajando precios"
+       ]
+      ]
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Riesgo:** qué podría fallar (financiero, de personal, de mercado, legal).",
+       "**Contingencia:** qué se haría si falla (plan B).",
+       "**Límites del análisis:** qué datos faltan y cómo cambiarían la conclusión."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Original: «Almuerzo Comunitario Quilla»",
+      "x": "Plan: cobrar una tarifa simbólica para depender menos de las donaciones. Beneficio: ingresos propios estables. Riesgo: las familias más pobres podrían dejar de venir, contra la misión. Contingencia: becas de almuerzo financiadas con el 10 % de los ingresos. Límite: el caso no dice cuántas familias pueden pagar; si fueran pocas, el plan se revisaría."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Sostener el impacto social",
+      "x": "La conclusión debe explicar **cómo el plan mantiene la misión** a largo plazo: diversificar ingresos, mantener al personal clave, construir alianzas y medir resultados sociales, no solo financieros."
+     }
+    ],
+    "limits": "No siempre es posible satisfacer a todas las partes interesadas. Reconocer compensaciones (trade-offs) forma parte de una buena evaluación.",
+    "check": [
+     {
+      "q": "Un plan sube el precio para mejorar la caja. ¿Cuál es un riesgo social?",
+      "options": [
+       "Que los más pobres no puedan comprar",
+       "Que el logotipo pierda color",
+       "Que cambie la fecha de fundación",
+       "Ninguno"
+      ],
+      "answer": 0,
+      "why": "Puede excluir a los beneficiarios y contradecir la misión."
+     },
+     {
+      "q": "¿Qué es una contingencia?",
+      "options": [
+       "Una acción de reserva si el plan falla",
+       "Un tipo de ingreso",
+       "Un competidor",
+       "Una ley"
+      ],
+      "answer": 0,
+      "why": "Es el plan B ante un riesgo previsible."
+     }
+    ]
+   },
+   {
+    "id": "P3-05-L5",
+    "title": "Evaluación balanceada y recomendación final",
+    "level": "core",
+    "minutes": 8,
+    "content": [
+     {
+      "t": "p",
+      "x": "La parte final del documento debe cerrar con un juicio. Estructura sugerida (pedagógica, no exigencia formal)."
+     },
+     {
+      "t": "ol",
+      "items": [
+       "**Resumen de la recomendación** (breve).",
+       "**Impacto esperado por áreas** (finanzas, RR. HH., marketing, operaciones) con relaciones entre ellas.",
+       "**Riesgos y límites** (qué podría fallar y qué datos faltan).",
+       "**Compensaciones** (qué se gana y qué se sacrifica).",
+       "**Conclusión**: ¿la recomendación es adecuada? ¿bajo qué condiciones?",
+       "**Cómo sostener el impacto social** a largo plazo."
+      ]
+     },
+     {
+      "t": "proscons",
+      "title": "Evaluación balanceada: ventajas y límites del plan «Estufas Inti»",
+      "pros": [
+       "Frena la rotación y mejora la calidad (RR. HH. → operaciones).",
+       "Recupera cuota con promoción local (marketing).",
+       "Diversifica el ingreso mediante distribuidores (finanzas)."
+      ],
+      "cons": [
+       "Costo inicial de formación y promoción en un año de caja débil.",
+       "Dependencia de distribuidores que podrían vender estufas rivales.",
+       "Resultados lentos: los efectos sociales se verán después del Año 3."
+      ]
+     },
+     {
+      "t": "example",
+      "title": "Conclusión modelo",
+      "x": "«Recomiendo que Estufas Inti combine reforzar la motivación del personal en el Año 1 con la venta por distribuidores desde el Año 2. Aunque el segundo taller daría más control, la caja de S/ −18 000 (R4) lo hace arriesgado. Los distribuidores permiten crecer con menor inversión y ampliar el alcance, aunque con menor control de calidad, por lo que se firmarán estándares mínimos. Si en el Año 3 la cuota supera el 28 %, se podría reconsiderar el taller. Así la organización sostiene su misión de aire limpio para más familias sin comprometer su liquidez.»"
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "title": "Verbos de cierre",
+      "x": "«Por tanto, recomiendo…», «La decisión es adecuada siempre que…», «Si no se cumple X, se revisaría…», «A largo plazo, el impacto social se sostiene mediante…»."
+     }
+    ],
+    "limits": "Una conclusión que repite el plan sin juicio no suma. Debe contener una valoración y condiciones.",
+    "check": [
+     {
+      "q": "¿Qué debe incluir una buena conclusión en la Pregunta 3?",
+      "options": [
+       "Repetir cada acción del plan",
+       "Un juicio con condiciones y cómo sostener el impacto social",
+       "Una pregunta final",
+       "Una lista de fuentes"
+      ],
+      "answer": 1,
+      "why": "La conclusión valora y concreta la recomendación."
+     },
+     {
+      "q": "«La decisión es adecuada siempre que la cuota supere el 28 %». ¿Qué demuestra?",
+      "options": [
+       "Una condición que podría cambiar la decisión",
+       "Un error",
+       "Una opinión sin fundamento",
+       "Un dato inventado"
+      ],
+      "answer": 0,
+      "why": "Indica un criterio de revisión y es una forma de matizar la evaluación."
+     }
+    ]
+   },
+   {
+    "id": "P3-05-L6",
+    "title": "Revisar tu documento con la rúbrica",
+    "level": "core",
+    "minutes": 6,
+    "content": [
+     {
+      "t": "p",
+      "x": "Cuando tengas tu borrador, revísalo con una lista simple que corresponde a los criterios A–D."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Criterio",
+       "Pregunta de revisión",
+       "Si la respuesta es no…"
+      ],
+      "rows": [
+       [
+        "A",
+        "¿Usé todos los recursos con un dato y un propósito?",
+        "Añade el recurso que falta y explica qué respalda"
+       ],
+       [
+        "B",
+        "¿Apliqué al menos dos herramientas o teorías con implicaciones?",
+        "Convierte la matriz en una decisión"
+       ],
+       [
+        "C",
+        "¿Evalué más de un área y conecté al menos dos con «esto provoca… lo que a su vez…»?",
+        "Añade una cadena y un riesgo"
+       ],
+       [
+        "D",
+        "¿Se entiende el orden y las dependencias?",
+        "Reordena por fases y añade conectores"
+       ]
+      ]
+     },
+     {
+      "t": "diagram",
+      "id": "criteria"
+     },
+     {
+      "t": "example",
+      "title": "Mini revisión",
+      "x": "El alumno revisa su plan para «Chasqui»: usa R1–R4 (falta R5), el FODA no tiene conclusión, la evaluación solo menciona finanzas y la secuencia es clara. Corrige: añade R5 como opción estratégica, escribe la implicación del FODA, añade el impacto en RR. HH. y marketing con una cadena."
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "title": "Tiempo de revisión",
+      "x": "Reserva 3–5 minutos al final de los 45 para revisar. Es más rentable que escribir otro párrafo."
+     }
+    ],
+    "limits": "La rúbrica es una guía de práctica; no predice una nota oficial.",
+    "check": [
+     {
+      "q": "Al revisar, notas que tu plan no menciona uno de los recursos. ¿Qué criterio se resiente?",
+      "options": [
+       "A",
+       "C",
+       "D",
+       "Ninguno"
+      ],
+      "answer": 0,
+      "why": "Referirse a todo el material es la exigencia del nivel máximo de A."
+     },
+     {
+      "q": "¿Qué conviene añadir si tu evaluación solo cubre una área?",
+      "options": [
+       "Más descripción",
+       "Impacto en otra área y su relación con la primera",
+       "Más siglas",
+       "Un logotipo"
+      ],
+      "answer": 1,
+      "why": "El nivel alto de C requiere considerar relaciones entre áreas."
+     }
+    ]
+   }
+  ],
+  "typical": {
+   "question": "Evalúe el impacto esperado de su plan de acción para «Estufas Inti» en al menos dos áreas de la empresa. (parte del criterio C)",
+   "weak": "El plan será bueno para la empresa porque tendrá más ventas y los empleados estarán contentos. Todo mejorará.",
+   "strong": "Dar autonomía y reconocimiento a los artesanos en el Año 1 reducirá la rotación (RR. HH.); esto provoca menos defectos y entregas más puntuales (operaciones), lo que a su vez mejora la reputación y permite recuperar cuota de mercado con la campaña del Año 3 (marketing). Más ventas incrementarán la caja (finanzas) y ayudarán a cubrir el déficit de S/ 18 000 del recurso 4. Sin embargo, el costo de formación y reconocimiento tensiona la caja en el Año 1, por lo que se negociará crédito de proveedores. Si la rotación no baja en doce meses, el plan se revisaría.",
+   "why": [
+    "La débil afirma beneficios sin cadena, sin áreas ni riesgos.",
+    "La mejorada relaciona RR. HH., operaciones, marketing y finanzas.",
+    "Incluye un riesgo, una medida y una condición de revisión."
+   ]
+  },
+  "typical2": {
+   "question": "Recomiende una de las dos opciones del recurso 5 (segundo taller o distribuidores) y justifique. (parte del criterio C)",
+   "weak": "Recomiendo los distribuidores porque son mejores.",
+   "strong": "Recomiendo los distribuidores. Con la caja de S/ −18 000 (R4), el segundo taller (S/ 120 000) pondría en riesgo la liquidez, mientras que los distribuidores requieren una inversión menor y alcanzan más familias, lo que apoya la misión social. Como contrapartida, se pierde control de calidad, por lo que se firmarán estándares mínimos. Si en el Año 3 la cuota supera el 28 %, se reconsiderará abrir el taller.",
+   "why": [
+    "La débil no compara ni da razones.",
+    "La mejorada compara opciones con criterios, reconoce una compensación y fija una condición de revisión."
+   ]
+  },
+  "memo": [
+   "Evaluar = valorar impacto, ventajas y límites hasta llegar a un juicio.",
+   "Criterio C (6): impacto en áreas pertinentes y relaciones entre ellas.",
+   "Cadena: «esto provoca…, lo que a su vez…».",
+   "Compara opciones con criterios (costo, riesgo, impacto social, rapidez, control).",
+   "Una recomendación sin comparar no es evaluación.",
+   "Incluye riesgos, contingencias y límites del análisis.",
+   "Reconoce compensaciones (lo que se gana y lo que se sacrifica).",
+   "Partes interesadas: quién gana, quién pierde.",
+   "Plantea condiciones que cambiarían tu decisión.",
+   "Cierra con cómo sostener el impacto social.",
+   "No inventes cifras: usa lo que el caso da."
+  ],
+  "mistakes": [
+   "Describir las acciones sin evaluarlas.",
+   "Evaluar solo una área.",
+   "Afirmar beneficios sin riesgos ni límites.",
+   "Cadenas largas sin evidencia.",
+   "Recomendar sin comparar con la otra opción.",
+   "Ignorar los efectos sobre las partes interesadas vulnerables.",
+   "Repetir el plan en la conclusión sin juicio.",
+   "No explicar cómo se sostiene el impacto social."
+  ],
+  "links": [
+   {
+    "to": "P3-04",
+    "why": "El plan de cinco años es lo que se evalúa en el criterio C."
+   },
+   {
+    "to": "P3-03",
+    "why": "Las herramientas aportan los criterios y los riesgos de la evaluación."
+   },
+   {
+    "to": "P3-02",
+    "why": "Los desafíos del diagnóstico determinan qué efectos hay que valorar."
+   },
+   {
+    "to": "P3-01",
+    "why": "Las teorías de motivación explican el impacto sobre empleados y voluntarios."
+   }
+  ],
+  "flash": [
+   {
+    "f": "Evaluar (glosario)",
+    "b": "Realizar una valoración de los puntos fuertes y débiles (glosario oficial)."
+   },
+   {
+    "f": "Criterio C",
+    "b": "Evaluación del impacto esperado del plan en las áreas pertinentes y sus relaciones (6 puntos)."
+   },
+   {
+    "f": "Cadena de impacto",
+    "b": "«Esto provoca…, lo que a su vez…», con varias áreas."
+   },
+   {
+    "f": "Nivel 1–2 de C",
+    "b": "Mayormente descriptivo, con poca evaluación."
+   },
+   {
+    "f": "Nivel 3–4 de C",
+    "b": "Análisis con algunos indicios de evaluación no sostenidos."
+   },
+   {
+    "f": "Nivel 5–6 de C",
+    "b": "Evaluación eficaz del impacto y de las relaciones entre áreas."
+   },
+   {
+    "f": "Criterios para comparar opciones",
+    "b": "Costo, riesgo, impacto social, rapidez, control, viabilidad."
+   },
+   {
+    "f": "Contingencia",
+    "b": "Plan B ante un riesgo previsto."
+   },
+   {
+    "f": "Compensación (trade-off)",
+    "b": "Lo que se sacrifica al elegir una opción."
+   },
+   {
+    "f": "Límite del análisis",
+    "b": "Dato que falta y que podría cambiar la conclusión."
+   },
+   {
+    "f": "Recomendación sólida",
+    "b": "Compara, decide, reconoce condiciones y riesgos."
+   },
+   {
+    "f": "Cómo sostener el impacto social",
+    "b": "Diversificar ingresos, retener personal, alianzas y medir resultados sociales."
+   },
+   {
+    "f": "Qué hacer si falta información",
+    "b": "No inventar; evaluar cualitativamente y declarar el límite."
+   },
+   {
+    "f": "Tiempo de revisión final",
+    "b": "3–5 minutos para comprobar A–D."
+   }
+  ]
+ }
+]

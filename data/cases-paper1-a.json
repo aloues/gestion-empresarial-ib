@@ -1,0 +1,1519 @@
+[
+ {
+  "id": "P1-S1",
+  "title": "Masa Madre Limeña: ¿una planta propia o comprar una panificadora?",
+  "version": "1.0",
+  "company": "Masa Madre Limeña S.A.C.",
+  "industry": "Panadería y pastelería artesanal (Lima, Perú)",
+  "blocks": [
+   "P1-01",
+   "P1-05",
+   "P1-06"
+  ],
+  "prePublished": {
+   "topics": [
+    "Cómo financian las pequeñas y medianas empresas su expansión: ganancias retenidas, préstamos bancarios e inversionistas que compran acciones.",
+    "El flujo de caja de una empresa estacional: por qué una empresa rentable puede quedarse sin efectivo.",
+    "Crecimiento interno frente a crecimiento externo (comprar o fusionarse con otra empresa) en el sector de alimentos.",
+    "Economías y deseconomías de escala en la producción de alimentos: compras al por mayor, hornos industriales y coordinación.",
+    "Tendencias del consumo de pan artesanal y productos sin conservantes en las ciudades de América Latina.",
+    "Partes interesadas de una planta nueva: empleados, vecinos, proveedores agrícolas y financiadores."
+   ],
+   "terms": [
+    {
+     "t": "Crecimiento interno (orgánico)",
+     "d": "Expansión de una empresa con sus propios recursos, por ejemplo abriendo locales, ampliando su capacidad o lanzando productos, sin comprar otra empresa."
+    },
+    {
+     "t": "Crecimiento externo",
+     "d": "Expansión mediante la compra de otra empresa, una fusión o una alianza con ella."
+    },
+    {
+     "t": "Flujo de caja",
+     "d": "Diferencia entre el dinero que entra y el que sale de la empresa en un período; muestra si hay efectivo disponible para pagar."
+    },
+    {
+     "t": "Ganancias retenidas",
+     "d": "Beneficios que no se reparten entre los dueños y se reinvierten en la empresa; es una fuente interna de financiación."
+    },
+    {
+     "t": "Economías de escala",
+     "d": "Reducción del costo medio por unidad cuando aumenta el volumen de producción."
+    },
+    {
+     "t": "Deseconomías de escala",
+     "d": "Aumento del costo medio por unidad cuando la empresa crece demasiado y se vuelve difícil de coordinar y controlar."
+    },
+    {
+     "t": "Parte interesada (stakeholder)",
+     "d": "Persona o grupo que afecta a la empresa o es afectado por sus decisiones."
+    }
+   ],
+   "opening": [
+    "Masa Madre Limeña S.A.C. (MML) nació en 2014, cuando Rosa Quispe, ingeniera de alimentos, y su hermano Mateo abrieron una pequeña panadería artesanal en Barranco con un préstamo familiar de S/ 40 000. La receta de la casa, un pan de masa madre fermentada durante 24 horas y sin conservantes, atrajo muy pronto a vecinos y oficinistas. Hoy MML es una sociedad anónima cerrada con seis locales en Lima, 74 empleados y ventas anuales de unos S/ 9,6 millones. Rosa dirige la producción y las recetas; Mateo se ocupa de las ventas y de los proveedores. Ambos empezaron amasando con sus propias manos y todavía visitan los locales cada semana.",
+    "La empresa tiene tres líneas de negocio: panes artesanales (62 % de las ventas), pastelería y café (28 %) y desayunos corporativos por encargo (10 %). Cada local hornea una parte de su producción de madrugada, pero los hornos pequeños limitan el volumen y obligan a trabajar con turnos largos. Rosa insiste en que «cada pan debe oler a barrio», y los panaderos tienen libertad para ajustar las recetas. Esa identidad artesanal es, para los clientes, la razón principal de la fidelidad hacia la marca. Los clientes aceptan pagar más que por un pan industrial y las reseñas destacan el aroma y el trato."
+   ]
+  },
+  "case": [
+   "Masa Madre Limeña S.A.C. (MML) nació en 2014, cuando Rosa Quispe, ingeniera de alimentos, y su hermano Mateo abrieron una pequeña panadería artesanal en Barranco con un préstamo familiar de S/ 40 000. La receta de la casa, un pan de masa madre fermentada durante 24 horas y sin conservantes, atrajo muy pronto a vecinos y oficinistas. Hoy MML es una sociedad anónima cerrada con seis locales en Lima, 74 empleados y ventas anuales de unos S/ 9,6 millones. Rosa dirige la producción y las recetas; Mateo se ocupa de las ventas y de los proveedores. Ambos empezaron amasando con sus propias manos y todavía visitan los locales cada semana.",
+   "La empresa tiene tres líneas de negocio: panes artesanales (62 % de las ventas), pastelería y café (28 %) y desayunos corporativos por encargo (10 %). Cada local hornea una parte de su producción de madrugada, pero los hornos pequeños limitan el volumen y obligan a trabajar con turnos largos. Rosa insiste en que «cada pan debe oler a barrio», y los panaderos tienen libertad para ajustar las recetas. Esa identidad artesanal es, para los clientes, la razón principal de la fidelidad hacia la marca. Los clientes aceptan pagar más que por un pan industrial y las reseñas destacan el aroma y el trato.",
+   "Hasta ahora MML ha crecido de forma orgánica: cada nuevo local se abrió con las ganancias reinvertidas del anterior, aproximadamente uno cada 18 meses. Este ritmo permitió proteger la calidad, pero Mateo, director comercial, lo considera demasiado lento. Dos cadenas de supermercados han ofrecido vender pan de MML en sus góndolas y una red de cafeterías de oficinas solicita entregas diarias. La demanda ya supera lo que los seis locales pueden producir.",
+   "Rosa propone construir una planta central de producción en Lurín, con hornos de túnel, cámaras de fermentación y tres furgonetas refrigeradas. La inversión total sería de S/ 1 800 000. Una vez en marcha, la planta abastecería a los seis locales, a los supermercados y a los clientes corporativos, mientras que los locales se concentrarían en la venta y el café. «Es crecimiento propio: más capacidad, nuestra marca y nuestro control», afirma Rosa.",
+   "Existe, sin embargo, una alternativa. Panificadora Don Eloy, empresa con cuatro panaderías y una planta ya instalada en Villa El Salvador, está en venta porque su dueño, de 67 años, se retira. El precio pedido es de S/ 2 400 000. Mateo ve en la compra una forma rápida de ganar capacidad y cuatro locales adicionales. Rosa teme que la cultura de Don Eloy, basada en recetas industriales con aditivos, choque con la identidad artesanal de MML y desmotive a los 31 empleados que se incorporarían.",
+   "Los costos son un argumento central. Un estudio encargado por MML estimó cómo cambiaría el costo medio por pan según el nivel de producción mensual (Tabla 2). Lucía Paredes, gerente de operaciones, señala que los hornos actuales trabajan al límite y que, al comprar harina en mayor volumen, ya obtuvieron un descuento del 6 % de su proveedor. No obstante, advierte que una planta que produzca más de 1,4 millones de panes al mes sería difícil de coordinar: «Más turnos, más supervisores, más reuniones. Perderíamos el control del producto».",
+   "Para financiar la planta, MML estudia tres posibilidades. Las ganancias retenidas acumuladas alcanzan solo S/ 420 000. Banco Pacífico ofrece un préstamo a siete años por S/ 1 000 000, con un interés del 11 % anual, y exige como garantía los hornos y la futura planta. Por último, Fondo Andino Capital propone aportar S/ 900 000 a cambio del 30 % de las acciones de MML y un asiento en el directorio. Hoy Rosa y Mateo poseen el 100 % de las acciones y toman juntos las decisiones.",
+   "La caja preocupa a la contadora, Elena Rojas. Las ventas son estacionales y MML paga a sus proveedores de harina a los 15 días, mientras que los supermercados pagarían a los 60 días. Elena presentó el pronóstico de flujo de caja de los primeros cuatro meses del año (Tabla 1) y advirtió que, si la planta se pagara con efectivo de la empresa, MML no podría cubrir los sueldos y las compras de marzo y abril. En abril, además, vencen varios alquileres de locales.",
+   "Más allá de las cifras, el proyecto afecta a varios grupos. Los panaderos de los locales temen que la producción central haga desaparecer el trabajo de madrugada que consideran una artesanía. Los vecinos de Lurín esperan nuevos empleos, pero les preocupan el ruido nocturno y el tránsito de furgonetas. Los agricultores de Junín que proveen harina podrían vender más, aunque a precios menores. Rosa prometió capacitar a los panaderos que prefieran trabajar en la planta y contratar al menos a 25 personas de Lurín.",
+   "Mateo presiona para decidir pronto, porque otra cadena podría ocupar los espacios de góndola. Rosa pide más tiempo: «Construimos esta empresa con paciencia y no quiero que la prisa nos quite lo que nos hizo diferentes». Los hermanos acordaron presentar a su consejo asesor, que incluye a un exgerente de una empresa panificadora, un informe con una recomendación la próxima semana. Elena recuerda que una inversión de esta magnitud no puede decidirse solo con entusiasmo."
+  ],
+  "exhibits": [
+   {
+    "id": "T1",
+    "title": "Tabla 1. Pronóstico de flujo de caja de MML, enero a abril (S/)",
+    "head": [
+     "Concepto",
+     "Enero",
+     "Febrero",
+     "Marzo",
+     "Abril"
+    ],
+    "rows": [
+     [
+      "Saldo inicial",
+      "45 000",
+      "60 000",
+      "45 000",
+      "—"
+     ],
+     [
+      "Entradas de efectivo",
+      "310 000",
+      "325 000",
+      "298 000",
+      "340 000"
+     ],
+     [
+      "Salidas de efectivo",
+      "295 000",
+      "340 000",
+      "335 000",
+      "352 000"
+     ],
+     [
+      "Flujo de caja neto",
+      "15 000",
+      "−15 000",
+      "—",
+      "−12 000"
+     ],
+     [
+      "Saldo final",
+      "60 000",
+      "45 000",
+      "—",
+      "—"
+     ]
+    ],
+    "note": "Las celdas con «—» no se han calculado. El saldo final de un mes es el saldo inicial del mes siguiente."
+   },
+   {
+    "id": "T2",
+    "title": "Tabla 2. Costo medio por pan según la producción mensual estimada",
+    "head": [
+     "Producción mensual (miles de panes)",
+     "Costo total mensual (S/)",
+     "Costo medio por pan (S/)"
+    ],
+    "rows": [
+     [
+      "400",
+      "520 000",
+      "1,30"
+     ],
+     [
+      "700",
+      "770 000",
+      "1,10"
+     ],
+     [
+      "1 000",
+      "1 000 000",
+      "1,00"
+     ],
+     [
+      "1 400",
+      "1 540 000",
+      "1,10"
+     ]
+    ],
+    "note": "Estimaciones del estudio encargado por MML. Costo medio = costo total ÷ unidades producidas."
+   }
+  ],
+  "sectionA": [
+   {
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Defina el término crecimiento interno (párrafo 3). [2]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: indica que es una forma de que la empresa crezca o se expanda, sin precisar cómo."
+     },
+     {
+      "pts": 1,
+      "desc": "Comprensión completa: entiende que la empresa crece con sus propios recursos (por ejemplo, reinvirtiendo ganancias en nuevos locales, capacidad o productos), sin comprar ni fusionarse con otra empresa."
+     }
+    ],
+    "model": "El crecimiento interno (u orgánico) es la expansión de una empresa con sus propios recursos, por ejemplo abriendo nuevos locales o ampliando su capacidad, en lugar de comprar o fusionarse con otra empresa.",
+    "accept": [
+     "No se espera que la redacción coincida con el modelo.",
+     "Acepte ejemplos correctos como apoyo de la definición (apertura de locales, nuevos productos, nueva planta)."
+    ],
+    "mistakes": [
+     "Definirlo solo como «crecer mucho» sin indicar que se hace con recursos propios.",
+     "Confundirlo con crecimiento externo (adquisición, fusión).",
+     "Hablar de aumentar las ventas sin decir cómo se logra."
+    ],
+    "checklist": [
+     "Dije que es con recursos propios.",
+     "Lo distinguí de comprar otra empresa."
+    ]
+   },
+   {
+    "n": 2,
+    "term": "Identificar",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Identifique dos fuentes de financiación externas que MML está considerando para pagar la planta (párrafo 7). [2]",
+    "paraRef": [
+     7
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Primera fuente externa identificada: préstamo bancario (Banco Pacífico)."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda fuente externa identificada: venta de acciones a un inversionista / capital aportado por Fondo Andino Capital."
+     }
+    ],
+    "model": "Una fuente externa es un préstamo bancario (el de Banco Pacífico por S/ 1 000 000). La otra es la venta de acciones a un inversionista, ya que Fondo Andino Capital aportaría S/ 900 000 a cambio del 30 % de la empresa.",
+    "accept": [
+     "Otorgue [1] por cada fuente; no se exigen cifras ni descripción.",
+     "Acepte «deuda bancaria», «capital de un inversionista», «aporte de socios nuevos»."
+    ],
+    "mistakes": [
+     "Incluir las ganancias retenidas, que son una fuente interna y no se aceptan.",
+     "Mencionar la venta de activos o un sobregiro, que no aparecen en el párrafo 7.",
+     "Repetir la misma fuente con otras palabras."
+    ],
+    "checklist": [
+     "Mis dos fuentes son externas.",
+     "Salen del párrafo 7."
+    ]
+   },
+   {
+    "n": 3,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "kind": "calc",
+    "text": "Calcule el saldo final de caja de MML en marzo (Tabla 1). Muestre su procedimiento. [2]",
+    "paraRef": [
+     8
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "calc": {
+     "answer": 8000,
+     "tolerance": 0,
+     "unit": "S/",
+     "steps": [
+      "Saldo final = saldo inicial + entradas − salidas.",
+      "Saldo inicial de marzo = saldo final de febrero = 60 000 + 325 000 − 340 000 = 45 000.",
+      "Saldo final de marzo = 45 000 + 298 000 − 335 000 = 8 000 (el flujo neto de marzo es −37 000)."
+     ]
+    },
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Método correcto: usa el saldo inicial de marzo (45 000) y suma entradas y resta salidas, o calcula el flujo neto de marzo (−37 000)."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: S/ 8 000 (saldo final positivo)."
+     }
+    ],
+    "model": "Flujo neto de marzo = 298 000 − 335 000 = −37 000. Saldo final de marzo = 45 000 + (−37 000) = S/ 8 000.",
+    "accept": [
+     "Otorgue [2] por la respuesta correcta con o sin procedimiento.",
+     "Aplique error propio: si el alumno se equivoca en el saldo inicial pero aplica bien el método, otorgue [1]."
+    ],
+    "mistakes": [
+     "Usar 60 000 (enero) como saldo inicial de marzo.",
+     "Sumar las salidas en lugar de restarlas.",
+     "Dar −37 000 como saldo final: es el flujo neto, no el saldo."
+    ],
+    "checklist": [
+     "Encadené los saldos de enero y febrero.",
+     "Entradas menos salidas.",
+     "Respondí con unidad (S/)."
+    ]
+   },
+   {
+    "n": 4,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Explique dos razones por las que el flujo de caja de MML podría deteriorarse en los próximos meses (párrafo 8, Tabla 1). [4]",
+    "paraRef": [
+     8
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "markScheme": [
+     {
+      "pts": 2,
+      "desc": "Primera razón: 1 por identificar una razón pertinente y 1 por explicarla aplicada a MML."
+     },
+     {
+      "pts": 2,
+      "desc": "Segunda razón: 1 por identificar una razón pertinente y 1 por explicarla aplicada a MML."
+     }
+    ],
+    "model": "Una razón es el desfase entre pagos y cobros: MML paga la harina a los 15 días, pero los supermercados le pagarían a los 60 días, de modo que tendría que financiar durante 45 días la producción para ellos. Otra razón es que las salidas superan a las entradas de febrero a abril (por ejemplo, 335 000 frente a 298 000 en marzo), y si además se paga la planta con efectivo, el saldo de 8 000 de marzo desaparecería y no habría dinero para sueldos.",
+    "accept": [
+     "Acepte toda otra razón pertinente: estacionalidad de las ventas, vencimiento de alquileres en abril, pago de la planta con efectivo, cuotas de un préstamo.",
+     "Al puntuar, considere 2 + 2."
+    ],
+    "mistakes": [
+     "Decir solo «tendrá pérdidas»: el flujo de caja no es lo mismo que el beneficio.",
+     "Dar razones sin dato del caso (sin aplicación).",
+     "Repetir dos veces el desfase con distintas palabras."
+    ],
+    "checklist": [
+     "Dos razones distintas.",
+     "Cada una con dato del caso (15 y 60 días, Tabla 1, alquileres)."
+    ]
+   },
+   {
+    "n": 5,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Explique una economía de escala que MML podría lograr con la planta de Lurín y una deseconomía de escala que podría sufrir (párrafo 6, Tabla 2). [4]",
+    "paraRef": [
+     6
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "markScheme": [
+     {
+      "pts": 2,
+      "desc": "Economía de escala: 1 por identificarla (compras al por mayor, mayor uso de equipos, reparto de costos fijos) y 1 por explicarla aplicada a MML."
+     },
+     {
+      "pts": 2,
+      "desc": "Deseconomía de escala: 1 por identificarla (problemas de coordinación y comunicación, burocracia, desmotivación) y 1 por explicarla aplicada a MML."
+     }
+    ],
+    "model": "Una economía de escala es la compra de harina en mayor volumen: MML ya recibió un 6 % de descuento y con más producción podría negociar más, además de repartir los costos fijos de los hornos entre más panes, de modo que el costo medio baja de S/ 1,30 con 400 000 panes a S/ 1,00 con un millón. Una deseconomía es la dificultad de coordinación: Lucía advierte que sobre 1,4 millones de panes habría más turnos y supervisores, y la Tabla 2 muestra que el costo medio vuelve a subir a S/ 1,10.",
+    "accept": [
+     "Acepte toda otra economía o deseconomía pertinente (por ejemplo, financieras, de marketing, desmotivación de panaderos).",
+     "Al puntuar, considere 2 + 2."
+    ],
+    "mistakes": [
+     "Decir que las economías de escala son «ahorrar costos» sin vincularlas al mayor volumen.",
+     "Invertir los conceptos.",
+     "No usar la Tabla 2 ni los datos del párrafo 6."
+    ],
+    "checklist": [
+     "Una economía y una deseconomía.",
+     "Relacioné el costo medio con el volumen."
+    ]
+   },
+   {
+    "n": 6,
+    "term": "Analizar",
+    "oe": "OE2",
+    "points": 6,
+    "kind": "open",
+    "text": "Analice el posible impacto de la planta de Lurín en dos partes interesadas de MML (párrafo 9). [6]",
+    "paraRef": [
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 3,
+      "desc": "Primera parte interesada: 1 por identificarla, 1 por explicar el impacto (positivo o negativo) y 1 por aplicarlo con evidencia del caso."
+     },
+     {
+      "pts": 3,
+      "desc": "Segunda parte interesada: 1 por identificarla, 1 por explicar el impacto y 1 por aplicarlo con evidencia del caso."
+     }
+    ],
+    "model": "Los panaderos de los locales son una parte interesada interna: la producción central podría reducir su trabajo de madrugada y su sensación de artesanía, lo que bajaría su motivación y aumentaría el riesgo de que renuncien, aunque Rosa les ofrece capacitación para trabajar en la planta. Los vecinos de Lurín son una parte interesada externa: obtendrían empleo directo (al menos 25 puestos), pero soportarían ruido nocturno y más tránsito de furgonetas, lo que podría generar quejas y dañar la imagen de MML en la comunidad.",
+    "accept": [
+     "Acepte toda otra parte interesada pertinente: agricultores de Junín, Banco Pacífico, Fondo Andino, supermercados, clientes.",
+     "Al puntuar, considere 3 + 3."
+    ],
+    "mistakes": [
+     "Nombrar grupos sin explicar el impacto.",
+     "Describir un mismo efecto para las dos partes.",
+     "Hablar solo de la empresa y no de la parte interesada."
+    ],
+    "checklist": [
+     "Dos grupos distintos.",
+     "Para cada uno: quién es, qué le pasa y por qué (dato del caso)."
+    ]
+   }
+  ],
+  "sectionB": [
+   {
+    "n": 7,
+    "term": "Evaluar",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Evalúe las alternativas de financiación que MML considera para pagar la planta de Lurín (párrafos 7 y 8, Tablas 1 y 2). [10]",
+    "paraRef": [
+     7,
+     8
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "keyData": [
+     "Inversión de S/ 1 800 000; ganancias retenidas de S/ 420 000 (insuficientes por sí solas).",
+     "Préstamo de S/ 1 000 000 a siete años al 11 % con garantía de hornos y planta (intereses aproximados de S/ 110 000 en el primer año).",
+     "Fondo Andino: S/ 900 000 por el 30 % de las acciones y un asiento en el directorio.",
+     "Saldo final de marzo de S/ 8 000 y flujo negativo en abril: poca holgura para cuotas.",
+     "Rosa y Mateo hoy tienen el 100 % de las acciones."
+    ],
+    "bandsNote": "3–4: nombra las fuentes pero casi sin datos del caso. 5–6: aplica algunos datos (S/ 420 000, 11 %, 30 %) pero favorece una sola fuente. 7–8: compara al menos dos fuentes con datos y llega a un juicio apoyado en la caja y el control. 9–10: además pondera combinaciones, justifica la elección y señala límites (por ejemplo, que no se conoce el plan de pagos ni si las ganancias retenidas están disponibles en efectivo).",
+    "model": {
+     "intro": "Las ganancias retenidas son una fuente interna; el préstamo bancario y la venta de acciones son fuentes externas. Como la planta cuesta S/ 1 800 000, ninguna fuente basta por sí sola, por lo que hay que evaluar combinaciones.",
+     "forArgs": [
+      "Ganancias retenidas (S/ 420 000): no generan intereses ni deuda ni cesión de propiedad, pero solo cubren el 23 % de la inversión y usar tanto efectivo agravaría una caja que en marzo cerraría en S/ 8 000.",
+      "Préstamo de S/ 1 000 000: Rosa y Mateo conservan el 100 % de la empresa y el control de la receta artesanal; los intereses (cerca de S/ 110 000 el primer año) son un costo conocido y la planta puede producir más y reducir el costo medio de S/ 1,30 a S/ 1,00.",
+      "Venta del 30 % a Fondo Andino: S/ 900 000 sin cuotas, algo clave con un flujo de caja casi negativo en abril; el inversionista puede aportar experiencia desde el directorio."
+     ],
+     "againstArgs": [
+      "El préstamo exige pagar cuotas mensuales durante siete años justo cuando los flujos de febrero a abril son negativos; si la demanda de los supermercados se retrasa (cobran a 60 días), MML podría no pagar y perder los hornos ofrecidos en garantía.",
+      "Vender acciones significa ceder el 30 % de los beneficios futuros y compartir decisiones, y Rosa teme perder la identidad artesanal; además no es fácil revertirlo.",
+      "Las ganancias retenidas no cubren ni un cuarto de la obra, y combinar préstamo y retenidas dejaría un faltante de S/ 380 000."
+     ],
+     "evaluation": "La opción más equilibrada parece combinar el préstamo (S/ 1 000 000) con una parte del efectivo propio y buscar el resto con un aporte menor del fondo o un plazo más largo, porque así se limita la cesión de propiedad y se evita comprometer toda la caja. Como la liquidez a corto plazo es el punto débil, conviene que las cuotas empiecen con un período de gracia.",
+     "conclusion": "En mi opinión, MML debería usar principalmente el préstamo bancario, complementado con ganancias retenidas, siempre que consiga calendarizar los pagos tras el inicio de las ventas a supermercados; la venta de acciones sería la alternativa si el banco no concede gracia.",
+     "limitations": "El caso no informa del plan exacto de pagos del préstamo, de si las ganancias retenidas están realmente disponibles en efectivo, ni de la rentabilidad esperada de la planta; tampoco se sabe qué otros derechos exigiría Fondo Andino, por lo que la evaluación es provisional."
+    },
+    "checklist": [
+     "Distingué fuentes internas y externas.",
+     "Usé cifras (1 800 000; 420 000; 11 %; 30 %).",
+     "Pesé liquidez frente a control.",
+     "Evalué combinaciones, no solo opciones aisladas.",
+     "Concluí con una recomendación clara.",
+     "Mencioné límites del caso."
+    ],
+    "mistakes": [
+     "Enumerar ventajas de cada fuente sin evaluarlas ni compararlas.",
+     "Ignorar que ninguna fuente alcanza por sí sola los S/ 1 800 000.",
+     "No relacionar la financiación con el flujo de caja de la Tabla 1.",
+     "Concluir sin justificar o sin mencionar límites."
+    ]
+   },
+   {
+    "n": 8,
+    "term": "Discutir",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Discuta si MML debería crecer construyendo la planta de Lurín (crecimiento interno) o adquiriendo Panificadora Don Eloy (crecimiento externo) (párrafos 4, 5 y 6, Tabla 2). [10]",
+    "paraRef": [
+     4,
+     5,
+     6
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "keyData": [
+     "Planta propia: S/ 1 800 000; Don Eloy: S/ 2 400 000 con cuatro panaderías, planta y 31 empleados.",
+     "Rosa teme un choque cultural con las recetas con aditivos de Don Eloy.",
+     "Tabla 2: costo medio de S/ 1,30 con 400 000 panes, S/ 1,00 con un millón y S/ 1,10 con 1,4 millones.",
+     "Mateo teme perder los espacios de góndola si tarda."
+    ],
+    "bandsNote": "3–4: describe ambas rutas en general. 5–6: usa datos como los precios pero con argumentos sesgados hacia una opción. 7–8: equilibra ventajas y riesgos de ambas, con datos de la Tabla 2 y la cultura. 9–10: además llega a un juicio justificado y explica las limitaciones, como que no se conocen las cuentas de Don Eloy.",
+    "model": {
+     "intro": "El crecimiento interno amplía la empresa con recursos propios, como la planta de Lurín; el externo consiste en comprar otra empresa, como Don Eloy. Se discutirá cuál conviene a MML considerando costo, control, velocidad y cultura.",
+     "forArgs": [
+      "Planta propia: es más barata (S/ 1 800 000 frente a S/ 2 400 000), se diseña a medida de la receta artesanal y permite alcanzar economías de escala: según la Tabla 2 el costo medio cae de S/ 1,30 a S/ 1,00 al llegar a un millón de panes. Además, Rosa y Mateo mantienen el control de la cultura de MML.",
+      "Adquisición: da acceso inmediato a una planta, cuatro locales y 31 empleados, lo que ayudaría a aprovechar a los supermercados antes de que otra cadena ocupe las góndolas; también elimina a un posible competidor."
+     ],
+     "againstArgs": [
+      "Planta propia: la construcción y puesta en marcha toman tiempo, y mientras tanto MML podría perder la oportunidad de venta en supermercados; además exige una gran inversión en una caja que es estrecha, y si la producción pasa de 1,4 millones de panes aparecerían deseconomías de escala.",
+      "Adquisición: es más cara, supone integrar una cultura basada en recetas con aditivos que choca con la marca artesanal, y los 31 empleados podrían desmotivarse o salir; asimismo, MML podría pagar de más por activos que no necesita."
+     ],
+     "evaluation": "Dado que el valor de MML depende de su identidad artesanal y que la planta propia es S/ 600 000 más barata y permite un costo medio más bajo sin cambiar recetas, el crecimiento interno parece más adecuado a largo plazo; su principal debilidad es la velocidad, que podría mitigarse con una apertura por etapas o con la subcontratación temporal del horneado.",
+     "conclusion": "Mi recomendación es que MML construya la planta, porque protege su ventaja diferenciadora y es más barata, aunque debería negociar un calendario ágil con los supermercados para no perder las góndolas.",
+     "limitations": "El caso no entrega las cuentas ni la calidad real de Don Eloy, ni el tiempo de construcción de la planta, ni la demanda real de los supermercados; la conclusión depende de esas cifras que no se conocen."
+    },
+    "checklist": [
+     "Definí crecimiento interno y externo.",
+     "Argumentos a favor y en contra de cada ruta.",
+     "Usé la Tabla 2 y los precios.",
+     "Valoré la cultura y el control.",
+     "Conclusión justificada.",
+     "Limitaciones del caso."
+    ],
+    "mistakes": [
+     "Describir solo una ruta.",
+     "Decir «la compra es mejor porque es más rápida» sin pesar el costo y el choque cultural.",
+     "No usar la Tabla 2 para hablar de economías de escala.",
+     "Confundir crecimiento externo con financiación externa."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P1-S2",
+  "title": "Paso Ligero: crecer en un mercado que crece más rápido que la empresa",
+  "version": "1.0",
+  "company": "Paso Ligero S.A.",
+  "industry": "Fabricación de calzado deportivo (Trujillo, Perú)",
+  "blocks": [
+   "P1-03",
+   "P1-04",
+   "P1-06"
+  ],
+  "prePublished": {
+   "topics": [
+    "El mercado de calzado deportivo en América Latina: running urbano, fútbol amateur y calzado escolar.",
+    "Segmentación de mercados y mercado objetivo en el calzado: edad, estilo de vida y uso del producto.",
+    "La mezcla de marketing (producto, precio, plaza y promoción) de una marca local frente a multinacionales e importaciones baratas.",
+    "Cuota de mercado y crecimiento del mercado: cómo interpretar si una empresa gana o pierde posición.",
+    "FODA y la matriz de Ansoff aplicadas a una fábrica mediana que quiere crecer.",
+    "Cadenas de suministro y subcontratación en la manufactura: efectos en trabajadores y en la reputación de la marca."
+   ],
+   "terms": [
+    {
+     "t": "Segmentación del mercado",
+     "d": "División de un mercado en grupos de consumidores con necesidades, características o comportamientos parecidos."
+    },
+    {
+     "t": "Mercado objetivo",
+     "d": "Segmento o segmentos a los que la empresa decide dirigir su mezcla de marketing."
+    },
+    {
+     "t": "Mezcla de marketing (4P)",
+     "d": "Combinación de producto, precio, plaza (distribución) y promoción con la que la empresa se dirige a su mercado objetivo."
+    },
+    {
+     "t": "Cuota de mercado",
+     "d": "Porcentaje de las ventas totales de un mercado que corresponde a una empresa: ventas de la empresa ÷ ventas del mercado × 100."
+    },
+    {
+     "t": "Crecimiento del mercado",
+     "d": "Variación porcentual de las ventas totales del mercado entre dos períodos."
+    },
+    {
+     "t": "FODA",
+     "d": "Análisis de fortalezas y debilidades (internas) y oportunidades y amenazas (externas)."
+    },
+    {
+     "t": "Matriz de Ansoff",
+     "d": "Herramienta que clasifica las estrategias de crecimiento según el producto (existente o nuevo) y el mercado (existente o nuevo)."
+    }
+   ],
+   "opening": [
+    "Paso Ligero S.A. (PL) fue fundada en 2009 en Trujillo por Julián Cárdenas, un exmaratonista cansado de correr con zapatillas importadas que no se ajustaban al pie ancho de muchos peruanos. Con un taller de doce operarios fabricó sus primeros 800 pares. Hoy la fábrica emplea a 240 personas, produce unos 180 000 pares al año y tuvo ventas de S/ 36 millones en 2025. Su lema, «un pie, una historia», aparece en cada caja, y la mayoría de sus clientes conocieron la marca por recomendación de amigos.",
+    "La empresa fabrica tres líneas, resumidas en la Tabla 2. Ruta está pensada para corredores aficionados de 25 a 40 años; Cancha, para jóvenes de 15 a 24 años que juegan fútbol en campos sintéticos; y Aula, un calzado escolar resistente que se vende a través de colegios. Julián reconoce que la empresa nunca decidió de forma consciente a quién dirigirse, pero que cada línea fue naciendo para resolver un problema concreto de un tipo de cliente. Ruta es la línea más rentable, Cancha renueva modelos con más frecuencia y Aula asegura ventas estables cada año, porque los colegios compran antes del inicio de clases."
+   ]
+  },
+  "case": [
+   "Paso Ligero S.A. (PL) fue fundada en 2009 en Trujillo por Julián Cárdenas, un exmaratonista cansado de correr con zapatillas importadas que no se ajustaban al pie ancho de muchos peruanos. Con un taller de doce operarios fabricó sus primeros 800 pares. Hoy la fábrica emplea a 240 personas, produce unos 180 000 pares al año y tuvo ventas de S/ 36 millones en 2025. Su lema, «un pie, una historia», aparece en cada caja, y la mayoría de sus clientes conocieron la marca por recomendación de amigos.",
+   "La empresa fabrica tres líneas, resumidas en la Tabla 2. Ruta está pensada para corredores aficionados de 25 a 40 años; Cancha, para jóvenes de 15 a 24 años que juegan fútbol en campos sintéticos; y Aula, un calzado escolar resistente que se vende a través de colegios. Julián reconoce que la empresa nunca decidió de forma consciente a quién dirigirse, pero que cada línea fue naciendo para resolver un problema concreto de un tipo de cliente. Ruta es la línea más rentable, Cancha renueva modelos con más frecuencia y Aula asegura ventas estables cada año, porque los colegios compran antes del inicio de clases.",
+   "El mercado peruano de calzado deportivo crece con rapidez, impulsado por el auge del running urbano, los campeonatos de fútbol de barrio y una clase media que gasta más en ropa de deporte. La Tabla 1 muestra las ventas del mercado y de PL en los últimos tres años. Daniela Vera, gerente de marketing, observa que la empresa vende cada año más, pero «el mercado nos está dejando atrás».",
+   "La competencia llega por dos lados. Por arriba, las marcas multinacionales, con precios de entre S/ 350 y S/ 600, invierten en publicidad con deportistas famosos. Por abajo, las importaciones asiáticas que se venden en bazares y por internet cuestan entre S/ 90 y S/ 150, aunque su durabilidad es menor. PL se ubica en el medio y teme que los clientes la perciban como una marca sin identidad clara.",
+   "La mezcla de marketing de PL combina varios elementos. Las zapatillas llevan una horma ancha y suelas de caucho de alto agarre. Los precios promedio de cada línea están en la Tabla 2. La distribución se realiza mediante 14 tiendas multimarca del norte y del centro del país, tres tiendas propias (Trujillo, Chiclayo y Lima) y una tienda en línea que genera el 8 % de las ventas. Para promocionarse, PL auspicia clubes locales de corredores, trabaja con microinfluencers y asiste a ferias escolares. Daniela se queja de que, en las tiendas multimarca, sus zapatillas suelen quedar al fondo, junto a productos más baratos.",
+   "Las fortalezas de PL son claras para sus directivos. Las zapatillas se adaptan mejor al pie peruano, y la fábrica puede producir lotes pequeños en tres semanas, algo que las multinacionales no logran. Sus costos laborales son competitivos. Pero la marca apenas se conoce fuera del norte del país, depende de tiendas ajenas para llegar al cliente y utiliza mallas técnicas importadas pagadas en dólares, por lo que el tipo de cambio puede encarecer sus costos de un año a otro.",
+   "El directorio estudia dos propuestas para crecer. La primera consiste en exportar las líneas Ruta y Cancha a Ecuador: un distribuidor, Andes Sport, se comprometió a comprar 20 000 pares al año, aunque PL debería obtener certificaciones y asumir un costo logístico equivalente al 9 % del precio. La segunda es lanzar Cumbre, una línea para quienes practican trail running, con un precio previsto de S/ 420 y una inversión de S/ 1 200 000 en moldes y desarrollo. Esteban Ruiz, accionista minoritario con el 20 % de las acciones, prefiere exportar; Daniela, en cambio, defiende Cumbre.",
+   "La responsabilidad social también preocupa. Desde 2023, PL compra suelas de caucho reciclado de neumáticos a la empresa Reciclaje Norte, que cuestan un 12 % más que el caucho nuevo, y lo menciona en su publicidad como «zapatilla ecológica». Sin embargo, la línea Aula se cose en siete talleres familiares de La Esperanza, a los que PL paga por par terminado. Una auditoría interna halló que tres talleres no tienen contratos formales y que sus trabajadores laboran hasta doce horas diarias en la temporada escolar.",
+   "Los talleres son esenciales para ofrecer Aula a un precio accesible para las familias. Julián reconoce que, si los costos aumentaran, tendría que subir el precio de la línea escolar y quizá perdería contratos con colegios. Marta Cárdenas, directora de finanzas, advierte que una noticia negativa sobre las condiciones laborales podría afectar la imagen de toda la marca justo cuando se quiere competir con la reputación de las multinacionales.",
+   "En la reunión de directorio Julián pidió una recomendación para el próximo mes. Daniela insiste en que PL debe actuar sin demora: «Estamos creciendo, pero más despacio que el mercado, y cada año que pasa nos cuesta más recuperar el terreno». Julián escucha con atención, pero se pregunta si la empresa tiene la capacidad de gestionar al mismo tiempo la expansión, los talleres y la marca."
+  ],
+  "exhibits": [
+   {
+    "id": "T1",
+    "title": "Tabla 1. Ventas del mercado peruano de calzado deportivo y de PL (millones de S/)",
+    "head": [
+     "Año",
+     "Ventas del mercado",
+     "Ventas de PL"
+    ],
+    "rows": [
+     [
+      "2023",
+      "440",
+      "30,8"
+     ],
+     [
+      "2024",
+      "500",
+      "32,5"
+     ],
+     [
+      "2025",
+      "600",
+      "36,0"
+     ]
+    ],
+    "note": "Cuota de mercado = ventas de PL ÷ ventas del mercado × 100."
+   },
+   {
+    "id": "T2",
+    "title": "Tabla 2. Líneas de producto de PL (2025)",
+    "head": [
+     "Línea",
+     "Segmento objetivo",
+     "Precio promedio (S/)",
+     "Participación en las ventas de PL",
+     "Canal principal"
+    ],
+    "rows": [
+     [
+      "Ruta (running)",
+      "Corredores aficionados de 25 a 40 años",
+      "289",
+      "45 %",
+      "Tiendas multimarca y propias"
+     ],
+     [
+      "Cancha (fútbol sala)",
+      "Jóvenes de 15 a 24 años",
+      "199",
+      "35 %",
+      "Tiendas multimarca y en línea"
+     ],
+     [
+      "Aula (escolar)",
+      "Familias con hijos en colegios",
+      "119",
+      "20 %",
+      "Colegios y ferias escolares"
+     ]
+    ],
+    "note": "Los precios son promedios de venta al público."
+   }
+  ],
+  "sectionA": [
+   {
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Defina el término segmentación del mercado (párrafo 2 y Tabla 2). [2]",
+    "paraRef": [
+     2
+    ],
+    "blocks": [
+     "P1-03"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: indica que consiste en dividir el mercado o clasificar clientes, sin precisar el criterio."
+     },
+     {
+      "pts": 1,
+      "desc": "Comprensión completa: entiende que es la división del mercado en grupos de consumidores con necesidades o características parecidas (edad, estilo de vida, uso, ingresos)."
+     }
+    ],
+    "model": "La segmentación del mercado es dividir un mercado en grupos de consumidores que comparten necesidades o características, como la edad o el uso que dan al producto, para dirigirse a cada grupo con una oferta adecuada.",
+    "accept": [
+     "No se espera que la redacción coincida exactamente con el modelo.",
+     "Acepte ejemplos correctos como apoyo (corredores, jóvenes, escolares)."
+    ],
+    "mistakes": [
+     "Confundirla con el mercado objetivo o con la mezcla de marketing.",
+     "Definir solo «vender a distintos clientes» sin hablar de grupos con características comunes."
+    ],
+    "checklist": [
+     "Hablé de dividir el mercado en grupos.",
+     "Mencioné un criterio (edad, uso)."
+    ]
+   },
+   {
+    "n": 2,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "kind": "calc",
+    "text": "Calcule la cuota de mercado de PL en 2025 (Tabla 1). Muestre su procedimiento. [2]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-03"
+    ],
+    "calc": {
+     "answer": 6.0,
+     "tolerance": 0.05,
+     "unit": "%",
+     "steps": [
+      "Cuota de mercado = ventas de la empresa ÷ ventas del mercado × 100.",
+      "36,0 ÷ 600 × 100.",
+      "Cuota de mercado de PL en 2025 = 6,0 %."
+     ]
+    },
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Fórmula o sustitución correcta: 36 ÷ 600 (con o sin × 100)."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: 6 % (o 0,06)."
+     }
+    ],
+    "model": "Cuota de mercado = 36 ÷ 600 × 100 = 6 %.",
+    "accept": [
+     "Otorgue [2] por la respuesta correcta aunque no muestre el procedimiento.",
+     "Acepte 0,06 si queda claro que es un porcentaje."
+    ],
+    "mistakes": [
+     "Dividir 600 entre 36.",
+     "Usar las ventas de 2024.",
+     "Expresar el resultado como 6 sin aclarar que es un porcentaje o dejar 36 ÷ 600 sin resolver."
+    ],
+    "checklist": [
+     "Ventas de PL entre ventas del mercado.",
+     "Año 2025.",
+     "Porcentaje."
+    ]
+   },
+   {
+    "n": 3,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "kind": "open",
+    "text": "Describa dos elementos de la mezcla de marketing de PL (párrafo 5 y Tabla 2). [4]",
+    "paraRef": [
+     5
+    ],
+    "blocks": [
+     "P1-03"
+    ],
+    "markScheme": [
+     {
+      "pts": 2,
+      "desc": "Primer elemento: 1 por identificarlo (producto, precio, plaza o promoción) y 1 por describirlo con datos de PL."
+     },
+     {
+      "pts": 2,
+      "desc": "Segundo elemento: 1 por identificarlo y 1 por describirlo con datos de PL."
+     }
+    ],
+    "model": "En cuanto a plaza, PL distribuye mediante 14 tiendas multimarca, tres tiendas propias y una tienda en línea que aporta el 8 % de las ventas. En cuanto a promoción, auspicia clubes de corredores, trabaja con microinfluencers y asiste a ferias escolares.",
+    "accept": [
+     "Producto: horma ancha, suela de caucho de alto agarre, tres líneas.",
+     "Precio: S/ 289, S/ 199 y S/ 119 según la línea; posicionamiento intermedio entre multinacionales e importaciones.",
+     "Al puntuar, considere 2 + 2.",
+     "No acepte personas, procesos ni evidencia física: el caso no trata esos elementos."
+    ],
+    "mistakes": [
+     "Nombrar las 4P sin datos del caso.",
+     "Explicar o evaluar el elemento, cuando el verbo pide describir.",
+     "Repetir como elementos distintos «tiendas propias» y «tiendas multimarca» (ambos son plaza)."
+    ],
+    "checklist": [
+     "Dos P distintas.",
+     "Cada una con dato de PL."
+    ]
+   },
+   {
+    "n": 4,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 2,
+    "kind": "open",
+    "text": "Explique por qué la cuota de mercado de PL bajó entre 2023 y 2025 a pesar de que sus ventas aumentaron (Tabla 1). [2]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-03"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Explica que el mercado creció más rápido que las ventas de PL (la cuota depende del tamaño del mercado, no solo de las ventas propias)."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica datos de la Tabla 1: el mercado pasó de 440 a 600 (aproximadamente +36 %), mientras las ventas de PL pasaron de 30,8 a 36 (aproximadamente +17 %); la cuota bajó de 7,0 % a 6,0 %."
+     }
+    ],
+    "model": "La cuota depende de las ventas de PL en relación con las del mercado. Entre 2023 y 2025 el mercado creció cerca de un 36 % (de 440 a 600 millones), pero las ventas de PL solo subieron cerca de un 17 % (de 30,8 a 36 millones), por lo que su cuota cayó de 7 % a 6 %.",
+    "accept": [
+     "Acepte un cálculo parcial con cifras de la tabla, siempre que se compare el crecimiento de ambos."
+    ],
+    "mistakes": [
+     "Decir que la cuota bajó porque PL vendió menos (las ventas subieron).",
+     "Dar razones sin usar la Tabla 1."
+    ],
+    "checklist": [
+     "Comparé mercado frente a PL.",
+     "Usé cifras de la tabla."
+    ]
+   },
+   {
+    "n": 5,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Explique una fortaleza y una debilidad de PL identificadas en un análisis FODA (párrafos 5 y 6). [4]",
+    "paraRef": [
+     5,
+     6
+    ],
+    "blocks": [
+     "P1-04"
+    ],
+    "markScheme": [
+     {
+      "pts": 2,
+      "desc": "Fortaleza (interna): 1 por identificarla y 1 por explicar por qué es una ventaja para PL, con evidencia del caso."
+     },
+     {
+      "pts": 2,
+      "desc": "Debilidad (interna): 1 por identificarla y 1 por explicar por qué perjudica a PL, con evidencia del caso."
+     }
+    ],
+    "model": "Una fortaleza es que PL puede fabricar lotes pequeños en tres semanas, lo que le permite responder rápido a las modas del mercado, algo que las multinacionales no logran. Una debilidad es su dependencia de tiendas multimarca, que no controla: allí las zapatillas quedan al fondo junto a productos más baratos, lo que limita la visibilidad y la imagen de la marca.",
+    "accept": [
+     "Fortalezas: horma adaptada al pie peruano, costos laborales competitivos, tres líneas segmentadas.",
+     "Debilidades: marca poco conocida fuera del norte, mallas importadas pagadas en dólares, dependencia de terceros.",
+     "No acepte amenazas o oportunidades (factores externos) como fortaleza o debilidad: por ejemplo, la competencia de importaciones.",
+     "Al puntuar, considere 2 + 2."
+    ],
+    "mistakes": [
+     "Clasificar una amenaza externa (las importaciones) como debilidad.",
+     "Nombrar el elemento sin explicar su efecto.",
+     "No usar datos del caso."
+    ],
+    "checklist": [
+     "Factores internos.",
+     "Una F y una D.",
+     "Cada uno con efecto y evidencia."
+    ]
+   },
+   {
+    "n": 6,
+    "term": "Analizar",
+    "oe": "OE2",
+    "points": 6,
+    "kind": "open",
+    "text": "Analice un efecto positivo y un efecto negativo de la decisión de PL de subcontratar el cosido de la línea Aula (párrafos 8 y 9) para sus partes interesadas. [6]",
+    "paraRef": [
+     8,
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 3,
+      "desc": "Efecto positivo: 1 por identificarlo y la parte interesada beneficiada, 1 por explicar cómo la beneficia y 1 por aplicarlo con evidencia del caso."
+     },
+     {
+      "pts": 3,
+      "desc": "Efecto negativo: 1 por identificarlo y la parte interesada afectada, 1 por explicar el perjuicio y 1 por aplicarlo con evidencia del caso."
+     }
+    ],
+    "model": "Un efecto positivo es que las familias de los colegios (clientes) acceden a una línea escolar de S/ 119: los talleres son esenciales para ofrecer Aula a un precio accesible, y Julián admite que, si los costos aumentaran, tendría que subir el precio y quizá perdería contratos con los colegios. Un efecto negativo recae en los trabajadores de los talleres: tres de ellos no tienen contratos formales y trabajan hasta doce horas diarias, lo que perjudica su bienestar y, si se difunde, dañaría la reputación de PL, que se promociona como marca ecológica y busca competir con las multinacionales.",
+    "accept": [
+     "Acepte otras partes interesadas pertinentes: PL (accionistas) por menor costo, colegios, talleres que reciben ingresos.",
+     "Un efecto positivo para los talleres (ingresos y trabajo en La Esperanza) es válido si se aplica.",
+     "Al puntuar, considere 3 + 3."
+    ],
+    "mistakes": [
+     "Hablar de ventajas y desventajas de PL sin relacionarlas con una parte interesada concreta.",
+     "Dar dos efectos negativos o dos positivos.",
+     "No usar datos del caso (tres talleres, doce horas, S/ 119)."
+    ],
+    "checklist": [
+     "Un efecto positivo y uno negativo.",
+     "Nombré la parte interesada de cada uno.",
+     "Dato del caso en ambos."
+    ]
+   }
+  ],
+  "sectionB": [
+   {
+    "n": 7,
+    "term": "¿En qué medida…?",
+    "oe": "OE3",
+    "points": 10,
+    "text": "¿En qué medida es adecuada la mezcla de marketing actual de PL para recuperar su cuota de mercado en el segmento Ruta? (párrafos 3, 4 y 5; Tablas 1 y 2) [10]",
+    "paraRef": [
+     3,
+     4,
+     5
+    ],
+    "blocks": [
+     "P1-03"
+    ],
+    "keyData": [
+     "Cuota de PL: 7,0 % en 2023, 6,5 % en 2024 y 6,0 % en 2025; el mercado creció de 440 a 600.",
+     "Ruta: S/ 289, 45 % de las ventas de PL, dirigida a corredores de 25 a 40 años.",
+     "Rivales: multinacionales de S/ 350–600 e importaciones de S/ 90–150.",
+     "Plaza: 14 tiendas multimarca (producto al fondo), tres tiendas propias, 8 % en línea.",
+     "Promoción: auspicio de clubes, microinfluencers, ferias escolares; marca poco conocida fuera del norte."
+    ],
+    "bandsNote": "3–4: menciona las 4P con pocos datos. 5–6: analiza algunas P con datos pero sin conclusión equilibrada. 7–8: valora ventajas y límites de varias P para el segmento Ruta con datos de las tablas. 9–10: además emite un juicio sobre la medida en que es adecuada, relaciona las P entre sí y explica limitaciones (por ejemplo, que no se conoce la elasticidad del precio ni la respuesta de los clientes).",
+    "model": {
+     "intro": "La mezcla de marketing es la combinación de producto, precio, plaza y promoción. Para el segmento Ruta (corredores de 25 a 40 años), la pregunta es en qué medida estas cuatro P ayudan a PL a recuperar una cuota que cayó del 7 % al 6 %.",
+     "forArgs": [
+      "Producto: la horma ancha responde a una necesidad concreta del cliente peruano y diferencia a PL de las multinacionales; la capacidad de producir lotes pequeños en tres semanas permite adaptar los diseños.",
+      "Precio: con S/ 289, Ruta queda por debajo de las multinacionales (S/ 350–600) y muy por encima de las importaciones (S/ 90–150), una posición intermedia razonable para corredores aficionados sensibles al precio.",
+      "Promoción: el auspicio a clubes de corredores y los microinfluencers llegan directamente al segmento y cuestan menos que una campaña con deportistas famosos."
+     ],
+     "againstArgs": [
+      "Plaza: la dependencia de tiendas multimarca que ubican las zapatillas al fondo reduce la visibilidad; la tienda en línea solo aporta el 8 %, y la marca es poco conocida fuera del norte, donde hay más corredores potenciales.",
+      "Promoción: los recursos son pequeños frente a la publicidad de las multinacionales, y el posicionamiento intermedio puede percibirse como falta de identidad.",
+      "El mercado creció un 36 % mientras PL creció un 17 %, lo que sugiere que la mezcla actual no basta para captar el crecimiento."
+     ],
+     "evaluation": "Producto y precio parecen adecuados, pero plaza y promoción son las P más débiles y son precisamente las que limitan la visibilidad y el alcance. Como las cuatro P deben ser coherentes, una buena horma a un precio atractivo pierde fuerza si el cliente no la encuentra ni conoce la marca.",
+     "conclusion": "La mezcla es parcialmente adecuada: sirve para defender a su cliente actual, pero no es suficiente para recuperar cuota. PL debería reforzar la plaza (más tiendas propias o canal en línea) y la promoción dirigida a corredores fuera del norte.",
+     "limitations": "El caso no indica cuántos corredores hay en el mercado ni cuánto gastan las multinacionales; además, los datos de cuota corresponden a toda la empresa, no solo a la línea Ruta, de modo que el análisis es aproximado."
+    },
+    "checklist": [
+     "Usé las 4P como herramienta.",
+     "Datos de las Tablas 1 y 2.",
+     "Aspectos favorables y desfavorables.",
+     "Relacioné las P entre sí.",
+     "Respondí «en qué medida».",
+     "Límites del análisis."
+    ],
+    "mistakes": [
+     "Describir las 4P sin valorarlas.",
+     "Evaluar la mezcla para todos los segmentos y no para Ruta.",
+     "Ignorar la caída de la cuota.",
+     "Concluir «sí» o «no» sin matices."
+    ]
+   },
+   {
+    "n": 8,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Utilizando la matriz de Ansoff, recomiende si PL debería exportar las líneas Ruta y Cancha a Ecuador o lanzar la línea Cumbre (párrafos 6 y 7). [10]",
+    "paraRef": [
+     6,
+     7
+    ],
+    "blocks": [
+     "P1-04"
+    ],
+    "keyData": [
+     "Exportar: productos actuales a un mercado nuevo (desarrollo de mercados); Andes Sport compraría 20 000 pares al año; certificaciones y logística del 9 % del precio.",
+     "Cumbre: producto nuevo para un mercado en el que PL ya vende (desarrollo de productos); inversión de S/ 1 200 000; precio de S/ 420.",
+     "Esteban (20 % de las acciones) prefiere exportar; Daniela prefiere Cumbre.",
+     "Tipo de cambio: mallas importadas pagadas en dólares.",
+     "Capacidad: 180 000 pares al año con 240 empleados."
+    ],
+    "bandsNote": "3–4: nombra las dos opciones con pocos datos. 5–6: las ubica en Ansoff pero apoya solo una. 7–8: compara ambas con datos y recomienda con alguna justificación. 9–10: además equilibra riesgos y beneficios de las dos, justifica la elección frente a la otra y explica limitaciones (por ejemplo, no se conoce la demanda de trail running ni la rentabilidad de la exportación).",
+    "model": {
+     "intro": "La matriz de Ansoff clasifica las estrategias según producto y mercado. Exportar Ruta y Cancha a Ecuador es desarrollo de mercados (producto existente, mercado nuevo); lanzar Cumbre es desarrollo de productos (producto nuevo, mercado actual). Ambas tienen más riesgo que la penetración de mercado.",
+     "forArgs": [
+      "Exportar: el compromiso de Andes Sport de comprar 20 000 pares al año equivale a cerca del 11 % de la producción actual de 180 000 pares y evita desarrollar un producto desconocido; PL ya domina sus procesos de fabricación; además diversifica el riesgo geográfico y reduce la dependencia de las tiendas peruanas.",
+      "Cumbre: el precio de S/ 420 es superior al de Ruta (S/ 289) y sugiere un margen mayor; PL conoce a los deportistas del segmento y puede aprovechar sus clubes y su capacidad de fabricar lotes pequeños en tres semanas."
+     ],
+     "againstArgs": [
+      "Exportar: exige certificaciones, un costo logístico del 9 % del precio y una marca desconocida en Ecuador, y PL pagaría insumos en dólares, por lo que las variaciones del tipo de cambio podrían eliminar el margen.",
+      "Cumbre: la inversión de S/ 1 200 000 es alta para una empresa con S/ 36 millones de ventas, el producto aún no existe, y el segmento de trail puede ser pequeño; además no ayuda a resolver el problema de plaza y de visibilidad en tiendas multimarca."
+     ],
+     "evaluation": "El riesgo de Cumbre es mayor porque combina producto nuevo y el costo fijo de la inversión, mientras que exportar permite probar la demanda con un compromiso mínimo de compra. En cambio, Cumbre refuerza la identidad de la marca y exige menos cambios legales. Dado que PL ya pierde cuota por falta de visibilidad, expandirse a un mercado nuevo sin fortalecer su plaza puede dispersar recursos.",
+     "conclusion": "Recomiendo exportar a Ecuador, porque el pedido mínimo reduce la incertidumbre y exige una inversión menor que Cumbre, siempre que PL cubra el tipo de cambio y los costos logísticos; Cumbre podría retomarse más adelante con más recursos.",
+     "limitations": "El caso no entrega el margen de la exportación ni la demanda esperada de Cumbre, ni el tamaño de la capacidad ociosa de la fábrica, por lo que la recomendación se basa en información incompleta."
+    },
+    "checklist": [
+     "Ubiqué cada opción en la matriz de Ansoff.",
+     "Ventajas y riesgos de ambas.",
+     "Usé datos (20 000 pares, 9 %, S/ 1 200 000).",
+     "Recomendé con justificación.",
+     "Mencioné límites del caso."
+    ],
+    "mistakes": [
+     "Clasificar mal las opciones (por ejemplo, llamar penetración a la exportación).",
+     "Describir la matriz sin aplicarla.",
+     "Recomendar sin comparar con la otra opción.",
+     "No usar datos del caso."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P1-S3",
+  "title": "Quipu Aprende: talento que se va, caja que se agota y datos de menores",
+  "version": "1.0",
+  "company": "Quipu Aprende S.A.S.",
+  "industry": "Software educativo (Bogotá, Colombia)",
+  "blocks": [
+   "P1-02",
+   "P1-01",
+   "P1-06"
+  ],
+  "prePublished": {
+   "topics": [
+    "El mercado de tecnología educativa (edtech) en América Latina: suscripciones de colegios y aprendizaje adaptativo.",
+    "Liderazgo y motivación del talento técnico en una startup: desarrolladores de software, salarios y contratos.",
+    "Rotación de personal: cómo se mide y cuánto cuesta reemplazar a un empleado.",
+    "Flujo de caja en empresas con ingresos estacionales (cobros concentrados en el inicio del año escolar).",
+    "Financiación de startups: venta de acciones a inversionistas frente a líneas de crédito.",
+    "Ética y protección de datos de estudiantes menores de edad; partes interesadas de una plataforma educativa."
+   ],
+   "terms": [
+    {
+     "t": "Liderazgo autocrático",
+     "d": "Estilo en el que el líder toma las decisiones sin consultar al equipo y comunica lo que se debe hacer."
+    },
+    {
+     "t": "Liderazgo laissez-faire",
+     "d": "Estilo en el que el líder deja gran libertad al equipo y interviene poco en cómo se hace el trabajo."
+    },
+    {
+     "t": "Rotación de personal",
+     "d": "Porcentaje de empleados que salen de la empresa en un período, en relación con la plantilla promedio."
+    },
+    {
+     "t": "Factores de higiene (Herzberg)",
+     "d": "Condiciones como salario, seguridad laboral o condiciones de trabajo que evitan la insatisfacción pero no motivan por sí solas."
+    },
+    {
+     "t": "Motivadores (Herzberg)",
+     "d": "Factores como logro, reconocimiento, responsabilidad y desarrollo que producen satisfacción y motivación."
+    },
+    {
+     "t": "Flujo de caja",
+     "d": "Diferencia entre las entradas y las salidas de efectivo de un período."
+    },
+    {
+     "t": "Parte interesada (stakeholder)",
+     "d": "Persona o grupo que afecta a la empresa o es afectado por sus decisiones."
+    }
+   ],
+   "opening": [
+    "Quipu Aprende S.A.S. (Quipu) nació en 2020 en Bogotá, cuando Camila Restrepo, exprofesora de matemáticas, y Andrés Salgado, ingeniero de software, crearon una plataforma de ejercicios que se adapta al ritmo de cada estudiante. Su producto, Quipu Mate, se vende a colegios mediante una suscripción anual de US$ 6 por estudiante. Hoy la empresa trabaja con 240 colegios de Colombia, Ecuador y Perú, atiende a unos 160 000 estudiantes y tiene 48 empleados. Los fundadores aportaron ahorros propios y un premio de innovación educativa, y aspiran a que Quipu Mate sea la herramienta de matemáticas más usada de la región.",
+    "Camila, directora ejecutiva, es la cara pública de la empresa. Decide los precios, el calendario de lanzamientos e incluso detalles del diseño, y comunica sus decisiones por correo, sin consultar al equipo: «En una startup no hay tiempo para votar», suele decir. Andrés, director de tecnología, es lo contrario: da pocas indicaciones a los desarrolladores y les deja organizar el trabajo por su cuenta. Entre ambos, el personal oscila entre recibir órdenes y no recibir orientación. Ninguno de los dos tiene formación en gestión de personas, y ambos admiten que el crecimiento los sorprendió."
+   ]
+  },
+  "case": [
+   "Quipu Aprende S.A.S. (Quipu) nació en 2020 en Bogotá, cuando Camila Restrepo, exprofesora de matemáticas, y Andrés Salgado, ingeniero de software, crearon una plataforma de ejercicios que se adapta al ritmo de cada estudiante. Su producto, Quipu Mate, se vende a colegios mediante una suscripción anual de US$ 6 por estudiante. Hoy la empresa trabaja con 240 colegios de Colombia, Ecuador y Perú, atiende a unos 160 000 estudiantes y tiene 48 empleados. Los fundadores aportaron ahorros propios y un premio de innovación educativa, y aspiran a que Quipu Mate sea la herramienta de matemáticas más usada de la región.",
+   "Camila, directora ejecutiva, es la cara pública de la empresa. Decide los precios, el calendario de lanzamientos e incluso detalles del diseño, y comunica sus decisiones por correo, sin consultar al equipo: «En una startup no hay tiempo para votar», suele decir. Andrés, director de tecnología, es lo contrario: da pocas indicaciones a los desarrolladores y les deja organizar el trabajo por su cuenta. Entre ambos, el personal oscila entre recibir órdenes y no recibir orientación. Ninguno de los dos tiene formación en gestión de personas, y ambos admiten que el crecimiento los sorprendió.",
+   "El equipo comercial es la historia de éxito de Quipu. Los doce vendedores cobran un sueldo bajo y una comisión del 3 % del valor de cada contrato firmado, y en 2025 duplicaron los colegios cliente. Camila está convencida de que el dinero es lo que más motiva: «Quien vende más, gana más». Pero Fernanda Ibarra, la vendedora más antigua, admite que el equipo se siente solo, porque después de firmar el contrato nadie le ayuda a resolver los problemas técnicos de los colegios.",
+   "Los problemas más graves están entre los veinte desarrolladores. Reciben un sueldo fijo que es un 20 % inferior al de una empresa rival, y casi todos tienen contratos temporales de seis meses renovables, algo que Camila defiende para controlar los costos. Gran parte del trabajo consiste en corregir errores de lecciones antiguas; los desarrolladores no participan en decisiones sobre el producto y en los lanzamientos suelen trabajar más de 50 horas por semana. «Nadie me dice si lo hago bien o mal», comentó uno de ellos en una encuesta interna anónima.",
+   "Como resultado, muchos se marchan. En 2025 la rotación fue alta (Tabla 1) y cada reemplazo de un desarrollador cuesta cerca de US$ 4 000 en selección y capacitación, además de retrasos en el producto. Valeria Ortiz, jefa de recursos humanos, propone contratos indefinidos para los desarrolladores, un plan de carrera con tareas de mayor responsabilidad, reconocimiento mensual de logros y reuniones donde participen en decisiones del producto. El plan costaría US$ 90 000 al año. Camila lo rechaza: «Somos una startup, no un banco». Andrés lo apoya a medias.",
+   "La caja es el segundo problema. Los colegios pagan casi todo el año escolar entre enero y marzo, pero Quipu paga sueldos y servidores en nube durante todo el año. La Tabla 2 muestra el pronóstico de 2026: el saldo de caja sería negativo desde el segundo trimestre. Si no consigue dinero, Quipu tendría que retrasar sueldos y proveedores, y la empresa corre el riesgo de quedarse sin liquidez justo cuando lanzará nuevos cursos.",
+   "Quipu recibió dos ofertas. Fondo Semilla Andina aportaría US$ 500 000 a cambio del 25 % de las acciones y de un asiento en la junta directiva. Banco Fomento Educativo ofrece una línea de crédito de US$ 300 000 a tres años, con un interés del 14 % anual, que exige pagos mensuales desde el primer mes. Camila y Andrés tienen hoy, entre ambos, el 100 % de las acciones y temen que un inversionista pida resultados rápidos que afecten a la calidad pedagógica.",
+   "Una oferta distinta podría aliviar la presión. Editorial Meridiana pagaría US$ 80 000 al año por recibir datos anonimizados y agregados sobre los errores más frecuentes de los estudiantes, para diseñar mejor sus libros de texto. Camila lo ve como un ingreso casi sin costo que podría financiar el plan de Valeria. Andrés, en cambio, duda: la plataforma recoge información de 160 000 menores, y varios docentes y padres de familia han preguntado cómo se usan esos datos y si los colegios autorizaron compartirlos.",
+   "Además de los trabajadores y de los inversionistas, hay otros grupos en juego: los colegios, que pagan la suscripción y responden ante las familias; los docentes, que usan la plataforma y reciben reportes; y los padres, que no eligen el software pero cuyos hijos lo utilizan. Un profesor de Cali amenazó con retirar a su colegio si los datos se venden sin consulta. Para Camila, este riesgo es pequeño; para Andrés, podría costarle la confianza que sostiene el negocio.",
+   "La junta directiva se reunirá el próximo mes. Camila quiere decidir rápido, sin consultar demasiado: «Cada semana de indecisión nos cuesta». Andrés pide hablar primero con los equipos. Valeria avisó que, si no hay cambios antes del inicio del próximo año escolar, podría marcharse más gente justo cuando se lancen los nuevos cursos. Todos saben que la decisión marcará el rumbo de la empresa durante los próximos años."
+  ],
+  "exhibits": [
+   {
+    "id": "T1",
+    "title": "Tabla 1. Personal de Quipu en 2025, por departamento",
+    "head": [
+     "Departamento",
+     "Plantilla promedio",
+     "Empleados que salieron en el año"
+    ],
+    "rows": [
+     [
+      "Desarrollo",
+      "20",
+      "9"
+     ],
+     [
+      "Ventas",
+      "12",
+      "3"
+     ],
+     [
+      "Soporte",
+      "10",
+      "2"
+     ],
+     [
+      "Administración",
+      "6",
+      "0"
+     ],
+     [
+      "Total",
+      "48",
+      "14"
+     ]
+    ],
+    "note": "Rotación de personal = empleados que salieron ÷ plantilla promedio × 100."
+   },
+   {
+    "id": "T2",
+    "title": "Tabla 2. Pronóstico de flujo de caja de Quipu en 2026 (miles de US$)",
+    "head": [
+     "Concepto",
+     "Trim. 1",
+     "Trim. 2",
+     "Trim. 3",
+     "Trim. 4"
+    ],
+    "rows": [
+     [
+      "Saldo inicial",
+      "120",
+      "190",
+      "−40",
+      "−295"
+     ],
+     [
+      "Entradas de efectivo",
+      "410",
+      "120",
+      "100",
+      "390"
+     ],
+     [
+      "Salidas de efectivo",
+      "340",
+      "350",
+      "355",
+      "360"
+     ],
+     [
+      "Flujo de caja neto",
+      "70",
+      "−230",
+      "−255",
+      "30"
+     ],
+     [
+      "Saldo final",
+      "190",
+      "−40",
+      "−295",
+      "−265"
+     ]
+    ],
+    "note": "Los cobros de los colegios se concentran en el primer trimestre; los sueldos y servicios se pagan durante todo el año."
+   }
+  ],
+  "sectionA": [
+   {
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Defina el término liderazgo autocrático (párrafo 2). [2]",
+    "paraRef": [
+     2
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: indica que el líder tiene mucho control o da órdenes, sin precisar que no consulta."
+     },
+     {
+      "pts": 1,
+      "desc": "Comprensión completa: entiende que el líder toma las decisiones sin consultar ni involucrar al equipo, y que la comunicación es principalmente de arriba hacia abajo."
+     }
+    ],
+    "model": "El liderazgo autocrático es el estilo en el que el líder toma las decisiones por sí solo, sin consultar al equipo, y comunica lo que hay que hacer de arriba hacia abajo.",
+    "accept": [
+     "No se espera que la redacción coincida con el modelo.",
+     "Acepte que se mencionen características como control estricto, supervisión cercana o poca delegación."
+    ],
+    "mistakes": [
+     "Confundirlo con el liderazgo democrático o con el laissez-faire.",
+     "Definirlo solo como «ser un jefe duro»."
+    ],
+    "checklist": [
+     "Dije que no consulta al equipo.",
+     "Dije que el líder decide."
+    ]
+   },
+   {
+    "n": 2,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "kind": "calc",
+    "text": "Calcule la tasa de rotación de personal del departamento de Desarrollo en 2025 (Tabla 1). Muestre su procedimiento. [2]",
+    "paraRef": [
+     5
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "calc": {
+     "answer": 45,
+     "tolerance": 0.05,
+     "unit": "%",
+     "steps": [
+      "Rotación de personal = empleados que salieron ÷ plantilla promedio × 100.",
+      "9 ÷ 20 × 100.",
+      "Rotación de Desarrollo = 45 %."
+     ]
+    },
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Fórmula o sustitución correcta: 9 ÷ 20 (con o sin × 100)."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: 45 %."
+     }
+    ],
+    "model": "Rotación de Desarrollo = 9 ÷ 20 × 100 = 45 %.",
+    "accept": [
+     "Otorgue [2] por la respuesta correcta aunque no muestre el procedimiento.",
+     "No otorgue puntos por usar los totales de la empresa (14 ÷ 48 = 29,2 %), salvo [1] si el método es correcto."
+    ],
+    "mistakes": [
+     "Usar el total de la empresa en lugar de Desarrollo.",
+     "Dividir 20 entre 9.",
+     "Dar 0,45 sin expresar el porcentaje."
+    ],
+    "checklist": [
+     "Salidas entre plantilla promedio.",
+     "Departamento de Desarrollo.",
+     "Porcentaje."
+    ]
+   },
+   {
+    "n": 3,
+    "term": "Indicar",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Indique dos factores de higiene (Herzberg) que afectan a los desarrolladores de Quipu (párrafo 4). [2]",
+    "paraRef": [
+     4
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Primer factor de higiene pertinente indicado."
+     },
+     {
+      "pts": 1,
+      "desc": "Segundo factor de higiene pertinente indicado."
+     }
+    ],
+    "model": "Un factor de higiene es el salario: los desarrolladores reciben un 20 % menos que en una empresa rival. Otro es la seguridad laboral, porque casi todos tienen contratos temporales de seis meses.",
+    "accept": [
+     "Acepte también las condiciones de trabajo (más de 50 horas semanales en lanzamientos) y la supervisión o las políticas de la empresa.",
+     "Otorgue [1] por cada factor; no se exige explicación."
+    ],
+    "mistakes": [
+     "Indicar motivadores como el reconocimiento o la responsabilidad, que no son factores de higiene.",
+     "Mencionar factores que el párrafo 4 no recoge."
+    ],
+    "checklist": [
+     "Dos factores de higiene.",
+     "Del párrafo 4."
+    ]
+   },
+   {
+    "n": 4,
+    "term": "Identificar",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Identifique dos partes interesadas externas de Quipu que podrían verse afectadas por la venta de datos a Editorial Meridiana (párrafos 8 y 9). [2]",
+    "paraRef": [
+     8,
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Primera parte interesada externa identificada."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda parte interesada externa identificada."
+     }
+    ],
+    "model": "Dos partes interesadas externas son los padres de familia y los colegios clientes (o los docentes).",
+    "accept": [
+     "Acepte estudiantes, docentes, colegios, padres, Editorial Meridiana y reguladores.",
+     "No acepte empleados, Camila ni Andrés (partes internas)."
+    ],
+    "mistakes": [
+     "Incluir a los empleados o a los directivos de Quipu.",
+     "Nombrar dos veces el mismo grupo (por ejemplo, «colegios» y «escuelas»)."
+    ],
+    "checklist": [
+     "Las dos son externas.",
+     "Aparecen en el caso."
+    ]
+   },
+   {
+    "n": 5,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 2,
+    "kind": "open",
+    "text": "Explique una razón por la que la comisión del 3 % motivó al equipo de ventas, según Taylor (párrafo 3). [2]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Explica que, según Taylor, el dinero (el pago ligado al rendimiento) es el principal motivador del trabajador."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica al caso: los vendedores ganan más cuanto más contratos firman, por lo que duplicaron los colegios cliente en 2025."
+     }
+    ],
+    "model": "Para Taylor, los trabajadores se motivan sobre todo por el dinero. En Quipu, la comisión del 3 % de cada contrato hace que los vendedores ganen más cuanto más venden, lo que explica que en 2025 duplicaran los colegios cliente.",
+    "accept": [
+     "Acepte referencias a la «motivación económica» o al «pago por rendimiento» como parte de la teoría."
+    ],
+    "mistakes": [
+     "Hablar de Maslow o Herzberg en lugar de Taylor.",
+     "Describir la comisión sin explicar la teoría."
+    ],
+    "checklist": [
+     "Nombré la idea central de Taylor.",
+     "La conecté con la comisión."
+    ]
+   },
+   {
+    "n": 6,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Explique dos razones por las que Quipu podría tener problemas de flujo de caja en 2026 (párrafo 6, Tabla 2). [4]",
+    "paraRef": [
+     6
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "markScheme": [
+     {
+      "pts": 2,
+      "desc": "Primera razón: 1 por identificar una razón pertinente y 1 por explicarla con datos del caso."
+     },
+     {
+      "pts": 2,
+      "desc": "Segunda razón: 1 por identificar una razón pertinente y 1 por explicarla con datos del caso."
+     }
+    ],
+    "model": "Una razón es la estacionalidad de los cobros: los colegios pagan sobre todo entre enero y marzo, y las entradas bajan a US$ 120 000 y 100 000 en los trimestres 2 y 3. Otra es que las salidas son constantes (entre US$ 340 000 y 360 000 por trimestre), porque los sueldos y los servicios en la nube se pagan todo el año, lo que deja un saldo de −US$ 295 000 al final del tercer trimestre.",
+    "accept": [
+     "Acepte toda otra razón pertinente: pago de sueldos fijos, posible aumento de costos por el plan de RR. HH., lanzamiento de nuevos cursos.",
+     "Al puntuar, considere 2 + 2."
+    ],
+    "mistakes": [
+     "Confundir flujo de caja con beneficios.",
+     "Decir que Quipu «tiene pocas ventas» (el problema es el momento de los cobros).",
+     "No usar las cifras de la Tabla 2."
+    ],
+    "checklist": [
+     "Dos razones distintas.",
+     "Cifras de la Tabla 2."
+    ]
+   },
+   {
+    "n": 7,
+    "term": "Analizar",
+    "oe": "OE2",
+    "points": 6,
+    "kind": "open",
+    "text": "Analice un posible beneficio y un posible riesgo para Quipu de vender datos anonimizados a Editorial Meridiana (párrafos 8 y 9). [6]",
+    "paraRef": [
+     8,
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 3,
+      "desc": "Beneficio: 1 por identificarlo, 1 por explicar cómo ayuda a Quipu y 1 por aplicarlo con evidencia del caso."
+     },
+     {
+      "pts": 3,
+      "desc": "Riesgo: 1 por identificarlo, 1 por explicar cómo perjudica a Quipu o a una parte interesada y 1 por aplicarlo con evidencia del caso."
+     }
+    ],
+    "model": "Un beneficio es un ingreso adicional de US$ 80 000 al año con casi ningún costo, que ayudaría a cubrir el déficit de caja de 2026 o a financiar el plan de Valeria de US$ 90 000 para retener a los desarrolladores. Un riesgo es la pérdida de confianza de los colegios y las familias: la plataforma contiene datos de 160 000 menores y un docente de Cali amenazó con retirar a su colegio si se venden sin consulta, lo que reduciría las suscripciones, que son la principal fuente de ingresos.",
+    "accept": [
+     "Acepte como beneficio la posibilidad de mejorar los libros y, por tanto, el aprendizaje, si se aplica con evidencia.",
+     "Acepte como riesgo el incumplimiento de la ley de protección de datos o el daño reputacional.",
+     "Al puntuar, considere 3 + 3."
+    ],
+    "mistakes": [
+     "Dar dos beneficios o dos riesgos.",
+     "Hablar de ética en general sin referirse a los datos de menores.",
+     "Decir que la venta es ilegal; el caso no lo afirma."
+    ],
+    "checklist": [
+     "Un beneficio y un riesgo.",
+     "Dato del caso en cada uno."
+    ]
+   }
+  ],
+  "sectionB": [
+   {
+    "n": 8,
+    "term": "Discutir",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Discuta si la propuesta de Valeria (párrafo 5) es la mejor forma de reducir la rotación de los desarrolladores de Quipu (párrafos 2, 4 y 5; Tabla 1). [10]",
+    "paraRef": [
+     2,
+     4,
+     5
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "keyData": [
+     "Rotación de Desarrollo: 9 de 20 (45 %); total 14 de 48 (29,2 %).",
+     "Salario 20 % inferior al de la empresa rival; contratos de seis meses; más de 50 horas en lanzamientos; tareas repetitivas; falta de reconocimiento.",
+     "Plan de Valeria: contratos indefinidos, plan de carrera, reconocimiento, participación; cuesta US$ 90 000 al año.",
+     "Cada reemplazo cuesta cerca de US$ 4 000 (nueve salidas son aproximadamente US$ 36 000) más retrasos.",
+     "Camila es autocrática; Andrés, laissez-faire; el saldo de caja de 2026 es negativo."
+    ],
+    "bandsNote": "3–4: describe el plan y la rotación con poco uso del caso. 5–6: aplica Herzberg o Maslow con algunos datos pero sin equilibrio. 7–8: valora ventajas y costos del plan, con cifras y teorías. 9–10: además considera alternativas (salario, estilo de liderazgo), emite un juicio justificado y explica limitaciones (por ejemplo, que no se sabe por qué se fue cada empleado).",
+    "model": {
+     "intro": "La rotación es el porcentaje de empleados que salen de la empresa; en Desarrollo es del 45 %. Se discutirá si el plan de Valeria es la mejor forma de reducirla, considerando la motivación (Herzberg y Maslow) y el estilo de liderazgo.",
+     "forArgs": [
+      "Según Herzberg, el plan ataca factores de higiene (contratos indefinidos que dan seguridad) y motivadores (reconocimiento, responsabilidad y plan de carrera), que hoy están ausentes: los desarrolladores dicen que «nadie» les dice si lo hacen bien.",
+      "Según Maslow, los contratos de seis meses frustran la necesidad de seguridad y la falta de participación afecta la necesidad de pertenencia y reconocimiento; satisfacerlas puede aumentar el compromiso.",
+      "Reducir la rotación evita costos: nueve salidas son cerca de US$ 36 000 en selección y capacitación, además de retrasos del producto y pérdida de conocimiento."
+     ],
+     "againstArgs": [
+      "El plan cuesta US$ 90 000 al año, bastante más que los US$ 36 000 de reemplazos, y la caja de 2026 es negativa desde el segundo trimestre, por lo que podría agravar la situación financiera.",
+      "El plan no corrige el salario, que es un 20 % menor que el de la empresa rival; si el factor decisivo es la paga, los desarrolladores podrían seguir yéndose.",
+      "Sin cambiar el estilo de liderazgo, autocrático en Camila y laissez-faire en Andrés, la participación prometida podría ser simbólica, y Camila ya rechazó el plan."
+     ],
+     "evaluation": "El plan trata varias causas reales (seguridad, reconocimiento, desarrollo), pero no es suficiente por sí solo ni gratuito. Conviene aplicarlo por etapas: primero los contratos indefinidos y el reconocimiento, que son baratos; luego revisar el salario, y que Camila adopte un estilo más democrático al menos en las decisiones del producto.",
+     "conclusion": "El plan de Valeria es una buena base, pero no es la única ni necesariamente la mejor forma: debería combinarse con un ajuste salarial y un liderazgo más participativo, financiado gradualmente según el flujo de caja.",
+     "limitations": "El caso no explica por qué se fue cada desarrollador (la encuesta es anónima y parcial), ni cuánto costarían los retrasos, ni si los US$ 90 000 se pagarían todos desde el primer año; por eso la evaluación es aproximada."
+    },
+    "checklist": [
+     "Usé Herzberg o Maslow correctamente.",
+     "Cifras (45 %, 90 000, 4 000, 20 %).",
+     "Dos lados.",
+     "Relacioné con liderazgo.",
+     "Conclusión justificada.",
+     "Limitaciones."
+    ],
+    "mistakes": [
+     "Describir las teorías sin aplicarlas.",
+     "Pensar que más dinero resuelve todo (o que no importa).",
+     "Ignorar el costo del plan en relación con la caja.",
+     "No mencionar el estilo de liderazgo."
+    ]
+   },
+   {
+    "n": 9,
+    "term": "Justificar",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Justifique qué fuente de financiación debería elegir Quipu para enfrentar el déficit de caja de 2026 (párrafos 6 y 7; Tabla 2). [10]",
+    "paraRef": [
+     6,
+     7
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "keyData": [
+     "Saldo final negativo: −US$ 40 000, −295 000 y −265 000 en los trimestres 2, 3 y 4.",
+     "Fondo Semilla Andina: US$ 500 000 por el 25 % de las acciones y un asiento en la junta.",
+     "Banco Fomento Educativo: línea de US$ 300 000 a tres años, 14 % anual, pagos mensuales desde el primer mes.",
+     "Camila y Andrés tienen el 100 % de las acciones.",
+     "Cobros concentrados en el trimestre 1."
+    ],
+    "bandsNote": "3–4: nombra las opciones sin datos. 5–6: elige una fuente con algún dato, sin examinar los inconvenientes. 7–8: justifica con cifras y compara con la otra opción. 9–10: además equilibra argumentos a favor y en contra de la fuente elegida, considera el plazo y el control, y señala limitaciones (por ejemplo, la incertidumbre sobre las ventas).",
+    "model": {
+     "intro": "El déficit proviene del desfase estacional entre cobros y pagos. Las dos opciones son externas: vender acciones (capital propio) o endeudarse (préstamo). Se justificará la elección con base en liquidez, costo y control.",
+     "forArgs": [
+      "Inversionista (US$ 500 000): cubre por completo el saldo más negativo (−US$ 295 000) con margen de US$ 205 000 para el plan de personal y los nuevos cursos, y no exige pagos mensuales cuando la caja es negativa; el aporte no se devuelve.",
+      "Crédito (US$ 300 000): mantiene el 100 % de la propiedad en manos de Camila y Andrés; el interés (cerca de US$ 42 000 el primer año) es un costo conocido y alcanza a cubrir el déficit máximo de US$ 295 000 por un margen muy estrecho (US$ 5 000)."
+     ],
+     "againstArgs": [
+      "Inversionista: se cede el 25 % de la empresa y un asiento en la junta; un inversionista que pida resultados rápidos puede chocar con la calidad pedagógica, y Camila no desea consultar decisiones.",
+      "Crédito: los pagos mensuales empiezan de inmediato, cuando las entradas de los trimestres 2 y 3 son de solo US$ 100 000 a 120 000, de modo que el banco aumentaría la presión de liquidez; la cantidad es apenas suficiente y no cubre otros gastos."
+     ],
+     "evaluation": "El problema es un desfase de liquidez, por lo que lo importante es no añadir pagos fijos en los trimestres de poca entrada. Por eso la venta de acciones se adapta mejor al problema, aunque cueste el 25 % de la propiedad, mientras que el crédito, más barato en términos de control, agravaría los pagos justo cuando el saldo es negativo.",
+     "conclusion": "Quipu debería aceptar la inversión de Fondo Semilla Andina, negociando que el inversionista no intervenga en las decisiones pedagógicas; el crédito sería mejor solo si el banco aceptara un período de gracia.",
+     "limitations": "El pronóstico depende de que los colegios renueven; no se sabe cuánto valdría la empresa para fijar si el 25 % es un buen precio, ni si el banco negociaría condiciones, por lo que la conclusión puede cambiar."
+    },
+    "checklist": [
+     "Distinguí capital propio y deuda.",
+     "Usé el saldo negativo de la Tabla 2.",
+     "Cifras de ambas ofertas.",
+     "Pesé liquidez, costo y control.",
+     "Justifiqué una elección.",
+     "Limitaciones."
+    ],
+    "mistakes": [
+     "Elegir una opción sin comparar con la otra.",
+     "No relacionar la oferta con el saldo de la Tabla 2.",
+     "Olvidar que las cuotas del préstamo empiezan en el primer mes.",
+     "Proponer una fuente que no está en el caso sin justificarla."
+    ]
+   }
+  ]
+ }
+]

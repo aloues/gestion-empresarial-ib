@@ -1,0 +1,976 @@
+[
+ {
+  "id": "P1-S4",
+  "title": "Kallpa Bienestar: crecer sin traicionar la visión",
+  "version": "1.0",
+  "company": "Kallpa Bienestar S.A.",
+  "industry": "Gimnasios y servicios de bienestar (Perú)",
+  "blocks": [
+   "P1-06",
+   "P1-02",
+   "P1-04"
+  ],
+  "refs": [
+   "Unidad 1, pp. 42, 45–46, 50–53, 58–66",
+   "Unidad 2, pp. 25–33, 35–38, 41–42",
+   "Herramientas, p. 3"
+  ],
+  "prePublished": {
+   "topics": [
+    "Tendencias del mercado del bienestar y del fitness: gimnasios, aplicaciones de entrenamiento y entrenamiento en casa",
+    "Responsabilidad social y ética en empresas de servicios de salud y bienestar",
+    "Regulación municipal del ruido y de la publicidad de productos para deportistas",
+    "Rotación del personal y estilos de liderazgo en empresas de servicios en crecimiento",
+    "Conflictos entre accionistas, empleados, clientes y vecinos al abrir o cerrar un local"
+   ],
+   "terms": [
+    {
+     "t": "Responsabilidad social empresarial (RSE)",
+     "d": "Compromiso de una empresa de actuar de forma ética y de contribuir a la sociedad y al medio ambiente, más allá de lo que exige la ley."
+    },
+    {
+     "t": "Parte interesada (stakeholder)",
+     "d": "Persona o grupo que afecta a una empresa o es afectado por sus decisiones, como empleados, clientes, accionistas, vecinos o proveedores."
+    },
+    {
+     "t": "Conflicto de intereses",
+     "d": "Situación en la que lo que conviene a una parte interesada perjudica a otra."
+    },
+    {
+     "t": "Liderazgo autocrático",
+     "d": "Estilo en el que el líder decide casi todo y consulta poco a sus empleados."
+    },
+    {
+     "t": "Liderazgo democrático",
+     "d": "Estilo en el que el líder consulta a los empleados y los hace participar en las decisiones."
+    },
+    {
+     "t": "Rotación del personal",
+     "d": "Porcentaje de empleados que dejan la empresa en un período, en relación con la plantilla promedio."
+    },
+    {
+     "t": "STEEPLE",
+     "d": "Herramienta para analizar factores sociales, tecnológicos, económicos, ecológicos, políticos, legales y éticos del entorno externo."
+    }
+   ],
+   "opening": [
+    "Kallpa Bienestar S.A. es una cadena peruana de gimnasios y centros de bienestar. Renata Quispe, entrenadora física, la fundó en 2014 en un local alquilado de Arequipa, con ocho máquinas usadas y un préstamo familiar. Hoy Kallpa tiene nueve sedes en Arequipa, Lima y Trujillo, 14 000 socios que pagan una mensualidad fija promedio de S/ 120 y 60 instructores. La propuesta combina sala de pesas, clases grupales y asesoría básica de nutrición. Renata posee el 70 % de las acciones; su hermano Elías, que trabaja en finanzas, y dos inversionistas amigos se reparten el resto.",
+    "Desde el inicio, Kallpa se presenta como «el gimnasio con conciencia». Su visión es «llevar el bienestar a cada familia peruana sin dejar a nadie atrás». Para Renata, eso implica una responsabilidad social empresarial (RSE) concreta: la empresa destina el 2 % de su utilidad anual a un comedor infantil de Arequipa y organiza, cada domingo, clases gratuitas para adultos mayores en cuatro sedes. Los socios valoran estas acciones, pero el rápido crecimiento ha generado tensiones que Renata no esperaba."
+   ]
+  },
+  "case": [
+   "Kallpa Bienestar S.A. es una cadena peruana de gimnasios y centros de bienestar. Renata Quispe, entrenadora física, la fundó en 2014 en un local alquilado de Arequipa, con ocho máquinas usadas y un préstamo familiar. Hoy Kallpa tiene nueve sedes en Arequipa, Lima y Trujillo, 14 000 socios que pagan una mensualidad fija promedio de S/ 120 y 60 instructores. La propuesta combina sala de pesas, clases grupales y asesoría básica de nutrición. Renata posee el 70 % de las acciones; su hermano Elías, que trabaja en finanzas, y dos inversionistas amigos se reparten el resto.",
+   "Desde el inicio, Kallpa se presenta como «el gimnasio con conciencia». Su visión es «llevar el bienestar a cada familia peruana sin dejar a nadie atrás». Para Renata, eso implica una responsabilidad social empresarial (RSE) concreta: la empresa destina el 2 % de su utilidad anual a un comedor infantil de Arequipa y organiza, cada domingo, clases gratuitas para adultos mayores en cuatro sedes. Los socios valoran estas acciones, pero el rápido crecimiento ha generado tensiones que Renata no esperaba.",
+   "Renata es admirada por su energía, pero también es conocida por decidirlo todo. Fija los horarios de las clases, las tarifas de cada sede y hasta la lista de música. Los gerentes de sede deben pedirle autorización para cualquier gasto superior a S/ 500. En las reuniones mensuales ella expone sus instrucciones y casi nunca pregunta opiniones. «Aquí se hace lo que Renata dice», comentó con resignación un gerente de sede. Renata sostiene que esta forma de dirigir protege la calidad y la coherencia de la marca.",
+   "Los instructores reciben un sueldo base de S/ 1 400 más un bono por cada clase con el aforo lleno. Muchos son jóvenes que valoran aprender y ser tomados en cuenta, pero Kallpa solo ofrece una capacitación de dos días al año. En los últimos tres años, varios de los instructores más populares renunciaron para trabajar en FitCentro, un competidor que ofrece horarios flexibles y un sueldo fijo algo mayor (Tabla 1). Una encuesta interna de 2025 reveló que el 64 % de los instructores se siente «poco escuchado» y que solo el 22 % señala el salario como su principal motivo de malestar. Renata, sin embargo, sigue convencida de que el dinero es lo único que retiene a su gente.",
+   "El entorno también cambia. El Ministerio de Salud lanzó una campaña nacional contra el sedentarismo, lo que ha aumentado el interés de la población por hacer ejercicio. Al mismo tiempo, las aplicaciones de entrenamiento en el celular y los equipos para casa captan a jóvenes que antes eran socios potenciales. La tarifa de electricidad subió un 18 % en 2025 y presiona los costos. Además, una ordenanza municipal prohíbe el ruido excesivo en zonas residenciales entre las 22:00 y las 6:00 horas.",
+   "El primer dilema es la sede Norte, en un barrio popular de Lima. Atiende a 1 800 familias que pagan una mensualidad reducida de S/ 80 y emplea a 12 personas del vecindario. Como muestra la Tabla 2, esta sede pierde dinero cada mes, mientras que las sedes de Arequipa Centro y Miraflores generan buenos resultados. Elías propone cerrar la sede Norte y abrir otra en un distrito de mayores ingresos, donde se podría cobrar S/ 150 mensuales. Renata duda: el cierre dejaría sin gimnasio accesible a muchas familias y contradice la visión de la empresa.",
+   "El segundo conflicto está en Miraflores. Los vecinos de un edificio contiguo se quejan del ruido de las clases de las 5:30 y de las 22:30, que son las más llenas. La municipalidad envió una advertencia: de repetirse las quejas, aplicará una multa de S/ 8 000 y podría limitar el horario de funcionamiento. Los socios dicen que solo pueden entrenar en esas franjas por sus jornadas de trabajo.",
+   "El tercer dilema llegó por correo electrónico. Nutrivia, una marca de suplementos deportivos, propone un contrato anual: pagaría S/ 40 000 mensuales por exhibir sus productos en las sedes y por que los instructores los recomienden a los socios, además de una comisión del 12 % sobre cada venta. Entre los productos hay proteínas de buena calidad, pero también bebidas energéticas con altas dosis de cafeína. El nutricionista de Kallpa advirtió que estas bebidas no son recomendables para adultos mayores ni para menores de 18 años, que asisten a las clases gratuitas. La utilidad neta de Kallpa en 2025 fue de S/ 1 260 000, de modo que el contrato sería un ingreso muy relevante.",
+   "Elías, que posee el 10 % de las acciones, presiona para repartir más dividendos y acelerar la apertura de nuevas sedes. Los otros dos inversionistas prefieren cuidar la reputación de la marca antes de crecer más. Entre tanto, los gerentes de sede piden más capacidad de decisión. Renata comprende que el crecimiento solo será sostenible si logra conciliar a todos estos grupos.",
+   "Una consultora de recursos humanos, contratada en 2025, recomendó cambiar la forma de dirigir. Propone que los gerentes de sede aprueben gastos de hasta S/ 3 000, que se creen comités mensuales con instructores para decidir los horarios de clases y que cada instructor reciba 40 horas anuales de capacitación pagada. El programa costaría unos S/ 150 000 al año. La consultora reconoce que la delegación podría producir cierta variación entre sedes y que los resultados tardarían al menos un año en notarse.",
+   "La junta de accionistas se reunirá en tres meses. Renata sabe que debe decidir sobre la sede Norte, el contrato con Nutrivia y su propio estilo de dirección. «Quiero crecer sin traicionar aquello por lo que empezamos», confesó a su equipo. También sabe que cada decisión beneficiará a unos y perjudicará a otros, y que la información de que dispone es incompleta: no cuenta con estudios del impacto del ruido en las ventas ni con datos sobre lo que cuesta reemplazar a un instructor."
+  ],
+  "exhibits": [
+   {
+    "id": "T1",
+    "title": "Tabla 1. Instructores y socios de Kallpa Bienestar, 2023–2025",
+    "head": [
+     "Año",
+     "Plantilla promedio de instructores",
+     "Instructores que renunciaron en el año",
+     "Socios activos (miles)"
+    ],
+    "rows": [
+     [
+      "2023",
+      "48",
+      "9",
+      "9,8"
+     ],
+     [
+      "2024",
+      "54",
+      "14",
+      "12,1"
+     ],
+     [
+      "2025",
+      "60",
+      "18",
+      "14,0"
+     ]
+    ],
+    "note": "Fuente: registros internos de Kallpa Bienestar."
+   },
+   {
+    "id": "T2",
+    "title": "Tabla 2. Resultados mensuales de tres sedes, 2025 (soles)",
+    "head": [
+     "Sede",
+     "Socios",
+     "Mensualidad promedio",
+     "Ingresos mensuales",
+     "Costos mensuales",
+     "Resultado mensual"
+    ],
+    "rows": [
+     [
+      "Arequipa Centro",
+      "2 600",
+      "120",
+      "312 000",
+      "241 000",
+      "71 000"
+     ],
+     [
+      "Lima Miraflores",
+      "3 100",
+      "120",
+      "372 000",
+      "288 000",
+      "84 000"
+     ],
+     [
+      "Lima Norte",
+      "1 800",
+      "80",
+      "144 000",
+      "151 000",
+      "−7 000"
+     ]
+    ],
+    "note": "Fuente: registros internos de Kallpa Bienestar. Cifras redondeadas."
+   }
+  ],
+  "sectionA": [
+   {
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Defina el término responsabilidad social empresarial (párrafo 2). [2]",
+    "paraRef": [
+     2
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: p. ej., la empresa «hace cosas buenas» por la sociedad o actúa de forma ética."
+     },
+     {
+      "pts": 1,
+      "desc": "Comprensión completa: la empresa asume el compromiso de actuar éticamente y de contribuir a la sociedad y al medio ambiente, teniendo en cuenta a todas sus partes interesadas y no solo a sus accionistas, a menudo más allá de lo que exige la ley."
+     }
+    ],
+    "model": "La responsabilidad social empresarial (RSE) es el compromiso voluntario de una empresa de comportarse de manera ética y de contribuir al bienestar de la sociedad y del medio ambiente, y no solo de maximizar el beneficio de sus accionistas.",
+    "accept": [
+     "Cualquier definición que refleje que la empresa considera el impacto de sus decisiones en la sociedad, la comunidad o el medio ambiente. No se exige la redacción exacta; no se exige citar la empresa."
+    ],
+    "mistakes": [
+     "Confundir RSE con «donar dinero» solamente.",
+     "Definir «ética» o «publicidad» en lugar de RSE.",
+     "Dar solo un ejemplo (el comedor infantil) sin definir el término: queda en 1 punto como máximo."
+    ]
+   },
+   {
+    "n": 2,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "kind": "calc",
+    "text": "Calcule la tasa de rotación de instructores de Kallpa en 2025 (Tabla 1). Exprese su respuesta como porcentaje. [2]",
+    "paraRef": [
+     4
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "calc": {
+     "answer": 30.0,
+     "tolerance": 0.05,
+     "unit": "%",
+     "steps": [
+      "Tasa de rotación = (instructores que renunciaron ÷ plantilla promedio) × 100",
+      "= (18 ÷ 60) × 100",
+      "= 30 %"
+     ]
+    },
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Fórmula o sustitución correcta (18 ÷ 60), aunque el resultado final contenga un error."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: 30 % (acepte 30 sin el signo %, o 0,3 si se entiende como proporción)."
+     }
+    ],
+    "model": "Rotación 2025 = 18 ÷ 60 × 100 = 30 %.",
+    "accept": [
+     "Un alumno que obtiene 30 % sin desarrollo recibe [2]."
+    ],
+    "mistakes": [
+     "Dividir entre los 14 000 socios o entre el total de empleados de la empresa.",
+     "Usar los datos de 2024 (14 ÷ 54 = 25,9 %).",
+     "Olvidar multiplicar por 100 y escribir 0,3 sin explicar que es proporción."
+    ]
+   },
+   {
+    "n": 3,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "kind": "open",
+    "text": "Describa dos características del estilo de liderazgo de Renata (párrafo 3). [4]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Primera característica del estilo de liderazgo identificada."
+     },
+     {
+      "pts": 1,
+      "desc": "Descripción de esa característica con apoyo en el caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda característica identificada."
+     },
+     {
+      "pts": 1,
+      "desc": "Descripción de esa característica con apoyo en el caso."
+     }
+    ],
+    "model": "Una característica del liderazgo de Renata es que centraliza las decisiones: ella fija los horarios de clases, las tarifas de cada sede y hasta la música, de modo que los gerentes de sede casi no deciden por sí mismos. Otra característica es que consulta poco a su equipo: en las reuniones mensuales expone sus instrucciones y casi nunca pregunta opiniones, y los gerentes deben pedir su autorización para gastos superiores a S/ 500. Es un estilo cercano al autocrático.",
+    "accept": [
+     "Control estricto de los gastos (autorización para más de S/ 500).",
+     "Comunicación en un solo sentido (de Renata hacia el equipo).",
+     "Convicción de que la centralización protege la coherencia de la marca.",
+     "Acepte toda otra característica pertinente. Etiquetar el estilo como «autocrático» sin ninguna característica descrita vale [1] como máximo."
+    ],
+    "mistakes": [
+     "Describir el estilo democrático o paternalista, que no corresponde al caso.",
+     "Dar dos características que son la misma idea con otras palabras (p. ej., «decide todo» y «ella manda»).",
+     "Explicar las consecuencias (rotación) en lugar de describir el estilo."
+    ]
+   },
+   {
+    "n": 4,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 2,
+    "kind": "open",
+    "text": "Explique una razón por la que la alta rotación de instructores puede perjudicar a Kallpa (párrafo 4 y Tabla 1). [2]",
+    "paraRef": [
+     4
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica o explica una consecuencia negativa de la rotación (costos de reclutar y capacitar, pérdida de experiencia, menor calidad del servicio, pérdida de socios que seguían a un instructor)."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica la explicación al caso (instructores populares que se fueron a FitCentro; 30 % de rotación en 2025; socios en aumento que necesitan atención)."
+     }
+    ],
+    "model": "La alta rotación perjudica a Kallpa porque los instructores más populares, que atraen y retienen a los socios, se van a un competidor como FitCentro. Además, Kallpa debe reclutar y capacitar constantemente a nuevos instructores, lo que cuesta dinero y tiempo, y en 2025 renunció el 30 % de la plantilla mientras los socios crecían a 14 000.",
+    "accept": [
+     "Acepte toda otra consecuencia pertinente: menor motivación del equipo restante, menor calidad del servicio, deterioro de la imagen de la marca."
+    ],
+    "mistakes": [
+     "Explicar las causas de la rotación en lugar de sus consecuencias.",
+     "Respuesta genérica sin ningún dato de Kallpa.",
+     "Afirmar que la rotación es «buena» sin justificación."
+    ]
+   },
+   {
+    "n": 5,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Utilizando la herramienta STEEPLE, explique un factor social y un factor legal del entorno externo que afectan a Kallpa (párrafos 5 y 7). [4]",
+    "paraRef": [
+     5,
+     7
+    ],
+    "blocks": [
+     "P1-04"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Factor social identificado (interés creciente por la salud y por hacer ejercicio, cambio de hábitos hacia el entrenamiento en casa o con aplicaciones)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explicación de cómo afecta a Kallpa (más demanda potencial de socios, o riesgo de perder jóvenes que entrenan en casa)."
+     },
+     {
+      "pts": 1,
+      "desc": "Factor legal identificado (ordenanza municipal sobre el ruido, advertencia de multa de S/ 8 000)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explicación de cómo afecta a Kallpa (obliga a cambiar horarios o a invertir en aislamiento acústico; riesgo de multa o de limitación del horario en Miraflores)."
+     }
+    ],
+    "model": "Un factor social es el mayor interés de la población por la salud, impulsado por la campaña del Ministerio de Salud contra el sedentarismo. Esto es una oportunidad para Kallpa, porque aumenta la cantidad de personas que podrían inscribirse como socios en sus nueve sedes. Un factor legal es la ordenanza municipal que limita el ruido nocturno en zonas residenciales. Afecta a la sede de Miraflores, donde las clases de las 22:30 generan quejas y la municipalidad advierte una multa de S/ 8 000 y una posible limitación del horario, lo que obligaría a Kallpa a cambiar sus clases más llenas o a pagar aislamiento acústico.",
+    "accept": [
+     "Acepte como social el auge de las aplicaciones y del entrenamiento en casa (si se presenta como cambio en hábitos). Acepte como factor político la campaña del Ministerio solo si el alumno la identifica como tal y la explica, pero la pregunta pide un factor social y uno legal: el factor correcto debe corresponder a la categoría pedida.",
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Citar factores económicos (electricidad) o ecológicos (agua) cuando se piden social y legal.",
+     "Nombrar el factor sin explicar su efecto en Kallpa.",
+     "Describir el factor legal sin vincularlo con Miraflores."
+    ]
+   },
+   {
+    "n": 6,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "kind": "open",
+    "text": "Explique dos conflictos de intereses entre partes interesadas de Kallpa (párrafos 6 a 9). [6]",
+    "paraRef": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "markScheme": [
+     {
+      "pts": 3,
+      "desc": "Primer conflicto: [1] identifica las dos partes interesadas y el conflicto; [1] explica por qué sus intereses se oponen; [1] aplica con evidencia del caso."
+     },
+     {
+      "pts": 3,
+      "desc": "Segundo conflicto: [1] identifica las dos partes interesadas y el conflicto; [1] explica por qué sus intereses se oponen; [1] aplica con evidencia del caso."
+     }
+    ],
+    "model": "Un conflicto es entre los accionistas, representados por Elías, y las familias de la sede Norte. Elías quiere cerrar la sede, que pierde S/ 7 000 al mes, y abrir otra donde se pueda cobrar S/ 150, para aumentar las utilidades y los dividendos. Las 1 800 familias de la sede y sus 12 empleados perderían un gimnasio accesible y sus puestos. Otro conflicto es entre los vecinos de Miraflores y los socios que entrenan temprano o tarde. Los vecinos quieren silencio y se quejan de las clases de las 5:30 y de las 22:30; los socios trabajan jornadas largas y solo pueden asistir en esas franjas, de modo que reducir el ruido eliminaría las clases más llenas.",
+    "accept": [
+     "Accionista (Elías) que quiere más dividendos y crecimiento rápido frente a los otros inversionistas que priorizan la reputación.",
+     "Instructores o socios mayores y menores frente a Nutrivia y a la comisión del 12 %: salud de los clientes frente a ingresos de la empresa.",
+     "Gerentes de sede (más autonomía) frente a Renata (control).",
+     "Acepte toda otra pareja de partes interesadas con un conflicto real apoyado en el caso."
+    ],
+    "mistakes": [
+     "Nombrar solo una parte interesada («los vecinos se quejan») sin la parte con la que choca.",
+     "Describir un problema de la empresa que no es un conflicto entre partes interesadas.",
+     "Dos conflictos que repiten el mismo par de partes interesadas."
+    ]
+   }
+  ],
+  "sectionB": [
+   {
+    "n": 7,
+    "term": "Evaluar",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Evalúe si Renata debería aceptar el contrato de patrocinio con Nutrivia (párrafo 8). [10]",
+    "paraRef": [
+     8,
+     2,
+     9
+    ],
+    "blocks": [
+     "P1-06"
+    ],
+    "keyData": [
+     "Pago de S/ 40 000 al mes (S/ 480 000 al año) más comisión del 12 % por venta: el contrato equivale al 38,1 % de la utilidad neta de 2025 (S/ 1 260 000).",
+     "Bebidas energéticas con mucha cafeína: no recomendables para adultos mayores ni menores de 18 años, que asisten a las clases gratuitas.",
+     "Visión de Kallpa: «sin dejar a nadie atrás»; imagen de «gimnasio con conciencia»; RSE: 2 % de la utilidad y clases gratuitas.",
+     "Partes interesadas: accionistas (Elías quiere dividendos; los otros inversionistas cuidan la reputación), socios, instructores que tendrían que recomendar los productos.",
+     "Dato que falta: no se sabe cuántos socios comprarían ni si Nutrivia aceptaría excluir las bebidas energéticas."
+    ],
+    "bandsNote": "1–2: define o nombra el contrato sin usar datos. 3–4: lista ventajas y riesgos con datos aislados; sin ponderación. 5–6: usa datos (S/ 480 000, cafeína, adultos mayores) pero la mayor parte del razonamiento favorece un solo lado. 7–8: argumentos fundamentados de ambos lados, con juicio sobre ética e ingresos. 9–10: además, el juicio es claro, se compara el peso de los argumentos y se explican límites (por ejemplo, falta de datos sobre ventas reales o la posibilidad de negociar).",
+    "model": {
+     "intro": "Nutrivia ofrece a Kallpa S/ 480 000 al año más comisión del 12 %, pero parte de sus productos podría dañar a clientes vulnerables. Evaluar implica pesar el beneficio financiero frente al riesgo ético y de reputación.",
+     "forArgs": [
+      "Financieramente es muy atractivo: S/ 480 000 equivalen al 38,1 % de la utilidad neta de 2025, y los accionistas, como Elías, que reclama dividendos, lo apoyarían. Con ese dinero, Kallpa podría financiar la capacitación de S/ 150 000 que propone la consultora o la RSE.",
+      "Las proteínas de buena calidad pueden ser realmente útiles para los socios que entrenan con regularidad, de modo que el contrato podría ofrecer un servicio valioso y no solo publicidad."
+     ],
+     "againstArgs": [
+      "Aceptar de forma completa choca con la visión de «no dejar a nadie atrás» y con el lema de gimnasio con conciencia: el nutricionista advirtió que las bebidas con cafeína no son recomendables para adultos mayores ni menores de 18 años, que están presentes en las clases gratuitas. Si ocurre un problema de salud, el daño a la reputación podría superar al ingreso.",
+      "Los instructores, al recomendar los productos por comisión, podrían tener un conflicto ético con los socios; además, pueden sentirse presionados, lo que puede agravar el malestar que ya existe (64 % se siente poco escuchado). Los accionistas que prefieren cuidar la marca también se opondrían."
+     ],
+     "evaluation": "El ingreso es atractivo, pero el riesgo ético afecta justo a los grupos que la RSE de Kallpa dice proteger. Pesa más el daño potencial a la reputación y a la salud de los socios vulnerables que la ganancia económica, sobre todo si hay una alternativa intermedia.",
+     "conclusion": "Renata no debería aceptar el contrato tal como está. Una decisión mejor sería negociar un acuerdo solo con las proteínas, sin bebidas energéticas, y sin comisión para los instructores, o rechazarlo si Nutrivia no acepta.",
+     "limitations": "El caso no dice cuántos socios comprarían los suplementos ni cuánto de los S/ 480 000 sería ganancia real. Tampoco se sabe si Nutrivia aceptaría cambios, ni cuánto afectaría un escándalo a las ventas. La evaluación se basa en estimaciones y en la opinión de una sola persona (el nutricionista)."
+    },
+    "checklist": [
+     "Define o usa correctamente conceptos de ética, RSE y partes interesadas.",
+     "Cita al menos tres datos (S/ 40 000 mensuales, 12 %, cafeína, 38,1 % de la utilidad, visión).",
+     "Presenta argumentos a favor y en contra con partes interesadas diferentes.",
+     "Pondera y llega a una recomendación clara y justificada.",
+     "Indica al menos una limitación del caso o del análisis."
+    ],
+    "mistakes": [
+     "Escribir solo una lista de ventajas y desventajas sin ponderar.",
+     "Decir «es poco ético» sin explicar a quién perjudica y con qué dato.",
+     "Ignorar los números del contrato.",
+     "Pedir información que el caso no da y basar la conclusión en ella."
+    ]
+   },
+   {
+    "n": 8,
+    "term": "Discutir",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Discuta si Renata debería adoptar un estilo de liderazgo más democrático, como propone la consultora (párrafos 3, 4 y 10). [10]",
+    "paraRef": [
+     3,
+     4,
+     10
+    ],
+    "blocks": [
+     "P1-02"
+    ],
+    "keyData": [
+     "Rotación de instructores: 18,8 % (2023), 25,9 % (2024) y 30,0 % (2025), mientras los socios pasaron de 9 800 a 14 000.",
+     "Encuesta: 64 % de los instructores se siente «poco escuchado»; solo el 22 % señala el salario como principal motivo de malestar.",
+     "Sistema actual: Renata decide horarios y tarifas; gastos de más de S/ 500 requieren su autorización; capacitación de solo dos días al año.",
+     "Propuesta de la consultora: gastos de hasta S/ 3 000 por gerente, comités con instructores, 40 horas anuales de capacitación, costo de unos S/ 150 000 al año.",
+     "Advertencias: cierta variación entre sedes; resultados tardarían al menos un año."
+    ],
+    "bandsNote": "1–2: define estilos de liderazgo sin aplicarlos. 3–4: describe el estilo de Renata o la propuesta con un dato, sin considerar ambos lados. 5–6: usa datos de rotación y de la encuesta pero el equilibrio es débil o no evalúa costos y riesgos. 7–8: argumentos de ambos lados fundamentados en el caso (rotación, costo, control de marca) y una conclusión razonada. 9–10: se pondera con claridad, se vincula con la motivación (necesidades de reconocimiento, factores de higiene y de motivación) y se explican límites del análisis.",
+    "model": {
+     "intro": "El liderazgo democrático consulta a los empleados y los hace participar en las decisiones. Renata dirige de forma casi autocrática. Debe sopesar si el cambio que propone la consultora resuelve la rotación sin poner en riesgo la coherencia de la marca.",
+     "forArgs": [
+      "Los datos sugieren que el problema no es solo el sueldo: el 64 % se siente poco escuchado y solo el 22 % indica el salario. Según Herzberg, el reconocimiento, la responsabilidad y el desarrollo son factores motivadores; el sistema actual limita esos factores. Los comités con instructores y las 40 horas de capacitación atienden directamente esas necesidades y podrían reducir una rotación que subió de 18,8 % a 30 %.",
+      "Delegar gastos hasta S/ 3 000 a los gerentes de sede agilizaría las decisiones y respondería a la petición de los gerentes de sede de tener más capacidad de decisión. Además, a medida que Kallpa crece a nueve sedes, es poco realista que una sola persona decida todo."
+     ],
+     "againstArgs": [
+      "El cambio cuesta unos S/ 150 000 al año y sus resultados tardarían al menos un año. Si la rotación sigue mientras tanto, los socios podrían ser afectados. Además, los comités pueden hacer las decisiones más lentas.",
+      "Renata teme perder la coherencia de la marca. La delegación podría producir diferencias de calidad entre sedes, y el estilo democrático no garantiza más compromiso si los instructores perciben que sus propuestas no se aplican."
+     ],
+     "evaluation": "Los datos de la encuesta indican que la falta de participación es un factor central del malestar, y el costo anual de S/ 150 000 es pequeño frente a la utilidad de S/ 1 260 000. Por eso, los beneficios a mediano plazo superan los riesgos, siempre que se mantengan estándares comunes.",
+     "conclusion": "Renata debería avanzar hacia un liderazgo más democrático de forma gradual: empezar por los comités y por la capacitación, y delegar los gastos pequeños, conservando para sí las decisiones de marca y tarifas.",
+     "limitations": "No sabemos cuánto cuesta reemplazar a un instructor, por lo que no es posible comparar con certeza el ahorro con el costo del programa. Tampoco hay datos de otras sedes ni de FitCentro, y la rotación puede deberse a otras causas, como la competencia. La encuesta es de un solo año."
+    },
+    "checklist": [
+     "Distingue el estilo actual de Renata y el estilo propuesto con precisión.",
+     "Usa datos de rotación, encuesta y costos.",
+     "Presenta ventajas y riesgos del cambio.",
+     "Puede vincular con Herzberg o Maslow sin forzar.",
+     "Concluye con una recomendación clara y con límites."
+    ],
+    "mistakes": [
+     "Asumir que el estilo democrático siempre es mejor.",
+     "Hablar solo de sueldos, ignorando la encuesta.",
+     "No usar la rotación ni los costos del programa.",
+     "Olvidar la limitación de datos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P1-S5",
+  "title": "Andina Crocante: ¿comprar a un rival o cruzar la frontera?",
+  "version": "1.0",
+  "company": "Andina Crocante S.A.C.",
+  "industry": "Snacks saludables a base de cultivos andinos (Perú)",
+  "blocks": [
+   "P1-05",
+   "P1-01",
+   "P1-04"
+  ],
+  "refs": [
+   "Unidad 1, pp. 65, 69–85",
+   "Unidad 4, pp. 77–78, 85",
+   "Herramientas, p. 6",
+   "Hoja de actividad de financiación",
+   "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+  ],
+  "prePublished": {
+   "topics": [
+    "Mercado de snacks saludables y de productos andinos en América Latina",
+    "Adquisiciones y fusiones de empresas pequeñas y medianas de alimentos",
+    "Exportar a países vecinos: aranceles, tratados comerciales, registro sanitario y tipo de cambio",
+    "Fuentes de financiación para pymes: bancos, inversionistas privados y utilidades retenidas",
+    "Liquidez y flujo de caja en empresas que crecen con rapidez"
+   ],
+   "terms": [
+    {
+     "t": "Crecimiento interno",
+     "d": "Crecimiento de una empresa mediante sus propios recursos, por ejemplo con nuevas líneas de producción o más puntos de venta."
+    },
+    {
+     "t": "Crecimiento externo",
+     "d": "Crecimiento mediante la compra de otra empresa, la fusión con otra o un acuerdo con otras empresas."
+    },
+    {
+     "t": "Adquisición",
+     "d": "Compra de una empresa por otra, que pasa a controlarla."
+    },
+    {
+     "t": "Fusión",
+     "d": "Unión de dos empresas en una sola nueva."
+    },
+    {
+     "t": "Economías de escala",
+     "d": "Reducción del costo medio por unidad cuando aumenta la producción."
+    },
+    {
+     "t": "Deseconomías de escala",
+     "d": "Aumento del costo medio por unidad cuando una empresa es demasiado grande y se vuelve difícil de gestionar."
+    },
+    {
+     "t": "Matriz de Ansoff",
+     "d": "Herramienta que clasifica el riesgo de las estrategias de crecimiento según los productos y los mercados (penetración de mercado, desarrollo de mercado, desarrollo de productos y diversificación)."
+    },
+    {
+     "t": "Flujo de caja",
+     "d": "Registro de las entradas y salidas de efectivo de una empresa en un período, que muestra su saldo de caja."
+    }
+   ],
+   "opening": [
+    "Andina Crocante S.A.C. es una empresa peruana de snacks saludables hechos con cultivos andinos. La fundó en 2016 Camila Huamán, ingeniera agroindustrial, en un pequeño taller de Huancayo. Hoy elabora chips de papa nativa, barras de kiwicha y quinua inflada, que vende en 340 bodegas y 18 supermercados de la sierra central y de Lima. Emplea a 62 personas y compra su materia prima a 120 familias agricultoras, a quienes paga un precio superior al del mercado. Es una sociedad anónima cerrada: Camila posee el 60 % de las acciones y el resto pertenece a su familia.",
+    "Durante seis años Andina creció de forma interna: reinvirtió sus utilidades, compró una segunda línea de producción en 2022 y amplió su red de distribución sin recurrir a socios. El mercado peruano de snacks saludables crece cerca de un 8 % anual y la marca goza de buena reputación. Sin embargo, la planta trabaja hoy al 92 % de su capacidad y Camila sabe que seguir creciendo solo con recursos propios será lento. En el último año, el directorio recibió dos propuestas que podrían cambiar el rumbo de la empresa."
+   ]
+  },
+  "case": [
+   "Andina Crocante S.A.C. es una empresa peruana de snacks saludables hechos con cultivos andinos. La fundó en 2016 Camila Huamán, ingeniera agroindustrial, en un pequeño taller de Huancayo. Hoy elabora chips de papa nativa, barras de kiwicha y quinua inflada, que vende en 340 bodegas y 18 supermercados de la sierra central y de Lima. Emplea a 62 personas y compra su materia prima a 120 familias agricultoras, a quienes paga un precio superior al del mercado. Es una sociedad anónima cerrada: Camila posee el 60 % de las acciones y el resto pertenece a su familia.",
+   "Durante seis años Andina creció de forma interna: reinvirtió sus utilidades, compró una segunda línea de producción en 2022 y amplió su red de distribución sin recurrir a socios. El mercado peruano de snacks saludables crece cerca de un 8 % anual y la marca goza de buena reputación. Sin embargo, la planta trabaja hoy al 92 % de su capacidad y Camila sabe que seguir creciendo solo con recursos propios será lento. En el último año, el directorio recibió dos propuestas que podrían cambiar el rumbo de la empresa.",
+   "La experiencia de Andina muestra que producir más abarata cada unidad. Desde que compra envases en lotes grandes, obtiene un descuento del 15 % de su proveedor. Además, la línea instalada en 2022 produce tres veces más por hora que la anterior con el mismo número de operarios, de modo que el costo de mano de obra por bolsa cayó. No obstante, Ivo Salas, gerente de operaciones, advierte que a mayor tamaño aparecen nuevos problemas: en un competidor de gran tamaño, las órdenes tardan semanas en pasar de un área a otra y los empleados se sienten desconectados de la empresa.",
+   "La primera propuesta es adquirir a Sabores del Valle S.A., un competidor con 45 empleados, dos fábricas en Arequipa y una marca conocida en el sur del país. Sus productos son muy parecidos a los de Andina: chips y barras de cereales andinos, vendidos a los mismos tipos de clientes en Perú. Su dueño, cercano a la jubilación, pide S/ 3 200 000 por la mayoría de las acciones. Exige un anticipo de S/ 700 000 en el tercer trimestre de 2026 y el saldo de S/ 2 500 000 al cierre de la operación, a comienzos de 2027. Camila ha descartado una fusión, porque el vendedor quiere salir del negocio y no formar una empresa nueva con ella.",
+   "Camila identifica ventajas claras. Andina ganaría de inmediato la distribución de Sabores en el sur, dejaría de competir contra ella y podría negociar mejores precios con los proveedores: se estiman ahorros del 10 % en el costo de envases. También hay riesgos. En 2025, Sabores recibió 38 reclamos de clientes por producto en mal estado, lo que dañó su reputación, y sus trabajadores temen que Andina cierre una de las fábricas. Ivo recuerda que las dos empresas trabajan de forma muy distinta: Sabores paga por producción y Andina, sueldos fijos.",
+   "La segunda propuesta viene de Alimentos del Sur, un distribuidor chileno que quiere vender las bolsas de Andina en 60 tiendas de Santiago. Chile no cobra aranceles a estos productos gracias a un tratado comercial, pero exige registro sanitario, etiquetas distintas y una campaña para dar a conocer la marca. Camila estima que la entrada a ese mercado costaría S/ 2 100 000 en dos años. Los competidores locales ya ofrecen snacks de quinua, y las ventas dependerían de un único distribuidor. Además, los ingresos en pesos chilenos podrían perder valor si cambia el tipo de cambio.",
+   "La contadora, Nelly Rojas, preparó el flujo de caja de 2026 suponiendo que Andina opta por la adquisición (Tabla 1). Las salidas del tercer trimestre incluyen el anticipo de S/ 700 000. Nelly advierte que la caja podría quedar en números rojos en ese período y que entonces la empresa tendría dificultades para pagar a sus proveedores y a las familias agricultoras. Subraya que Andina es rentable, pero que ser rentable no garantiza tener efectivo en el momento justo.",
+   "Hay varias formas de conseguir fondos. Un banco ofrece un préstamo de S/ 2 000 000 a cinco años con una tasa anual del 14 %, con garantía sobre la maquinaria. Fondo Cumbre, un inversionista privado, aportaría S/ 2 000 000 a cambio del 25 % de las acciones y un puesto en el directorio. El banco también concede un sobregiro de hasta S/ 400 000, aunque con una tasa más alta. Internamente, Andina cuenta con S/ 300 000 de utilidades retenidas y podría vender una máquina antigua por S/ 150 000. Camila no quiere perder el control de la empresa ni endeudarla en exceso.",
+   "Las opiniones están divididas. Ivo prefiere Chile porque considera que un equipo de tamaño similar al actual facilita la gestión. La jefa de ventas, Karina Paz, apoya la adquisición porque ve una oportunidad única de convertirse en líder del sector. Nelly recuerda que ninguna de las dos opciones puede pagarse solo con recursos propios y que cualquier decisión debe cuidar el flujo de caja. La Tabla 2 resume las estimaciones de ambas alternativas.",
+   "Camila reconoce que las cifras de la Tabla 2 son proyecciones. En ambos casos, los resultados dependerán de la capacidad de Andina para integrar equipos, de la reacción de los consumidores y de la rapidez con que se obtengan los registros y permisos. Sabores, además, ofrece solo una auditoría parcial de sus cuentas.",
+   "El directorio debe decidir en 60 días. Camila quiere crecer sin perder su relación con los agricultores ni la cultura que hizo de Andina un buen lugar de trabajo. «No quiero ser grande a cualquier precio», dijo a su equipo. Sabe que no tiene estudios del mercado chileno ni una auditoría completa de las cuentas de Sabores, y que decidirá con información incompleta."
+  ],
+  "exhibits": [
+   {
+    "id": "T1",
+    "title": "Tabla 1. Flujo de caja proyectado de Andina Crocante en 2026 si adquiere Sabores del Valle (miles de soles)",
+    "head": [
+     "Trimestre",
+     "Entradas de efectivo",
+     "Salidas de efectivo"
+    ],
+    "rows": [
+     [
+      "1.º",
+      "1 850",
+      "1 790"
+     ],
+     [
+      "2.º",
+      "1 900",
+      "1 870"
+     ],
+     [
+      "3.º",
+      "1 960",
+      "2 640"
+     ],
+     [
+      "4.º",
+      "2 050",
+      "1 900"
+     ]
+    ],
+    "note": "Saldo de caja al 1 de enero de 2026: S/ 420 mil. Las salidas del 3.er trimestre incluyen el anticipo de S/ 700 mil. Fuente: contabilidad de Andina."
+   },
+   {
+    "id": "T2",
+    "title": "Tabla 2. Estimaciones de las dos opciones de crecimiento",
+    "head": [
+     "Indicador",
+     "Adquirir Sabores del Valle",
+     "Expandirse a Chile"
+    ],
+    "rows": [
+     [
+      "Inversión total (miles de soles)",
+      "3 200",
+      "2 100"
+     ],
+     [
+      "Ventas adicionales por año (miles de soles)",
+      "5 200",
+      "1 400 (desde el 2.º año)"
+     ],
+     [
+      "Margen operativo estimado",
+      "9 %",
+      "14 %"
+     ],
+     [
+      "Empleos adicionales",
+      "45",
+      "8"
+     ],
+     [
+      "Tiempo para operar plenamente",
+      "12 meses",
+      "24 meses"
+     ]
+    ],
+    "note": "Fuente: estimaciones internas de Andina Crocante."
+   }
+  ],
+  "sectionA": [
+   {
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Defina el término adquisición (párrafo 4). [2]",
+    "paraRef": [
+     4
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: una empresa compra a otra, o toma parte de otra."
+     },
+     {
+      "pts": 1,
+      "desc": "Comprensión completa: una empresa compra a otra (o la mayoría de sus acciones) y pasa a controlarla; la empresa adquirida puede desaparecer o conservarse como filial."
+     }
+    ],
+    "model": "Una adquisición es la compra de una empresa por otra, normalmente adquiriendo la mayoría de sus acciones, de modo que la compradora pasa a controlarla.",
+    "accept": [
+     "No se exige la redacción exacta. No se acepta definir fusión (unión de dos empresas en una nueva) como si fuera adquisición."
+    ],
+    "mistakes": [
+     "Confundir adquisición con fusión.",
+     "Definir crecimiento externo en general sin mencionar la compra y el control.",
+     "Responder solo con el caso («Andina comprará a Sabores») sin definir."
+    ]
+   },
+   {
+    "n": 2,
+    "term": "Identificar",
+    "oe": "OE1",
+    "points": 2,
+    "kind": "open",
+    "text": "Identifique dos fuentes de financiación externas que Andina podría utilizar (párrafo 8). [2]",
+    "paraRef": [
+     8
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Una fuente externa identificada (préstamo bancario; venta de acciones a Fondo Cumbre; sobregiro)."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda fuente externa distinta identificada."
+     }
+    ],
+    "model": "Dos fuentes de financiación externas son el préstamo bancario de S/ 2 000 000 a cinco años y la venta del 25 % de las acciones al inversionista privado Fondo Cumbre. También sería externo el sobregiro de hasta S/ 400 000.",
+    "accept": [
+     "Acepte «capital aportado por un inversionista» o «deuda con el banco» como equivalentes. No acepte utilidades retenidas ni venta de activos, que son fuentes internas."
+    ],
+    "mistakes": [
+     "Incluir utilidades retenidas o venta de la máquina antigua (internas).",
+     "Repetir la misma fuente con otro nombre (p. ej., «préstamo» y «dinero del banco»).",
+     "Mencionar «ahorros de Camila» no recogidos en el caso."
+    ]
+   },
+   {
+    "n": 3,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "kind": "calc",
+    "text": "Calcule el saldo final de caja del tercer trimestre de 2026 (Tabla 1). Exprese su respuesta en miles de soles. [2]",
+    "paraRef": [
+     7
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "calc": {
+     "answer": -170,
+     "tolerance": 0.5,
+     "unit": "miles de S/",
+     "steps": [
+      "Saldo final = saldo inicial + entradas − salidas, trimestre a trimestre",
+      "1.º: 420 + (1 850 − 1 790) = 480; 2.º: 480 + (1 900 − 1 870) = 510",
+      "3.º: 510 + (1 960 − 2 640) = 510 − 680 = −170 (miles de S/)"
+     ]
+    },
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Método correcto: se acumula el saldo inicial de S/ 420 mil con los flujos netos de los trimestres 1.º a 3.º, aunque haya un error aritmético."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: −170 (miles de soles), es decir, un saldo negativo de S/ 170 mil. Acepte «170 negativo» o «déficit de 170»."
+     }
+    ],
+    "model": "Flujo neto 1.º = 1 850 − 1 790 = 60 → saldo 480. Flujo neto 2.º = 1 900 − 1 870 = 30 → saldo 510. Flujo neto 3.º = 1 960 − 2 640 = −680 → saldo final = 510 − 680 = −170 (miles de S/).",
+    "accept": [
+     "Acepte −170 000 soles."
+    ],
+    "mistakes": [
+     "Calcular solo el flujo neto del 3.er trimestre (−680) olvidando el saldo acumulado.",
+     "Olvidar el saldo inicial de 420.",
+     "Escribir 170 sin el signo negativo (pierde el segundo punto salvo que indique que es un déficit)."
+    ]
+   },
+   {
+    "n": 4,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "kind": "open",
+    "text": "Describa dos economías de escala que Andina ha obtenido (párrafo 3). [4]",
+    "paraRef": [
+     3
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Primera economía de escala identificada (economía de compras o de proveedores)."
+     },
+     {
+      "pts": 1,
+      "desc": "Descripción de cómo se manifiesta en Andina (descuento del 15 % en envases por comprar en lotes grandes)."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda economía de escala identificada (técnica/tecnológica)."
+     },
+     {
+      "pts": 1,
+      "desc": "Descripción en Andina (la línea de 2022 produce tres veces más por hora con los mismos operarios: menor costo de mano de obra por bolsa)."
+     }
+    ],
+    "model": "Una economía de escala es de compras: al comprar envases en lotes grandes, Andina recibe un 15 % de descuento de su proveedor, y el costo por bolsa baja. Otra es técnica: la línea instalada en 2022 produce tres veces más por hora con el mismo número de operarios, por lo que el costo de mano de obra por unidad se redujo.",
+    "accept": [
+     "Acepte economías de marketing, financieras, de gestión o de publicidad solo si se apoyan en el caso.",
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Describir deseconomías de escala (la advertencia de Ivo).",
+     "Definir economías de escala sin ejemplo.",
+     "Dar dos veces el ejemplo de los envases."
+    ]
+   },
+   {
+    "n": 5,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "kind": "open",
+    "text": "Explique una ventaja y un riesgo para Andina de crecer comprando a Sabores del Valle en lugar de crecer internamente (párrafos 2, 4 y 5). [4]",
+    "paraRef": [
+     2,
+     4,
+     5
+    ],
+    "blocks": [
+     "P1-05"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Una ventaja identificada del crecimiento externo mediante adquisición."
+     },
+     {
+      "pts": 1,
+      "desc": "Explicación aplicada al caso (distribución inmediata en el sur, eliminar un competidor, ahorro del 10 % en envases, mayor rapidez que invertir poco a poco con utilidades)."
+     },
+     {
+      "pts": 1,
+      "desc": "Un riesgo identificado."
+     },
+     {
+      "pts": 1,
+      "desc": "Explicación aplicada al caso (diferencias de cultura y de pago, temor a despidos, reclamos por mala calidad de Sabores, costo de S/ 3,2 millones y falta de efectivo)."
+     }
+    ],
+    "model": "Una ventaja de la adquisición es la rapidez: Andina trabaja al 92 % de su capacidad y crecer con utilidades propias sería lento, mientras que al comprar a Sabores obtiene de inmediato dos fábricas y la distribución en el sur, además de eliminar a un competidor. Un riesgo es la integración de dos culturas distintas: Sabores paga por producción y Andina sueldos fijos, y sus trabajadores temen que se cierre una fábrica, lo que puede bajar la motivación y la calidad, en una empresa que ya tuvo 38 reclamos en 2025.",
+    "accept": [
+     "Acepte ventajas como ganar cuota de mercado, acceder a una marca conocida o tener más economías de escala; riesgos como el costo, el endeudamiento o la pérdida de control.",
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Dar ventajas y riesgos del crecimiento en general, sin referirse a Sabores.",
+     "No comparar con el crecimiento interno.",
+     "Mencionar el flujo de caja sin vincularlo con la adquisición."
+    ]
+   },
+   {
+    "n": 6,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "kind": "open",
+    "text": "Utilizando la matriz de Ansoff, explique el nivel de riesgo de cada una de las dos opciones que considera Andina (párrafos 4, 5 y 6; Tabla 2). [6]",
+    "paraRef": [
+     4,
+     5,
+     6
+    ],
+    "blocks": [
+     "P1-04"
+    ],
+    "markScheme": [
+     {
+      "pts": 3,
+      "desc": "Adquirir Sabores: [1] clasifica en la matriz de Ansoff (p. ej., penetración de mercado); [1] explica el nivel de riesgo según producto y mercado; [1] aplica con evidencia del caso."
+     },
+     {
+      "pts": 3,
+      "desc": "Expandirse a Chile: [1] clasifica (p. ej., desarrollo de mercado); [1] explica el nivel de riesgo; [1] aplica con evidencia del caso."
+     }
+    ],
+    "model": "Adquirir Sabores es principalmente penetración de mercado: vende productos muy parecidos a clientes parecidos en Perú, de modo que Andina aumentaría su cuota en un mercado que ya conoce, y el riesgo de la matriz es bajo. Aun así, existen riesgos propios de la compra, como los 38 reclamos de calidad. Expandirse a Chile es desarrollo de mercado: los mismos productos en un mercado nuevo. El riesgo es mayor porque Andina desconoce a los consumidores chilenos, enfrenta competidores locales de quinua, depende de un solo distribuidor y está expuesta al tipo de cambio.",
+    "accept": [
+     "Acepte que la adquisición se describa como desarrollo de productos si el alumno justifica que añade marcas o líneas nuevas, siempre que el nivel de riesgo se explique coherentemente.",
+     "Acepte toda otra clasificación bien justificada."
+    ],
+    "mistakes": [
+     "Enunciar la matriz sin clasificar cada opción.",
+     "Clasificar la expansión a Chile como diversificación.",
+     "Hablar de riesgo financiero sin relacionarlo con producto y mercado."
+    ]
+   }
+  ],
+  "sectionB": [
+   {
+    "n": 7,
+    "term": "Discutir",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Discuta si Andina debería adquirir a Sabores del Valle o expandirse a Chile (párrafos 4 a 6 y 9; Tabla 2). [10]",
+    "paraRef": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "blocks": [
+     "P1-05",
+     "P1-04"
+    ],
+    "keyData": [
+     "Adquisición: S/ 3 200 000; ventas adicionales de S/ 5 200 000 por año; margen del 9 % (utilidad operativa de unos S/ 468 000 al año); 45 empleos; 12 meses.",
+     "Chile: S/ 2 100 000; ventas adicionales de S/ 1 400 000 desde el 2.º año; margen del 14 % (unos S/ 196 000 al año); 8 empleos; 24 meses.",
+     "Adquisición: 38 reclamos de calidad en 2025, temor a cierres de fábrica, sistemas de pago distintos.",
+     "Chile: un solo distribuidor, competidores locales, tipo de cambio, registro sanitario y etiquetas.",
+     "Capacidad de Andina al 92 %; flujo de caja negativo en el 3.er trimestre; Camila no quiere perder el control ni sobreendeudarse.",
+     "Dato que falta: no hay estudios de mercado de Chile ni auditoría completa de Sabores."
+    ],
+    "bandsNote": "1–2: describe qué es adquirir o exportar sin usar datos. 3–4: compara opciones con uno o dos datos, sin equilibrio. 5–6: usa la Tabla 2 pero favorece una opción sin considerar riesgos de la otra. 7–8: compara con datos y herramientas (Ansoff, economías y deseconomías de escala, flujo de caja) con ambos lados fundamentados. 9–10: juicio claro y ponderado, y límites explícitos (proyecciones, información incompleta, supuestos).",
+    "model": {
+     "intro": "Andina debe elegir entre una adquisición (crecimiento externo en el mercado conocido) y una expansión a Chile (desarrollo de mercado). Se discuten ambas considerando riesgo, retorno y la situación de caja.",
+     "forArgs": [
+      "Adquirir a Sabores: Andina ampliaría su alcance de inmediato, con ventas adicionales de S/ 5 200 000 al año y unos 45 empleos, y aprovecharía economías de escala, como el ahorro del 10 % en envases. Es una estrategia de penetración de mercado, menos arriesgada porque los productos y los clientes ya se conocen, y elimina a un competidor. En 12 meses operaría plenamente.",
+      "Expandirse a Chile: requiere una inversión menor (S/ 2 100 000) y tiene un margen más alto (14 % frente a 9 %), con una utilidad estimada de unos S/ 196 000 que se obtiene con menos empleados. Diversifica la dependencia de Andina del mercado peruano y evita las dificultades de integrar dos plantillas."
+     ],
+     "againstArgs": [
+      "Contra la adquisición: cuesta S/ 3 200 000, empuja el saldo de caja al terreno negativo en el 3.er trimestre y obligará a endeudarse o a ceder acciones. Los 38 reclamos de calidad pueden dañar la reputación de Andina, y la diferencia entre el pago por producción y los sueldos fijos podría crear conflictos. Una empresa más grande podría también sufrir deseconomías de escala por problemas de comunicación.",
+      "Contra Chile: tiene un riesgo más alto (desarrollo de mercado); la empresa no conoce el mercado, depende de un solo distribuidor y está expuesta a competidores locales y al tipo de cambio. Las ventas de S/ 1 400 000 son bajas frente a la inversión y los resultados llegan en 24 meses."
+     ],
+     "evaluation": "La adquisición ofrece una utilidad operativa mucho mayor (unos S/ 468 000 frente a S/ 196 000) y más rapidez, pero con más riesgo de integración y de caja. Chile es más pequeño y lento, pero más barato y de margen mayor. Considerando que Andina ya trabaja casi a plena capacidad y quiere crecer sin perder su cultura, el retorno de la adquisición lo supera, siempre que se asegure la financiación y se auditen las cuentas.",
+     "conclusion": "Andina debería adquirir a Sabores del Valle, condicionando la operación a una auditoría completa, a un plan de integración del personal y a una financiación que no comprometa el control de Camila. Chile puede considerarse más adelante, cuando la integración esté estabilizada.",
+     "limitations": "Las cifras de la Tabla 2 son proyecciones y no hay estudios del mercado chileno ni una auditoría completa de Sabores. No se conocen los costos reales de integración, el comportamiento del tipo de cambio ni la reacción de los consumidores, por lo que la recomendación depende de supuestos."
+    },
+    "checklist": [
+     "Usa Ansoff para clasificar y justificar el nivel de riesgo.",
+     "Menciona economías o deseconomías de escala o integración cultural.",
+     "Emplea datos de la Tabla 2 y los calcula (p. ej., utilidad operativa).",
+     "Presenta ventajas y desventajas de ambas opciones.",
+     "Concluye con claridad y señala límites."
+    ],
+    "mistakes": [
+     "Dar una opción y solo mencionar la otra.",
+     "Copiar la tabla sin interpretar.",
+     "Ignorar el flujo de caja y la financiación.",
+     "Exigir información que el caso no da, como el estudio de mercado, sin tratarla como límite."
+    ]
+   },
+   {
+    "n": 8,
+    "term": "Evaluar",
+    "oe": "OE3",
+    "points": 10,
+    "text": "Evalúe la conveniencia de que Andina financie la adquisición con un préstamo bancario o con la venta del 25 % de sus acciones a Fondo Cumbre (párrafos 7, 8 y 9; Tabla 1). [10]",
+    "paraRef": [
+     7,
+     8,
+     9
+    ],
+    "blocks": [
+     "P1-01"
+    ],
+    "keyData": [
+     "Saldo final del 3.er trimestre: −S/ 170 mil; anticipo de S/ 700 mil en el 3.er trimestre y saldo de S/ 2 500 mil a comienzos de 2027.",
+     "Préstamo: S/ 2 000 000, 5 años, 14 % anual (unos S/ 280 000 de intereses el primer año), garantía sobre la maquinaria.",
+     "Fondo Cumbre: S/ 2 000 000 por el 25 % de las acciones y un puesto en el directorio.",
+     "Camila posee hoy el 60 % de las acciones; si Fondo Cumbre recibe el 25 % del capital resultante, su participación bajaría a 45 % (60 % × 0,75).",
+     "Otras fuentes: sobregiro de S/ 400 000; utilidades retenidas por S/ 300 000; venta de maquinaria por S/ 150 000.",
+     "Dato que falta: no sabemos la tasa de interés ni el plazo exactos del sobregiro ni cuánto exigiría Fondo Cumbre en dividendos."
+    ],
+    "bandsNote": "1–2: define financiación o préstamo sin aplicarlo. 3–4: menciona ventajas y desventajas generales con pocos datos. 5–6: usa datos del préstamo o de la participación, pero sin comparar ni ligar con la caja. 7–8: compara ambas fuentes con datos (14 %, 25 %, control, garantía) y relaciona con el déficit del 3.er trimestre. 9–10: pondera con claridad el costo, el control y la liquidez, y señala límites o la conveniencia de combinar fuentes.",
+    "model": {
+     "intro": "Andina enfrenta un saldo de caja negativo en el 3.er trimestre y un pago de S/ 2 500 000 en 2027. El préstamo (deuda externa a largo plazo) y la venta de acciones (capital externo) tienen costos y efectos distintos sobre la liquidez y el control.",
+     "forArgs": [
+      "Préstamo bancario: Camila conserva el 60 % de las acciones y el control, y los intereses (unos S/ 280 000 el primer año a una tasa del 14 %) son un costo conocido. Como es un plazo de cinco años, ayuda a cubrir el déficit de S/ 170 mil y el pago de 2027 sin exigir devolver todo de inmediato. La rentabilidad de la adquisición podría superar su costo, pues Sabores aportaría ventas de S/ 5 200 000 al año.",
+      "Venta de acciones a Fondo Cumbre: no genera intereses ni cuotas obligatorias, lo que protege el flujo de caja, que ya queda negativo; además, un inversionista con experiencia puede aportar ideas en el directorio."
+     ],
+     "againstArgs": [
+      "Préstamo: las cuotas e intereses reducen el efectivo cada año y aumentan el riesgo si las ventas o los márgenes (9 %) no alcanzan las proyecciones. Se requiere garantía de la maquinaria, y Camila no quiere endeudarse en exceso.",
+      "Fondo Cumbre: Camila cedería el 25 % de la empresa y compartiría decisiones con un nuevo miembro del directorio; si Andina crece, los dividendos futuros se repartirían entre más accionistas. A largo plazo, el costo puede ser mayor que el del préstamo."
+     ],
+     "evaluation": "El déficit del tercer trimestre y el pago de 2027 son de corto y mediano plazo, y las utilidades esperadas de la adquisición (unos S/ 468 000 al año) cubrirían los intereses. Dado que Camila valora conservar el control y la empresa es rentable, el préstamo es más conveniente, aunque debería cuidar el nivel de deuda y puede completarlo con las utilidades retenidas y la venta de la máquina antigua.",
+     "conclusion": "Andina debería financiar con préstamo bancario, complementado con S/ 300 000 de utilidades retenidas y S/ 150 000 de la venta de maquinaria, y dejar la venta de acciones como alternativa si las cuotas amenazan la liquidez.",
+     "limitations": "Aun sumando el préstamo (S/ 2 000 000), las utilidades retenidas (S/ 300 000) y la venta de maquinaria (S/ 150 000) se reúnen S/ 2 450 000 de los S/ 3 200 000 de la compra, de modo que faltarían unos S/ 750 000 (que podrían cubrirse en parte con el sobregiro de S/ 400 000 o con la venta de acciones). Además, no se sabe si el banco aprobaría el préstamo con la garantía ofrecida, ni qué dividendos pediría Fondo Cumbre. Las proyecciones de la Tabla 1 suponen que la adquisición se realiza y no consideran retrasos en el cobro."
+    },
+    "checklist": [
+     "Distingue fuente de deuda y fuente de capital.",
+     "Usa datos: 14 %, S/ 2 000 000, 25 %, 60 %, déficit del 3.er trimestre.",
+     "Relaciona la fuente con la liquidez y el control.",
+     "Equilibra ventajas y desventajas de ambas fuentes.",
+     "Concluye y señala al menos un límite."
+    ],
+    "mistakes": [
+     "Describir las fuentes sin compararlas.",
+     "Confundir beneficio con flujo de caja.",
+     "Proponer fuentes de corto plazo para una inversión de largo plazo sin justificar.",
+     "Ignorar el efecto sobre el control de Camila."
+    ]
+   }
+  ]
+ }
+]

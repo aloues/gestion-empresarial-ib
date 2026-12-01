@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "TE-001",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "definir"
+  ],
+  "refs": [],
+  "question": "Defina el término «gasto de capital». [2]",
+  "answer": {
+   "verb": "Definir",
+   "oe": "OE1",
+   "elements": 1,
+   "points": 2,
+   "topic": "P1-01 Financiación: gasto de capital",
+   "needsEvidence": false,
+   "structure": "Una definición precisa: compra o mejora de activos duraderos. Sin ejemplos largos ni causas."
+  },
+  "feedback": "Definir pide el significado exacto. Los 2 puntos no significan dos ideas separadas: reflejan comprensión parcial y completa de una sola definición."
+ },
+ {
+  "id": "TE-002",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "identificar"
+  ],
+  "refs": [],
+  "question": "Identifique dos partes interesadas externas de la ferretería Don Lucho. [2]",
+  "answer": {
+   "verb": "Identificar",
+   "oe": "OE1",
+   "elements": 2,
+   "points": 2,
+   "topic": "P1-06 Partes interesadas",
+   "needsEvidence": false,
+   "structure": "Dos nombres o frases cortas del caso, una por parte. Sin explicar."
+  },
+  "feedback": "Identificar es elegir entre posibilidades. Dos elementos y dos puntos: un punto por parte correcta."
+ },
+ {
+  "id": "TE-003",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "enumerar"
+  ],
+  "refs": [],
+  "question": "Enumere tres elementos de la mezcla de marketing (4P). [3]",
+  "answer": {
+   "verb": "Enumerar",
+   "oe": "OE1",
+   "elements": 3,
+   "points": 3,
+   "topic": "P1-03 Marketing: 4P",
+   "needsEvidence": false,
+   "structure": "Lista numerada de tres palabras: producto, precio, plaza o promoción."
+  },
+  "feedback": "Enumerar prohíbe explicar. Tres elementos, tres puntos: más texto no suma."
+ },
+ {
+  "id": "TE-004",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "describir"
+  ],
+  "refs": [],
+  "question": "Utilizando una teoría de gestión adecuada, describa una necesidad humana que satisface la cooperativa Agua Clara en la comunidad de Qollana. [2]",
+  "answer": {
+   "verb": "Describir",
+   "oe": "OE1",
+   "elements": 1,
+   "points": 2,
+   "topic": "P3-01 Necesidad humana con Maslow/Herzberg",
+   "needsEvidence": true,
+   "structure": "Nombra la teoría, describe la necesidad (p. ej., fisiológica: acceso a agua segura) y apóyate en un dato del recurso."
+  },
+  "feedback": "Describir pide exponer con detalle, no explicar causas. Dos puntos: teoría adecuada y descripción con evidencia. Un solo elemento (una necesidad)."
+ },
+ {
+  "id": "TE-005",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "explicar"
+  ],
+  "refs": [],
+  "question": "Explique dos razones por las que el crecimiento externo mediante una adquisición puede aumentar los costos unitarios de Textiles Qori. [4]",
+  "answer": {
+   "verb": "Explicar",
+   "oe": "OE2",
+   "elements": 2,
+   "points": 4,
+   "topic": "P1-05 Deseconomías de escala/adquisiciones",
+   "needsEvidence": true,
+   "structure": "Dos bloques: razón → cómo provoca costos más altos → dato del caso. Dos puntos por razón (identificar + explicar)."
+  },
+  "feedback": "Explicar pide razones y causas. Dos razones y cuatro puntos: cada razón se desarrolla con su consecuencia."
+ },
+ {
+  "id": "TE-006",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "analizar"
+  ],
+  "refs": [],
+  "question": "Analice cómo una subida de las tasas de interés puede afectar el flujo de caja de Lácteos Pampa Alta. [4]",
+  "answer": {
+   "verb": "Analizar",
+   "oe": "OE2",
+   "elements": 2,
+   "points": 4,
+   "topic": "P1-01 Financiación y flujo de caja",
+   "needsEvidence": true,
+   "structure": "Descompón en efectos (costo de deuda, cuotas, inversión) y conecta cada uno con el flujo."
+  },
+  "feedback": "Analizar separa y conecta partes. No es solo describir el efecto; se muestran las relaciones."
+ },
+ {
+  "id": "TE-007",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "aplicar"
+  ],
+  "refs": [],
+  "question": "Aplique la matriz de Ansoff a la opción 2 del recurso R5 (vender los mismos productos en otro país). [4]",
+  "answer": {
+   "verb": "Aplicar",
+   "oe": "OE2",
+   "elements": 1,
+   "points": 4,
+   "topic": "P3-03 Herramientas empresariales",
+   "needsEvidence": true,
+   "structure": "Identifica el cuadrante, muestra los datos del recurso, deduce riesgo e implicación."
+  },
+  "feedback": "Aplicar usa una herramienta sobre el caso. Un solo elemento (la opción), pero con desarrollo aplicado."
+ },
+ {
+  "id": "TE-008",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "comentar"
+  ],
+  "refs": [],
+  "question": "La cuota de mercado de Café Quilla es del 12 %. Comente este resultado. [2]",
+  "answer": {
+   "verb": "Comentar",
+   "oe": "OE2",
+   "elements": 1,
+   "points": 2,
+   "topic": "P1-03 Cuota de mercado",
+   "needsEvidence": true,
+   "structure": "Cita la cifra, di si es alta o baja con el contexto y añade una consecuencia breve."
+  },
+  "feedback": "Comentar es emitir un juicio a partir de un dato, no repetirlo."
+ },
+ {
+  "id": "TE-009",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "demostrar"
+  ],
+  "refs": [],
+  "question": "Demuestre que Cerámicas Mayu tuvo beneficio en 2024 pero un flujo de caja negativo en septiembre. [4]",
+  "answer": {
+   "verb": "Demostrar",
+   "oe": "OE2",
+   "elements": 2,
+   "points": 4,
+   "topic": "P1-01 Beneficio vs. flujo de caja",
+   "needsEvidence": true,
+   "structure": "Muestra los datos de ambos, razona la diferencia (cobros diferidos, pagos de capital) y concluye."
+  },
+  "feedback": "Demostrar pide pruebas con datos y razonamiento; no basta afirmar."
+ },
+ {
+  "id": "TE-010",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "distinguir"
+  ],
+  "refs": [],
+  "question": "Distinga entre el liderazgo democrático y el laissez-faire. [4]",
+  "answer": {
+   "verb": "Distinguir",
+   "oe": "OE2",
+   "elements": 2,
+   "points": 4,
+   "topic": "P1-02 Liderazgo",
+   "needsEvidence": false,
+   "structure": "Dos diferencias claras, mencionando ambos estilos en cada una."
+  },
+  "feedback": "Distinguir se centra en diferencias, no en semejanzas."
+ },
+ {
+  "id": "TE-011",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "sugerir"
+  ],
+  "refs": [],
+  "question": "Sugiera una forma en que Verde Sur Cosméticos pueda mostrar responsabilidad social. [2]",
+  "answer": {
+   "verb": "Sugerir",
+   "oe": "OE2",
+   "elements": 1,
+   "points": 2,
+   "topic": "P1-06 Ética y RSE",
+   "needsEvidence": false,
+   "structure": "Una idea viable y, si hay puntos, una razón breve."
+  },
+  "feedback": "Sugerir propone sin exigir plan completo."
+ },
+ {
+  "id": "TE-012",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "comparar-y-contrastar"
+  ],
+  "refs": [],
+  "question": "Compare y contraste las estrategias de crecimiento interno y externo de Textiles Qori. [6]",
+  "answer": {
+   "verb": "Comparar y contrastar",
+   "oe": "OE3",
+   "elements": 2,
+   "points": 6,
+   "topic": "P1-05 Crecimiento",
+   "needsEvidence": true,
+   "structure": "Semejanzas y diferencias con ambos nombrados, con datos del caso."
+  },
+  "feedback": "Comparar y contrastar exige semejanzas y diferencias; un solo tipo no basta."
+ },
+ {
+  "id": "TE-013",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "discutir"
+  ],
+  "refs": [],
+  "question": "Discuta si Verde Sur Cosméticos debería crecer vendiendo sus jabones actuales en Ecuador (desarrollo de mercados) o lanzando una línea nueva en su mercado actual (desarrollo de productos). [10]",
+  "answer": {
+   "verb": "Discutir",
+   "oe": "OE3",
+   "elements": 2,
+   "points": 10,
+   "topic": "P1-04 Ansoff y estrategias de crecimiento",
+   "needsEvidence": true,
+   "structure": "Argumentos a favor y en contra de cada, uso del caso, ponderación y conclusión."
+  },
+  "feedback": "Discutir pide equilibrio y conclusión fundada. Dos opciones y 10 puntos: se valora la calidad global, no el reparto."
+ },
+ {
+  "id": "TE-014",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "evaluar"
+  ],
+  "refs": [],
+  "question": "Evalúe la propuesta de la fundadora de comprar un camión refrigerado con un préstamo (recurso R4). [6]",
+  "answer": {
+   "verb": "Evaluar",
+   "oe": "OE3",
+   "elements": 1,
+   "points": 6,
+   "topic": "P3-05 Conclusiones y evaluación de propuestas",
+   "needsEvidence": true,
+   "structure": "Fortalezas, debilidades con datos del recurso y un juicio final."
+  },
+  "feedback": "Evaluar es valorar puntos fuertes y débiles y concluir."
+ },
+ {
+  "id": "TE-015",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "justificar"
+  ],
+  "refs": [],
+  "question": "Justifique la decisión de Bicicletas Tiana de fijar precios altos. [4]",
+  "answer": {
+   "verb": "Justificar",
+   "oe": "OE3",
+   "elements": 1,
+   "points": 4,
+   "topic": "P1-03 Marketing: precio",
+   "needsEvidence": true,
+   "structure": "Dos o más razones respaldadas por datos del caso."
+  },
+  "feedback": "Justificar defiende una decisión ya tomada con razones y pruebas."
+ },
+ {
+  "id": "TE-016",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "recomendar"
+  ],
+  "refs": [],
+  "question": "Utilizando todos los recursos, recomiende un plan de acción de cinco años para que la cooperativa Agua Clara llegue a más familias. [17]",
+  "answer": {
+   "verb": "Recomendar",
+   "oe": "OE3",
+   "elements": 1,
+   "points": 17,
+   "topic": "P3-04 Plan de acción a cinco años",
+   "needsEvidence": true,
+   "structure": "Fases por año, uso de recursos, herramientas, evaluación del impacto y secuencia."
+  },
+  "feedback": "Recomendar pide aconsejar con pruebas. Los 17 puntos se reparten por criterios A–D, no por número de frases."
+ },
+ {
+  "id": "TE-017",
+  "kind": "decode",
+  "level": 1,
+  "terms": [
+   "calcular"
+  ],
+  "refs": [],
+  "question": "Con ventas de S/ 90 000 y costos totales de S/ 72 000, calcule el beneficio y el margen de beneficio. [2]",
+  "answer": {
+   "verb": "Calcular",
+   "oe": "OE4",
+   "elements": 2,
+   "points": 2,
+   "topic": "P1-05 Costos y escala",
+   "needsEvidence": false,
+   "structure": "Fórmula, sustitución y resultado con unidad para ambos valores."
+  },
+  "feedback": "Calcular exige mostrar operaciones. Dos valores: beneficio (S/ 18 000) y margen (20 %)."
+ },
+ {
+  "id": "TE-018",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "en-que-medida"
+  ],
+  "refs": [],
+  "question": "¿En qué medida es eficaz el estilo democrático para mantener motivados a los empleados de Ruta Norte Logística? [10]",
+  "answer": {
+   "verb": "¿En qué medida…?",
+   "oe": "OE3",
+   "elements": 1,
+   "points": 10,
+   "topic": "P1-02 Liderazgo y motivación",
+   "needsEvidence": true,
+   "structure": "Argumentos que sostienen y limitan, grado y conclusión justificada."
+  },
+  "feedback": "Pide valorar hasta qué punto, no un sí/no."
+ },
+ {
+  "id": "TE-019",
+  "kind": "decode",
+  "level": 2,
+  "terms": [
+   "identificar",
+   "explicar"
+  ],
+  "refs": [],
+  "question": "Identifique un desafío de recursos humanos de la cooperativa y explique por qué lo es. [4]",
+  "answer": {
+   "verb": "Identificar y Explicar",
+   "oe": "OE1/OE2",
+   "elements": 1,
+   "points": 4,
+   "topic": "P3-02 Desafíos",
+   "needsEvidence": true,
+   "structure": "Primero nombra el desafío, luego explica la causa y consecuencia con evidencia.",
+   "also": [
+    "Identificar (OE1)",
+    "Explicar (OE2)"
+   ]
+  },
+  "feedback": "Hay dos verbos: identificar (OE1) y explicar (OE2). Cada uno pide una acción distinta."
+ },
+ {
+  "id": "TE-020",
+  "kind": "decode",
+  "level": 3,
+  "terms": [
+   "explicar"
+  ],
+  "refs": [],
+  "question": "Explique dos desafíos que enfrenta Agua Clara: uno de recursos humanos y otro de marketing. [6]",
+  "answer": {
+   "verb": "Explicar",
+   "oe": "OE2",
+   "elements": 2,
+   "points": 6,
+   "topic": "P3-02 Desafíos por área",
+   "needsEvidence": true,
+   "structure": "Para cada desafío: identificar, explicar causa y consecuencia, aplicar con un recurso.",
+   "areas": [
+    "Recursos humanos",
+    "Marketing"
+   ]
+  },
+  "feedback": "Los dos desafíos deben pertenecer a las áreas pedidas. Puntaje típico: 3 + 3 (identificar, explicar, aplicar)."
+ },
+ {
+  "id": "TE-021",
+  "kind": "which",
+  "level": 1,
+  "terms": [
+   "explicar",
+   "describir"
+  ],
+  "question": "Explique por qué las ventas de Panadería Inti Sabor cayeron en 2024 tras la apertura de una cadena rival. [4]",
+  "options": [
+   "Las ventas pasaron de S/ 90 000 a S/ 70 000, un descenso del 22 %. Inti Sabor tiene tres locales y 12 empleados.",
+   "Las ventas cayeron porque la cadena rival ofrecía precios 15 % menores en el pan, y los clientes sensibles al precio se fueron. Además, al tener más locales, la cadena era más conveniente, lo que redujo aún más el tráfico en Inti Sabor.",
+   "Las ventas cayeron mucho y es una situación mala para la empresa. Debería tomar medidas.",
+   "Inti Sabor vende pan fresco y tiene clientes fieles desde hace diez años."
+  ],
+  "answer": 1,
+  "explain": [
+   "Describe lo que ocurrió con cifras, pero no da razones.",
+   "Cumple Explicar: da causas (precio y conveniencia) y las vincula con la caída.",
+   "Valora y opina, pero no da causas.",
+   "Describe la empresa, sin relación con la caída."
+  ]
+ },
+ {
+  "id": "TE-022",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "comparar",
+   "contrastar"
+  ],
+  "question": "Compare el liderazgo autocrático y el democrático en una fábrica de calzado. [4]",
+  "options": [
+   "El autocrático decide solo; el democrático consulta. Por eso uno es rápido y el otro lento.",
+   "Ambos estilos tienen como objetivo cumplir las metas de producción, y en ambos la dirección del equipo depende de la persona que lidera.",
+   "El autocrático da órdenes, tiene reglas y el líder controla todo.",
+   "El democrático escucha opiniones, el equipo participa y las decisiones tardan más."
+  ],
+  "answer": 1,
+  "explain": [
+   "Solo diferencias: eso es contrastar.",
+   "Cumple Comparar: señala semejanzas citando ambos.",
+   "Describe solo un estilo.",
+   "Describe solo el otro estilo."
+  ]
+ },
+ {
+  "id": "TE-023",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "evaluar"
+  ],
+  "question": "Evalúe la decisión de Textiles Qori de financiar su expansión con un préstamo bancario. [6]",
+  "options": [
+   "Ventajas: dinero rápido, no pierde propiedad y el interés es deducible. Desventajas: hay cuotas fijas y riesgo.",
+   "El préstamo dará S/ 200 000 y se pagará en 5 años con una tasa del 12 %.",
+   "Es una buena decisión porque las empresas crecen con préstamos.",
+   "El préstamo le permite abrir la tienda en Cusco sin ceder propiedad, y las cuotas de S/ 4 200 equivalen al 18 % de sus ingresos. Pero con márgenes del 6 % un descenso de ventas la dejaría sin liquidez. Como la nueva tienda proyecta S/ 9 000 al mes, el préstamo parece viable si mantiene reserva de caja."
+  ],
+  "answer": 3,
+  "explain": [
+   "Enumera ventajas y desventajas sin valorarlas ni usar el caso.",
+   "Describe el préstamo; no valora.",
+   "Opina sin pruebas.",
+   "Cumple Evaluar: pesa fortalezas y debilidades con datos y concluye."
+  ]
+ },
+ {
+  "id": "TE-024",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "recomendar",
+   "sugerir"
+  ],
+  "question": "Recomiende si Café Quilla debe abrir un segundo local. [6]",
+  "options": [
+   "Debería abrir un segundo local.",
+   "Recomiendo abrir el segundo local en San Isidro, porque allí está el 40 % de sus clientes actuales y el alquiler es 15 % más bajo. Para reducir el riesgo, debe financiarlo con ahorros y evaluar los resultados a seis meses.",
+   "Podría considerar abrir un local, una tienda en línea o nada.",
+   "El segundo local es caro y requiere mucho dinero."
+  ],
+  "answer": 1,
+  "explain": [
+   "Es una sugerencia sin pruebas ni plan.",
+   "Cumple Recomendar: opción, justificación con datos, mitigación.",
+   "Da opciones sin elegir ni justificar.",
+   "Describe un costo sin recomendación."
+  ]
+ },
+ {
+  "id": "TE-025",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "justificar",
+   "explicar"
+  ],
+  "question": "Justifique la decisión de Verde Sur Cosméticos de lanzar una línea de jabones sin plástico. [4]",
+  "options": [
+   "Verde Sur lanzó jabones sin plástico en 2024 y los vende en tiendas orgánicas.",
+   "La decisión se justifica porque el 58 % de sus clientes prefiere envases sin plástico, y la competencia aún no ofrece esta línea, lo que puede dar una ventaja competitiva.",
+   "Los jabones sin plástico son buenos para la naturaleza.",
+   "Los jabones sin plástico se hicieron porque la gerente quiso."
+  ],
+  "answer": 1,
+  "explain": [
+   "Describe la decisión, no la defiende.",
+   "Cumple Justificar: razones con datos.",
+   "Opina sin pruebas.",
+   "Da una causa sin respaldo."
+  ]
+ },
+ {
+  "id": "TE-026",
+  "kind": "which",
+  "level": 3,
+  "terms": [
+   "discutir",
+   "evaluar"
+  ],
+  "question": "Discuta si Ruta Norte Logística debería adquirir una empresa competidora. [10]",
+  "options": [
+   "Hay tres ventajas: más clientes, más camiones y más mercado.",
+   "Debería comprar porque es una oportunidad que no puede perder.",
+   "La adquisición daría 40 camiones y acceso a Trujillo, y reduciría costos por escala. Pero el precio de US$ 2 millones supera su caja, y fusionar equipos podría generar conflictos. Ponderando, el acceso a Trujillo pesa más, aunque solo si se financia con capital y se hace por etapas. Falta información sobre las deudas del competidor.",
+   "La adquisición tiene fortalezas y debilidades, y la empresa debe pensar bien."
+  ],
+  "answer": 2,
+  "explain": [
+   "Solo ventajas.",
+   "Opinión sin argumentos.",
+   "Cumple Discutir: argumentos de ambos lados, datos, ponderación, conclusión y limitación.",
+   "Vago, sin evidencia."
+  ]
+ },
+ {
+  "id": "TE-027",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "analizar",
+   "describir"
+  ],
+  "question": "Analice el efecto de una devaluación de la moneda local sobre Lácteos Pampa Alta, que importa insumos. [4]",
+  "options": [
+   "La devaluación es la pérdida de valor de la moneda. Pampa Alta importa insumos.",
+   "Una devaluación encarece los insumos importados, lo que eleva el costo unitario. Si la empresa no sube precios, su margen cae y el flujo de caja disminuye; si los sube, puede perder clientes sensibles al precio, reduciendo ventas.",
+   "La devaluación es mala para la empresa.",
+   "Pampa Alta fabrica yogur y vende en el mercado nacional."
+  ],
+  "answer": 1,
+  "explain": [
+   "Define y describe sin relacionar.",
+   "Cumple Analizar: separa efectos y los conecta.",
+   "Juicio sin análisis.",
+   "Describe la empresa."
+  ]
+ },
+ {
+  "id": "TE-028",
+  "kind": "which",
+  "level": 1,
+  "terms": [
+   "definir"
+  ],
+  "question": "Defina «economías de escala». [2]",
+  "options": [
+   "Una empresa tiene economías de escala cuando compra más barato porque produce menos.",
+   "Son las ventajas que obtiene una empresa por tener una marca conocida y clientes fieles.",
+   "Son ventajas de las empresas grandes. Por ejemplo, Gloria.",
+   "Es el descenso del costo promedio por unidad al aumentar la producción."
+  ],
+  "answer": 3,
+  "explain": [
+   "Definición incorrecta.",
+   "Describe ventajas de marca, no de escala: confunde el concepto.",
+   "Vaga y con ejemplo real, no define.",
+   "Definición exacta y completa."
+  ]
+ },
+ {
+  "id": "TE-029",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "calcular"
+  ],
+  "question": "Calcule la variación porcentual de ventas de S/ 80 000 a S/ 92 000. [2]",
+  "options": [
+   "15.",
+   "(92 000 − 80 000) ÷ 80 000 × 100 = 15 %.",
+   "Las ventas subieron bastante.",
+   "12 000."
+  ],
+  "answer": 1,
+  "explain": [
+   "Solo el resultado sin operaciones.",
+   "Cumple Calcular: fórmula, sustitución y resultado con unidad.",
+   "Comentario, sin cálculo.",
+   "Solo la diferencia absoluta."
+  ]
+ },
+ {
+  "id": "TE-030",
+  "kind": "which",
+  "level": 2,
+  "terms": [
+   "comentar"
+  ],
+  "question": "Comente una cuota de mercado de 3 % en un mercado de 20 competidores. [2]",
+  "options": [
+   "La cuota es 3 %.",
+   "Una cuota de 3 % es baja, pero con 20 competidores el mercado está muy fragmentado, por lo que aún puede crecer.",
+   "Hay 20 competidores.",
+   "La empresa debería subir precios."
+  ],
+  "answer": 1,
+  "explain": [
+   "Repite el dato.",
+   "Cumple Comentar: interpreta y juzga con contexto.",
+   "Repite otro dato.",
+   "Recomienda sin interpretar."
+  ]
+ },
+ {
+  "id": "TE-031",
+  "kind": "match",
+  "level": 1,
+  "terms": [
+   "definir",
+   "describir",
+   "enumerar",
+   "identificar",
+   "indicar",
+   "resumir"
+  ],
+  "pairs": [
+   {
+    "left": "Definir",
+    "right": "Decir qué significa exactamente un término."
+   },
+   {
+    "left": "Describir",
+    "right": "Contar cómo es algo, con sus rasgos."
+   },
+   {
+    "left": "Enumerar",
+    "right": "Escribir una lista de respuestas cortas."
+   },
+   {
+    "left": "Identificar",
+    "right": "Escoger la respuesta correcta entre varias posibilidades."
+   },
+   {
+    "left": "Indicar",
+    "right": "Dar un nombre o un valor puntual, sin explicar ni calcular."
+   },
+   {
+    "left": "Resumir",
+    "right": "Contar lo esencial en breve."
+   }
+  ],
+  "feedback": "Los seis verbos de OE1 piden conocimiento y comprensión sin razones ni valoración."
+ },
+ {
+  "id": "TE-032",
+  "kind": "match",
+  "level": 2,
+  "terms": [
+   "analizar",
+   "aplicar",
+   "comentar",
+   "demostrar",
+   "distinguir",
+   "explicar"
+  ],
+  "pairs": [
+   {
+    "left": "Analizar",
+    "right": "Dividir una situación en partes y relacionarlas."
+   },
+   {
+    "left": "Aplicar",
+    "right": "Usar una teoría sobre el caso."
+   },
+   {
+    "left": "Comentar",
+    "right": "Interpretar un dato y emitir un juicio breve."
+   },
+   {
+    "left": "Demostrar",
+    "right": "Probar con datos y razonamientos."
+   },
+   {
+    "left": "Distinguir",
+    "right": "Mostrar claramente las diferencias."
+   },
+   {
+    "left": "Explicar",
+    "right": "Dar las razones o causas."
+   }
+  ],
+  "feedback": "OE2 conecta ideas y usa conceptos con el caso."
+ },
+ {
+  "id": "TE-033",
+  "kind": "match",
+  "level": 2,
+  "terms": [
+   "comparar",
+   "contrastar",
+   "comparar-y-contrastar",
+   "describir",
+   "sugerir"
+  ],
+  "pairs": [
+   {
+    "left": "Comparar",
+    "right": "Señalar semejanzas hablando de ambos."
+   },
+   {
+    "left": "Contrastar",
+    "right": "Señalar diferencias hablando de ambos."
+   },
+   {
+    "left": "Comparar y contrastar",
+    "right": "Dar semejanzas y diferencias."
+   },
+   {
+    "left": "Describir",
+    "right": "Exponer con detalle cómo es algo, sin compararlo con nada."
+   },
+   {
+    "left": "Sugerir",
+    "right": "Proponer una idea posible para el problema."
+   }
+  ],
+  "feedback": "Comparar, contrastar y comparar y contrastar no son sinónimos: cambia si piden semejanzas, diferencias o ambas."
+ },
+ {
+  "id": "TE-034",
+  "kind": "match",
+  "level": 3,
+  "terms": [
+   "discutir",
+   "evaluar",
+   "examinar",
+   "justificar",
+   "recomendar",
+   "en-que-medida"
+  ],
+  "pairs": [
+   {
+    "left": "Discutir",
+    "right": "Crítica equilibrada con argumentos a favor y en contra, y una conclusión."
+   },
+   {
+    "left": "Evaluar",
+    "right": "Valorar fortalezas y debilidades."
+   },
+   {
+    "left": "Examinar",
+    "right": "Mostrar supuestos y relaciones."
+   },
+   {
+    "left": "Justificar",
+    "right": "Dar razones que respalden una respuesta."
+   },
+   {
+    "left": "Recomendar",
+    "right": "Proponer un plan con pruebas."
+   },
+   {
+    "left": "¿En qué medida…?",
+    "right": "Juzgar el grado o la eficacia de algo: mucho, poco o parcialmente."
+   }
+  ],
+  "feedback": "OE3 pide juicio con evidencia."
+ },
+ {
+  "id": "TE-035",
+  "kind": "match",
+  "level": 1,
+  "terms": [
+   "anotar",
+   "rotular",
+   "situar",
+   "completar",
+   "preparar"
+  ],
+  "pairs": [
+   {
+    "left": "Anotar",
+    "right": "Añadir notas breves a un diagrama."
+   },
+   {
+    "left": "Rotular",
+    "right": "Poner nombres o títulos a las partes."
+   },
+   {
+    "left": "Situar",
+    "right": "Marcar la posición de puntos."
+   },
+   {
+    "left": "Completar",
+    "right": "Rellenar datos que faltan."
+   },
+   {
+    "left": "Preparar",
+    "right": "Disponer los datos de un caso en un formato apropiado, como una tabla."
+   }
+  ],
+  "feedback": "OE4 son habilidades prácticas."
+ },
+ {
+  "id": "TE-036",
+  "kind": "match",
+  "level": 2,
+  "terms": [
+   "calcular",
+   "determinar",
+   "dibujar-con-precision",
+   "indicar",
+   "completar"
+  ],
+  "pairs": [
+   {
+    "left": "Calcular",
+    "right": "Dar un resultado numérico con las operaciones."
+   },
+   {
+    "left": "Determinar",
+    "right": "Llegar a la única respuesta posible."
+   },
+   {
+    "left": "Dibujar con precisión",
+    "right": "Trazar un gráfico a escala con ejes rotulados."
+   },
+   {
+    "left": "Indicar",
+    "right": "Dar solo la respuesta, sin cálculo."
+   },
+   {
+    "left": "Completar",
+    "right": "Rellenar los huecos de una tabla."
+   }
+  ],
+  "feedback": "Calcular muestra operaciones; Indicar no."
+ },
+ {
+  "id": "TE-037",
+  "kind": "match",
+  "level": 2,
+  "terms": [
+   "enumerar",
+   "calcular",
+   "evaluar",
+   "recomendar",
+   "anotar",
+   "definir"
+  ],
+  "pairs": [
+   {
+    "left": "Enumerar",
+    "right": "Entregas una lista sin explicaciones."
+   },
+   {
+    "left": "Calcular",
+    "right": "Entregas operaciones y resultado."
+   },
+   {
+    "left": "Evaluar",
+    "right": "Entregas un juicio sopesado."
+   },
+   {
+    "left": "Recomendar",
+    "right": "Entregas un plan con respaldo."
+   },
+   {
+    "left": "Anotar",
+    "right": "Entregas notas breves en el gráfico."
+   },
+   {
+    "left": "Definir",
+    "right": "Entregas un significado exacto."
+   }
+  ],
+  "feedback": "Cada verbo implica una forma de respuesta distinta."
+ },
+ {
+  "id": "TE-038",
+  "kind": "match",
+  "level": 2,
+  "terms": [
+   "explicar",
+   "describir",
+   "sugerir",
+   "recomendar",
+   "justificar"
+  ],
+  "pairs": [
+   {
+    "left": "Explicar",
+    "right": "Da las causas de un hecho: ¿por qué ocurre?"
+   },
+   {
+    "left": "Describir",
+    "right": "Responde a ¿cómo es?"
+   },
+   {
+    "left": "Sugerir",
+    "right": "Idea posible sin plan completo."
+   },
+   {
+    "left": "Recomendar",
+    "right": "Plan aconsejado con respaldo."
+   },
+   {
+    "left": "Justificar",
+    "right": "Defiende una decisión o conclusión con razones y pruebas."
+   }
+  ],
+  "feedback": "Los verbos confundibles se distinguen por la pregunta que responden."
+ },
+ {
+  "id": "TE-039",
+  "kind": "match",
+  "level": 3,
+  "terms": [
+   "evaluar",
+   "enumerar",
+   "discutir",
+   "analizar",
+   "examinar",
+   "resumir"
+  ],
+  "pairs": [
+   {
+    "left": "Enumerar ventajas",
+    "right": "Es una lista; no es evaluar."
+   },
+   {
+    "left": "Evaluar",
+    "right": "Pesa fortalezas y debilidades con juicio final."
+   },
+   {
+    "left": "Discutir",
+    "right": "Varias posturas con conclusión fundamentada."
+   },
+   {
+    "left": "Analizar",
+    "right": "Separa un todo en sus partes esenciales."
+   },
+   {
+    "left": "Examinar",
+    "right": "Saca a la luz los supuestos de una idea y cómo se conectan sus factores."
+   },
+   {
+    "left": "Resumir",
+    "right": "Condensa lo esencial."
+   }
+  ],
+  "feedback": "Enumerar ventajas no cumple Evaluar."
+ },
+ {
+  "id": "TE-040",
+  "kind": "match",
+  "level": 3,
+  "terms": [
+   "identificar",
+   "explicar",
+   "aplicar",
+   "justificar",
+   "comparar",
+   "recomendar"
+  ],
+  "pairs": [
+   {
+    "left": "Identificar",
+    "right": "Nombrar el desafío."
+   },
+   {
+    "left": "Explicar",
+    "right": "Dar la causa y la consecuencia."
+   },
+   {
+    "left": "Aplicar",
+    "right": "Usar una teoría o herramienta sobre el caso."
+   },
+   {
+    "left": "Justificar",
+    "right": "Sostener una decisión con pruebas."
+   },
+   {
+    "left": "Comparar",
+    "right": "Mostrar lo común."
+   },
+   {
+    "left": "Recomendar",
+    "right": "Aconsejar con respaldo."
+   }
+  ],
+  "feedback": "Las preguntas de Prueba 3 combinan verbos: cada uno pide una acción."
+ }
+]

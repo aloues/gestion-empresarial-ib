@@ -1,0 +1,2942 @@
+[
+ {
+  "id": "M1-01",
+  "title": "Beneficios sin efectivo en la panadería",
+  "company": "Masa Madre del Sur",
+  "blocks": [
+   "P1-01"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Masa Madre del Sur es una panadería artesanal de Arequipa, fundada hace seis años por la pastelera Lucía Paredes. Tiene dos locales y 14 empleados, y vende pan, pasteles y desayunos a oficinistas y familias del centro de la ciudad. Es una sociedad de responsabilidad limitada de propiedad familiar.",
+   "Los clientes valoran el pan recién horneado, por lo que Lucía compra la harina cada semana y la paga al contado a su proveedor. Los salarios se pagan a fin de mes. Casi todas las ventas se cobran en el momento, aunque tres restaurantes de la zona reciben su pedido y pagan a 30 días.",
+   "En 2026 la demanda creció tanto que el único horno industrial del local principal trabaja casi 20 horas al día y ya falló dos veces. En septiembre Lucía compró un horno nuevo por S/ 30 000 y lo pagó de inmediato con el dinero de la cuenta de la empresa. La panadería es rentable: en el trimestre el beneficio fue de S/ 9 800. Sin embargo, el 28 de septiembre el banco avisó de que la cuenta estaba en negativo y Lucía tuvo que retrasar el pago a un proveedor.",
+   "Ahora estudia dos opciones para evitar que vuelva a ocurrir: pedir un préstamo bancario a tres años o negociar con sus proveedores para pagar la harina a 30 días. Un amigo le sugirió además vender una participación de la empresa a un inversionista, pero Lucía quiere mantener el control familiar."
+  ],
+  "exhibit": {
+   "title": "Flujo de caja de julio a septiembre (S/)",
+   "head": [
+    "",
+    "Julio",
+    "Agosto",
+    "Septiembre"
+   ],
+   "rows": [
+    [
+     "Saldo inicial",
+     "12 000",
+     "18 000",
+     "24 000"
+    ],
+    [
+     "Entradas por ventas",
+     "58 000",
+     "61 000",
+     "57 000"
+    ],
+    [
+     "Salidas operativas (insumos, salarios, alquiler, servicios)",
+     "52 000",
+     "55 000",
+     "54 000"
+    ],
+    [
+     "Compra de horno nuevo",
+     "0",
+     "0",
+     "30 000"
+    ],
+    [
+     "Flujo neto",
+     "6 000",
+     "6 000",
+     "?"
+    ],
+    [
+     "Saldo final",
+     "18 000",
+     "24 000",
+     "?"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-01-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término flujo de caja. [2]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: p. ej. «el dinero que entra y sale de la empresa» sin precisar el período ni la diferencia entre entradas y salidas."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: el movimiento de efectivo que entra (entradas) y sale (salidas) de una empresa en un período, cuya diferencia es el flujo neto."
+     }
+    ],
+    "model": "El flujo de caja es el efectivo que entra en una empresa por cobros y el que sale por pagos durante un período; la diferencia entre ambos es el flujo neto y determina si la empresa puede pagar sus deudas a tiempo.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente que muestre que se trata de entradas y salidas de efectivo (no de ganancias contables)."
+    ],
+    "mistakes": [
+     "Confundirlo con beneficio o con ventas totales.",
+     "Hablar solo de entradas e ignorar las salidas."
+    ],
+    "checklist": [
+     "¿Menciono entradas Y salidas de efectivo?",
+     "¿Indico que se mide en un período?"
+    ]
+   },
+   {
+    "id": "M1-01-b",
+    "n": 2,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "text": "Calcule el saldo final de septiembre de Masa Madre del Sur. Muestre su procedimiento. [2]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Calcula correctamente el flujo neto de septiembre: 57 000 − 54 000 − 30 000 = −27 000."
+     },
+     {
+      "pts": 1,
+      "desc": "Suma el flujo neto al saldo inicial y obtiene S/ −3 000. Otorgue [1] si hay un error de arrastre coherente y el método es correcto."
+     }
+    ],
+    "model": "Flujo neto de septiembre = 57 000 − (54 000 + 30 000) = −27 000. Saldo final = saldo inicial 24 000 + (−27 000) = −3 000. La cuenta queda en negativo en S/ 3 000, como indica el caso.",
+    "accept": [
+     "Se acepta «−3 000», «S/ −3 000» o «sobregiro de 3 000»."
+    ],
+    "mistakes": [
+     "Olvidar restar la compra del horno.",
+     "Calcular el flujo neto pero no sumarlo al saldo inicial.",
+     "Dar solo el resultado sin procedimiento."
+    ],
+    "checklist": [
+     "¿Resté TODAS las salidas, incluido el horno?",
+     "¿Sumé el flujo neto al saldo inicial?",
+     "¿Indiqué la unidad (S/)?"
+    ],
+    "kind": "calc",
+    "calc": {
+     "answer": -3000,
+     "tolerance": 0,
+     "unit": "S/",
+     "steps": [
+      "Flujo neto = entradas − salidas",
+      "57 000 − 54 000 − 30 000 = −27 000",
+      "Saldo final = 24 000 + (−27 000) = −3 000"
+     ]
+    }
+   },
+   {
+    "id": "M1-01-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique por qué Masa Madre del Sur tuvo un problema de flujo de caja en septiembre, aunque es una empresa rentable. [4]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "ext: Guía IB de Gestión Empresarial, 3.7 flujo de caja (no verificado en línea)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una causa pertinente (p. ej. el pago al contado de una inversión grande; distinta temporalidad entre beneficio y efectivo)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica el mecanismo: el beneficio se mide a lo largo del tiempo, pero el gasto de capital sale del banco de golpe y reduce la liquidez."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con un dato del caso (horno de S/ 30 000 pagado de inmediato; saldo de −3 000; cobros a 30 días de tres restaurantes)."
+     },
+     {
+      "pts": 1,
+      "desc": "Desarrolla la consecuencia (retraso de pago al proveedor, riesgo para la relación comercial). Dos causas bien desarrolladas también pueden alcanzar [4]."
+     }
+    ],
+    "model": "El beneficio no es lo mismo que el efectivo disponible. En septiembre Lucía pagó al contado un horno de S/ 30 000, un desembolso grande y único que no se reparte en el tiempo, mientras que el beneficio trimestral fue solo de S/ 9 800. Como el flujo neto del mes fue de −27 000, el saldo pasó de 24 000 a −3 000 y la empresa se quedó sin liquidez. Además, los tres restaurantes pagan a 30 días, por lo que parte de las ventas aún no se había convertido en efectivo. El resultado fue que Lucía tuvo que retrasar el pago a un proveedor, lo que puede dañar la confianza.",
+    "accept": [
+     "Cobros diferidos a clientes, pago semanal al contado de la harina o estacionalidad, siempre que se apliquen al caso."
+    ],
+    "mistakes": [
+     "Decir «porque gastó mucho» sin explicar la diferencia beneficio/efectivo.",
+     "Respuesta teórica sin datos del caso.",
+     "Afirmar que la empresa tiene pérdidas (el caso dice que es rentable)."
+    ],
+    "checklist": [
+     "¿Distingo beneficio de efectivo?",
+     "¿Uso el horno de S/ 30 000 o el saldo −3 000?",
+     "¿Explico la consecuencia?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-01-L",
+   "term": "Evaluar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Evalúe las dos opciones de financiación que estudia Lucía Paredes (préstamo bancario a tres años o crédito de 30 días con los proveedores) para evitar nuevos problemas de flujo de caja. [10]",
+   "blocks": [
+    "P1-01"
+   ],
+   "bandsNote": "3–4: describe las opciones o enumera ventajas sin usar cifras del caso ni llegar a un juicio. 5–6: aplica algún dato (horno, saldo −3 000, flujo de 6 000) pero examina una opción con más detalle que otra o no concluye con razones. 7–8: compara ambas con datos, equilibra y llega a una conclusión fundamentada. 9–10: además sopesa el contexto (control familiar, tamaño, ausencia de tasa de interés) y reconoce las limitaciones de la información.",
+   "keyData": [
+    "Horno comprado por S/ 30 000 pagado al contado",
+    "Saldo final de septiembre: −S/ 3 000",
+    "Flujo neto de julio y agosto: +S/ 6 000 mensuales",
+    "Tres restaurantes pagan a 30 días",
+    "La harina se paga al contado cada semana",
+    "Lucía quiere mantener el control familiar"
+   ],
+   "model": {
+    "intro": "Lucía necesita cubrir un desajuste de liquidez: pagó un activo de S/ 30 000 con el efectivo del negocio y la cuenta quedó en −S/ 3 000. Las dos opciones atacan el problema de formas distintas: el préstamo aporta dinero nuevo; el crédito de proveedores retrasa pagos.",
+    "forArgs": [
+     "Préstamo bancario: aporta efectivo inmediato a largo plazo (tres años), que permite repartir el costo del horno en cuotas, y permite recuperar el colchón perdido sin tocar la propiedad familiar.",
+     "Crédito de proveedores: pagar la harina a 30 días mejora el flujo de caja sin intereses explícitos y en la práctica financia el capital de trabajo; además encaja con los cobros a 30 días de los tres restaurantes."
+    ],
+    "againstArgs": [
+     "Préstamo: los intereses y las cuotas fijas reducen un flujo neto mensual que en julio y agosto era de solo S/ 6 000; si las ventas bajan, la cuota puede volver a dejar la cuenta en negativo.",
+     "Proveedores: el proveedor puede negarse, subir el precio o retirar descuentos; además no sustituye el dinero ya gastado en el horno, solo alivia el ciclo semanal."
+    ],
+    "evaluation": "La fuente de financiación debe corresponder al problema. El déficit nació de una inversión puntual y de un desfase entre pagos y cobros; el crédito de proveedores corrige directamente este último desfase a bajo costo, mientras que el préstamo resuelve el primero pero con costo financiero y obligaciones fijas. Como el negocio es rentable y genera efectivo positivo en los demás meses, el riesgo de impago de un préstamo moderado parece asumible, pero el beneficio trimestral de S/ 9 800 deja poco margen.",
+    "conclusion": "Recomiendo negociar primero el crédito de 30 días con los proveedores, por ser más barato y rápido, y usar un préstamo pequeño solo si esa negociación falla o si Lucía necesita reponer una reserva de liquidez.",
+    "limitations": "El caso no indica la tasa de interés ni el monto del préstamo, ni la disposición real de los proveedores, ni la estacionalidad de las ventas; con esos datos la conclusión podría cambiar."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "El préstamo bancario es bueno porque da dinero para la empresa y la hace crecer. El crédito de proveedores también es bueno porque se paga después. Las dos opciones ayudan al flujo de caja de Masa Madre del Sur. Por eso Lucía debería usar las dos para tener más dinero.",
+     "why": "Solo enumera ventajas genéricas, no usa cifras del caso, no hay desventajas ni juicio ni límites. Corresponde a banda baja (conocimiento sin evaluación)."
+    },
+    {
+     "band": "5–6",
+     "text": "El préstamo da liquidez a tres años, y eso ayuda porque en septiembre el saldo fue de −S/ 3 000. Pero tiene intereses y cuotas, y el flujo neto normal es de solo S/ 6 000 al mes. El crédito de proveedores es gratis porque no hay intereses, aunque el proveedor puede no aceptar. Creo que Lucía debería elegir el crédito de proveedores porque es más barato.",
+     "why": "Usa datos del caso y ofrece ambos lados, pero el análisis es breve, la conclusión se apoya en un solo argumento y no reconoce limitaciones del caso."
+    },
+    {
+     "band": "9–10",
+     "text": "El problema de Lucía es de liquidez, no de rentabilidad: gastó S/ 30 000 en un horno y el saldo final de septiembre fue de −S/ 3 000, aunque el beneficio trimestral fue de S/ 9 800. Un préstamo a tres años permitiría repartir el costo del horno, pero las cuotas y los intereses saldrían de un flujo neto de apenas S/ 6 000 en julio y agosto, por lo que bastaría una caída de ventas para repetir el déficit. En cambio, pagar la harina a 30 días alinea los pagos con los cobros a 30 días de los tres restaurantes y mejora el efectivo sin intereses; su riesgo es que el proveedor no acepte o suba precios. Como el desfase es de ciclo y no de rentabilidad, recomiendo negociar primero con proveedores y dejar el préstamo como respaldo pequeño. Esta conclusión es provisional: el caso no indica la tasa del préstamo ni la disposición de los proveedores.",
+     "why": "Argumentos equilibrados y aplicados con cifras, juicio fundamentado en la naturaleza del problema (liquidez, no rentabilidad) y limitaciones explícitas. Corresponde a la banda más alta."
+    }
+   ],
+   "checklist": [
+    "¿Evalúo las dos opciones, no solo una?",
+    "¿Uso al menos tres datos del caso?",
+    "¿Peso ventajas y desventajas?",
+    "¿Concluyo y justifico la conclusión?",
+    "¿Señalo una limitación del caso (p. ej. tasa de interés desconocida)?"
+   ],
+   "mistakes": [
+    "Enumerar ventajas sin evaluar.",
+    "Recomendar vender participación (Lucía no quiere perder el control) sin analizarla.",
+    "Tratar el crédito de proveedores como «gratis» sin ver el riesgo de relación.",
+    "No distinguir problema de liquidez de problema de rentabilidad."
+   ]
+  }
+ },
+ {
+  "id": "M1-02",
+  "title": "Una cooperativa que quiere más secadores",
+  "company": "Cooperativa Cafetalera Alto Mayo",
+  "blocks": [
+   "P1-01"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "La Cooperativa Cafetalera Alto Mayo agrupa a 85 familias productoras de café en la selva norte del Perú. Cada familia aporta su cosecha, y la cooperativa la procesa, la empaqueta y la vende a tostadores del país y del exterior. Los socios eligen a la junta directiva y reciben un reparto anual de excedentes.",
+   "La demanda de café orgánico ha crecido y la cooperativa recibió un pedido anual de un tostador europeo, pero su secado actual solo procesa el 60 % del volumen necesario. La junta quiere comprar secadores solares mecanizados con un costo total de S/ 180 000. Dispone de S/ 60 000 de ahorros acumulados de campañas anteriores.",
+   "Para completar la inversión se han propuesto tres alternativas: un préstamo de la caja rural a cinco años con una tasa de interés simple del 9 % anual, pedir un adelanto de pago al comprador europeo (el cual pidió, a cambio, un precio algo menor) o solicitar a cada socio una cuota extraordinaria de S/ 1 400. Varias familias han dicho que no tienen dinero disponible hasta la cosecha.",
+   "El tesorero, Mario Ayala, recuerda que la cooperativa no cobra de inmediato: el comprador paga 60 días después del embarque, mientras que los socios esperan su pago por la cosecha al entregarla. Mario teme que la deuda deje poco margen en caso de que una plaga reduzca la producción."
+  ],
+  "exhibit": {
+   "title": "Datos de la inversión",
+   "head": [
+    "Concepto",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Costo de los secadores",
+     "S/ 180 000"
+    ],
+    [
+     "Ahorros de la cooperativa",
+     "S/ 60 000"
+    ],
+    [
+     "Préstamo solicitado",
+     "S/ 120 000"
+    ],
+    [
+     "Tasa de interés simple",
+     "9 % anual"
+    ],
+    [
+     "Plazo",
+     "5 años"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-02-a",
+    "n": 1,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "text": "Calcule el total de intereses que pagaría la cooperativa durante los cinco años si pidiera el préstamo de S/ 120 000 (interés simple). [2]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "Unidad 3 (diapositivas de gasto de ingreso y capital)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Calcula el interés anual correcto: 120 000 × 0,09 = 10 800."
+     },
+     {
+      "pts": 1,
+      "desc": "Multiplica por el plazo y obtiene S/ 54 000 en total (acepte error propio coherente)."
+     }
+    ],
+    "model": "Interés anual = 120 000 × 9 % = 10 800. Intereses totales = 10 800 × 5 años = S/ 54 000.",
+    "accept": [
+     "Se acepta «54 000» con o sin símbolo de moneda."
+    ],
+    "mistakes": [
+     "Usar 180 000 en lugar de 120 000.",
+     "Calcular solo un año de interés.",
+     "Aplicar interés compuesto (el enunciado dice simple)."
+    ],
+    "checklist": [
+     "¿Usé el monto del préstamo (120 000)?",
+     "¿Multipliqué por 5 años?"
+    ],
+    "kind": "calc",
+    "calc": {
+     "answer": 54000,
+     "tolerance": 0,
+     "unit": "S/",
+     "steps": [
+      "Interés anual = 120 000 × 0,09 = 10 800",
+      "Intereses totales = 10 800 × 5",
+      "Resultado = 54 000"
+     ]
+    }
+   },
+   {
+    "id": "M1-02-b",
+    "n": 2,
+    "term": "Distinguir",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Distinga entre fuentes de financiación internas y externas, utilizando un ejemplo de cada una tomado del caso. [4]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "Unidad 3 (diapositivas de gasto de ingreso y capital)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Describe una fuente interna: dinero que proviene de dentro de la empresa (ahorros, utilidades retenidas, venta de activos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe una fuente externa: dinero que se obtiene de fuera (préstamos, inversionistas, adelantos de clientes)."
+     },
+     {
+      "pts": 1,
+      "desc": "Ejemplo de caso para la fuente interna: los S/ 60 000 de ahorros acumulados."
+     },
+     {
+      "pts": 1,
+      "desc": "Ejemplo de caso para la externa: préstamo de la caja rural o adelanto del comprador europeo."
+     }
+    ],
+    "model": "Las fuentes internas provienen de la propia organización, como los S/ 60 000 de ahorros que la cooperativa guardó de campañas anteriores; no generan intereses ni dependen de terceros. Las externas se obtienen fuera de ella, como el préstamo de S/ 120 000 de la caja rural, que hay que devolver con intereses y puede exigir garantías.",
+    "accept": [
+     "Acepte la cuota extraordinaria de los socios como interna (aportes de los propietarios) o como externa si se justifica. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Dar solo definiciones sin ejemplo del caso.",
+     "Clasificar el préstamo como fuente interna.",
+     "Confundir interna/externa con corto/largo plazo."
+    ],
+    "checklist": [
+     "¿Defino ambas?",
+     "¿Incluyo un ejemplo del caso para cada una?"
+    ]
+   },
+   {
+    "id": "M1-02-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique una ventaja y una desventaja para la cooperativa de financiar los secadores con el préstamo de la caja rural. [6]",
+    "blocks": [
+     "P1-01"
+    ],
+    "refs": [
+     "Hoja de actividad de financiación",
+     "Unidad 3 (diapositivas de gasto de ingreso y capital)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una ventaja pertinente (p. ej. dispone de todo el dinero a la vez; conserva los ahorros; el plazo largo reparte el pago)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es una ventaja (relación causa–efecto)."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica la ventaja al caso con datos (S/ 120 000 necesarios; plazo de 5 años; falta de dinero de los socios)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una desventaja pertinente (intereses, cuotas fijas, garantías, riesgo)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es una desventaja."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica la desventaja al caso (S/ 54 000 de intereses; plaga que reduce la producción; cobro a 60 días)."
+     }
+    ],
+    "model": "Una ventaja es que el préstamo entrega de inmediato los S/ 120 000 que faltan, por lo que la cooperativa puede comprar todos los secadores a tiempo para el pedido europeo y no depende de aportes de socios que, según el caso, no tienen dinero hasta la cosecha. Además, el plazo de cinco años reparte el costo en cuotas. Una desventaja es el costo y la obligación de pago: los intereses suman S/ 54 000 y las cuotas son fijas, de modo que, si una plaga reduce la producción, la cooperativa igual debe pagar, lo que puede agotar su liquidez porque además cobra al comprador 60 días después del embarque.",
+    "accept": [
+     "Acepte otras ventajas/desventajas pertinentes, como que el préstamo no diluye el control de los socios o la necesidad de garantías."
+    ],
+    "mistakes": [
+     "Mencionar ventaja y desventaja sin explicar.",
+     "No usar datos del caso.",
+     "Dar dos ventajas (la pregunta pide una y una)."
+    ],
+    "checklist": [
+     "¿Una ventaja y una desventaja?",
+     "¿Cada una explicada?",
+     "¿Cada una aplicada al caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-02-L",
+   "term": "Recomendar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Recomiende cómo debería la Cooperativa Cafetalera Alto Mayo financiar la parte de S/ 120 000 que le falta para comprar los secadores. [10]",
+   "blocks": [
+    "P1-01"
+   ],
+   "bandsNote": "3–4: elige una fuente y la describe con ideas generales, sin usar cifras. 5–6: aplica algunos datos (S/ 54 000 de intereses, socios sin dinero) pero casi no compara alternativas. 7–8: compara al menos dos fuentes con datos y justifica la elección. 9–10: la recomendación pesa riesgo, costo y control, reconoce que depende de datos ausentes y propone una condición o plan alterno.",
+   "keyData": [
+    "Falta de S/ 120 000 (180 000 − 60 000)",
+    "Préstamo a 5 años al 9 % simple: S/ 54 000 de intereses",
+    "El comprador europeo pagaría un adelanto a cambio de un precio menor",
+    "Cuota extraordinaria de S/ 1 400 por socio (85 socios)",
+    "El comprador paga 60 días después del embarque",
+    "Riesgo de plaga"
+   ],
+   "model": {
+    "intro": "La cooperativa necesita S/ 120 000 para ampliar su capacidad y atender un pedido anual. Las opciones son un préstamo, un adelanto del cliente o una cuota de los socios.",
+    "forArgs": [
+     "Préstamo: financia el monto completo a largo plazo; los intereses de S/ 54 000 pueden pagarse con los ingresos adicionales del pedido europeo; no exige aportes de los socios en un momento de poca liquidez.",
+     "Adelanto del comprador: no genera intereses y alivia el desfase de cobro de 60 días; además compromete al cliente con la compra.",
+     "Cuota extraordinaria (S/ 1 400 × 85 = S/ 119 000): casi cubre todo sin deuda."
+    ],
+    "againstArgs": [
+     "Préstamo: cuotas fijas aunque una plaga reduzca la producción; el interés eleva el costo total de los secadores de 180 000 a más de 230 000.",
+     "Adelanto: el precio menor reduce los ingresos de varios años y se depende de un solo comprador.",
+     "Cuota: varias familias dijeron no tener dinero hasta la cosecha; puede generar conflicto y salidas de socios."
+    ],
+    "evaluation": "El monto es alto frente a los ahorros, y la cuota de socios choca con la falta de liquidez familiar. El préstamo resuelve el problema inmediato pero concentra el riesgo en una cooperativa expuesta a plagas. El adelanto es más barato en dinero hoy, pero su costo oculto (precio menor) puede ser alto si se mantiene varios años. Una combinación parece más prudente que una sola fuente.",
+    "conclusion": "Recomiendo un préstamo de monto algo menor, complementado con un adelanto parcial del comprador y sin cuota obligatoria para los socios, de modo que ninguna fuente concentre todo el riesgo.",
+    "limitations": "El caso no informa del margen de ganancia del pedido, de la magnitud del descuento solicitado ni del historial de plagas, datos necesarios para saber si la cooperativa podría pagar las cuotas."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "La cooperativa debería pedir un préstamo porque así tendrá dinero para comprar los secadores. Los bancos dan préstamos a las empresas y la cooperativa los devuelve poco a poco. También puede pedir dinero a los socios. El préstamo es la mejor opción porque es más fácil.",
+     "why": "Elige una opción pero con razones muy generales; no usa cifras, no compara con las otras fuentes ni considera riesgos. Banda baja."
+    },
+    {
+     "band": "5–6",
+     "text": "Recomiendo el préstamo porque faltan S/ 120 000 y los socios no tienen dinero hasta la cosecha, así que la cuota extraordinaria no funcionaría. El préstamo cuesta S/ 54 000 de intereses en cinco años, lo cual es mucho, pero con el pedido europeo la cooperativa podrá pagarlo. El adelanto del comprador tiene un precio menor, lo cual es una desventaja.",
+     "why": "Aplica datos y descarta otras opciones, pero el juicio es débil: no pondera el riesgo de plaga ni propone qué hacer si el pedido no se materializa; sin limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Recomiendo un préstamo parcial combinado con un adelanto del comprador. La cuota de S/ 1 400 por socio sumaría S/ 119 000, pero varias familias no tienen dinero hasta la cosecha, por lo que forzar el aporte podría provocar conflicto. El préstamo total de S/ 120 000 costaría S/ 54 000 en intereses y mantendría cuotas aunque una plaga reduzca la cosecha, un riesgo que el tesorero ya señaló; además el comprador paga 60 días después del embarque, así que la caja estaría ajustada. El adelanto no tiene intereses y compromete al cliente, pero un precio menor reduciría los ingresos futuros. Por eso, financiar una parte con cada fuente reparte el riesgo. Esta recomendación depende de datos que el caso no ofrece, como el margen del pedido y el tamaño del descuento; si este fuese mayor que el costo de los intereses, preferiría un préstamo mayor.",
+     "why": "Compara tres fuentes con cifras, pondera riesgo y costo, propone combinación y reconoce límites y una condición que cambiaría la decisión."
+    }
+   ],
+   "checklist": [
+    "¿Recomiendo claramente una opción o combinación?",
+    "¿Comparo al menos dos fuentes con datos del caso?",
+    "¿Considero el riesgo de plaga y la liquidez de los socios?",
+    "¿Señalo una limitación o condición?"
+   ],
+   "mistakes": [
+    "Recomendar sin comparar con alternativas.",
+    "Ignorar la falta de liquidez de los socios.",
+    "Calcular mal intereses y usarlos como argumento.",
+    "No justificar por qué descarta las otras fuentes."
+   ]
+  }
+ },
+ {
+  "id": "M1-03",
+  "title": "Quién decide en la ONG",
+  "company": "Fundación Manos al Río",
+  "blocks": [
+   "P1-02"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "La Fundación Manos al Río es una organización sin fines de lucro de Guayaquil que limpia riberas y enseña reciclaje en barrios cercanos al río. Cuenta con 22 empleados y unos 150 voluntarios. Su director desde hace ocho años es Tomás Villacís, un ingeniero ambiental muy respetado.",
+   "Tomás decide casi todo él mismo: define los proyectos, las rutas de limpieza y el presupuesto, y comunica las órdenes por mensaje. Dice que, con tantos voluntarios nuevos cada mes, no hay tiempo para consultas y que su experiencia evita errores. Los coordinadores de zona se quejan de que sus ideas no se escuchan y, el año pasado, cuatro de ellos renunciaron. Los voluntarios, en su mayoría jóvenes, suelen quedarse apenas unos meses.",
+   "En la última encuesta interna, solo el 38 % del personal dijo sentirse tomado en cuenta y la rotación de voluntarios llegó al 45 % anual. Una coordinadora, Elena Mora, propuso formar un comité con representantes de cada zona para planificar las rutas. Tomás no está convencido: teme que las reuniones retrasen las decisiones en la temporada de lluvias, cuando el río arrastra más residuos y hay que actuar rápido.",
+   "El consejo de la fundación le sugirió probar un método intermedio: que Tomás consulte a los coordinadores sobre las rutas y los horarios, pero que se reserve las decisiones presupuestarias y las de emergencia."
+  ],
+  "exhibit": {
+   "title": "Indicadores internos de Manos al Río",
+   "head": [
+    "Indicador",
+    "Hace 3 años",
+    "Actual"
+   ],
+   "rows": [
+    [
+     "Personal que se siente tomado en cuenta",
+     "61 %",
+     "38 %"
+    ],
+    [
+     "Rotación anual de voluntarios",
+     "28 %",
+     "45 %"
+    ],
+    [
+     "Renuncias de coordinadores por año",
+     "1",
+     "4"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-03-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término liderazgo democrático. [2]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 25–33",
+     "Clase RR. HH.: liderazgo"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: líder que «escucha a los demás» sin aclarar que se consulta en la toma de decisiones."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: el líder consulta a los empleados y los invita a participar en la toma de decisiones, aunque conserva la decisión final."
+     }
+    ],
+    "model": "El liderazgo democrático es el estilo en el que el líder consulta a los empleados y los hace participar en la toma de decisiones, valorando sus ideas.",
+    "accept": [
+     "Acepte que la decisión final pueda ser del líder o grupal. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundir con laissez-faire (dejar todo libre).",
+     "Definirlo como «el líder que vota»."
+    ],
+    "checklist": [
+     "¿Menciono consulta o participación?",
+     "¿Menciono la toma de decisiones?"
+    ]
+   },
+   {
+    "id": "M1-03-b",
+    "n": 2,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique dos consecuencias negativas del estilo de liderazgo de Tomás Villacís para la fundación. [4]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 25–33",
+     "Clase RR. HH.: liderazgo"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una consecuencia negativa (p. ej. desmotivación del personal, alta rotación, pérdida de ideas)."
+     },
+     {
+      "pts": 1,
+      "desc": "La explica y la aplica al caso con datos (38 % se siente tomado en cuenta; renuncias de cuatro coordinadores)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una segunda consecuencia distinta."
+     },
+     {
+      "pts": 1,
+      "desc": "La explica y la aplica con datos (rotación de voluntarios del 45 %; coordinadores sin voz)."
+     }
+    ],
+    "model": "El estilo de Tomás es autocrático, porque decide solo y comunica órdenes. Una consecuencia es la desmotivación: solo el 38 % del personal se siente tomado en cuenta, lo que reduce su compromiso. Otra es la pérdida de personal: cuatro coordinadores renunciaron y la rotación de voluntarios llegó al 45 %, lo que obliga a la fundación a formar a gente nueva continuamente y a perder conocimiento de cada zona.",
+    "accept": [
+     "Menor creatividad o pérdida de ideas de quienes conocen cada zona; dependencia excesiva de una persona. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Mencionar ventajas del autocrático (la pregunta pide consecuencias negativas).",
+     "Dos consecuencias muy parecidas.",
+     "No aplicar con cifras."
+    ],
+    "checklist": [
+     "¿Dos consecuencias diferentes?",
+     "¿Cada una con dato del caso?"
+    ]
+   },
+   {
+    "id": "M1-03-c",
+    "n": 3,
+    "term": "Sugerir",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Sugiera dos razones por las que el liderazgo democrático podría resultar apropiado para Manos al Río. [4]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 25–33",
+     "Clase RR. HH.: liderazgo"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Razón pertinente (mejor información de quienes trabajan en terreno; mayor motivación; menor rotación)."
+     },
+     {
+      "pts": 1,
+      "desc": "Desarrollo/aplicación al caso de esa razón."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda razón diferente y pertinente."
+     },
+     {
+      "pts": 1,
+      "desc": "Desarrollo/aplicación al caso de la segunda razón."
+     }
+    ],
+    "model": "Primero, los coordinadores conocen cada zona del río y pueden aportar información para planificar rutas mejor que una sola persona, como propone Elena Mora. Segundo, sentirse escuchados podría subir el 38 % de personal que hoy se siente tomado en cuenta y reducir la rotación del 45 % de voluntarios, porque la participación aumenta el compromiso.",
+    "accept": [
+     "Mejor imagen ante la comunidad, mayor sentido de pertenencia, aprovechar la experiencia de voluntarios. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Responder sobre el estilo paternalista o laissez-faire.",
+     "Razones sin relación con el caso."
+    ],
+    "checklist": [
+     "¿Dos razones distintas?",
+     "¿Apoyadas en el caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-03-L",
+   "term": "Discutir",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Discuta si Tomás Villacís debería cambiar su estilo de liderazgo hacia un estilo más participativo. [10]",
+   "blocks": [
+    "P1-02"
+   ],
+   "bandsNote": "3–4: define estilos y dice en general que escuchar es mejor, sin datos. 5–6: usa cifras (38 %, 45 %) pero casi solo a favor del cambio, o sin tener en cuenta la urgencia de las lluvias. 7–8: pesa ventajas y desventajas del cambio con datos y concluye. 9–10: llega a una postura contextual (estilo según la situación) y señala la falta de información, como el costo real de las reuniones.",
+   "keyData": [
+    "Estilo autocrático: Tomás decide casi todo",
+    "38 % del personal se siente tomado en cuenta (61 % antes)",
+    "Rotación de voluntarios 45 % (28 % antes)",
+    "Cuatro coordinadores renunciaron",
+    "Temporada de lluvias exige decisiones rápidas",
+    "Propuesta del consejo: consultar rutas y horarios, no presupuesto ni emergencias"
+   ],
+   "model": {
+    "intro": "Tomás utiliza un estilo autocrático que puede ser eficaz en emergencias, pero los indicadores internos empeoraron. La discusión es si conviene pasar a un enfoque más democrático.",
+    "forArgs": [
+     "Los indicadores empeoran: el personal tomado en cuenta bajó del 61 % al 38 % y la rotación de voluntarios subió del 28 % al 45 %; la participación podría revertirlo.",
+     "Los coordinadores conocen su zona y pueden mejorar las rutas; el comité de Elena Mora aprovecharía esa información y reduciría los errores."
+    ],
+    "againstArgs": [
+     "En temporada de lluvias hay que actuar rápido y las consultas demoran; con muchos voluntarios nuevos, un mando claro ofrece orden.",
+     "Tomás tiene experiencia y respaldo de reputación; cambiar su estilo puede resultarle difícil y causar confusión si no hay reglas claras."
+    ],
+    "evaluation": "El estilo más adecuado depende de la situación: las decisiones de emergencia y el presupuesto pueden seguir centralizadas, mientras que las rutas y horarios se benefician de la consulta. El costo de no cambiar (renuncias, rotación) parece mayor que el de reuniones breves, siempre que existan plazos de decisión.",
+    "conclusion": "Tomás debería adoptar un liderazgo democrático para los temas de planificación y mantener una decisión autocrática en emergencias, tal como sugiere el consejo.",
+    "limitations": "El caso no cuantifica cuánto se retrasarían las decisiones ni si la rotación se debe solo al estilo de liderazgo; otras causas (voluntariado temporal) podrían influir."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Tomás debería cambiar porque el liderazgo democrático es mejor, ya que los empleados participan y se sienten bien. El autocrático es malo porque el líder manda todo. Si cambia, los trabajadores estarán más contentos y la fundación irá mejor.",
+     "why": "Afirmaciones generales sin datos y sin considerar los argumentos a favor del estilo actual; no hay juicio ni límites."
+    },
+    {
+     "band": "5–6",
+     "text": "Creo que Tomás debería cambiar porque solo el 38 % se siente tomado en cuenta y la rotación de voluntarios es del 45 %. Cuatro coordinadores ya renunciaron. Un comité permitiría que los coordinadores den ideas sobre las rutas. Es verdad que en lluvias hay que decidir rápido, pero eso no es tan importante. Por eso debería cambiar a democrático.",
+     "why": "Buen uso de cifras, pero desecha el argumento contrario sin analizarlo y la conclusión es absoluta; faltan límites."
+    },
+    {
+     "band": "9–10",
+     "text": "Tomás debería adoptar un liderazgo democrático para planificar, pero no para todo. Su estilo autocrático encaja con la urgencia de la temporada de lluvias, cuando el río arrastra más residuos y las decisiones no pueden esperar. Sin embargo, el 38 % de personal que se siente tomado en cuenta (era 61 %), la rotación del 45 % y las cuatro renuncias de coordinadores muestran un costo creciente. Los coordinadores conocen sus zonas, así que consultarlos sobre rutas y horarios, como propone el consejo, mejoraría las decisiones sin retrasar las emergencias ni el presupuesto. El estilo debe ajustarse según la situación. Con todo, no sabemos cuánto retrasaría el comité ni si la rotación se debe solo al liderazgo, de modo que convendría probar la medida unos meses y volver a medir los indicadores.",
+     "why": "Equilibra urgencia versus participación con cifras, llega a un juicio contextual y reconoce las limitaciones; banda alta."
+    }
+   ],
+   "checklist": [
+    "¿Presento argumentos a favor y en contra del cambio?",
+    "¿Uso las cifras del cuadro?",
+    "¿Considero el contexto (lluvias, voluntarios nuevos)?",
+    "¿Concluyo y señalo una limitación?"
+   ],
+   "mistakes": [
+    "Decir que un estilo es siempre mejor.",
+    "No usar el contexto de emergencia.",
+    "Enumerar estilos sin aplicarlos.",
+    "Concluir sin justificar."
+   ]
+  }
+ },
+ {
+  "id": "M1-04",
+  "title": "Pagar por prenda no basta",
+  "company": "Hilos del Pacífico",
+  "blocks": [
+   "P1-02"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Hilos del Pacífico es una fábrica de camisetas de algodón de Trujillo que exporta a tiendas de Chile y Colombia. Emplea a 120 costureras y costureros, a quienes paga S/ 2,40 por prenda terminada, sin sueldo base. El taller es caluroso, tiene poca ventilación y las sillas son duras. Los contratos son de tres meses y se renuevan según la producción.",
+   "Cada operaria produce en promedio 45 prendas al día y la planta trabaja 26 días al mes. Aun así, el 9 % de las prendas es devuelto por defectos, el ausentismo llega al 12 % y la rotación anual es del 35 %. En entrevistas de salida, varios trabajadores dijeron que se sentían «una máquina más», que temían quedarse sin contrato y que los supervisores solo se acercaban para presionar por más velocidad.",
+   "La gerente, Marisol Quispe, propone subir la tarifa un 10 % (a S/ 2,64 por prenda), lo que costaría unos S/ 33 700 mensuales adicionales. El jefe de producción cree que el dinero rinde más si se invierte en ventiladores, un comedor y contratos de un año para quienes lleven seis meses sin problemas de calidad. También recomienda reconocer públicamente cada mes a la costurera de mejor calidad, no solo a la más rápida.",
+   "Marisol duda: si el pago es lo único que motiva, la propuesta salarial bastaría; pero los datos de calidad y rotación sugieren otros problemas. Quiere decidir antes del próximo pedido grande de la temporada escolar."
+  ],
+  "exhibit": {
+   "title": "Indicadores de la planta",
+   "head": [
+    "Indicador",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Trabajadores",
+     "120"
+    ],
+    [
+     "Tarifa actual",
+     "S/ 2,40 por prenda"
+    ],
+    [
+     "Producción diaria por trabajador",
+     "45 prendas"
+    ],
+    [
+     "Prendas devueltas por defectos",
+     "9 %"
+    ],
+    [
+     "Ausentismo",
+     "12 %"
+    ],
+    [
+     "Rotación anual",
+     "35 %"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-04-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "text": "Describa dos factores higiénicos (de mantenimiento) de Herzberg que estén presentes en el caso de Hilos del Pacífico. [4]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 35–38, 49–50, 54",
+     "Clase RR. HH.: teorías de motivación"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un factor higiénico pertinente (condiciones de trabajo, salario, seguridad en el empleo, supervisión)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe/aplica el primer factor con evidencia del caso (taller caluroso, sillas duras, ventilación)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un segundo factor higiénico distinto."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo describe/aplica con evidencia (contratos de tres meses; supervisores que presionan; tarifa de S/ 2,40)."
+     }
+    ],
+    "model": "Un factor higiénico son las condiciones de trabajo: el taller es caluroso, tiene poca ventilación y las sillas son duras, lo cual causa molestia y puede generar insatisfacción si no mejora. Otro es la seguridad en el empleo: los contratos duran solo tres meses y los trabajadores temen quedarse sin contrato, de modo que su preocupación impide sentirse tranquilos.",
+    "accept": [
+     "Salario (S/ 2,40 por prenda), supervisión, política de la empresa. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Nombrar factores motivadores (reconocimiento) en lugar de higiénicos.",
+     "Mencionar el factor sin ejemplo del caso."
+    ],
+    "checklist": [
+     "¿Dos factores diferentes?",
+     "¿Cada uno con un dato del caso?"
+    ]
+   },
+   {
+    "id": "M1-04-b",
+    "n": 2,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Utilizando la jerarquía de necesidades de Maslow, explique una necesidad de los trabajadores de Hilos del Pacífico que no está satisfecha. [4]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 35–38, 49–50, 54",
+     "Clase RR. HH.: teorías de motivación"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un nivel de la jerarquía de Maslow que no se cumple (seguridad, estima, pertenencia)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica en qué consiste esa necesidad."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con evidencia del caso (contratos de tres meses; sentirse una máquina más; presión de supervisores)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica la consecuencia para la empresa (rotación del 35 %, ausentismo del 12 %, defectos) o por qué el salario no la satisface."
+     }
+    ],
+    "model": "Según Maslow, la necesidad de seguridad no está cubierta: los contratos son de tres meses y se renuevan según la producción, así que los trabajadores temen quedarse sin empleo. Mientras no se satisfaga este nivel, es difícil que busquen necesidades superiores como la estima. Esto se refleja en la rotación del 35 % y el ausentismo del 12 %, y en que se sientan «una máquina más», lo que también muestra una necesidad de estima sin cubrir.",
+    "accept": [
+     "Necesidad de estima o de pertenencia, si se justifica con el caso. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Enumerar los cinco niveles sin aplicarlos.",
+     "Confundir Maslow con Herzberg.",
+     "No relacionar la necesidad con evidencia."
+    ],
+    "checklist": [
+     "¿Nombro el nivel de Maslow?",
+     "¿Uso evidencia del caso?",
+     "¿Indico la consecuencia?"
+    ]
+   },
+   {
+    "id": "M1-04-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique una ventaja y una desventaja del pago a destajo (por prenda) para Hilos del Pacífico. [6]",
+    "blocks": [
+     "P1-02"
+    ],
+    "refs": [
+     "Unidad 2, pp. 35–38, 49–50, 54",
+     "Clase RR. HH.: teorías de motivación"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una ventaja (alienta la productividad; costo laboral varía con la producción; sencillo de calcular)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es ventaja."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (45 prendas al día; S/ 2,40 por prenda; sin sueldo base)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una desventaja (baja calidad por velocidad; ingresos inestables; presión)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es desventaja."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (9 % de devoluciones; supervisores que presionan; temor del trabajador)."
+     }
+    ],
+    "model": "Una ventaja es que el pago por prenda anima a producir más, porque cada trabajador gana según su esfuerzo; en Hilos del Pacífico, el costo laboral también sube o baja con la producción de 45 prendas diarias, sin pagar sueldos fijos cuando hay menos pedidos. Una desventaja es que se puede sacrificar la calidad por la velocidad: el 9 % de las prendas es devuelto por defectos y los supervisores presionan por más rapidez, lo que genera estrés y puede explicar la rotación del 35 %.",
+    "accept": [
+     "Acepte otras ventajas/desventajas pertinentes, como ingresos irregulares en semanas con pocos pedidos."
+    ],
+    "mistakes": [
+     "Describir el pago a destajo sin ventaja ni desventaja.",
+     "No aplicar al caso.",
+     "Dar dos ventajas."
+    ],
+    "checklist": [
+     "¿Una ventaja y una desventaja?",
+     "¿Con datos del caso en cada una?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-04-L",
+   "term": "¿En qué medida…?",
+   "oe": "OE3",
+   "points": 10,
+   "text": "¿En qué medida aumentar un 10 % la tarifa por prenda resolverá los problemas de motivación en Hilos del Pacífico? [10]",
+   "blocks": [
+    "P1-02"
+   ],
+   "bandsNote": "3–4: dice que el dinero motiva o no motiva con ideas generales o definiciones de teoría. 5–6: usa teoría y algún dato (35 %, 9 %, S/ 33 700) pero casi solo apoya una postura. 7–8: sopesa el salario frente a otros factores con teoría y datos, y llega a una valoración. 9–10: valora el alcance (parcial) del aumento, sugiere medidas complementarias, y reconoce límites (no se sabe qué parte del problema es salarial).",
+   "keyData": [
+    "Tarifa actual S/ 2,40; propuesta S/ 2,64",
+    "Costo adicional: unos S/ 33 700 al mes",
+    "Defectos 9 %; ausentismo 12 %; rotación 35 %",
+    "Contratos de tres meses; taller caluroso",
+    "Trabajadores se sienten «una máquina más»",
+    "Alternativa del jefe de producción: ventiladores, comedor, contratos de un año y reconocimiento"
+   ],
+   "model": {
+    "intro": "El aumento del 10 % mejoraría el ingreso, pero los síntomas de Hilos del Pacífico (defectos, ausentismo, rotación) parecen tener causas más amplias que el salario.",
+    "forArgs": [
+     "Para trabajadores a destajo, el salario es la fuente principal de ingresos; un 10 % más (S/ 2,64) mejora su poder adquisitivo y puede reducir la rotación según Taylor, que enfatizaba los incentivos económicos.",
+     "Un salario mejor puede ayudar a retener personal capacitado y atenuar el descontento por la presión de producción."
+    ],
+    "againstArgs": [
+     "Según Herzberg, el salario es un factor higiénico: evita insatisfacción, pero no motiva por sí solo; las quejas se refieren a condiciones, inseguridad y trato.",
+     "Según Maslow, la necesidad de seguridad (contratos de tres meses) y de estima («una máquina más») permanecen sin cubrir; además, pagar más por prenda puede aumentar la prisa y empeorar el 9 % de defectos.",
+     "El costo de S/ 33 700 mensuales es alto si no resuelve los problemas."
+    ],
+    "evaluation": "El aumento resuelve solo una parte, la económica. Las causas más citadas (calor, falta de estabilidad, trato, ausencia de reconocimiento) no se corrigen con más pago por prenda. Un paquete que mejore las condiciones y premie la calidad atacaría mejor la rotación y los defectos, y quizá cueste menos.",
+    "conclusion": "En una medida limitada: el aumento aliviaría la insatisfacción económica pero no la motivación ni la calidad. Sería preferible combinar un ajuste moderado con mejoras de ventilación, contratos más estables y reconocimiento por calidad.",
+    "limitations": "El caso no informa cuánto cuestan los ventiladores ni el comedor, ni qué porcentaje de las salidas se debe a salario frente a otras causas; sin esos datos no se puede comparar el costo-beneficio de cada medida."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Subir el salario ayuda mucho porque los trabajadores trabajan por dinero. Si ganan más estarán más motivados y producirán más. Según Taylor, el dinero es lo que motiva a las personas. Por eso la propuesta de Marisol resolverá los problemas de la empresa.",
+     "why": "Una sola postura, definición parcial de Taylor y ninguna aplicación de cifras; no hay otros factores ni límites."
+    },
+    {
+     "band": "5–6",
+     "text": "El aumento del 10 % ayudaría, ya que Taylor decía que el salario motiva y hoy ganan S/ 2,40 por prenda. Pero según Herzberg el salario es un factor higiénico y no motiva por sí solo. Los trabajadores se quejan de la falta de contratos estables y de que se sienten como máquinas, y eso no lo arregla el dinero. Por eso el aumento resolverá los problemas solo en parte.",
+     "why": "Usa dos teorías y datos del caso y llega a una postura equilibrada, pero faltan cifras (9 %, 35 %, S/ 33 700), no compara con la alternativa y no reconoce límites."
+    },
+    {
+     "band": "9–10",
+     "text": "El aumento a S/ 2,64 resolverá los problemas de motivación solo en parte. Es cierto que, para quienes cobran solo por prenda, un 10 % más es significativo, y Taylor defendía el incentivo económico. Sin embargo, según Herzberg el salario es un factor higiénico: no evita que la gente se sienta como una máquina más ni cambia el calor del taller. Y según Maslow, con contratos de solo tres meses la necesidad de seguridad sigue sin cubrirse, lo que explica la rotación del 35 % y el ausentismo del 12 %. Además, pagar más por prenda podría empeorar el 9 % de defectos si la gente trabaja con más prisa. Con un costo de S/ 33 700 mensuales, parece más rentable ventilar, ofrecer contratos de un año y premiar la calidad. Aun así, el caso no da los costos de esas mejoras ni cuánto de la rotación es salarial, así que un ajuste moderado más estas medidas sería lo más prudente.",
+     "why": "Integra Taylor, Herzberg y Maslow con cifras, valora el alcance del aumento, propone una alternativa y reconoce lo que falta saber."
+    }
+   ],
+   "checklist": [
+    "¿Valoro el alcance (en qué medida) y no solo si sí o no?",
+    "¿Uso dos teorías de motivación del curso?",
+    "¿Incluyo cifras del cuadro y del texto?",
+    "¿Considero la alternativa del jefe de producción?",
+    "¿Cierro con una limitación?"
+   ],
+   "mistakes": [
+    "Defender que el dinero lo resuelve todo, o que no importa.",
+    "Nombrar teorías sin aplicarlas.",
+    "Olvidar el costo de S/ 33 700.",
+    "Responder «sí/no» sin graduar la medida."
+   ]
+  }
+ },
+ {
+  "id": "M1-05",
+  "title": "La app que no convence a pagar",
+  "company": "LibroLoop",
+  "blocks": [
+   "P1-03"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "LibroLoop es una aplicación mexicana de audiolibros fundada en Guadalajara por dos exalumnos de ingeniería. Su público objetivo son estudiantes universitarios de 18 a 25 años que viajan horas en transporte público y quieren aprovechar ese tiempo para leer textos de clase o novelas. La app tiene un catálogo de 8 000 títulos y ya ha sido descargada por 250 000 usuarios.",
+   "Funciona con un modelo gratuito con anuncios y un plan de suscripción de 79 pesos al mes que elimina la publicidad y permite descargar libros sin conexión. Solo el 4 % de los usuarios paga. Una aplicación competidora cobra 69 pesos y ofrece un catálogo similar. La promoción se basa en influencers universitarios y en convenios con cuatro universidades que ofrecen la app en sus bibliotecas.",
+   "Para aumentar los ingresos, la cofundadora Andrea Ruiz propone bajar el precio a 59 pesos; estima que la conversión podría subir al 6 %, pero no tiene datos que lo confirmen. Su socio, Daniel Ibarra, prefiere gastar 120 000 pesos, una sola vez, en una campaña en 10 universidades más, con la que espera atraer a 20 000 nuevos usuarios.",
+   "Ambos están de acuerdo en que el catálogo en español es el principal atractivo de la app, aunque los usuarios se quejan de que faltan lecturas obligatorias de algunas carreras. LibroLoop no ha medido cuántos suscriptores cancelan cada mes."
+  ],
+  "exhibit": {
+   "title": "Datos de LibroLoop",
+   "head": [
+    "Concepto",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Usuarios descargados",
+     "250 000"
+    ],
+    [
+     "Suscriptores actuales (4 %)",
+     "10 000"
+    ],
+    [
+     "Precio mensual actual",
+     "79 pesos"
+    ],
+    [
+     "Precio del competidor",
+     "69 pesos"
+    ],
+    [
+     "Costo de la campaña propuesta",
+     "120 000 pesos (única vez)"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-05-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término mercado objetivo. [2]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 8–14, 39, 45–54",
+     "Plan de marketing",
+     "Presentación Marketing 7P"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: «el grupo al que se quiere vender» sin precisar que es un segmento elegido."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: el segmento o grupo específico de clientes al que la empresa dirige su producto y su mezcla de marketing."
+     }
+    ],
+    "model": "El mercado objetivo es el segmento de clientes, con características similares, hacia el cual la empresa dirige sus productos y su estrategia de marketing.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundirlo con el mercado total.",
+     "Definirlo como «todos los clientes»."
+    ],
+    "checklist": [
+     "¿Menciono un grupo/segmento concreto?",
+     "¿Indico que la empresa dirige su marketing a él?"
+    ]
+   },
+   {
+    "id": "M1-05-b",
+    "n": 2,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "text": "Describa dos elementos de la mezcla de marketing (4P) de LibroLoop. [4]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 8–14, 39, 45–54",
+     "Plan de marketing",
+     "Presentación Marketing 7P"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un elemento de las 4P (producto, precio, plaza, promoción)."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo describe con datos del caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un segundo elemento."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo describe con datos del caso."
+     }
+    ],
+    "model": "Precio: LibroLoop cobra 79 pesos al mes por la suscripción, mientras que el competidor cobra 69, y ofrece también un plan gratuito con anuncios. Promoción: la empresa se apoya en influencers universitarios y en convenios con cuatro universidades que ofrecen la app en sus bibliotecas.",
+    "accept": [
+     "Producto (catálogo de 8 000 títulos, descargas sin conexión), plaza (aplicación descargable, bibliotecas universitarias). Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Nombrar los elementos sin describir ni aplicar.",
+     "Usar las 7P no pertinentes (procesos, evidencia física) cuando el caso no los trata."
+    ],
+    "checklist": [
+     "¿Dos elementos distintos de las 4P?",
+     "¿Cada uno con detalle del caso?"
+    ]
+   },
+   {
+    "id": "M1-05-c",
+    "n": 3,
+    "term": "Analizar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Analice una fortaleza y una debilidad de la mezcla de marketing actual de LibroLoop. [6]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 8–14, 39, 45–54",
+     "Plan de marketing",
+     "Presentación Marketing 7P"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una fortaleza de la mezcla (p. ej. promoción dirigida a su público; catálogo amplio)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es una fortaleza."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (influencers y cuatro universidades; 8 000 títulos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una debilidad (precio superior al del competidor; baja conversión; faltan lecturas obligatorias)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es una debilidad."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (79 contra 69 pesos; solo 4 % paga)."
+     }
+    ],
+    "model": "Una fortaleza es la promoción: los influencers universitarios y los convenios con cuatro universidades llegan directamente a estudiantes de 18 a 25 años, el mercado objetivo, lo que ayudó a alcanzar 250 000 descargas. Una debilidad es el precio: la suscripción de 79 pesos es más cara que la de 69 del competidor con un catálogo similar, y solo el 4 % de los usuarios paga, de modo que muchos estudiantes, sensibles al precio, siguen en el plan gratuito.",
+    "accept": [
+     "Acepte otras fortalezas/debilidades pertinentes: falta de lecturas obligatorias (producto), canal solo digital (plaza)."
+    ],
+    "mistakes": [
+     "Describir las 4P sin valorar.",
+     "Dar dos fortalezas.",
+     "Sin datos del caso."
+    ],
+    "checklist": [
+     "¿Una fortaleza y una debilidad?",
+     "¿Cada una explicada y aplicada?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-05-L",
+   "term": "Recomendar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Recomiende si LibroLoop debería bajar el precio de la suscripción a 59 pesos o invertir 120 000 pesos en una campaña de promoción en 10 universidades más. [10]",
+   "blocks": [
+    "P1-03"
+   ],
+   "bandsNote": "3–4: elige una opción con razones generales sobre precio o promoción. 5–6: usa datos (4 %, 79 pesos) pero la comparación es superficial o ignora la incertidumbre. 7–8: compara ambas con cifras y justifica; reconoce algún riesgo. 9–10: calcula el efecto en ingresos, pondera la incertidumbre de las estimaciones y reconoce lo que no se sabe (cancelaciones, costos).",
+   "keyData": [
+    "250 000 usuarios; 4 % paga: 10 000 suscriptores a 79 pesos = 790 000 pesos mensuales",
+    "Opción A: precio de 59 pesos con conversión estimada del 6 % (sin datos): 15 000 suscriptores = 885 000 pesos mensuales",
+    "Opción B: 120 000 pesos para 20 000 nuevos usuarios; al 4 % son 800 suscriptores, 63 200 pesos mensuales",
+    "Competidor: 69 pesos",
+    "No se mide la cancelación mensual"
+   ],
+   "model": {
+    "intro": "LibroLoop busca más ingresos con dos palancas distintas: precio (59 pesos) o promoción (campaña en 10 universidades). Los ingresos actuales por suscripción son de 790 000 pesos al mes (10 000 × 79).",
+    "forArgs": [
+     "Bajar a 59 pesos: si la conversión sube al 6 % (15 000 suscriptores), los ingresos serían de 885 000 pesos, unos 95 000 más al mes, y el precio quedaría por debajo del competidor (69).",
+     "Campaña: llega a nuevos usuarios del mercado objetivo, apoyada en un canal que ya funciona (universidades); 800 nuevos suscriptores darían unos 63 200 pesos mensuales, de modo que los 120 000 se recuperarían en menos de dos meses."
+    ],
+    "againstArgs": [
+     "Precio: la conversión del 6 % es solo una estimación; para igualar el ingreso actual con 59 pesos hacen falta 13 390 suscriptores (5,4 %), y si la conversión no sube, los ingresos caerían; además bajar el precio es difícil de revertir.",
+     "Campaña: supone que los nuevos usuarios se convierten al mismo 4 %, que podría ser menor; no mejora la baja conversión de fondo y se gasta de una sola vez."
+    ],
+    "evaluation": "La opción del precio tiene mayor potencial (95 000 frente a 63 200 mensuales) pero es más incierta y reduce el ingreso por cliente; la campaña es menos arriesgada y se recupera rápido, aunque su efecto no se mantiene si no mejora la propuesta. La baja conversión sugiere que el precio es una barrera, pero se desconoce la causa real.",
+    "conclusion": "Recomiendo la campaña de promoción como primera medida por ser más segura y de retorno rápido, y probar el precio de 59 pesos en una prueba piloto con un grupo de usuarios antes de aplicarlo a todos.",
+    "limitations": "No se conocen las cancelaciones mensuales, los costos de la app ni el verdadero efecto de la promoción sobre la conversión; las cifras de Andrea y Daniel son estimaciones."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "LibroLoop debería bajar el precio porque así más gente pagará la suscripción. Si es más barato, los estudiantes comprarán más. La promoción también ayuda, pero cuesta mucho dinero. El precio de 59 pesos es mejor porque es más bajo que la competencia.",
+     "why": "Afirmaciones generales sin cálculo ni cifras del caso; no considera la incertidumbre ni la otra opción en profundidad."
+    },
+    {
+     "band": "5–6",
+     "text": "Recomiendo bajar el precio a 59 pesos. Con 250 000 usuarios y una conversión del 6 % habría 15 000 suscriptores, lo que genera 885 000 pesos, más que hoy. La campaña de 120 000 pesos trae 20 000 usuarios y tal vez 800 suscriptores, y eso es menos. Por eso es mejor el precio. Aunque la conversión del 6 % es una estimación, creo que funcionará.",
+     "why": "Aplica cifras correctas y compara, pero acepta la estimación sin cuestionarla y no considera riesgos ni limitaciones del caso."
+    },
+    {
+     "band": "9–10",
+     "text": "Recomiendo hacer primero la campaña y probar el precio de 59 pesos solo en un piloto. Hoy 10 000 suscriptores a 79 pesos generan 790 000 pesos al mes. Con 59 pesos y una conversión del 6 % serían 885 000, pero esa conversión es una estimación sin datos y, para igualar los ingresos actuales, haría falta que pagara al menos el 5,4 % de los usuarios; si no sube lo suficiente, LibroLoop ganaría menos. La campaña de 120 000 pesos atraería 20 000 usuarios y, con el 4 % actual, 800 suscriptores y 63 200 pesos mensuales: se recuperaría en menos de dos meses, y usa universidades, un canal que ya funciona. Su límite es que no mejora la baja conversión. Dado que el caso no informa de las cancelaciones mensuales ni de los costos, la decisión debe revisarse con esos datos; el piloto de precio reduciría el riesgo.",
+     "why": "Calcula y compara con cifras correctas, pondera la incertidumbre y propone una acción por etapas; reconoce explícitamente lo que no se sabe."
+    }
+   ],
+   "checklist": [
+    "¿Recomiendo una opción de forma clara?",
+    "¿Calculo o uso las cifras de ambos escenarios?",
+    "¿Cuestiono la estimación del 6 %?",
+    "¿Menciono una limitación (cancelaciones, costos)?"
+   ],
+   "mistakes": [
+    "Aceptar la estimación del 6 % sin criticarla.",
+    "Olvidar que la campaña es un gasto único.",
+    "No comparar con el competidor.",
+    "Recomendar sin justificar frente a la alternativa."
+   ]
+  }
+ },
+ {
+  "id": "M1-06",
+  "title": "Selva, aves y familias",
+  "company": "Canopia Ecolodge",
+  "blocks": [
+   "P1-03"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Canopia Ecolodge es un alojamiento de 49 cabañas en un bosque nublado de Costa Rica. Fue fundado hace diez años por la bióloga Rebeca Salas y funciona con energía solar y agua de lluvia. Ofrece caminatas guiadas, observación de aves y talleres de cocina local.",
+   "El año pasado, los ingresos de Canopia fueron de US$ 1,75 millones, con una ocupación del 62 %. Según la cámara de turismo, el mercado de ecolodges de la región tuvo ventas totales de US$ 12,5 millones. Rebeca quiere entender mejor a sus clientes, así que analizó sus reservas y observó tres grupos principales.",
+   "El primero son parejas extranjeras de 35 a 55 años, que aportan el 55 % de los ingresos y gastan unos US$ 210 por noche. El segundo son familias costarricenses que viajan en vacaciones escolares, representan el 30 % de los ingresos y gastan US$ 95 por noche. El tercero son los observadores de aves, apenas el 15 % de los ingresos, pero es un grupo que crece un 25 % al año, gasta US$ 260 por noche y suele quedarse una semana.",
+   "Hasta ahora, Canopia comunica el mismo mensaje a todos: «Naturaleza para todos». Sus anuncios aparecen en redes sociales, pero casi no hay presencia en comunidades de observación de aves. Una agencia de marketing le propuso concentrar la comunicación y el servicio en los observadores de aves; otra, mantener una oferta para los tres grupos con paquetes diferenciados."
+  ],
+  "exhibit": {
+   "title": "Clientes de Canopia (año pasado)",
+   "head": [
+    "Segmento",
+    "% de ingresos",
+    "Gasto por noche",
+    "Crecimiento anual"
+   ],
+   "rows": [
+    [
+     "Parejas extranjeras 35–55",
+     "55 %",
+     "US$ 210",
+     "—"
+    ],
+    [
+     "Familias costarricenses",
+     "30 %",
+     "US$ 95",
+     "—"
+    ],
+    [
+     "Observadores de aves",
+     "15 %",
+     "US$ 260",
+     "25 %"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-06-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término segmentación de mercado. [2]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 2–13, 19, 88",
+     "Plan de marketing"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: dividir el mercado, sin indicar el criterio de grupos con necesidades similares."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: dividir un mercado en grupos de consumidores con características o necesidades similares."
+     }
+    ],
+    "model": "La segmentación de mercado es el proceso de dividir un mercado en grupos de clientes que comparten características, necesidades o comportamientos similares.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundirla con «mercado objetivo» o con la cuota de mercado."
+    ],
+    "checklist": [
+     "¿Menciono dividir el mercado?",
+     "¿Menciono grupos con rasgos similares?"
+    ]
+   },
+   {
+    "id": "M1-06-b",
+    "n": 2,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "text": "Calcule la cuota de mercado de Canopia Ecolodge el año pasado. Muestre su procedimiento. [2]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 2–13, 19, 88",
+     "Plan de marketing"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Aplica la fórmula: ventas de la empresa ÷ ventas totales del mercado × 100."
+     },
+     {
+      "pts": 1,
+      "desc": "Resultado correcto: 14 %. Si hay un error aritmético pero la fórmula es correcta, otorgue solo el primer [1]."
+     }
+    ],
+    "model": "Cuota de mercado = ventas de Canopia ÷ ventas totales del mercado × 100 = 1,75 ÷ 12,5 × 100 = 14 %.",
+    "accept": [
+     "Se acepta 14 o 14 %."
+    ],
+    "mistakes": [
+     "Usar la ocupación (62 %) como cuota.",
+     "Dividir al revés (12,5 ÷ 1,75).",
+     "No multiplicar por 100."
+    ],
+    "checklist": [
+     "¿Dividí las ventas de Canopia entre las del mercado?",
+     "¿Expresé el resultado en %?"
+    ],
+    "kind": "calc",
+    "calc": {
+     "answer": 14,
+     "tolerance": 0.05,
+     "unit": "%",
+     "steps": [
+      "Cuota = ventas de la empresa ÷ ventas del mercado × 100",
+      "1,75 ÷ 12,5 × 100",
+      "= 14 %"
+     ]
+    }
+   },
+   {
+    "id": "M1-06-c",
+    "n": 3,
+    "term": "Sugerir",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Sugiera dos criterios que Canopia podría utilizar para segmentar su mercado y explique cada uno con un ejemplo de su clientela. [4]",
+    "blocks": [
+     "P1-03"
+    ],
+    "refs": [
+     "Unidad 4, pp. 2–13, 19, 88",
+     "Plan de marketing"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un criterio de segmentación (geográfico, demográfico, conductual, psicográfico, por ingresos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo aplica con un ejemplo del caso (extranjeros frente a costarricenses; edad 35–55)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un segundo criterio."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo aplica con un ejemplo del caso (observadores de aves por interés y conducta: estancia de una semana)."
+     }
+    ],
+    "model": "Un criterio geográfico: Canopia puede separar a las parejas extranjeras de las familias costarricenses, porque viajan en épocas distintas y gastan US$ 210 frente a US$ 95 por noche. Un criterio conductual o psicográfico: los observadores de aves se identifican por su interés y se quedan una semana, por lo que Canopia podría ofrecerles guías especializados y paquetes semanales.",
+    "accept": [
+     "Demográfico (edad 35–55, familias), por ingresos o por motivo de viaje. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Nombrar criterios sin ejemplo.",
+     "Describir a los segmentos pero sin criterio.",
+     "Confundir con los elementos de las 4P."
+    ],
+    "checklist": [
+     "¿Dos criterios distintos?",
+     "¿Cada uno con ejemplo del caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-06-L",
+   "term": "Discutir",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Discuta si Canopia Ecolodge debería concentrar su marketing en los observadores de aves o mantener una oferta para sus tres segmentos. [10]",
+   "blocks": [
+    "P1-03"
+   ],
+   "bandsNote": "3–4: dice que enfocarse o diversificar es mejor con ideas generales. 5–6: usa datos de segmentos pero deja de lado el riesgo o el peso actual de cada uno. 7–8: compara concentración y diversificación con cifras y llega a una conclusión. 9–10: valora el contexto (dependencia del segmento del 55 %, crecimiento del 25 %), ofrece una solución matizada y reconoce las limitaciones de los datos.",
+   "keyData": [
+    "Parejas extranjeras: 55 % de ingresos, US$ 210 por noche",
+    "Familias: 30 % de ingresos, US$ 95 por noche",
+    "Observadores de aves: 15 % de ingresos, US$ 260 por noche, crece 25 % anual, estancia de una semana",
+    "Cuota de mercado 14 %; ocupación 62 %",
+    "Mensaje único: «Naturaleza para todos»"
+   ],
+   "model": {
+    "intro": "Canopia tiene una cuota del 14 % y un mensaje común para tres segmentos con comportamientos distintos. La decisión es si especializarse en el grupo más rentable y dinámico o seguir atendiendo a todos.",
+    "forArgs": [
+     "Concentrarse en observadores de aves: gastan más (US$ 260 por noche), se quedan una semana y crecen un 25 % al año; además hay poca competencia comunicando en esa comunidad y la reserva es más predecible.",
+     "Mantener los tres: las parejas extranjeras generan el 55 % de los ingresos y las familias el 30 %; descuidarlos pondría en riesgo la mayor parte del negocio y la ocupación del 62 %."
+    ],
+    "againstArgs": [
+     "Concentrarse: hoy los observadores son apenas el 15 % de los ingresos; una apuesta total depende de que el crecimiento se mantenga y la ocupación podría caer si pierde a los otros grupos.",
+     "Mantener los tres con un mensaje general: sin comunicación específica, el mensaje «Naturaleza para todos» no destaca ante ningún grupo y desaprovecha el segmento de mayor crecimiento."
+    ],
+    "evaluation": "Una concentración total es arriesgada, porque el segmento que crece todavía es pequeño. Pero seguir con un mensaje único también limita el potencial. Una vía intermedia sería adaptar la mezcla de marketing a cada segmento y dar prioridad a las aves.",
+    "conclusion": "Canopia debería priorizar a los observadores de aves con paquetes, guías y comunicación específicos, pero conservar la oferta para parejas y familias, que sostienen hoy el 85 % de sus ingresos.",
+    "limitations": "El caso no informa de los costos de cada segmento ni de si la capacidad de 49 cabañas permitiría atender más estancias largas; el margen real de cada grupo podría cambiar la conclusión."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Canopia debería concentrarse en los observadores de aves porque gastan más y están creciendo. Es mejor enfocarse en un solo tipo de cliente porque así se hace un mejor trabajo. Los otros clientes no son tan importantes.",
+     "why": "Argumento unilateral basado en dos datos sin considerar el peso de los otros segmentos; no hay equilibrio ni límites."
+    },
+    {
+     "band": "5–6",
+     "text": "Canopia debería mantener los tres segmentos. Las parejas extranjeras aportan el 55 % de los ingresos y las familias el 30 %, por lo que no se pueden perder. Aunque los observadores de aves gastan US$ 260 y crecen un 25 %, son solo el 15 %. Por lo tanto, mantener los tres es lo más seguro. Aun así, podría hacer más publicidad para las aves.",
+     "why": "Usa datos y llega a una postura razonable pero no la compara con la alternativa ni analiza el costo de no segmentar; sin limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Canopia no debería concentrarse solo en las aves, pero sí darles prioridad. Hoy los observadores aportan solo el 15 % de los ingresos, mientras que las parejas extranjeras (55 %) y las familias (30 %) sostienen el 85 %; abandonarlas arriesgaría la ocupación del 62 % por un segmento aún pequeño. Sin embargo, ese grupo gasta US$ 260 por noche, se queda una semana y crece un 25 % al año, y casi no recibe comunicación específica porque el mensaje «Naturaleza para todos» es genérico. Por eso convendría mantener los tres segmentos, pero con paquetes y comunicación diferenciados y más inversión en comunidades de observación de aves. Esta conclusión podría cambiar si las estancias largas ocuparan cabañas necesarias para otros clientes o si los márgenes por segmento fueran muy distintos, información que el caso no incluye.",
+     "why": "Equilibra riesgo y oportunidad con cifras, llega a una solución matizada y reconoce las limitaciones; banda alta."
+    }
+   ],
+   "checklist": [
+    "¿Presento ventajas y riesgos de ambas opciones?",
+    "¿Uso porcentajes de ingresos y gasto por noche?",
+    "¿Doy una conclusión justificada?",
+    "¿Señalo qué datos faltan?"
+   ],
+   "mistakes": [
+    "Ignorar que los observadores son solo el 15 % de los ingresos.",
+    "Proponer abandonar a los demás segmentos sin analizar el riesgo.",
+    "Hablar de segmentación sin usar el caso.",
+    "No concluir."
+   ]
+  }
+ },
+ {
+  "id": "M1-07",
+  "title": "Buses eléctricos en la ciudad",
+  "company": "RutaVerde Transportes",
+  "blocks": [
+   "P1-04"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "RutaVerde Transportes es una empresa familiar de Medellín que opera 40 buses en cuatro rutas urbanas. Desde 2009 ofrece servicio puntual a barrios de la ladera y conserva una clientela fiel de trabajadores y estudiantes. Su flota diésel tiene una antigüedad promedio de 14 años y el costo de reparaciones sube cada año. La empresa tiene una deuda bancaria moderada.",
+   "El entorno está cambiando. La ciudad empeora su calidad del aire y el concejo municipal aprobó que, desde 2029, no podrán renovarse los permisos de buses diésel con más de 15 años de antigüedad. Al mismo tiempo, el gobierno nacional ofrece un subsidio del 25 % del precio de compra de buses eléctricos. Los precios del diésel han subido de forma irregular, y las aplicaciones de transporte compartido captan a pasajeros jóvenes en horas valle.",
+   "La gerente, Catalina Mejía, estima que un bus eléctrico cuesta US$ 180 000, frente a US$ 95 000 de uno diésel, pero que cada bus eléctrico ahorra unos US$ 17 000 al año en combustible y mantenimiento. Sin embargo, la ciudad tiene pocos puntos de carga y el proveedor de energía advirtió de cortes ocasionales en las laderas. Los conductores, algunos con veinte años de experiencia, temen que la nueva tecnología cambie sus turnos.",
+   "Catalina evalúa reemplazar diez buses en los próximos dos años. También le preocupa que los usuarios aprecien el servicio pero se quejen de que las rutas no cubren las nuevas urbanizaciones."
+  ],
+  "exhibit": {
+   "title": "Reemplazo de diez buses (estimación)",
+   "head": [
+    "Concepto",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Costo de 10 buses eléctricos",
+     "US$ 1 800 000"
+    ],
+    [
+     "Subsidio del 25 %",
+     "US$ 450 000"
+    ],
+    [
+     "Ahorro anual por bus eléctrico",
+     "US$ 17 000"
+    ],
+    [
+     "Vida útil estimada",
+     "12 años"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-07-a",
+    "n": 1,
+    "term": "Identificar",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Identifique una amenaza externa para RutaVerde Transportes. [2]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Unidad 1, pp. 49, 54–58, 65–68",
+     "Herramientas, pp. 2–3, 12"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una amenaza externa (p. ej. la normativa que prohíbe renovar permisos de buses diésel con más de 15 años)."
+     },
+     {
+      "pts": 1,
+      "desc": "Muestra que es externa/negativa con un detalle del caso (flota de 14 años de antigüedad en promedio; competencia de aplicaciones de transporte)."
+     }
+    ],
+    "model": "Una amenaza es la nueva norma municipal que, desde 2029, impedirá renovar los permisos de buses diésel con más de 15 años; como la flota de RutaVerde tiene 14 años de antigüedad promedio, muchos buses quedarían fuera.",
+    "accept": [
+     "Competencia de aplicaciones de transporte compartido; precio irregular del diésel. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Dar una debilidad interna (flota vieja) como amenaza.",
+     "Dar una oportunidad (subsidio)."
+    ],
+    "checklist": [
+     "¿Es un factor externo?",
+     "¿Es negativo y está en el caso?"
+    ]
+   },
+   {
+    "id": "M1-07-b",
+    "n": 2,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique dos factores del análisis STEEPLE (por ejemplo, político, legal, ambiental o tecnológico) que afectan a RutaVerde Transportes. [4]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Unidad 1, pp. 49, 54–58, 65–68",
+     "Herramientas, pp. 2–3, 12"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un factor STEEPLE pertinente y lo nombra correctamente (p. ej. político: subsidio; legal: norma de permisos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica cómo afecta a la empresa, con evidencia del caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un segundo factor distinto."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica cómo afecta a la empresa, con evidencia del caso."
+     }
+    ],
+    "model": "Factor legal: el concejo municipal impedirá renovar permisos de buses diésel con más de 15 años desde 2029, lo que obliga a RutaVerde a renovar su flota de 14 años de antigüedad promedio si quiere seguir operando. Factor político: el gobierno ofrece un subsidio del 25 % para buses eléctricos, que reduce el costo de cada uno en US$ 45 000 y hace más viable reemplazarlos.",
+    "accept": [
+     "Ambiental (calidad del aire), tecnológico (buses eléctricos y puntos de carga), económico (precio del diésel), social. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Usar el factor sin explicar su efecto.",
+     "Describir el factor en general, sin vincularlo al caso."
+    ],
+    "checklist": [
+     "¿Dos factores STEEPLE diferentes?",
+     "¿Cada uno con efecto y dato del caso?"
+    ]
+   },
+   {
+    "id": "M1-07-c",
+    "n": 3,
+    "term": "Sugerir",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Sugiera dos acciones que RutaVerde podría tomar para aprovechar sus fortalezas frente a las oportunidades del entorno. [4]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Unidad 1, pp. 49, 54–58, 65–68",
+     "Herramientas, pp. 2–3, 12"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una acción pertinente que relacione una fortaleza con una oportunidad."
+     },
+     {
+      "pts": 1,
+      "desc": "La desarrolla con datos del caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Segunda acción distinta y pertinente."
+     },
+     {
+      "pts": 1,
+      "desc": "La desarrolla con datos del caso."
+     }
+    ],
+    "model": "Primero, RutaVerde puede usar el subsidio del 25 % para comprar buses eléctricos en etapas, empezando por diez buses, y aprovechar su clientela fiel para promocionar un servicio más limpio y silencioso. Segundo, puede formar a sus conductores con experiencia para manejar los buses nuevos, aprovechando que conocen las rutas de la ladera, y así reducir el temor de que la tecnología cambie sus turnos.",
+    "accept": [
+     "Negociar con la empresa de energía puntos de carga propios; ampliar rutas a las nuevas urbanizaciones. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Acciones que no conectan una fortaleza con una oportunidad.",
+     "Sugerir sin aplicar al caso."
+    ],
+    "checklist": [
+     "¿Mi acción une fortaleza y oportunidad?",
+     "¿Uso datos del caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-07-L",
+   "term": "Evaluar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Evalúe la decisión de RutaVerde Transportes de reemplazar diez de sus buses diésel por buses eléctricos en los próximos dos años. [10]",
+   "blocks": [
+    "P1-04"
+   ],
+   "bandsNote": "3–4: enumera ventajas del bus eléctrico o dice que es ecológico sin cifras. 5–6: usa algunas cifras (subsidio, ahorro) pero examina solo los beneficios o solo los riesgos. 7–8: equilibra cifras (inversión neta, recuperación) y riesgos (cargadores, cortes) con una conclusión. 9–10: integra FODA/STEEPLE, calcula y valora la recuperación en relación con la vida útil, y reconoce limitaciones de datos.",
+   "keyData": [
+    "10 buses eléctricos: US$ 1 800 000; subsidio 25 % = US$ 450 000",
+    "Ahorro de US$ 17 000 al año por bus (US$ 170 000 por diez)",
+    "Vida útil de 12 años",
+    "Norma desde 2029: no renueva permisos de diésel con más de 15 años",
+    "Pocos puntos de carga; cortes ocasionales",
+    "Flota promedio de 14 años; deuda bancaria moderada"
+   ],
+   "model": {
+    "intro": "RutaVerde afronta una norma que reduce la vida de su flota actual y una oportunidad de subsidio para reemplazarla. La decisión implica una inversión importante y riesgos de infraestructura.",
+    "forArgs": [
+     "Cumplimiento legal: antes de 2029 los buses viejos perderán permisos; reemplazar diez evita perder rutas.",
+     "Rentabilidad: tras el subsidio la inversión neta es de US$ 1 350 000 y el ahorro anual de US$ 170 000 la recuperaría en unos 7,9 años, dentro de la vida útil de 12 años; además reduce la exposición a la volatilidad del diésel y mejora la imagen ambiental."
+    ],
+    "againstArgs": [
+     "La recuperación de casi ocho años es larga para una empresa con deuda; la inversión de US$ 1,35 millones puede presionar el flujo de caja.",
+     "Riesgos operativos: pocos puntos de carga y cortes ocasionales en las laderas podrían interrumpir el servicio; los conductores podrían resistirse al cambio."
+    ],
+    "evaluation": "La decisión es sólida desde lo legal y a largo plazo, porque combina cumplimiento normativo y ahorro dentro de la vida útil. Pero la ejecución es la debilidad: sin carga confiable, el ahorro no se materializa. Por eso conviene hacerlo por etapas y condicionarlo a asegurar la infraestructura.",
+    "conclusion": "La decisión es acertada si se escalona: comprar primero un lote reducido, asegurar los puntos de carga y capacitar a los conductores antes de completar los diez buses.",
+    "limitations": "El cálculo supone que el ahorro de US$ 17 000 se mantiene y no incluye intereses, costo de la infraestructura de carga ni el valor de reventa de los buses antiguos."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Es buena idea comprar buses eléctricos porque son ecológicos y no contaminan. Además el gobierno da subsidio. Los buses eléctricos ahorran combustible y la empresa ganará más. Por eso la empresa debería comprar los diez buses.",
+     "why": "Beneficios genéricos sin cifras ni riesgos; ninguna evaluación de la inversión ni limitaciones."
+    },
+    {
+     "band": "5–6",
+     "text": "El reemplazo es positivo porque con el subsidio de 25 % se paga US$ 1 350 000 y el ahorro es de US$ 170 000 al año. Además, desde 2029 no podrán renovar permisos de buses con más de 15 años. Pero hay pocos puntos de carga, y eso puede ser un problema. Creo que es una buena decisión porque la empresa cumplirá la ley y ahorrará.",
+     "why": "Cifras correctas y algún riesgo, pero no calcula la recuperación, trata el riesgo de forma superficial y no ofrece límites."
+    },
+    {
+     "band": "9–10",
+     "text": "Reemplazar diez buses es una decisión acertada si se hace por etapas. Legalmente es casi obligatoria: desde 2029 no se renovarán los permisos de buses diésel con más de 15 años y la flota de RutaVerde ya tiene 14 años de promedio. Financieramente, tras el subsidio de US$ 450 000 la inversión neta es de US$ 1 350 000 y el ahorro de US$ 170 000 al año la recuperaría en unos 7,9 años, dentro de la vida útil de 12 años, aunque es un plazo largo para una empresa con deuda. El mayor riesgo es operativo: hay pocos puntos de carga y cortes en las laderas, y los conductores temen cambios en sus turnos. Por eso recomiendo comprar un primer lote, asegurar la carga y capacitar al personal antes de completar la compra. Mi cálculo no incluye intereses, instalación de cargadores ni reventa de buses viejos, por lo que la recuperación real podría ser mayor.",
+     "why": "Integra norma legal, cálculo de recuperación, riesgos operativos y recomendación por etapas, con limitaciones explícitas."
+    }
+   ],
+   "checklist": [
+    "¿Calculo la inversión neta y el período de recuperación?",
+    "¿Considero la norma de 2029?",
+    "¿Equilibro ventajas y riesgos?",
+    "¿Concluyo y menciono una limitación?"
+   ],
+   "mistakes": [
+    "Hablar solo del ambiente sin números.",
+    "Olvidar restar el subsidio.",
+    "Ignorar la infraestructura de carga.",
+    "No valorar el plazo frente a la vida útil."
+   ]
+  }
+ },
+ {
+  "id": "M1-08",
+  "title": "Cuatro caminos para crecer",
+  "company": "Clínica Dental Sonrisa Norte",
+  "blocks": [
+   "P1-04"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "La Clínica Dental Sonrisa Norte, de Monterrey, fue fundada por el odontólogo Iván Treviño. Atiende a familias de clase media con limpiezas, ortodoncia tradicional y tratamientos de caries. Tiene 14 consultorios y 8 000 pacientes registrados. Sus ingresos pasaron de 2,40 millones de pesos en 2025 a 2,76 millones en 2026, pero los consultorios ya trabajan al 85 % de su capacidad.",
+   "Iván considera cuatro estrategias para seguir creciendo. La primera es lanzar una campaña de recomendación y descuentos para atraer más pacientes de su zona actual, con un costo de 150 000 pesos. La segunda es abrir una sucursal en un municipio cercano, lo que implicaría invertir 3,5 millones de pesos en un local y equipamiento.",
+   "La tercera es ofrecer alineadores invisibles, un servicio nuevo para sus clientes actuales; requiere una máquina de escaneo de 900 000 pesos y capacitación de dos odontólogos. La cuarta es crear una línea de cosméticos faciales con la marca de la clínica y vender en farmacias, un negocio donde no tiene experiencia.",
+   "La clínica tiene una buena reputación, con una calificación de 4,8 sobre 5 en reseñas en línea, pero su equipo es pequeño y sus recursos financieros son limitados. Iván sabe que solo puede ejecutar bien una estrategia a la vez. Además, una cadena rival de precios más bajos ya abrió dos consultorios en la zona."
+  ],
+  "exhibit": {
+   "title": "Ingresos y capacidad",
+   "head": [
+    "Concepto",
+    "2025",
+    "2026"
+   ],
+   "rows": [
+    [
+     "Ingresos (millones de pesos)",
+     "2,40",
+     "2,76"
+    ],
+    [
+     "Pacientes registrados",
+     "7 200",
+     "8 000"
+    ],
+    [
+     "Uso de la capacidad de consultorios",
+     "78 %",
+     "85 %"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-08-a",
+    "n": 1,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "text": "Calcule el crecimiento porcentual de los ingresos de la Clínica Dental Sonrisa Norte entre 2025 y 2026. Muestre su procedimiento. [2]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Herramientas, p. 6",
+     "Unidad 1, p. 56",
+     "Unidad 4, pp. 77–78, 85"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Aplica la fórmula: (ingreso final − ingreso inicial) ÷ ingreso inicial × 100, con sustitución correcta (2,76 − 2,40) ÷ 2,40."
+     },
+     {
+      "pts": 1,
+      "desc": "Obtiene 15 %."
+     }
+    ],
+    "model": "Crecimiento = (2,76 − 2,40) ÷ 2,40 × 100 = 0,36 ÷ 2,40 × 100 = 15 %.",
+    "accept": [
+     "Se acepta 15 o 15 %."
+    ],
+    "mistakes": [
+     "Dividir entre el ingreso de 2026.",
+     "Restar sin dividir (0,36).",
+     "Usar los pacientes en lugar de los ingresos."
+    ],
+    "checklist": [
+     "¿Usé la diferencia entre los dos años?",
+     "¿Dividí entre el valor inicial (2025)?"
+    ],
+    "kind": "calc",
+    "calc": {
+     "answer": 15,
+     "tolerance": 0.05,
+     "unit": "%",
+     "steps": [
+      "Crecimiento = (final − inicial) ÷ inicial × 100",
+      "(2,76 − 2,40) ÷ 2,40 × 100",
+      "= 15 %"
+     ]
+    }
+   },
+   {
+    "id": "M1-08-b",
+    "n": 2,
+    "term": "Identificar",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Identifique qué estrategia de la matriz de Ansoff representa la propuesta de ofrecer alineadores invisibles a los pacientes actuales. [2]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Herramientas, p. 6",
+     "Unidad 1, p. 56",
+     "Unidad 4, pp. 77–78, 85"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica «desarrollo de productos» (productos nuevos en mercados existentes)."
+     },
+     {
+      "pts": 1,
+      "desc": "Justifica con el caso: servicio nuevo (alineadores) para clientes actuales de la clínica."
+     }
+    ],
+    "model": "Desarrollo de productos: la clínica ofrecería un servicio nuevo (alineadores invisibles) en su mercado actual, sus pacientes de Monterrey.",
+    "accept": [
+     "Se otorga [1] por la identificación correcta sin justificar."
+    ],
+    "mistakes": [
+     "Responder «diversificación» (el mercado no es nuevo).",
+     "Decir «desarrollo de mercado»."
+    ],
+    "checklist": [
+     "¿Nombro la celda correcta?",
+     "¿Justifico con producto nuevo + mercado actual?"
+    ]
+   },
+   {
+    "id": "M1-08-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique por qué la creación de una línea de cosméticos faciales (diversificación) es la estrategia de mayor riesgo para la clínica. [4]",
+    "blocks": [
+     "P1-04"
+    ],
+    "refs": [
+     "Herramientas, p. 6",
+     "Unidad 1, p. 56",
+     "Unidad 4, pp. 77–78, 85"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica que la diversificación implica productos nuevos y mercados nuevos a la vez."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué eso aumenta el riesgo (falta de experiencia, más incertidumbre)."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica al caso: la clínica no tiene experiencia en cosméticos ni conoce el canal de farmacias."
+     },
+     {
+      "pts": 1,
+      "desc": "Desarrolla una consecuencia: recursos limitados y equipo pequeño; podría distraer de la actividad principal o perder dinero."
+     }
+    ],
+    "model": "La diversificación consiste en vender productos nuevos en mercados nuevos, por lo que la empresa no puede apoyarse en lo que ya conoce. La clínica no tiene experiencia en cosméticos ni en vender en farmacias, de modo que es probable que cometa errores y no tenga clientes seguros. Como sus recursos financieros son limitados y su equipo pequeño, un fracaso podría gastar dinero y tiempo que necesita para su negocio principal, que crece un 15 %.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Explicar que es riesgosa «porque cuesta mucho» sin referirse a lo nuevo del producto y del mercado."
+    ],
+    "checklist": [
+     "¿Menciono producto nuevo Y mercado nuevo?",
+     "¿Uso falta de experiencia o recursos limitados?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-08-L",
+   "term": "Justificar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Justifique qué estrategia de crecimiento de la matriz de Ansoff debería adoptar la Clínica Dental Sonrisa Norte. [10]",
+   "blocks": [
+    "P1-04"
+   ],
+   "bandsNote": "3–4: elige una estrategia y afirma que es buena con ideas generales. 5–6: usa datos (85 % de capacidad, inversión) pero casi no descarta otras opciones. 7–8: justifica con datos y compara con otras celdas de Ansoff. 9–10: la justificación pondera riesgo, capacidad y costo, descarta con razones y reconoce las limitaciones de información.",
+   "keyData": [
+    "Ingresos +15 % (2,40 a 2,76 millones); 8 000 pacientes",
+    "Capacidad utilizada: 85 %",
+    "Penetración: 150 000 pesos",
+    "Nueva sucursal: 3,5 millones de pesos",
+    "Alineadores: 900 000 pesos más capacitación de dos odontólogos",
+    "Cosméticos: sin experiencia",
+    "Reputación 4,8 sobre 5; recursos limitados"
+   ],
+   "model": {
+    "intro": "La clínica crece un 15 %, pero su capacidad está casi al máximo y sus recursos son limitados. Las cuatro opciones de la matriz de Ansoff presentan perfiles muy distintos de costo y riesgo.",
+    "forArgs": [
+     "Desarrollo de productos (alineadores): usa la buena reputación de 4,8 y la base de 8 000 pacientes, requiere una inversión moderada de 900 000 pesos y ofrece un servicio de mayor valor en consultorios ya existentes.",
+     "Penetración de mercado: es la más barata (150 000 pesos) y la menos arriesgada, pero la capacidad al 85 % limita cuántos pacientes más puede atender."
+    ],
+    "againstArgs": [
+     "Desarrollo de mercados (sucursal): 3,5 millones de pesos es una inversión alta frente a ingresos de 2,76 millones, con incertidumbre en un municipio nuevo.",
+     "Diversificación (cosméticos): combina producto y mercado nuevos, sin experiencia y con recursos limitados; es la de mayor riesgo.",
+     "Alineadores: dependen de capacitar a dos odontólogos y de que los pacientes actuales los demanden."
+    ],
+    "evaluation": "Por el límite de capacidad, la penetración tiene un techo bajo. La sucursal y la diversificación exceden los recursos disponibles. Los alineadores aprovechan lo que la clínica ya tiene (reputación, pacientes, consultorios) y suben el ingreso por paciente, no solo el número de pacientes.",
+    "conclusion": "Debería elegir el desarrollo de productos con los alineadores invisibles, apoyado por una campaña modesta de recomendación entre sus pacientes actuales.",
+    "limitations": "No se conocen la demanda real de alineadores, el margen de cada servicio ni la competencia en Monterrey; con una demanda baja, la penetración podría ser mejor."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "La clínica debería elegir los alineadores invisibles porque es un servicio nuevo y muy moderno. Los pacientes querrán probarlo y la clínica ganará más dinero. Es mejor que las otras opciones porque es más fácil. Por eso lo justifico.",
+     "why": "Elige una opción pero sin comparación ni datos del caso; la razón es débil y no hay riesgos ni límites."
+    },
+    {
+     "band": "5–6",
+     "text": "La mejor estrategia es desarrollo de productos con alineadores invisibles, porque cuesta 900 000 pesos, mucho menos que la sucursal de 3,5 millones. La clínica ya tiene 8 000 pacientes y buena reputación de 4,8. La diversificación es riesgosa porque no tiene experiencia. La penetración es limitada porque la capacidad está al 85 %.",
+     "why": "Compara con las otras opciones y usa cifras, pero es breve y no analiza las debilidades de la opción elegida ni reconoce la falta de datos."
+    },
+    {
+     "band": "9–10",
+     "text": "Recomiendo el desarrollo de productos con alineadores invisibles. La clínica creció 15 % pero ya usa el 85 % de su capacidad, de modo que la campaña de penetración de 150 000 pesos tiene poco margen: traer más pacientes a consultorios casi llenos no sirve. La sucursal costaría 3,5 millones de pesos, más que los ingresos anuales de 2,76 millones, y supone un mercado nuevo; los cosméticos combinan producto y mercado nuevos, sin experiencia y con recursos limitados. Los alineadores, con 900 000 pesos y la capacitación de dos odontólogos, aprovechan la reputación de 4,8 y los 8 000 pacientes, y aumentan el ingreso por paciente sin ocupar más consultorios. Su riesgo es que no se conoce la demanda real ni el margen, y que depender de dos especialistas es frágil; por eso conviene empezar con una prueba entre pacientes actuales. Si la demanda fuera baja, una campaña de recomendación sería la alternativa.",
+     "why": "Justifica con cifras la elección y descarta cada alternativa con razones; reconoce riesgos y la información que falta."
+    }
+   ],
+   "checklist": [
+    "¿Elijo una celda de Ansoff y justifico?",
+    "¿Descarto las otras con datos del caso?",
+    "¿Considero la capacidad al 85 %?",
+    "¿Indico una limitación?"
+   ],
+   "mistakes": [
+    "Justificar sin comparar con alternativas.",
+    "Confundir desarrollo de productos con diversificación.",
+    "Ignorar la capacidad llena.",
+    "No usar cifras de inversión."
+   ]
+  }
+ },
+ {
+  "id": "M1-09",
+  "title": "Crecer con locales propios, comprar o franquiciar",
+  "company": "Empanadas Doña Lola",
+  "blocks": [
+   "P1-05"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Empanadas Doña Lola nació en un puesto de feria de Santiago de Chile y hoy es una cadena de seis locales propios con 60 empleados. Su fundadora, Dolores Araya, quiere conservar la receta familiar y el trato cercano, que son la razón de la fidelidad de sus clientes. La empresa obtiene un beneficio anual de unos US$ 150 000 y tiene poco endeudamiento.",
+   "Dolores analiza cómo expandirse en los próximos tres años. Una opción es abrir locales propios con ahorros e ingresos retenidos, lo que costaría unos US$ 120 000 por local, pero daría control total. Otra es adquirir a su competidora La Esquina, una cadena de cuatro locales a la venta por US$ 600 000, que tiene una clientela distinta y una marca conocida; esto requeriría un préstamo.",
+   "La tercera opción es vender franquicias. Cada franquiciado pagaría una cuota inicial de US$ 25 000 y el 6 % de sus ventas como regalías, y usaría la marca y las recetas de Doña Lola. Dolores teme que algunos franquiciados no mantengan la calidad y dañen la reputación. Sin embargo, la franquicia le permitiría estar en diez nuevas ciudades sin invertir en locales.",
+   "Un asesor le recuerda que cualquier crecimiento exige nuevos procesos: central de producción, control de calidad y capacitación. Dolores sabe que la empresa tiene hoy una cultura familiar muy unida y teme perderla con una expansión rápida."
+  ],
+  "exhibit": {
+   "title": "Opciones de expansión",
+   "head": [
+    "Opción",
+    "Inversión de Doña Lola",
+    "Control",
+    "Rapidez"
+   ],
+   "rows": [
+    [
+     "Locales propios",
+     "US$ 120 000 por local",
+     "Total",
+     "Lenta"
+    ],
+    [
+     "Adquirir La Esquina",
+     "US$ 600 000 (préstamo)",
+     "Total",
+     "Rápida"
+    ],
+    [
+     "Franquicias",
+     "Baja; recibe US$ 25 000 + 6 % por franquicia",
+     "Limitado",
+     "Rápida"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-09-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término franquicia. [2]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 74–81",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: «permiso para usar una marca» sin precisar el pago o la relación."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: acuerdo en el que una empresa (franquiciador) permite a otra (franquiciado) usar su marca, productos y método de negocio a cambio de pagos (cuota inicial y/o regalías)."
+     }
+    ],
+    "model": "Una franquicia es un acuerdo por el cual una empresa permite a otro negocio usar su nombre, marca y método de operar a cambio de una cuota inicial y regalías sobre las ventas.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundirla con una sucursal propia o con una adquisición."
+    ],
+    "checklist": [
+     "¿Menciono marca/método?",
+     "¿Menciono el pago a cambio?"
+    ]
+   },
+   {
+    "id": "M1-09-b",
+    "n": 2,
+    "term": "Distinguir",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Distinga entre crecimiento interno (orgánico) y crecimiento externo, utilizando un ejemplo de cada uno tomado del caso. [4]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 74–81",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Explica el crecimiento interno: la empresa crece con sus propios recursos (nuevas sucursales, más ventas, nuevos productos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica el crecimiento externo: crece uniéndose con otras empresas o comprándolas (adquisición, fusión, franquicia, joint venture)."
+     },
+     {
+      "pts": 1,
+      "desc": "Ejemplo del caso de crecimiento interno: abrir locales propios con ahorros e ingresos retenidos."
+     },
+     {
+      "pts": 1,
+      "desc": "Ejemplo del caso de crecimiento externo: adquirir La Esquina (o franquiciar)."
+     }
+    ],
+    "model": "El crecimiento interno se produce cuando la empresa se expande con sus propios recursos, como abrir nuevos locales de Doña Lola con ahorros, a US$ 120 000 por local. El crecimiento externo implica crecer mediante otras empresas, como comprar a La Esquina por US$ 600 000 y sumar de inmediato cuatro locales y su clientela.",
+    "accept": [
+     "La franquicia se acepta como ejemplo de crecimiento externo. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Dar solo definiciones.",
+     "Clasificar la adquisición como interno."
+    ],
+    "checklist": [
+     "¿Defino ambos?",
+     "¿Un ejemplo del caso para cada uno?"
+    ]
+   },
+   {
+    "id": "M1-09-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique una ventaja y una desventaja para Empanadas Doña Lola de adquirir La Esquina. [6]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 74–81",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una ventaja (crecimiento rápido, acceso a nuevos clientes y marca, eliminar un competidor)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es ventaja."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (cuatro locales, clientela distinta, marca conocida)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una desventaja (costo y deuda, choque de culturas, dificultad de integración)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué es desventaja."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (US$ 600 000 con préstamo frente a un beneficio anual de US$ 150 000; cultura familiar)."
+     }
+    ],
+    "model": "Una ventaja es el crecimiento rápido: con la compra, Doña Lola pasa de seis a diez locales y accede a una clientela distinta y a una marca conocida, algo que tardaría años con locales propios. Una desventaja es el costo y el riesgo: los US$ 600 000 requieren un préstamo y equivalen a cuatro años del beneficio anual de US$ 150 000; además, integrar a los empleados de La Esquina podría diluir la cultura familiar que Dolores quiere conservar.",
+    "accept": [
+     "Sinergias con compras o producción; posible choque de culturas. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Mencionar ventajas generales de crecer.",
+     "No aplicar con datos del caso."
+    ],
+    "checklist": [
+     "¿Una ventaja y una desventaja?",
+     "¿Cada una aplicada?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-09-L",
+   "term": "Discutir",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Discuta si Empanadas Doña Lola debería expandirse mediante la adquisición de La Esquina o mediante franquicias. [10]",
+   "blocks": [
+    "P1-05"
+   ],
+   "bandsNote": "3–4: describe las dos opciones o dice que una es mejor sin cifras. 5–6: usa datos (US$ 600 000, 6 %) pero casi solo de una opción. 7–8: compara ambas con datos y concluye. 9–10: valora control, riesgo financiero y cultura, propone una conclusión matizada y reconoce las limitaciones.",
+   "keyData": [
+    "Seis locales; beneficio US$ 150 000",
+    "Adquisición: US$ 600 000 (préstamo), cuatro locales",
+    "Franquicia: US$ 25 000 de cuota + 6 % de regalías; diez ciudades posibles",
+    "Locales propios: US$ 120 000 cada uno",
+    "Temor a pérdida de calidad y de cultura familiar"
+   ],
+   "model": {
+    "intro": "Doña Lola quiere crecer sin perder la calidad que la distingue. La adquisición ofrece tamaño inmediato y control, y la franquicia, expansión con poca inversión pero menos control.",
+    "forArgs": [
+     "Adquisición: añade cuatro locales de una vez, una clientela distinta y una marca; Dolores conserva el control de calidad sobre locales propios.",
+     "Franquicia: apenas requiere inversión (cada franquiciado paga US$ 25 000 más el 6 % de ventas) y permite llegar a diez ciudades sin comprometer capital ni deuda."
+    ],
+    "againstArgs": [
+     "Adquisición: US$ 600 000 con préstamo equivalen a cuatro años de beneficio; integrar otra cultura puede debilitar el trato cercano.",
+     "Franquicia: Dolores teme que los franquiciados no mantengan la calidad y dañen la reputación; tiene menos control y recibe solo una parte de las ventas."
+    ],
+    "evaluation": "El principal valor de Doña Lola es la receta y el trato cercano. La franquicia pone ese activo en manos de terceros; la adquisición lo pone en riesgo por el tamaño de la deuda y la integración. Si la empresa crea procesos de control de calidad, la franquicia le permite crecer más rápido con menos riesgo financiero; con deuda alta, un fallo en la adquisición podría ser grave.",
+    "conclusion": "Debería iniciar con franquicias en pocas ciudades, con contratos estrictos de calidad y capacitación, y posponer la compra de La Esquina hasta tener procesos sólidos y mayor capacidad financiera.",
+    "limitations": "El caso no indica la rentabilidad real de La Esquina, la tasa del préstamo ni los costos de supervisar franquicias; esos datos podrían cambiar la valoración."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Doña Lola debería comprar La Esquina porque así tendría más locales y más clientes. La franquicia es menos buena porque otras personas usan la marca. Comprar es mejor porque la empresa será más grande.",
+     "why": "Una sola postura sin equilibrio, sin cifras del caso y sin límites."
+    },
+    {
+     "band": "5–6",
+     "text": "Creo que Doña Lola debería usar franquicias porque no necesita invertir mucho: cada franquiciado paga US$ 25 000 y el 6 % de ventas, y así llega a diez ciudades. La adquisición cuesta US$ 600 000 y requiere un préstamo. El problema de la franquicia es que puede bajar la calidad, pero se puede controlar. Por eso la franquicia es mejor.",
+     "why": "Usa datos y ambos lados, pero la conclusión desestima el riesgo de calidad sin analizar y no menciona limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Doña Lola debería empezar con franquicias, pero con controles estrictos. Comprar La Esquina daría cuatro locales y una clientela distinta de inmediato, pero costaría US$ 600 000 con préstamo, cuatro años del beneficio anual de US$ 150 000, y obligaría a integrar otra cultura en una empresa cuyo atractivo es el trato cercano. La franquicia exige poca inversión y trae US$ 25 000 más el 6 % de regalías por cada franquiciado, con acceso a diez ciudades; su riesgo es que un franquiciado descuide la calidad y dañe la reputación. Como la receta familiar es su activo principal, el riesgo es serio, pero puede reducirse con contratos, auditorías y capacitación, mientras que una deuda es más difícil de revertir. Esta conclusión depende de información que falta: la rentabilidad de La Esquina, el costo de supervisar franquicias y el interés del préstamo.",
+     "why": "Argumentos equilibrados con cifras, valoración del activo clave, conclusión matizada y limitaciones claras."
+    }
+   ],
+   "checklist": [
+    "¿Comparo adquisición y franquicia?",
+    "¿Uso cifras del cuadro?",
+    "¿Valoro riesgo de calidad y de deuda?",
+    "¿Concluyo y señalo una limitación?"
+   ],
+   "mistakes": [
+    "Ignorar el préstamo requerido.",
+    "Olvidar que Dolores pierde control con franquicias.",
+    "Comparar sin concluir.",
+    "Tratar las regalías como ingreso seguro."
+   ]
+  }
+ },
+ {
+  "id": "M1-10",
+  "title": "Más hornos, ¿menos costo?",
+  "company": "Cerámicas Tierra Roja",
+  "blocks": [
+   "P1-05"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Cerámicas Tierra Roja es una fábrica de vajillas y azulejos artesanales de Boyacá, Colombia. Fue fundada hace veinte años por el maestro ceramista Hernando Ruiz y hoy emplea a 85 personas. Vende a tiendas de decoración y a constructoras de la región, con una reputación de buena calidad y diseños de inspiración indígena.",
+   "Hace dos años, Hernando amplió la planta con un horno de gas de gran tamaño y organizó el trabajo en tres turnos. Gracias a ello, pudo comprar arcilla y esmaltes en mayores cantidades y obtuvo un descuento del 8 % con su proveedor. También se contrató a un especialista en diseño de moldes, que antes se encargaba a empresas externas.",
+   "Ahora, ante pedidos de una cadena de hoteles, Hernando evalúa elevar la producción de 25 000 a 40 000 piezas mensuales. Para lograrlo debería abrir una segunda planta en otro municipio, contratar a más supervisores y coordinar el transporte entre ambas plantas. Su jefa de operaciones advierte que, en los últimos meses de alta producción, los plazos de entrega se alargaron, aumentaron las piezas defectuosas y hubo más reuniones de coordinación.",
+   "Los registros de costos de la empresa, de los tres niveles de producción mensual que ha operado o proyecta, se muestran en la tabla. Hernando quiere decidir si le conviene crecer hasta 40 000 piezas o mantenerse en 25 000 con mejoras de eficiencia."
+  ],
+  "exhibit": {
+   "title": "Costos totales mensuales según el nivel de producción",
+   "head": [
+    "Piezas por mes",
+    "Costo total (pesos colombianos)",
+    "Costo medio por pieza"
+   ],
+   "rows": [
+    [
+     "10 000",
+     "200 000 000",
+     "20 000"
+    ],
+    [
+     "25 000",
+     "450 000 000",
+     "?"
+    ],
+    [
+     "40 000 (proyección)",
+     "800 000 000",
+     "20 000"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-10-a",
+    "n": 1,
+    "term": "Calcular",
+    "oe": "OE4",
+    "points": 2,
+    "text": "Calcule el costo medio por pieza cuando Cerámicas Tierra Roja produce 25 000 piezas al mes. Muestre su procedimiento. [2]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 69–73, 76–78, 81, 85",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Aplica la fórmula: costo total ÷ unidades producidas (450 000 000 ÷ 25 000)."
+     },
+     {
+      "pts": 1,
+      "desc": "Obtiene 18 000 pesos colombianos por pieza."
+     }
+    ],
+    "model": "Costo medio = costo total ÷ unidades = 450 000 000 ÷ 25 000 = 18 000 pesos colombianos por pieza.",
+    "accept": [
+     "Se acepta 18 000 o 18 mil pesos."
+    ],
+    "mistakes": [
+     "Dividir entre 10 000 o 40 000.",
+     "Dar el costo total en lugar del medio.",
+     "Olvidar la unidad."
+    ],
+    "checklist": [
+     "¿Dividí el costo total entre las unidades del mismo nivel?",
+     "¿Indiqué la unidad?"
+    ],
+    "kind": "calc",
+    "calc": {
+     "answer": 18000,
+     "tolerance": 0,
+     "unit": "pesos colombianos por pieza",
+     "steps": [
+      "Costo medio = costo total ÷ unidades",
+      "450 000 000 ÷ 25 000",
+      "= 18 000"
+     ]
+    }
+   },
+   {
+    "id": "M1-10-b",
+    "n": 2,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término deseconomías de escala. [2]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 69–73, 76–78, 81, 85",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: «los costos suben cuando la empresa crece» sin precisar costo medio."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: aumento del costo medio por unidad que ocurre cuando la empresa crece más allá de cierto tamaño, por problemas de coordinación, comunicación o gestión."
+     }
+    ],
+    "model": "Las deseconomías de escala son el aumento del costo medio por unidad que aparece cuando una empresa crece demasiado, por ejemplo por dificultades de coordinación y comunicación.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundirlas con una caída de ventas.",
+     "Definirlas solo como «costos altos»."
+    ],
+    "checklist": [
+     "¿Menciono costo medio/unitario?",
+     "¿Menciono que ocurre al crecer?"
+    ]
+   },
+   {
+    "id": "M1-10-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique dos economías de escala que Cerámicas Tierra Roja obtuvo al ampliar su planta. [4]",
+    "blocks": [
+     "P1-05"
+    ],
+    "refs": [
+     "Unidad 1, pp. 65, 69–73, 76–78, 81, 85",
+     "Herramientas"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una economía de escala pertinente (compras al por mayor, técnica, de gestión, financiera)."
+     },
+     {
+      "pts": 1,
+      "desc": "La explica y la aplica al caso (descuento del 8 % por compras mayores)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una segunda economía de escala distinta."
+     },
+     {
+      "pts": 1,
+      "desc": "La explica y la aplica (horno de gran tamaño; especialista en moldes que antes se contrataba fuera)."
+     }
+    ],
+    "model": "Una economía de escala de compras: al comprar más arcilla y esmaltes, Tierra Roja obtuvo un descuento del 8 % de su proveedor, lo que reduce el costo por pieza. Otra es técnica o de especialización: el horno de gas de gran tamaño y el especialista en moldes propio permiten producir más piezas con costos fijos repartidos y sin pagar por moldes externos.",
+    "accept": [
+     "Economías de gestión o de marketing. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Describir las economías de escala en general.",
+     "Confundir con ahorros que no dependen del tamaño."
+    ],
+    "checklist": [
+     "¿Dos economías distintas?",
+     "¿Aplicadas a Tierra Roja?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-10-L",
+   "term": "Evaluar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Evalúe la decisión de Cerámicas Tierra Roja de aumentar su producción mensual de 25 000 a 40 000 piezas. [10]",
+   "blocks": [
+    "P1-05"
+   ],
+   "bandsNote": "3–4: dice que crecer es bueno o riesgoso en general. 5–6: usa la tabla (18 000 frente a 20 000) pero sin explicar las causas de las deseconomías o sin considerar el contrato hotelero. 7–8: compara beneficios y riesgos con cifras y concluye. 9–10: valora cuándo se pasa del mínimo del costo medio, considera alternativas (mejoras en 25 000) y reconoce limitaciones.",
+   "keyData": [
+    "Costo medio a 10 000 piezas: 20 000; a 25 000: 18 000; a 40 000: 20 000",
+    "Segunda planta y más supervisores",
+    "Retrasos, más defectos y más reuniones en meses de alta producción",
+    "Pedidos de una cadena de hoteles",
+    "Descuento del 8 % por compras mayores"
+   ],
+   "model": {
+    "intro": "La tabla muestra que el costo medio bajó de 20 000 a 18 000 al ampliar la planta (economías de escala), pero volvería a 20 000 con 40 000 piezas, señal de deseconomías.",
+    "forArgs": [
+     "El pedido de los hoteles puede aumentar las ventas y consolidar la marca; crecer permitiría mayor poder de compra.",
+     "Producir más reparte los costos fijos de los hornos y del diseño entre más piezas."
+    ],
+    "againstArgs": [
+     "A 40 000 piezas el costo medio sube de 18 000 a 20 000 pesos, es decir, 11 % más por pieza, lo que anula las ganancias de eficiencia obtenidas.",
+     "Dos plantas exigen más supervisión y transporte; ya se observan plazos más largos y más defectos en meses de alta producción, lo que podría dañar la reputación."
+    ],
+    "evaluation": "El costo medio mínimo parece estar cerca de 25 000 piezas. Pasar a 40 000 aumenta ingresos pero con un costo por pieza que vuelve al nivel de hace años; solo sería rentable si los precios de los hoteles compensaran el costo extra. Una alternativa es atender parte del pedido con mejoras de eficiencia o subcontratando.",
+    "conclusion": "Con la información disponible, no conviene expandirse a 40 000 piezas con una segunda planta; es preferible mantener 25 000, aplicar mejoras y negociar el pedido de los hoteles por tramos.",
+    "limitations": "No se conoce el precio de venta ni el margen del contrato hotelero ni qué parte del costo de la segunda planta es única; si el precio fuera suficientemente alto, la expansión podría ser rentable."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Crecer es bueno porque la empresa vende más y gana más dinero. Los hoteles son clientes grandes. Pero crecer puede traer problemas porque hay más trabajadores. Por eso la empresa debería crecer si puede.",
+     "why": "Ideas generales sin cifras de la tabla ni explicación de las causas; sin juicio fundamentado."
+    },
+    {
+     "band": "5–6",
+     "text": "A 25 000 piezas el costo medio es de 18 000 pesos y a 40 000 sube a 20 000, así que ocurren deseconomías de escala. Además hubo más defectos y retrasos en meses de alta producción. Aunque los hoteles son un buen cliente, producir 40 000 piezas sube el costo por pieza. Entonces la empresa no debería ampliar.",
+     "why": "Usa la tabla y evidencia del caso, pero ignora el beneficio del pedido hotelero, no valora alternativas y no reconoce limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Tierra Roja no debería abrir una segunda planta para llegar a 40 000 piezas, al menos con la información actual. La tabla muestra que el costo medio bajó de 20 000 a 18 000 pesos al pasar de 10 000 a 25 000 piezas (economías de escala por descuentos del 8 % y horno grande), pero volvería a 20 000 con 40 000, un 11 % más que hoy; la coordinación entre plantas, los supervisores adicionales y los retrasos y defectos ya observados son señales de deseconomías. El pedido de los hoteles aumentaría los ingresos y podría fortalecer la marca, lo que no debe descartarse. Por eso propondría mejorar eficiencia en 25 000 piezas y negociar el pedido por tramos. Mi conclusión depende de datos que faltan: el precio del contrato hotelero, el costo de subcontratar y si el costo de 20 000 incluye costos únicos de la nueva planta.",
+     "why": "Interpreta la tabla, valora beneficios y riesgos, ofrece alternativa y reconoce limitaciones."
+    }
+   ],
+   "checklist": [
+    "¿Interpreto la tabla (18 000 frente a 20 000)?",
+    "¿Nombro economías y deseconomías de escala con causas del caso?",
+    "¿Valoro el pedido de los hoteles?",
+    "¿Concluyo con una limitación?"
+   ],
+   "mistakes": [
+    "Decir que más producción siempre reduce el costo.",
+    "No usar la tabla.",
+    "Confundir costo total con costo medio.",
+    "Olvidar alternativas."
+   ]
+  }
+ },
+ {
+  "id": "M1-11",
+  "title": "La planta de conservas y la bahía",
+  "company": "Conservas Mar Azul",
+  "blocks": [
+   "P1-06"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Conservas Mar Azul es una empresa de procesamiento de pescado de una bahía del sur de Chile. Emplea a 300 personas, la mayoría de la comunidad vecina, y exporta el 20 % de su producción a supermercados europeos. En su publicidad se presenta como «una empresa sostenible». Su beneficio anual es de unos US$ 1,2 millones.",
+   "Hace poco, un grupo de pescadores artesanales denunció que los residuos líquidos de la planta están enturbiando el agua y reduciendo sus capturas. Un análisis independiente confirmó que la planta no depura adecuadamente sus aguas. La autoridad ambiental advirtió que podría imponer una multa de hasta US$ 250 000 y que, si no se corrige, podría suspender la operación.",
+   "La gerencia estudia instalar una planta de tratamiento de aguas residuales, que costaría US$ 800 000 y exigiría US$ 90 000 de gastos anuales de operación. Algunos accionistas se oponen: dicen que una empresa debe maximizar beneficios y que la mayoría de los competidores locales ni siquiera lo hace. Otros señalan que los compradores europeos podrían exigir certificaciones ambientales en los próximos años.",
+   "Mientras tanto, el 40 % de las capturas que compra Mar Azul proviene de pescadores artesanales de la bahía, que recibieron la noticia con indignación. La directora de personal advirtió de que algunos empleados, también pescadores, se sienten en una posición incómoda."
+  ],
+  "exhibit": {
+   "title": "Datos de la decisión",
+   "head": [
+    "Concepto",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Beneficio anual",
+     "US$ 1 200 000"
+    ],
+    [
+     "Planta de tratamiento (inversión)",
+     "US$ 800 000"
+    ],
+    [
+     "Operación anual",
+     "US$ 90 000"
+    ],
+    [
+     "Multa posible",
+     "hasta US$ 250 000"
+    ],
+    [
+     "Exportaciones a Europa",
+     "20 % de la producción"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-11-a",
+    "n": 1,
+    "term": "Definir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Defina el término responsabilidad social empresarial (RSE). [2]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 42, 45–46, 50–53, 58",
+     "Unidad 1, pp. 59–66 (partes interesadas)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Comprensión parcial: «ayudar a la sociedad» sin referirse a la gestión del impacto de la empresa."
+     },
+     {
+      "pts": 1,
+      "desc": "Definición completa: compromiso de la empresa de actuar de forma responsable y gestionar el impacto de sus actividades sobre la sociedad y el medio ambiente más allá de lo que exige la ley / más allá del beneficio."
+     }
+    ],
+    "model": "La responsabilidad social empresarial es el compromiso de una empresa de considerar y gestionar el impacto de sus decisiones en la sociedad y en el medio ambiente, y no solo la obtención de beneficios.",
+    "accept": [
+     "Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Confundirla con la caridad o las donaciones únicamente.",
+     "Definirla solo como cumplir la ley."
+    ],
+    "checklist": [
+     "¿Menciono impacto en la sociedad o el entorno?",
+     "¿Menciono ir más allá del beneficio?"
+    ]
+   },
+   {
+    "id": "M1-11-b",
+    "n": 2,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "text": "Describa dos partes interesadas (grupos de interés) de Conservas Mar Azul y su interés en la empresa. [4]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 42, 45–46, 50–53, 58",
+     "Unidad 1, pp. 59–66 (partes interesadas)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una parte interesada pertinente (accionistas, empleados, pescadores, comunidad, autoridad ambiental, clientes europeos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe su interés con datos del caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una segunda parte interesada distinta."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe su interés con datos del caso."
+     }
+    ],
+    "model": "Los empleados: son 300 personas, la mayoría de la comunidad, y tienen interés en conservar su trabajo y en que la empresa no sea suspendida. Los pescadores artesanales: su interés es que el agua de la bahía esté limpia para mantener sus capturas, que además son el 40 % de lo que compra la empresa.",
+    "accept": [
+     "Accionistas (beneficio), autoridad ambiental (cumplimiento), supermercados europeos (certificaciones). Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Nombrar grupos sin describir su interés.",
+     "Describir dos grupos con intereses idénticos."
+    ],
+    "checklist": [
+     "¿Dos partes interesadas diferentes?",
+     "¿Interés descrito con el caso?"
+    ]
+   },
+   {
+    "id": "M1-11-c",
+    "n": 3,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique dos beneficios posibles para Conservas Mar Azul de instalar la planta de tratamiento de aguas. [4]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 42, 45–46, 50–53, 58",
+     "Unidad 1, pp. 59–66 (partes interesadas)"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un beneficio (evitar multa o suspensión; mantener a clientes europeos; mejor imagen)."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo explica y lo aplica con datos (multa hasta US$ 250 000; 20 % de exportaciones)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un segundo beneficio distinto."
+     },
+     {
+      "pts": 1,
+      "desc": "Lo explica y lo aplica con datos (relación con pescadores; imagen de «empresa sostenible» coherente con la práctica)."
+     }
+    ],
+    "model": "Primero, evitaría sanciones: la multa puede llegar a US$ 250 000 y la autoridad podría suspender la operación, lo que dejaría sin trabajo a 300 empleados. Segundo, protegería su mercado: si los supermercados europeos, que compran el 20 % de la producción, piden certificaciones ambientales, la planta le permitiría cumplirlas y su mensaje de empresa sostenible sería creíble ante pescadores y comunidad.",
+    "accept": [
+     "Mejores relaciones con la comunidad y con proveedores pescadores. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Dar beneficios generales sin dato del caso.",
+     "Mencionar costos en lugar de beneficios."
+    ],
+    "checklist": [
+     "¿Dos beneficios diferentes?",
+     "¿Explicados con cifras del caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-11-L",
+   "term": "¿En qué medida…?",
+   "oe": "OE3",
+   "points": 10,
+   "text": "¿En qué medida es conveniente para Conservas Mar Azul invertir en la planta de tratamiento de aguas residuales? [10]",
+   "blocks": [
+    "P1-06"
+   ],
+   "bandsNote": "3–4: dice que es ético o costoso sin cifras. 5–6: compara costo (US$ 800 000) con beneficios usando datos, pero no pondera el largo plazo ni los intereses opuestos. 7–8: sopesa costo y riesgos con partes interesadas y llega a un juicio. 9–10: valora el alcance (conveniencia fuerte pero condicionada), incorpora la ética y el negocio y reconoce limitaciones.",
+   "keyData": [
+    "Inversión US$ 800 000; operación US$ 90 000 al año",
+    "Multa posible hasta US$ 250 000 y riesgo de suspensión",
+    "Beneficio anual US$ 1,2 millones",
+    "Exportaciones a Europa: 20 %",
+    "Pescadores artesanales: 40 % de las capturas",
+    "300 empleados",
+    "Publicidad de «empresa sostenible»"
+   ],
+   "model": {
+    "intro": "Mar Azul debe decidir si invierte una suma equivalente a dos tercios de su beneficio anual (US$ 800 000 frente a US$ 1,2 millones) para corregir un daño ambiental real que afecta a sus proveedores y a la comunidad.",
+    "forArgs": [
+     "Riesgo legal y operativo: la multa de hasta US$ 250 000 y una posible suspensión pondrían en peligro los 300 empleos y los ingresos de todos.",
+     "Reputación y mercado: la publicidad de empresa sostenible es contradictoria; los pescadores (40 % de las capturas) y el 20 % de exportaciones a Europa dependen de la confianza y de posibles certificaciones.",
+     "Ética: la empresa está dañando el sustento de otros, lo que ya es un argumento en sí mismo."
+    ],
+    "againstArgs": [
+     "Costo: US$ 800 000 más US$ 90 000 al año reducen el beneficio y pueden dejar a Mar Azul en desventaja frente a competidores locales que no gastan en depuración.",
+     "Accionistas: algunos consideran que su deber es maximizar beneficios; un recorte de dividendos podría generar conflicto interno."
+    ],
+    "evaluation": "El costo es alto pero se paga una sola vez, mientras que los riesgos de no actuar (multa, suspensión, pérdida de proveedores y del mercado europeo) pueden ser mayores y recurrentes. La ética y el interés a largo plazo coinciden. La conveniencia es alta, aunque debe financiarse de forma que no comprometa la liquidez.",
+    "conclusion": "En gran medida es conveniente: Mar Azul debería invertir, quizá por etapas o con financiación a plazo, comunicando el cambio de manera honesta a las partes interesadas.",
+    "limitations": "El caso no informa de la probabilidad de la multa o suspensión ni de la rapidez con que los clientes europeos exigirán certificaciones; si esas amenazas fueran débiles, la urgencia financiera sería menor."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Mar Azul debería construir la planta porque es lo ético y cuidar el medio ambiente es importante. Además la gente se enojó con la empresa. Aunque cuesta dinero, la empresa tiene que ser responsable. Por eso es muy conveniente.",
+     "why": "Solo razona desde la ética, sin cifras del caso, sin considerar el costo ni a los accionistas; sin límites."
+    },
+    {
+     "band": "5–6",
+     "text": "Es conveniente porque la planta cuesta US$ 800 000 pero la multa puede ser de US$ 250 000 y podrían cerrar la planta, dejando a 300 trabajadores sin empleo. También los pescadores son el 40 % de las capturas y están enojados. Los accionistas dicen que es caro, pero la empresa tiene que cuidar su imagen. Entonces debería invertir.",
+     "why": "Usa cifras y partes interesadas, y llega a una postura, pero el argumento contrario es breve y no hay valoración del grado ni limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Es muy conveniente, pero con una financiación prudente. La inversión de US$ 800 000 más US$ 90 000 al año es grande frente a un beneficio de US$ 1,2 millones, y los accionistas que quieren maximizar beneficios tienen razón en que reduciría los dividendos y colocaría a Mar Azul en desventaja frente a competidores que no depuran. Sin embargo, no actuar tiene riesgos mayores: una multa de hasta US$ 250 000, una posible suspensión que afectaría a 300 empleados, la pérdida de confianza de los pescadores que aportan el 40 % de las capturas y la exposición del 20 % de exportaciones si los compradores europeos exigen certificaciones. Además, anunciarse como sostenible sin serlo es un riesgo ético y de reputación. Por eso, los beneficios a largo plazo y las obligaciones con las partes interesadas pesan más que el costo. Esta valoración depende de datos que faltan, como la probabilidad real de la multa o del cierre y el plazo de las exigencias europeas.",
+     "why": "Pondera el costo y los riesgos con cifras, integra ética y negocio, valora el grado y reconoce limitaciones."
+    }
+   ],
+   "checklist": [
+    "¿Valoro el grado de conveniencia (en qué medida)?",
+    "¿Uso cifras de costo y de riesgo?",
+    "¿Incluyo intereses de al menos tres partes interesadas?",
+    "¿Señalo una limitación?"
+   ],
+   "mistakes": [
+    "Basarse solo en la ética.",
+    "Ignorar la posición de los accionistas.",
+    "No comparar el costo con el riesgo de no actuar.",
+    "Concluir sin matices."
+   ]
+  }
+ },
+ {
+  "id": "M1-12",
+  "title": "Una torre frente a una escuela",
+  "company": "Constructora Horizonte",
+  "blocks": [
+   "P1-06"
+  ],
+  "level": 2,
+  "school": false,
+  "stimulus": [
+   "Constructora Horizonte es una empresa de Quito que levanta edificios de departamentos para familias de clase media. Pertenece a tres socios que han reinvertido casi todos sus beneficios y tiene 45 empleados fijos y decenas de subcontratistas. Su reputación se basa en entregar a tiempo y con buenos acabados.",
+   "La empresa compró un terreno junto a una escuela primaria de 1 200 alumnos, en un barrio con calles estrechas. Su plan original es una torre de 20 pisos con 160 departamentos y un beneficio estimado de US$ 4,8 millones. Los vecinos temen más ruido, tráfico y sombra sobre el patio de la escuela. Más de 300 vecinos y la asociación de madres de familia han presentado quejas ante el municipio, que aún no ha otorgado el permiso final.",
+   "El director de la escuela dijo que no se opone a la obra pero pide limitar los horarios de trabajo y construir una zona verde. Los socios de la constructora se han dividido. Dos quieren seguir con el plan original para recuperar su inversión rápidamente. El tercero sostiene que una oposición pública podría retrasar el permiso e incluso dañar la reputación de la empresa en futuros proyectos.",
+   "Un arquitecto del equipo propone un diseño modificado de 16 pisos con 128 departamentos, un área verde compartida con la escuela y horarios de obra restringidos. El beneficio estimado de esa versión es de US$ 3,7 millones. Los empleados, por su parte, desean que el proyecto arranque pronto para asegurar el empleo."
+  ],
+  "exhibit": {
+   "title": "Alternativas de proyecto",
+   "head": [
+    "Concepto",
+    "Plan original",
+    "Plan modificado"
+   ],
+   "rows": [
+    [
+     "Pisos",
+     "20",
+     "16"
+    ],
+    [
+     "Departamentos",
+     "160",
+     "128"
+    ],
+    [
+     "Beneficio estimado (US$ millones)",
+     "4,8",
+     "3,7"
+    ],
+    [
+     "Zona verde con la escuela",
+     "No",
+     "Sí"
+    ]
+   ]
+  },
+  "questions": [
+   {
+    "id": "M1-12-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 4,
+    "text": "Describa dos partes interesadas de Constructora Horizonte y lo que desea cada una del proyecto. [4]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica una parte interesada pertinente."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe lo que desea con evidencia del caso."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica una segunda parte interesada diferente."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe lo que desea con evidencia del caso."
+     }
+    ],
+    "model": "Los propietarios (socios) desean recuperar su inversión y obtener beneficios; dos de ellos prefieren la torre original, con un beneficio de US$ 4,8 millones. La comunidad escolar y los vecinos quieren limitar el ruido, el tráfico y la sombra, y piden horarios restringidos y una zona verde, apoyados por más de 300 quejas.",
+    "accept": [
+     "Empleados (empleo), municipio (cumplir normas y atender quejas), director de la escuela. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Mencionar grupos sin el interés.",
+     "Describir al mismo grupo dos veces."
+    ],
+    "checklist": [
+     "¿Dos grupos diferentes?",
+     "¿Interés vinculado al caso?"
+    ]
+   },
+   {
+    "id": "M1-12-b",
+    "n": 2,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 4,
+    "text": "Explique un posible conflicto entre los intereses de los socios de Constructora Horizonte y los de la comunidad escolar. [4]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica el conflicto de intereses (beneficio y rapidez contra reducir el impacto)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica por qué entran en conflicto."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos (US$ 4,8 millones contra US$ 3,7 millones; 20 contra 16 pisos)."
+     },
+     {
+      "pts": 1,
+      "desc": "Desarrolla la consecuencia (retraso del permiso, riesgo de reputación, necesidad de compromiso)."
+     }
+    ],
+    "model": "Los dos socios quieren maximizar el beneficio con la torre de 20 pisos y US$ 4,8 millones, mientras que la comunidad escolar quiere menos ruido y sombra, lo que implica un edificio menor o más restringido. Si la empresa cede, el beneficio baja a US$ 3,7 millones; si no cede, las 300 quejas pueden retrasar el permiso y dañar la reputación, de modo que los intereses de ambos grupos chocan y exigen un compromiso.",
+    "accept": [
+     "Acepte otros conflictos pertinentes, como empleados que quieren empezar pronto frente a la comunidad que exige demoras."
+    ],
+    "mistakes": [
+     "Describir a los grupos sin mostrar el conflicto.",
+     "No usar cifras del caso."
+    ],
+    "checklist": [
+     "¿Muestro dónde chocan los intereses?",
+     "¿Doy una consecuencia?"
+    ]
+   },
+   {
+    "id": "M1-12-c",
+    "n": 3,
+    "term": "Analizar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Analice el impacto del proyecto original (torre de 20 pisos) en dos partes interesadas: los vecinos/escuela y los empleados de la constructora. [6]",
+    "blocks": [
+     "P1-06"
+    ],
+    "refs": [
+     "Unidad 1, pp. 14, 34–37, 42–43, 51–52, 59–66"
+    ],
+    "markScheme": [
+     {
+      "pts": 1,
+      "desc": "Identifica un impacto del proyecto original en los vecinos/escuela."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica el impacto y su efecto (ruido, sombra, tráfico, seguridad)."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos del caso (1 200 alumnos; calles estrechas; 300 quejas)."
+     },
+     {
+      "pts": 1,
+      "desc": "Identifica un impacto en los empleados (empleo asegurado si el proyecto avanza; riesgo si se retrasa)."
+     },
+     {
+      "pts": 1,
+      "desc": "Explica el impacto y su efecto."
+     },
+     {
+      "pts": 1,
+      "desc": "Aplica con datos (45 empleados fijos; subcontratistas; posible retraso del permiso)."
+     }
+    ],
+    "model": "En los vecinos y la escuela, la torre de 20 pisos aumentaría el ruido, el tráfico en calles estrechas y la sombra sobre el patio, lo que afecta a los 1 200 alumnos y explica las 300 quejas. En los empleados, el proyecto original asegura trabajo para los 45 empleados fijos y los subcontratistas, y un inicio rápido les da estabilidad; pero si la oposición retrasa el permiso, su empleo podría demorarse o peligrar.",
+    "accept": [
+     "Impacto en el municipio o en los socios. Acepte toda otra respuesta pertinente."
+    ],
+    "mistakes": [
+     "Analizar a otros grupos distintos de los pedidos.",
+     "Solo mencionar el interés sin impacto."
+    ],
+    "checklist": [
+     "¿Impacto en cada uno de los dos grupos pedidos?",
+     "¿Con datos del caso?"
+    ]
+   }
+  ],
+  "long": {
+   "id": "M1-12-L",
+   "term": "Recomendar",
+   "oe": "OE3",
+   "points": 10,
+   "text": "Recomiende si Constructora Horizonte debería construir el proyecto original o el proyecto modificado. [10]",
+   "blocks": [
+    "P1-06"
+   ],
+   "bandsNote": "3–4: elige uno con razones generales (beneficio o ética). 5–6: compara beneficios con datos, pero analiza pocas partes interesadas o no pondera riesgos. 7–8: sopesa partes interesadas y cifras y justifica. 9–10: pondera corto y largo plazo, reputación y permiso, y reconoce lo que no se sabe (probabilidad de bloqueo, demanda).",
+   "keyData": [
+    "Plan original: 20 pisos, 160 departamentos, US$ 4,8 millones",
+    "Plan modificado: 16 pisos, 128 departamentos, US$ 3,7 millones (−23 %)",
+    "Escuela con 1 200 alumnos; más de 300 quejas",
+    "Permiso municipal pendiente",
+    "Dos socios por el plan original, uno por reputación",
+    "Empleados quieren iniciar pronto"
+   ],
+   "model": {
+    "intro": "La diferencia de beneficio entre ambos planes es de US$ 1,1 millones (un 23 % menos), pero el proyecto original enfrenta oposición y un permiso aún no concedido.",
+    "forArgs": [
+     "Plan original: mayor beneficio (US$ 4,8 millones) y más departamentos (160), recupera la inversión de los socios más rápido y mantiene el empleo de los 45 trabajadores.",
+     "Plan modificado: responde a los intereses de la comunidad (zona verde y horarios), disminuye el riesgo de que el municipio retrase o niegue el permiso y protege la reputación de la empresa en proyectos futuros."
+    ],
+    "againstArgs": [
+     "Plan original: más de 300 quejas y la oposición de la asociación de madres podrían retrasar el permiso, generar protestas y dañar la imagen de una empresa que vive de su reputación.",
+     "Plan modificado: cede US$ 1,1 millones de beneficio y 32 departamentos, lo que disgusta a los socios que quieren recuperar su inversión; no garantiza que el municipio apruebe."
+    ],
+    "evaluation": "El beneficio extra del plan original es seguro solo si se obtiene el permiso y no hay retrasos costosos. El plan modificado sacrifica un 23 % de beneficio, pero reduce el conflicto con la comunidad y permite relaciones a largo plazo, que importan para una constructora que depende de permisos futuros.",
+    "conclusion": "Recomiendo el proyecto modificado, y negociar con la escuela horarios y la zona verde, porque ofrece un beneficio aún alto (US$ 3,7 millones) con menor riesgo y beneficia a varias partes interesadas.",
+    "limitations": "No se conoce la probabilidad real de que el municipio niegue el permiso ni el costo de un retraso; si fuera muy baja, el plan original podría ser razonable. Tampoco se sabe si los 128 departamentos se venderían igual de bien."
+   },
+   "samples": [
+    {
+     "band": "3–4",
+     "text": "Constructora Horizonte debería hacer el proyecto original porque gana más dinero, US$ 4,8 millones. Los vecinos se quejan pero eso no es importante, lo que importa es el beneficio de los socios. Con más departamentos tendrá más ventas.",
+     "why": "Solo considera el beneficio de los socios, ignora los demás grupos y no examina riesgos; sin equilibrio ni límites."
+    },
+    {
+     "band": "5–6",
+     "text": "Recomiendo el plan modificado porque la comunidad tiene más de 300 quejas y la escuela tiene 1 200 alumnos, y el permiso aún no está dado. Aunque el beneficio baja a US$ 3,7 millones, es mejor tener una buena reputación. El plan original da más dinero pero tiene más riesgo de problemas con el municipio.",
+     "why": "Aplica datos y valora a la comunidad, pero la comparación de cifras es breve, no analiza a empleados ni socios y no reconoce limitaciones."
+    },
+    {
+     "band": "9–10",
+     "text": "Recomiendo el proyecto modificado. El plan original produce US$ 4,8 millones frente a US$ 3,7 millones, pero depende de un permiso municipal que aún no existe y que enfrenta más de 300 quejas y la oposición de una escuela con 1 200 alumnos; un retraso o una negativa podría costar más que los US$ 1,1 millones de diferencia, además de afectar a una empresa que vive de su reputación de entregar a tiempo. Los dos socios que quieren el plan original tienen razón en que recuperarían la inversión antes y que los 45 empleados desean empezar pronto. Aun así, el plan modificado mantiene un beneficio alto, responde con zona verde y horarios, y puede acelerar el permiso. El caso no indica la probabilidad real de bloqueo ni si los 128 departamentos se venderían igual, de modo que la decisión debe revisarse si el municipio garantizara el permiso.",
+     "why": "Equilibra intereses de socios, empleados y comunidad con cifras, valora corto y largo plazo y reconoce lo que falta saber."
+    }
+   ],
+   "checklist": [
+    "¿Recomiendo claramente un plan?",
+    "¿Comparo beneficio y riesgo con cifras?",
+    "¿Incluyo al menos tres partes interesadas?",
+    "¿Señalo una limitación o una condición que cambiaría mi decisión?"
+   ],
+   "mistakes": [
+    "Ignorar a la comunidad o a los empleados.",
+    "Olvidar que el permiso está pendiente.",
+    "Calcular mal la diferencia de beneficio.",
+    "No justificar la elección."
+   ]
+  }
+ }
+]

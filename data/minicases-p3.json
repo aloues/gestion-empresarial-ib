@@ -1,0 +1,1841 @@
+[
+ {
+  "id": "M3-01",
+  "focus": "necesidad",
+  "title": "Recicladores con carné y pesaje justo",
+  "organization": "Recicla Dignidad",
+  "intro": [
+   "Recicla Dignidad es una empresa social con fines de lucro creada en 2023 en Cali, Colombia. Compra material reciclable a recicladores de base que antes vendían a intermediarios que manipulaban la báscula y pagaban lo que querían. La empresa pesa con báscula certificada frente al reciclador, paga en el momento y entrega un carné que acredita su oficio."
+  ],
+  "product": {
+   "name": "Punto de pesaje justo y carné de reciclador",
+   "description": "Un centro de acopio con una báscula digital grande a la vista, una pizarra con los precios del día y una ventanilla donde se entrega un carné plastificado con foto y nombre.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Entrevista",
+    "title": "«Antes me trataban como si no existiera»",
+    "from": "Entrevista a Hernán Cuesta, reciclador de 54 años",
+    "paras": [
+     "«Recojo cartón desde hace 20 años. Los intermediarios decían que mi carga pesaba menos y me pagaban según su humor, y la gente en la calle me miraba con desprecio. Con el carné ya me saludan en el barrio, y el pago por kilo es igual para todos.»"
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe de impacto",
+    "title": "Primer año de pesaje justo",
+    "from": "Informe interno de Recicla Dignidad",
+    "paras": [
+     "Los 180 recicladores inscritos aumentaron sus ingresos mensuales en promedio un 22 %. Seis de cada diez dijeron que antes no sabían cuánto iban a ganar la semana siguiente, y ocho de cada diez dijeron sentirse más respetados desde que tienen el carné."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Comentario de la alcaldía",
+    "title": "Reconocimiento del oficio",
+    "from": "Declaración de la secretaria de ambiente",
+    "paras": [
+     "«El reciclaje de base ahorra al municipio millones en recolección, pero quienes lo hacen siguen sin seguridad social. Que se reconozca su oficio es el primer paso.»"
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-01"
+  ],
+  "level": 1,
+  "questions": [
+   {
+    "id": "M3-01-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Recicla Dignidad busca satisfacer. [2]",
+    "allowTheory": true,
+    "scheme": [
+     {
+      "pts": 1,
+      "desc": "Nombra una teoría pertinente (Maslow, Herzberg) y la relaciona con un nivel o factor."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe la carencia de los recicladores (reconocimiento, ingresos previsibles) con evidencia de los recursos."
+     }
+    ],
+    "acceptNeeds": [
+     "Estima (Maslow): ser respetado y reconocido por su oficio (R1: «ya me saludan»; R2: 8 de 10 se sienten más respetados).",
+     "Seguridad (Maslow): ingresos previsibles y justos (R2: 6 de cada 10 no sabían cuánto ganarían; R1).",
+     "Herzberg (con cautela, porque los recicladores no son empleados): el pago justo evita la insatisfacción y el reconocimiento motiva en su oficio."
+    ],
+    "model": "Según Maslow, Recicla Dignidad satisface sobre todo la necesidad de estima de los recicladores de base: ser reconocidos y respetados en su oficio. Hernán Cuesta cuenta que antes lo trataban «como si no existiera» y que con el carné ya lo saludan (R1); ocho de cada diez inscritos dicen sentirse más respetados (R2).",
+    "mistakes": [
+     "Decir que la necesidad es «comprar material reciclable» o «un punto de pesaje»: eso es el servicio.",
+     "Hablar de la necesidad de la ciudad (reducir residuos) en vez de la de las personas atendidas.",
+     "Citar «Maslow» sin indicar un nivel."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-02",
+  "focus": "necesidad",
+  "title": "Huertos en las azoteas de Quito",
+  "organization": "Techos Verdes Quito",
+  "intro": [
+   "Techos Verdes Quito, fundada en 2022, enseña a familias de barrios de laderas de Quito, Ecuador, a cultivar hortalizas en cajones sobre las azoteas y les vende los insumos a precio de costo. También compra una parte de la cosecha para venderla en ferias barriales."
+  ],
+  "product": {
+   "name": "Kit de huerto de azotea",
+   "description": "Cuatro cajones de madera con tierra preparada, semillas de lechuga, acelga, cilantro y tomate, un sistema de riego por goteo con botellas y una guía ilustrada.",
+   "icon": "food"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de salud local",
+    "title": "Alimentación en tres barrios",
+    "from": "Centro de salud del barrio La Roldós (ficticio)",
+    "paras": [
+     "El 41 % de los niños menores de cinco años de la zona consume verduras menos de dos veces por semana, porque los mercados quedan lejos y las verduras frescas son caras. Cada familia gasta cerca de un tercio de sus ingresos en alimentos."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Blog",
+    "title": "Mi primera cosecha",
+    "from": "Blog de Marcela Anguaya, usuaria",
+    "paras": [
+     "«Antes mis hijos casi no comían verde. Ahora cosechamos acelga cada semana y los niños la comen porque la sembraron ellos. Me alcanza la plata para otras cosas.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Correo interno",
+    "title": "Lo que falta",
+    "from": "Fundador de la empresa",
+    "paras": [
+     "El 70 % de las familias abandona el huerto antes del sexto mes por falta de agua en verano y de seguimiento técnico."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-01"
+  ],
+  "level": 1,
+  "questions": [
+   {
+    "id": "M3-02-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Techos Verdes Quito busca satisfacer. [2]",
+    "allowTheory": true,
+    "scheme": [
+     {
+      "pts": 1,
+      "desc": "Nombra una teoría pertinente (Maslow, necesidades fisiológicas)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe la carencia (acceso regular a alimentos frescos y nutritivos) con evidencia."
+     }
+    ],
+    "acceptNeeds": [
+     "Fisiológicas (Maslow): alimentarse adecuadamente (R1: 41 % de los niños come verduras menos de dos veces por semana).",
+     "Seguridad (Maslow): estabilidad económica al reducir el gasto en comida (R2: «me alcanza la plata»)."
+    ],
+    "model": "Con la jerarquía de Maslow, Techos Verdes Quito atiende una necesidad fisiológica: que las familias de las laderas accedan de forma regular a alimentos frescos y nutritivos. El centro de salud indica que el 41 % de los niños menores de cinco años come verduras menos de dos veces por semana por la distancia y el precio (R1).",
+    "mistakes": [
+     "Confundir la necesidad con el producto («un kit de huerto»).",
+     "Confundir con el objetivo del negocio («vender más insumos»).",
+     "Describir una necesidad sin ninguna evidencia."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-03",
+  "focus": "necesidad",
+  "title": "Lentes asequibles en una clínica móvil",
+  "organization": "Mirada Clara",
+  "intro": [
+   "Mirada Clara es una empresa social creada en 2021 que recorre con una camioneta adaptada los municipios rurales de Chiapas, México. Realiza exámenes de la vista y vende lentes de armazón liviano a un precio muy bajo, con ayuda de ópticas aliadas."
+  ],
+  "product": {
+   "name": "Examen de la vista y lentes asequibles",
+   "description": "Una camioneta blanca con un consultorio plegable, un letrero de optotipos y estantes de armazones coloridos. Los lentes cuestan alrededor de un tercio del precio de la ciudad.",
+   "icon": "health"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de salud",
+    "title": "Visión y trabajo rural",
+    "from": "Secretaría de salud estatal (ficticia)",
+    "paras": [
+     "En los municipios visitados, una de cada tres personas mayores de 40 años no ve bien de cerca y la óptica más cercana está a más de tres horas. Muchas personas corren riesgo de accidentes en el campo por no ver bien."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Entrevista",
+    "title": "«Ahora puedo bordar otra vez»",
+    "from": "Entrevista a doña Rufina, artesana",
+    "paras": [
+     "«Dejé de bordar porque no distinguía los hilos. Con mis lentes recuperé mi trabajo y vuelvo a ser útil para mi familia.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Correo interno",
+    "title": "Barreras",
+    "from": "Coordinador de campo",
+    "paras": [
+     "Hay jóvenes que nunca han tenido examen de la vista y hacen menos tareas escolares. Las familias dudan en gastar en lentes porque los consideran un lujo."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-01"
+  ],
+  "level": 1,
+  "questions": [
+   {
+    "id": "M3-03-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Mirada Clara busca satisfacer. [2]",
+    "allowTheory": true,
+    "scheme": [
+     {
+      "pts": 1,
+      "desc": "Nombra una teoría pertinente (Maslow) y el nivel (seguridad, estima)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe la carencia (salud visual y capacidad de trabajar con seguridad) con evidencia."
+     }
+    ],
+    "acceptNeeds": [
+     "Seguridad (Maslow): salud y protección física (R1: riesgo de accidentes; sin óptica cercana).",
+     "Estima (Maslow): sentirse útil y capaz (R2: doña Rufina vuelve a bordar).",
+     "Autorrealización: aprender y desarrollarse (R3: jóvenes sin examen)."
+    ],
+    "model": "Según Maslow, Mirada Clara satisface la necesidad de seguridad en salud de la población rural: ver bien para trabajar sin sufrir accidentes. En los municipios visitados una de cada tres personas mayores de 40 años no ve bien de cerca y la óptica más cercana está a más de tres horas (R1).",
+    "mistakes": [
+     "Decir que la necesidad es «vender lentes baratos».",
+     "Hablar de salud en general sin nombrar un nivel de Maslow.",
+     "Describir únicamente el servicio de examen."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-04",
+  "focus": "necesidad",
+  "title": "Tutorías para adolescentes rurales",
+  "organization": "Aula Abierta Andina",
+  "intro": [
+   "Aula Abierta Andina, creada en 2022, ofrece tutorías en línea y presenciales a adolescentes de comunidades rurales de Cochabamba, Bolivia. Los tutores son jóvenes universitarios de la misma región. Las familias pagan una cuota pequeña y la empresa consigue becas para las demás."
+  ],
+  "product": {
+   "name": "Tutorías de matemáticas y lenguaje",
+   "description": "Un salón comunal con seis computadoras reacondicionadas, pizarras y estantes con libros. Los tutores se turnan por videollamada con estudiantes de 13 a 17 años.",
+   "icon": "book"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Artículo de prensa",
+    "title": "Deserción en el campo",
+    "from": "Periódico regional",
+    "paras": [
+     "Uno de cada cuatro adolescentes de comunidades rurales abandona el colegio antes de terminar la secundaria, en parte porque piensa que «no es para ellos» continuar a la universidad."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Testimonio",
+    "title": "«Quiero ser ingeniera»",
+    "from": "Carta de Lucía, 16 años",
+    "paras": [
+     "«Antes pensaba que los números no eran para mí. Mi tutor me hizo ver que puedo aprender. Ahora quiero estudiar ingeniería y ayudar a mi comunidad.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe",
+    "title": "Resultados",
+    "from": "Informe de la empresa",
+    "paras": [
+     "El 85 % de los estudiantes mejoró sus notas de matemáticas y 7 de cada 10 dicen que ahora creen que pueden ir a la universidad."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-01"
+  ],
+  "level": 1,
+  "questions": [
+   {
+    "id": "M3-04-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Aula Abierta Andina busca satisfacer. [2]",
+    "allowTheory": true,
+    "scheme": [
+     {
+      "pts": 1,
+      "desc": "Nombra una teoría pertinente (Maslow: estima/autorrealización)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe la carencia (desarrollar sus capacidades y confiar en ellas) con evidencia."
+     }
+    ],
+    "acceptNeeds": [
+     "Autorrealización (Maslow): desarrollar su potencial y aspirar a una profesión (R2).",
+     "Estima (Maslow): confianza en sus capacidades y logro (R1, R3: «creen que pueden»).",
+     "Se acepta otra necesidad pertinente con teoría y evidencia (p. ej. pertenencia a un grupo de estudio)."
+    ],
+    "model": "Con la jerarquía de Maslow, Aula Abierta Andina atiende la necesidad de autorrealización y estima de los adolescentes rurales: desarrollar su potencial y creer que pueden estudiar una carrera. Una estudiante cuenta que antes pensaba que «los números no eran para mí» y ahora quiere ser ingeniera (R2), y siete de cada diez dicen creer que pueden ir a la universidad (R3).",
+    "mistakes": [
+     "Hablar solo de «acceso a internet» o «tutorías»: es el servicio.",
+     "Pensar que la necesidad es mejorar las notas (resultado, no carencia).",
+     "Usar una teoría sin vincularla con evidencia del caso."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-05",
+  "focus": "necesidad",
+  "title": "Pisos y techos firmes para zonas inundables",
+  "organization": "Casa Firme",
+  "intro": [
+   "Casa Firme es una empresa social con fines de lucro fundada en 2020 en Asunción, Paraguay. Fabrica piezas prefabricadas de bajo costo para elevar pisos y reforzar techos en viviendas de barrios ribereños que se inundan cada año. Las familias pagan en cuotas semanales."
+  ],
+  "product": {
+   "name": "Kit de piso elevado y techo reforzado",
+   "description": "Un conjunto de bloques de hormigón livianos, vigas de eucalipto tratadas y planchas de zinc con tornillos y un manual en imágenes.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Noticia",
+    "title": "Inundaciones recurrentes",
+    "from": "Diario local",
+    "paras": [
+     "Cada año, entre 3 000 y 4 000 familias de los barrios ribereños deben abandonar sus casas por las crecidas. Las goteras y los pisos de tierra ocasionan enfermedades respiratorias en niños."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Testimonio",
+    "title": "«Dormimos sin miedo»",
+    "from": "Entrevista a doña Gladys, clienta",
+    "paras": [
+     "«Antes en cada lluvia sacábamos todo a la vereda y los niños dormían en casa de mi hermana. Ahora tengo mi piso alto y mis hijos ya no se enferman de la tos.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe financiero",
+    "title": "Cuotas",
+    "from": "Contador de Casa Firme",
+    "paras": [
+     "Una familia promedio paga cuotas de 40 000 guaraníes por semana durante 14 meses. El 12 % se atrasa cuando hay emergencias."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-01"
+  ],
+  "level": 1,
+  "questions": [
+   {
+    "id": "M3-05-a",
+    "n": 1,
+    "term": "Describir",
+    "oe": "OE1",
+    "points": 2,
+    "text": "Utilizando una teoría de gestión empresarial adecuada, describa una necesidad humana que Casa Firme busca satisfacer. [2]",
+    "allowTheory": true,
+    "scheme": [
+     {
+      "pts": 1,
+      "desc": "Nombra una teoría pertinente (Maslow: seguridad, fisiológicas)."
+     },
+     {
+      "pts": 1,
+      "desc": "Describe la carencia (vivienda segura y saludable) con evidencia."
+     }
+    ],
+    "acceptNeeds": [
+     "Seguridad (Maslow): protección física, vivienda estable y salud (R1, R2).",
+     "Fisiológicas (Maslow): dormir y protegerse de la intemperie (R2).",
+     "Seguridad económica (Maslow): no perder bienes cada año por las crecidas (R1, R2), si se explica el vínculo."
+    ],
+    "model": "Según Maslow, Casa Firme atiende la necesidad de seguridad de las familias ribereñas: contar con una vivienda estable que no se inunde y proteja la salud de los niños. Cada año miles de familias deben abandonar sus casas por las crecidas y los pisos de tierra causan enfermedades respiratorias (R1); doña Gladys afirma que ahora duermen sin miedo (R2).",
+    "mistakes": [
+     "Decir que la necesidad es «comprar un kit de piso elevado».",
+     "Confundir seguridad económica con seguridad física de la vivienda sin explicar.",
+     "Describir el problema de la empresa (cuotas atrasadas) en lugar de la carencia de las familias."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-06",
+  "focus": "desafios",
+  "title": "Kits solares en el altiplano",
+  "organization": "Sol de los Andes",
+  "intro": [
+   "Sol de los Andes, creada en 2021 en el Cusco, Perú, vende kits solares de lámpara y cargador a familias de comunidades sin electricidad. Los clientes pagan en cuotas mensuales y los kits se instalan con técnicos de la comunidad."
+  ],
+  "product": {
+   "name": "Kit solar familiar",
+   "description": "Un panel pequeño, una batería, tres lámparas LED y un cargador de celulares, con instalación en un día.",
+   "icon": "solar"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe financiero",
+    "title": "Cobranza",
+    "from": "Contadora",
+    "paras": [
+     "Las ventas crecieron un 40 % en 2025, pero el 28 % de las cuotas se pagó con más de 60 días de retraso. Para comprar baterías la empresa debe pagar al proveedor en un plazo de 30 días; con eso, el saldo de caja de la empresa se agotó dos veces en el año."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Correo del jefe técnico",
+    "title": "Servicio posventa",
+    "from": "Jefe técnico",
+    "paras": [
+     "Hay solo dos técnicos para 90 comunidades dispersas. Una reparación demora tres semanas porque las piezas de repuesto vienen de Lima y las carreteras se cierran en la temporada de lluvias."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Comentario de cliente",
+    "title": "Reclamo",
+    "from": "Cliente en redes",
+    "paras": [
+     "«Mi lámpara dejó de funcionar y llevo un mes esperando. Ya no quiero pagar la cuota hasta que la arreglen.»"
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-02"
+  ],
+  "level": 2,
+  "questions": [
+   {
+    "id": "M3-06-a",
+    "n": 1,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique dos desafíos que enfrenta Sol de los Andes: uno de finanzas y otro de operaciones. [6]",
+    "areas": [
+     "Finanzas",
+     "Operaciones"
+    ],
+    "scheme": [
+     {
+      "pts": 3,
+      "desc": "Desafío de finanzas: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     },
+     {
+      "pts": 3,
+      "desc": "Desafío de operaciones: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     }
+    ],
+    "pool": [
+     {
+      "area": "Finanzas",
+      "challenge": "Desajuste de caja entre pagos y cobros",
+      "evidence": "R1",
+      "cause": "La empresa paga las baterías en 30 días pero el 28 % de las cuotas se cobra con más de 60 días de retraso.",
+      "effect": "El saldo de caja se agota, no puede comprar inventario a tiempo y debe frenar ventas, lo que limita su alcance."
+     },
+     {
+      "area": "Finanzas",
+      "challenge": "Morosidad de clientes",
+      "evidence": "R1, R3",
+      "cause": "Los clientes dejan de pagar cuando el servicio falla.",
+      "effect": "Menos ingresos y mayor endeudamiento."
+     },
+     {
+      "area": "Operaciones",
+      "challenge": "Servicio posventa lento",
+      "evidence": "R2, R3",
+      "cause": "Solo dos técnicos atienden 90 comunidades dispersas y los repuestos vienen de Lima por carreteras que se cierran con las lluvias.",
+      "effect": "Las reparaciones tardan hasta tres semanas, los clientes se frustran y dejan de pagar."
+     },
+     {
+      "area": "Operaciones",
+      "challenge": "Logística de repuestos",
+      "evidence": "R2",
+      "cause": "No hay un depósito local de piezas.",
+      "effect": "Aumenta el tiempo sin energía y se pierden clientes."
+     }
+    ],
+    "model": "Un desafío de finanzas es el desajuste de caja. Sol de los Andes debe pagar las baterías en 30 días, pero el 28 % de las cuotas se cobra con más de 60 días de retraso (R1). Por eso el saldo de caja se agotó dos veces en 2025, lo que obliga a retrasar compras de inventario y a limitar nuevas ventas, reduciendo el acceso a energía de más familias. Un desafío de operaciones es el servicio posventa. Con solo dos técnicos para 90 comunidades y repuestos que llegan desde Lima, las reparaciones tardan tres semanas (R2). Esto provoca reclamos como el del cliente que dejó de pagar la cuota (R3), lo que a su vez agrava el problema de caja.",
+    "mistakes": [
+     "Elegir dos desafíos de finanzas o confundir un desafío con su solución.",
+     "No aplicar con datos de los recursos (28 %, tres semanas, dos técnicos).",
+     "Mencionar áreas no pedidas como marketing."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-07",
+  "focus": "desafios",
+  "title": "Turismo comunitario en la selva",
+  "organization": "Selva Viva Napo",
+  "intro": [
+   "Selva Viva Napo es una cooperativa de turismo comunitario creada en 2019 en la Amazonía de Ecuador. Ofrece caminatas, alojamiento en cabañas y talleres de cacao guiados por habitantes de la comunidad kichwa. Los ingresos se reparten entre las familias socias."
+  ],
+  "product": {
+   "name": "Paquete de tres días en la selva",
+   "description": "Tres días de caminata, canoa y taller de chocolate, con alojamiento en cabañas de madera y comidas con productos de la chacra.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de reservas",
+    "title": "Estacionalidad",
+    "from": "Gerente",
+    "paras": [
+     "El 65 % de las reservas ocurre en julio y agosto; entre febrero y mayo las cabañas están ocupadas menos del 15 %. Casi todos los clientes se enteran por un portal extranjero que cobra una comisión del 20 %."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Entrevista",
+    "title": "Guías jóvenes",
+    "from": "Entrevista al guía Kléber",
+    "paras": [
+     "«Hay jóvenes que quieren ser guías, pero hablan poco inglés y no tienen certificados. Muchos se van a trabajar a la ciudad en petróleo porque allí pagan algo fijo mensual. Aquí los ingresos dependen de la temporada.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Comentario",
+    "title": "Opinión de turista",
+    "from": "Portal de reseñas",
+    "paras": [
+     "«Experiencia hermosa, pero nadie respondió mis correos por una semana y no encontré información en español clara sobre la ropa que debía llevar.»"
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-02"
+  ],
+  "level": 2,
+  "questions": [
+   {
+    "id": "M3-07-a",
+    "n": 1,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique dos desafíos que enfrenta Selva Viva Napo: uno de marketing y otro de recursos humanos. [6]",
+    "areas": [
+     "Marketing",
+     "Recursos humanos"
+    ],
+    "scheme": [
+     {
+      "pts": 3,
+      "desc": "Desafío de marketing: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     },
+     {
+      "pts": 3,
+      "desc": "Desafío de recursos humanos: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     }
+    ],
+    "pool": [
+     {
+      "area": "Marketing",
+      "challenge": "Dependencia de un portal y baja visibilidad propia",
+      "evidence": "R1, R3",
+      "cause": "Casi todos los clientes llegan por un portal que cobra 20 % de comisión, y la cooperativa no tiene un canal propio de reservas y tarda en responder (R3).",
+      "effect": "Pierde margen y depende de las reglas ajenas; tarda en responder y pierde reservas."
+     },
+     {
+      "area": "Marketing",
+      "challenge": "Estacionalidad de la demanda",
+      "evidence": "R1",
+      "cause": "El 65 % de las reservas se concentra en julio y agosto.",
+      "effect": "Las cabañas quedan casi vacías el resto del año y los ingresos son muy irregulares."
+     },
+     {
+      "area": "Recursos humanos",
+      "challenge": "Falta de formación y retención de guías jóvenes",
+      "evidence": "R2",
+      "cause": "Hablan poco inglés, no tienen certificados y los ingresos son estacionales.",
+      "effect": "Emigran a trabajos fijos, se pierde relevo y baja la calidad del servicio."
+     },
+     {
+      "area": "Recursos humanos",
+      "challenge": "Ingresos inestables para las familias socias",
+      "evidence": "R1, R2",
+      "cause": "Los ingresos dependen sobre todo de julio y agosto (65 % de las reservas) y casi no hay ingreso el resto del año.",
+      "effect": "Baja la motivación y el compromiso con la cooperativa."
+     }
+    ],
+    "model": "Un desafío de marketing es la dependencia de un solo portal. Casi todos los clientes se enteran por un portal extranjero que cobra el 20 % de comisión y la cooperativa responde tarde a los correos (R1, R3). Esto reduce el margen, deja a la cooperativa expuesta a cambios de ese portal y pierde reservas. Un desafío de recursos humanos es retener y formar a los guías jóvenes. Como hablan poco inglés, no tienen certificados y sus ingresos dependen sobre todo de la temporada alta, muchos prefieren empleos fijos en la ciudad (R2). Así la cooperativa pierde relevo generacional y la calidad de las visitas puede bajar.",
+    "mistakes": [
+     "Dar dos desafíos del mismo tipo (por ejemplo, dos de marketing).",
+     "No conectar el desafío con una consecuencia para la cooperativa.",
+     "Proponer soluciones en lugar de explicar el desafío."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-08",
+  "focus": "desafios",
+  "title": "Panadería con personal con discapacidad intelectual",
+  "organization": "Manos que Hornean",
+  "intro": [
+   "Manos que Hornean es una panadería social fundada en 2022 en Santiago de Chile. Emplea a ocho personas con discapacidad intelectual leve y a tres acompañantes laborales que las apoyan en cada turno. Vende pan de masa madre y pasteles a cafeterías y a vecinos del barrio."
+  ],
+  "product": {
+   "name": "Pan de masa madre y pastelería artesanal",
+   "description": "Barras de pan oscuro con corteza crujiente y pasteles con glaseado. En el local hay carteles con pictogramas para pedir sin necesidad de leer.",
+   "icon": "food"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Entrevista",
+    "title": "Comunicación en la cocina",
+    "from": "Entrevista a la jefa de producción",
+    "paras": [
+     "«Las órdenes se dan con pictogramas y tarjetas, pero en las horas pico se pierde información y se queman lotes. Solo hay dos acompañantes por turno y necesitamos más. También quedan fuera las charlas de capacitación porque no están en lectura fácil.»"
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe de producción",
+    "title": "Capacidad y entregas",
+    "from": "Jefe de operaciones",
+    "paras": [
+     "Los hornos funcionan al 95 % de su capacidad. En los últimos tres meses, el 14 % de los pedidos a cafeterías se entregó tarde y el 6 % de la producción se descartó por quemaduras o errores de masa."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Mensaje de cliente",
+    "title": "Reclamo",
+    "from": "Dueño de cafetería",
+    "paras": [
+     "«Me encanta su pan, pero esta semana llegó tarde tres veces. Si siguen así tendré que buscar otro proveedor.»"
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-02"
+  ],
+  "level": 2,
+  "questions": [
+   {
+    "id": "M3-08-a",
+    "n": 1,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique dos desafíos que enfrenta Manos que Hornean: uno de recursos humanos y otro de operaciones. [6]",
+    "areas": [
+     "Recursos humanos",
+     "Operaciones"
+    ],
+    "scheme": [
+     {
+      "pts": 3,
+      "desc": "Desafío de recursos humanos: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     },
+     {
+      "pts": 3,
+      "desc": "Desafío de operaciones: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     }
+    ],
+    "pool": [
+     {
+      "area": "Recursos humanos",
+      "challenge": "Comunicación y capacitación inclusiva",
+      "evidence": "R1",
+      "cause": "Solo hay dos acompañantes por turno y las capacitaciones no están en lectura fácil.",
+      "effect": "Hay errores en la producción y se limita el crecimiento profesional de las personas con discapacidad intelectual."
+     },
+     {
+      "area": "Recursos humanos",
+      "challenge": "Dependencia de pocos acompañantes",
+      "evidence": "R1",
+      "cause": "La comunicación en horas pico depende de dos personas.",
+      "effect": "Si faltan, se pierde información y aumentan los errores."
+     },
+     {
+      "area": "Operaciones",
+      "challenge": "Capacidad casi al límite y entregas tardías",
+      "evidence": "R2, R3",
+      "cause": "Los hornos están al 95 % de su capacidad y el 14 % de los pedidos llega tarde.",
+      "effect": "El cliente puede cambiar de proveedor y se pierden ingresos."
+     },
+     {
+      "area": "Operaciones",
+      "challenge": "Desperdicio de producción",
+      "evidence": "R2",
+      "cause": "El 6 % de la producción se descarta por quemaduras o errores de masa.",
+      "effect": "Aumentan los costos y se reduce la disponibilidad de pan."
+     }
+    ],
+    "model": "Un desafío de recursos humanos es la comunicación y la capacitación inclusiva. En la cocina hay solo dos acompañantes por turno y las capacitaciones no se dan en lectura fácil (R1). Por eso, en horas pico se pierde información, se queman lotes y las personas con discapacidad intelectual tienen menos oportunidades de crecer. Un desafío de operaciones es la capacidad casi saturada. Los hornos trabajan al 95 % y el 14 % de los pedidos a cafeterías se entregó tarde (R2). Como el cliente amenaza con cambiar de proveedor (R3), la empresa puede perder ingresos que sostienen los empleos.",
+    "mistakes": [
+     "Describir solo la inclusión como un desafío social sin explicar su efecto en la empresa.",
+     "No citar cifras de los recursos.",
+     "Mezclar áreas: por ejemplo, tratar la queja del cliente como un desafío de marketing."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-09",
+  "focus": "desafios",
+  "title": "Telemedicina en aldeas rurales",
+  "organization": "Médico en Mi Aldea",
+  "intro": [
+   "Médico en Mi Aldea, fundada en 2021 en Quetzaltenango, Guatemala, conecta por videollamada a pacientes de aldeas sin médico con doctores voluntarios y contratados. Cada aldea tiene un punto de atención con una enfermera, una tableta y un tensiómetro."
+  ],
+  "product": {
+   "name": "Consulta médica por videollamada",
+   "description": "Un cubículo con una tableta, auriculares, una balanza y un tensiómetro. La enfermera acompaña la consulta y entrega la receta impresa.",
+   "icon": "health"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe financiero",
+    "title": "Estructura de costos",
+    "from": "Director financiero",
+    "paras": [
+     "Cada consulta cuesta a la empresa Q 85 (salario médico, conexión y enfermera), pero el paciente paga Q 30. La diferencia se cubre con donaciones, que en 2025 cubrieron solo el 60 % del déficit. Para 2026 los donantes anunciaron recortes."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Encuesta",
+    "title": "Percepción",
+    "from": "Equipo de comunicación",
+    "paras": [
+     "El 52 % de los habitantes de las aldeas no conoce el servicio o desconfía de consultar con un médico «en pantalla». Los que lo usan, lo recomiendan en un 90 %."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Correo",
+    "title": "Aliados",
+    "from": "Gerente de alianzas",
+    "paras": [
+     "Una cooperativa agrícola ofreció pagar parte de la consulta de sus socios y una farmacia propone entregar los medicamentos en el punto de atención."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-02"
+  ],
+  "level": 2,
+  "questions": [
+   {
+    "id": "M3-09-a",
+    "n": 1,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique dos desafíos que enfrenta Médico en Mi Aldea: uno de finanzas y otro de marketing. [6]",
+    "areas": [
+     "Finanzas",
+     "Marketing"
+    ],
+    "scheme": [
+     {
+      "pts": 3,
+      "desc": "Desafío de finanzas: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     },
+     {
+      "pts": 3,
+      "desc": "Desafío de marketing: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     }
+    ],
+    "pool": [
+     {
+      "area": "Finanzas",
+      "challenge": "Déficit por consulta y dependencia de donaciones",
+      "evidence": "R1",
+      "cause": "Cada consulta cuesta Q 85 pero se cobra Q 30 y las donaciones cubrieron solo el 60 % del déficit; los donantes recortarán fondos.",
+      "effect": "Sin donaciones, la empresa tendría pérdidas y debería reducir puntos de atención."
+     },
+     {
+      "area": "Finanzas",
+      "challenge": "Cobertura incierta de fondos",
+      "evidence": "R1, R3",
+      "cause": "Hay pocas fuentes distintas de ingresos.",
+      "effect": "Riesgo de cierre."
+     },
+     {
+      "area": "Marketing",
+      "challenge": "Desconfianza y poco conocimiento del servicio",
+      "evidence": "R2",
+      "cause": "El 52 % no conoce el servicio o desconfía de la consulta en pantalla.",
+      "effect": "Hay pocas consultas, el costo fijo por consulta sube y no se alcanza el volumen que reduce el costo."
+     },
+     {
+      "area": "Marketing",
+      "challenge": "Brecha entre satisfacción y conocimiento del servicio",
+      "evidence": "R2",
+      "cause": "Quienes lo usan lo recomiendan en un 90 %, pero el 52 % de los habitantes aún no lo conoce o desconfía.",
+      "effect": "Se desaprovecha una promoción barata y creíble y el servicio llega a menos aldeas de las que lo necesitan."
+     }
+    ],
+    "model": "Un desafío de finanzas es el déficit por consulta. Cada consulta cuesta Q 85 pero el paciente paga solo Q 30 y las donaciones cubrieron el 60 % de la diferencia en 2025; para 2026 los donantes anuncian recortes (R1). Si los fondos se reducen, la empresa tendrá pérdidas y deberá cerrar puntos de atención, dejando a las aldeas sin médico. Un desafío de marketing es la desconfianza hacia el servicio. El 52 % de los habitantes no lo conoce o duda de consultar a un médico «en pantalla» (R2). Esto limita el número de consultas, mantiene alto el costo por consulta y agrava el problema financiero.",
+    "mistakes": [
+     "Decir «necesitan más dinero» sin explicar causas con los datos.",
+     "No relacionar el desafío con su efecto en el servicio.",
+     "Elegir dos desafíos de una sola área."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-10",
+  "focus": "desafios",
+  "title": "Computadoras reparadas para escuelas",
+  "organization": "Reconecta Uruguay",
+  "intro": [
+   "Reconecta Uruguay, fundada en 2020 en Montevideo, recibe computadoras usadas de empresas, las repara y las vende a escuelas rurales a un 30 % del precio de una nueva. Una parte del equipo de reparación son jóvenes en formación."
+  ],
+  "product": {
+   "name": "Computadora reacondicionada con garantía",
+   "description": "Una laptop de oficina limpia y actualizada con sistema liviano, cargador nuevo y una garantía de dos años, en una caja de cartón con instrucciones en español.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de operaciones",
+    "title": "Cadena de reparación",
+    "from": "Jefa de taller",
+    "paras": [
+     "El taller repara 120 equipos al mes, pero el 18 % vuelve por fallas dentro de la garantía. Los repuestos se compran a un solo proveedor, que a veces demora un mes. Hay 250 equipos esperando por piezas."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Estudio de mercado",
+    "title": "Compradores",
+    "from": "Equipo comercial",
+    "paras": [
+     "Las escuelas toman la decisión de compra en febrero, pero la empresa suele enterarse en marzo. Un 60 % de los directores desconoce que existen computadoras reacondicionadas con garantía, y creen que son equipos «usados y malos»."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Correo de una directora",
+    "title": "Opinión",
+    "from": "Directora de una escuela rural",
+    "paras": [
+     "«Nos interesa, pero queremos ver una demostración y saber que alguien nos ayudará si falla.»"
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-02"
+  ],
+  "level": 2,
+  "questions": [
+   {
+    "id": "M3-10-a",
+    "n": 1,
+    "term": "Explicar",
+    "oe": "OE2",
+    "points": 6,
+    "text": "Explique dos desafíos que enfrenta Reconecta Uruguay: uno de operaciones y otro de marketing. [6]",
+    "areas": [
+     "Operaciones",
+     "Marketing"
+    ],
+    "scheme": [
+     {
+      "pts": 3,
+      "desc": "Desafío de operaciones: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     },
+     {
+      "pts": 3,
+      "desc": "Desafío de marketing: 1 identifica + 1 explica con causa→consecuencia + 1 aplica con evidencia del recurso."
+     }
+    ],
+    "pool": [
+     {
+      "area": "Operaciones",
+      "challenge": "Fallas repetidas y dependencia de un proveedor de repuestos",
+      "evidence": "R1",
+      "cause": "Un solo proveedor demora un mes y el 18 % de los equipos vuelve por fallas.",
+      "effect": "Se acumulan 250 equipos sin entregar, aumentan los costos de reparación y se daña la confianza de las escuelas."
+     },
+     {
+      "area": "Operaciones",
+      "challenge": "Control de calidad",
+      "evidence": "R1",
+      "cause": "No se detectan todas las fallas antes de la entrega.",
+      "effect": "Aumentan los retornos y los costos."
+     },
+     {
+      "area": "Marketing",
+      "challenge": "Imagen del producto reacondicionado",
+      "evidence": "R2",
+      "cause": "El 60 % de los directores desconoce el producto y lo cree «usado y malo».",
+      "effect": "Las escuelas no compran y hay baja demanda."
+     },
+     {
+      "area": "Marketing",
+      "challenge": "Mal momento de contacto con los clientes",
+      "evidence": "R2, R3",
+      "cause": "Las escuelas deciden en febrero pero la empresa suele enterarse en marzo, y las directoras piden demostraciones y apoyo ante fallas (R3).",
+      "effect": "Pierde ventas que otro proveedor aprovecha."
+     }
+    ],
+    "model": "Un desafío de operaciones es la fiabilidad de la reparación y los repuestos. El 18 % de los equipos vuelve por fallas y todos los repuestos dependen de un único proveedor que demora hasta un mes, lo que deja 250 equipos esperando (R1). Esto retrasa las entregas, eleva los costos de garantía y puede dañar la confianza de las escuelas. Un desafío de marketing es la mala imagen del producto reacondicionado. El 60 % de los directores cree que son equipos «usados y malos» y la empresa contacta a las escuelas después de que deciden su compra en febrero (R2). Así las ventas no se concretan y el impacto educativo es menor.",
+    "mistakes": [
+     "Describir solo síntomas («hay problemas») sin causa.",
+     "Confundir un desafío de operaciones con una decisión de marketing.",
+     "No usar cifras del caso."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-11",
+  "focus": "plan",
+  "title": "Un bus biblioteca de ciencia",
+  "organization": "Bus Saber",
+  "intro": [
+   "Bus Saber es una empresa social con fines de lucro creada en 2022 en Medellín, Colombia. Un bus escolar reacondicionado recorre barrios de laderas con laboratorios de ciencia, robótica básica y préstamo de libros. Cobra una cuota mensual muy baja a las familias y recibe pagos de colegios y de una fundación."
+  ],
+  "product": {
+   "name": "Aula móvil STEM",
+   "description": "Un bus naranja con ventanas grandes, mesas plegables, kits de robótica con piezas de colores, libros en estantes y una pantalla en el costado para proyecciones.",
+   "icon": "book"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de impacto",
+    "title": "Participación",
+    "from": "Coordinadora pedagógica",
+    "paras": [
+     "Bus Saber atiende a 900 niños de 8 a 14 años en 12 barrios. El 62 % de los asistentes dice que ahora le gustan más las ciencias. La asistencia baja cuando el bus se daña: en 2025 estuvo en el taller 38 días."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe financiero",
+    "title": "Ingresos y costos",
+    "from": "Gerente",
+    "paras": [
+     "Los ingresos de 2025 fueron COP 540 millones: 45 % de colegios, 30 % de la fundación y 25 % de cuotas familiares. Los costos fueron COP 560 millones, de los cuales el combustible y el mantenimiento del bus suman un 32 %. La fundación indicó que reducirá su aporte un 30 % en 2027."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Entrevista",
+    "title": "Voz de una tutora",
+    "from": "Entrevista a Camila, tutora de robótica",
+    "paras": [
+     "«Aprendimos a enseñar sobre la marcha. Los niños están felices, pero cobramos el sueldo mínimo y hay jornadas de diez horas porque cubrimos barrios lejanos. Varias tutoras buscan otros trabajos.»"
+    ]
+   },
+   {
+    "id": "R4",
+    "kind": "Correo de la gerente",
+    "title": "Dos opciones",
+    "from": "Gerente general",
+    "paras": [
+     "Opción A: comprar un segundo bus (COP 280 millones) para duplicar los barrios atendidos. Opción B: abrir un aula fija en un colegio aliado, con laboratorios y horarios en la tarde, por COP 120 millones, y mantener un solo bus para zonas lejanas. Con A crecen los gastos y el riesgo de depender de la fundación; con B se atiende a menos barrios nuevos, pero baja el costo de operación."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "level": 3,
+  "questions": [
+   {
+    "id": "M3-11-a",
+    "n": 1,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 17,
+    "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Bus Saber aumentar el número de niños con acceso a la educación científica y asegurar su rentabilidad. [17]",
+    "criteria": [
+     {
+      "id": "A",
+      "max": 4
+     },
+     {
+      "id": "B",
+      "max": 4
+     },
+     {
+      "id": "C",
+      "max": 6
+     },
+     {
+      "id": "D",
+      "max": 3
+     }
+    ],
+    "resourceUse": {
+     "R1": "Mide el impacto (900 niños, 62 %) y el efecto de las averías (38 días sin servicio): justifica mantenimiento preventivo y un aula fija como respaldo.",
+     "R2": "Déficit de COP 20 millones, dependencia de la fundación (30 % de ingresos con recorte del 30 %) y 32 % de costos en el bus: limita la inversión y fundamenta diversificar ingresos.",
+     "R3": "Motivación y rotación de las tutoras (sueldo mínimo, jornadas de diez horas): fundamenta formación, carrera, turnos y compensación.",
+     "R4": "Las opciones A y B y sus compensaciones: se evalúa y se elige o combina de forma secuenciada."
+    },
+    "toolsExpected": [
+     "Maslow/Herzberg: las tutoras (higiene: salario y jornada; motivadores: carrera y reconocimiento).",
+     "Flujo de caja y fuentes de financiación: déficit y recorte de la fundación.",
+     "Ansoff: desarrollo de mercado (nuevos barrios) y economías de escala.",
+     "Partes interesadas (colegios, fundación, familias, tutoras)."
+    ],
+    "modelPlan": {
+     "intro": "Se recomienda estabilizar primero (mantenimiento y personal), diversificar ingresos y después ampliar con el aula fija (opción B), dejando la compra del segundo bus para el final y solo si hay caja.",
+     "diagnosis": "Bus Saber atiende a 900 niños y el 62 % dice que ahora le gustan más las ciencias (R1), pero cerró 2025 con un déficit de COP 20 millones (ingresos de 540 frente a costos de 560, R2). El 30 % de sus ingresos depende de una fundación que recortará su aporte un 30 % en 2027 (unos COP 49 millones), el bus suma el 32 % de los costos y estuvo 38 días en el taller (R1, R2). Las tutoras ganan el mínimo, trabajan hasta diez horas y varias buscan otro empleo (R3).",
+     "phases": [
+      {
+       "when": "Año 1",
+       "title": "Estabilizar la operación",
+       "actions": [
+        "Mantenimiento preventivo del bus para pasar de 38 días a menos de 10 sin servicio.",
+        "Nuevos horarios con jornadas máximas de ocho horas y ajuste salarial."
+       ],
+       "tool": "Herzberg y flujo de caja",
+       "resource": "R1, R2, R3",
+       "justification": "Según Herzberg, el sueldo mínimo y las jornadas de diez horas son factores de higiene que generan insatisfacción (R3); sin tutoras estables no hay calidad. El mantenimiento preventivo reduce los 38 días sin servicio (R1) y las reparaciones caras, y un flujo de caja mensual muestra cuánto ajuste salarial soporta un déficit de COP 20 millones.",
+       "kpi": "Menos de 10 días sin servicio; rotación de tutoras menor de 20 %",
+       "risk": "El ajuste salarial sube los costos en un año con déficit; se compensa con menos averías y menos tutoras que renuncian."
+      },
+      {
+       "when": "Año 2",
+       "title": "Diversificar ingresos",
+       "actions": [
+        "Contratos con 6 colegios más y paquetes de verano.",
+        "Fondo de apoyo de empresas locales para sustituir el recorte del 30 % del aporte de la fundación (unos COP 49 millones al año)."
+       ],
+       "tool": "Fuentes de financiación y partes interesadas",
+       "resource": "R2",
+       "justification": "R2 muestra que los colegios aportan el 45 % de los ingresos y la fundación el 30 %: sumar colegios y empresas locales reduce el peso de la fundación antes de que recorte su aporte en 2027. La relación con las partes interesadas (colegios, empresas, familias) da ingresos más estables.",
+       "kpi": "Dependencia de la fundación menor del 20 %; 6 colegios nuevos",
+       "risk": "Los colegios pueden pagar tarde o recortar presupuesto; se exige pago por trimestre."
+      },
+      {
+       "when": "Año 3",
+       "title": "Abrir el aula fija",
+       "actions": [
+        "Aula fija en un colegio aliado (COP 120 millones) con financiamiento mixto: aporte del colegio, crédito social y ahorros.",
+        "Contratar a dos tutoras más con formación de carrera."
+       ],
+       "tool": "Ansoff y economías de escala",
+       "resource": "R4, R3",
+       "justification": "R4 compara COP 120 millones del aula fija con COP 280 millones del segundo bus (A). El aula fija atiende más niños sin duplicar combustible y mantenimiento (32 % de los costos) y da respaldo cuando el bus falla (R1). En Ansoff es desarrollo de mercado con el mismo servicio en un nuevo lugar.",
+       "kpi": "Niños atendidos de 900 a 1 300; cuota de crédito menor del 10 % de los ingresos",
+       "risk": "Sobreendeudamiento; se limita el crédito a una cuota que el flujo de caja soporte."
+      },
+      {
+       "when": "Año 4",
+       "title": "Consolidar el modelo",
+       "actions": [
+        "Medir aprendizaje y satisfacción con el aula fija y el bus.",
+        "Plan de carrera: tutora principal, diseño de contenidos."
+       ],
+       "tool": "Maslow (estima y logro)",
+       "resource": "R1, R3",
+       "justification": "Con una carrera (tutora principal, diseño de contenidos) se cubren motivadores de Herzberg (logro, responsabilidad) y la estima de Maslow, lo que mejora la calidad pedagógica que respalda el 62 % de interés por la ciencia (R1, R3).",
+       "kpi": "Satisfacción de tutoras; resultados de aprendizaje",
+       "risk": "Costo de la formación; se financia con la diversificación del Año 2."
+      },
+      {
+       "when": "Año 5",
+       "title": "Decidir el segundo bus",
+       "actions": [
+        "Comprar el segundo bus solo si hay caja positiva dos años seguidos y contratos firmados.",
+        "Informe público de impacto y rendición de cuentas."
+       ],
+       "tool": "Flujo de caja y evaluación de riesgos",
+       "resource": "R2, R4",
+       "justification": "R4 muestra que el segundo bus es la opción de mayor inversión y riesgo; con caja positiva dos años seguidos y contratos firmados, la ampliación ya no depende de la fundación y no repite el déficit de R2.",
+       "kpi": "Caja positiva dos años; informe público de impacto",
+       "risk": "Esperar puede dejar barrios sin atender; se compensa con el aula fija."
+      }
+     ],
+     "impact": "RR. HH.: mejores condiciones y carrera reducen la rotación de tutoras (R3). Operaciones: menos averías y el aula fija dan continuidad al servicio. Finanzas: más colegios y apoyo local reducen la dependencia de la fundación y acercan el equilibrio, aunque el aula fija exige inversión. Marketing e impacto social: más niños con acceso constante a la ciencia. Cadena: tutoras estables producen mejores clases y menos ausencias, lo que da resultados para mostrar a colegios y fundación, y eso aporta ingresos para sostener salarios y mantenimiento.",
+     "risks": "Comparada con la opción A, la B atiende menos barrios nuevos y crece más lento, pero reduce el riesgo: el segundo bus costaría COP 280 millones sobre un déficit ya existente y aumentaría los gastos de combustible y mantenimiento. El plan supone que colegios y empresas locales aporten y que la fundación mantenga al menos el 70 % de su aporte.",
+     "conclusion": "Recomiendo la opción B antes que la A y como etapa dentro de un plan, porque cuida la caja y las personas y amplía el impacto con menor riesgo."
+    },
+    "criteriaNotes": {
+     "A": "Nivel alto: usa los cuatro recursos con función propia y los cruza (por ejemplo, R2 con R4 para decidir entre un bus de COP 280 millones o un aula de COP 120 millones).",
+     "B": "Nivel alto: aplica Herzberg/Maslow a las tutoras, flujo de caja y fuentes de financiación, y Ansoff, con datos del caso.",
+     "C": "Nivel alto: evalúa el impacto en finanzas, RR. HH., operaciones y marketing, sus relaciones y las compensaciones entre A y B.",
+     "D": "Nivel alto: orden lógico con justificación de por qué se deja el segundo bus para el Año 5."
+    },
+    "mistakes": [
+     "Elegir A sin valorar la dependencia de la fundación.",
+     "No tratar las condiciones de las tutoras (R3).",
+     "Ignorar el déficit de COP 20 millones."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-12",
+  "focus": "plan",
+  "title": "Mejoras de vivienda con microcrédito",
+  "organization": "Hogar en Mejora",
+  "intro": [
+   "Hogar en Mejora, creada en 2021 en Tegucigalpa, Honduras, ofrece microcréditos pequeños y asesoría técnica a familias de barrios populares que desean reparar sus techos, baños y paredes. Cobra intereses y emplea a técnicos y trabajadoras sociales."
+  ],
+  "product": {
+   "name": "Microcrédito con asesoría de obra",
+   "description": "Una carpeta con un plan de obra dibujado a mano, una visita de un técnico y un contrato de pagos mensuales.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe social",
+    "title": "Condiciones",
+    "from": "Trabajadora social",
+    "paras": [
+     "El 55 % de las familias atendidas vive con techos que gotean o baños sin conexión adecuada. Tras las mejoras, el 80 % dice sentirse más seguro y más digno en su hogar."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe financiero",
+    "title": "Cartera",
+    "from": "Directora financiera",
+    "paras": [
+     "La empresa tiene una cartera de L 4,5 millones en préstamos, con una morosidad del 11 %. Financia los préstamos con un banco al 14 % anual y cobra a las familias el 24 %. Los gastos administrativos consumen la mitad del margen."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Entrevista",
+    "title": "Técnico",
+    "from": "Entrevista a un técnico de obra",
+    "paras": [
+     "«Visito hasta ocho casas por día en motocicleta y no alcanzo a revisar bien. Algunas familias gastan el préstamo en otra cosa o contratan albañiles sin experiencia. Necesitamos más capacitación y un sistema simple para registrar las visitas.»"
+    ]
+   },
+   {
+    "id": "R4",
+    "kind": "Correo",
+    "title": "Opciones",
+    "from": "Director general",
+    "paras": [
+     "Opción A: abrir sucursales en dos ciudades vecinas; exige personal nuevo y capital. Opción B: aliarse con ferreterías que ofrezcan materiales a crédito con descuento, lo que reduce la gestión pero cede control sobre la calidad de la obra."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "level": 3,
+  "questions": [
+   {
+    "id": "M3-12-a",
+    "n": 1,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 17,
+    "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Hogar en Mejora ayudar a más familias a mejorar su vivienda y reducir la morosidad. [17]",
+    "criteria": [
+     {
+      "id": "A",
+      "max": 4
+     },
+     {
+      "id": "B",
+      "max": 4
+     },
+     {
+      "id": "C",
+      "max": 6
+     },
+     {
+      "id": "D",
+      "max": 3
+     }
+    ],
+    "resourceUse": {
+     "R1": "Describe la necesidad de seguridad y dignidad en la vivienda y mide el impacto (80 %).",
+     "R2": "Margen estrecho (14 % frente a 24 %), morosidad del 11 % y gastos administrativos altos: limita la expansión.",
+     "R3": "Calidad de seguimiento: ocho casas por día, mal uso de los préstamos y falta de capacitación: fundamenta mejoras operativas y de RR. HH.",
+     "R4": "Opciones de sucursales o alianza con ferreterías con compensaciones."
+    },
+    "toolsExpected": [
+     "Maslow: seguridad y estima como necesidades de las familias.",
+     "Flujo de caja, fuentes de financiación y riesgo de morosidad.",
+     "Ansoff (desarrollo de mercado) y 4P/segmentación de clientes.",
+     "Partes interesadas (familias, ferreterías, banco, técnicos)."
+    ],
+    "modelPlan": {
+     "intro": "Se recomienda primero reducir la morosidad y mejorar el seguimiento, luego probar la alianza con ferreterías y solo después abrir una sucursal.",
+     "diagnosis": "La necesidad es seguridad y dignidad en la vivienda: el 55 % de las familias vive con techos que gotean o baños inadecuados y el 80 % se siente más seguro y digno tras las mejoras (R1). Pero la cartera de L 4,5 millones tiene morosidad del 11 %, el margen es de solo 10 puntos (cobra 24 % y paga 14 %) y los gastos administrativos consumen la mitad (R2); los técnicos visitan hasta ocho casas por día y no alcanzan a revisar la obra (R3).",
+     "phases": [
+      {
+       "when": "Año 1",
+       "title": "Reducir la morosidad",
+       "actions": [
+        "Calendario de pagos flexible, recordatorios y un fondo de emergencia.",
+        "Evaluar la capacidad de pago antes del préstamo."
+       ],
+       "tool": "Flujo de caja",
+       "resource": "R2",
+       "justification": "Con un margen de 10 puntos, cada impago se come una parte importante del ingreso (R2). Evaluar la capacidad de pago y flexibilizar fechas reduce la morosidad sin subir la tasa, y un flujo de caja muestra cuándo entra el dinero y cuánto fondo de emergencia hace falta.",
+       "kpi": "Morosidad de 11 % a 8 %",
+       "risk": "Un calendario flexible puede retrasar cobros y apretar la caja."
+      },
+      {
+       "when": "Año 2",
+       "title": "Mejorar el seguimiento técnico",
+       "actions": [
+        "Un máximo de cinco visitas diarias, formación de técnicos y registro digital simple.",
+        "Capacitar a las familias sobre uso del préstamo."
+       ],
+       "tool": "Herzberg (condiciones) y calidad",
+       "resource": "R3",
+       "justification": "R3 muestra que las visitas rápidas y el mal uso del préstamo producen obras deficientes y deudores. Según Herzberg, capacitación, herramientas y reconocimiento (condiciones y motivadores) evitan el desgaste de los técnicos. Menos visitas por día encarece cada visita, pero baja la morosidad y el retrabajo.",
+       "kpi": "Máximo 5 visitas por día; obras con defectos menos del 10 %",
+       "risk": "Menos visitas por técnico obligan a contratar más personal y suben los gastos administrativos; se compensa con el registro digital."
+      },
+      {
+       "when": "Año 3",
+       "title": "Probar la alianza con ferreterías",
+       "actions": [
+        "Piloto con tres ferreterías con garantías de calidad y supervisión del técnico.",
+        "Negociar descuentos de volumen para reducir costos."
+       ],
+       "tool": "Partes interesadas y economías de escala",
+       "resource": "R4, R2",
+       "justification": "La opción B (R4) reduce la gestión pero cede control sobre la calidad; un piloto con supervisión técnica prueba si la calidad se mantiene. Los descuentos de volumen bajan el costo de materiales (economías de escala) y esa ventaja se traslada a las familias.",
+       "kpi": "Costo de materiales -8 %; calidad de obra igual o mejor",
+       "risk": "Una ferretería con mala calidad daña la reputación; se corta el piloto si hay incumplimiento."
+      },
+      {
+       "when": "Año 4",
+       "title": "Ampliar clientes",
+       "actions": [
+        "Campaña de referidos con familias satisfechas.",
+        "Segmentar por tipo de mejora (techo, baño, pared) y ajustar condiciones."
+       ],
+       "tool": "4P y segmentación",
+       "resource": "R1",
+       "justification": "Con la morosidad controlada y la calidad probada, los referidos de familias satisfechas (80 % se siente más seguro, R1) son una promoción barata y creíble. Segmentar por tipo de obra permite condiciones de plazo y monto más ajustadas.",
+       "kpi": "Familias nuevas por referidos; mora estable",
+       "risk": "Crecer en cartera antes de tiempo puede volver a subir la morosidad."
+      },
+      {
+       "when": "Año 5",
+       "title": "Evaluar una sucursal",
+       "actions": [
+        "Abrir una sucursal solo con morosidad menor al 6 % y capital de trabajo suficiente.",
+        "Medir impacto en seguridad y dignidad de las familias."
+       ],
+       "tool": "Ansoff y evaluación de riesgos",
+       "resource": "R4, R2",
+       "justification": "La opción A (R4) exige personal nuevo y capital con un margen estrecho (R2); solo se justifica con morosidad menor al 6 % y capital de trabajo suficiente, de modo que la expansión no dependa de endeudarse más.",
+       "kpi": "Morosidad menor de 6 %; decisión documentada",
+       "risk": "Esperar retrasa el alcance a más familias; se compensa con la alianza de ferreterías."
+      }
+     ],
+     "impact": "Finanzas: menos morosidad y menores costos de materiales protegen el margen. Operaciones: visitas mejor hechas reducen obras deficientes. RR. HH.: capacitación y registro simple mejoran el trabajo de los técnicos. Clientes e impacto social: más familias con techos y baños seguros. Cadena: técnicos con tiempo y formación producen obras de calidad, las familias usan bien el préstamo y pagan, la morosidad baja y queda capital para atender a más familias.",
+     "risks": "Compensación: reducir las visitas diarias mejora la calidad pero eleva el costo administrativo, y la alianza con ferreterías ahorra gestión pero cede control. La sucursal (A) amplía el alcance pero con capital y personal nuevos; por eso va al final. El plan supone que las familias respondan a la capacitación y que las ferreterías acepten supervisión.",
+     "conclusion": "Se recomienda secuenciar: calidad y cartera primero, alianza después y expansión al final, para proteger la necesidad de seguridad de las familias sin sobreendeudarlas."
+    },
+    "criteriaNotes": {
+     "A": "Usa los cuatro recursos y los relaciona (R2 con R3 para explicar la morosidad y el seguimiento).",
+     "B": "Aplica Maslow, flujo de caja y Ansoff con datos concretos.",
+     "C": "Evalúa el efecto de cada fase en finanzas, operaciones y clientes y los riesgos de A y B.",
+     "D": "Orden lógico y dependencias claras."
+    },
+    "mistakes": [
+     "Expandirse sin atender la morosidad del 11 %.",
+     "No valorar la pérdida de control de la calidad en la alianza.",
+     "Cita de recursos sin decisiones."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-13",
+  "focus": "plan",
+  "title": "Quinua del altiplano con comercio justo",
+  "organization": "Grano Altiplano",
+  "intro": [
+   "Grano Altiplano es una cooperativa de 120 familias productoras de quinua en Puno, Perú, fundada en 2018. Procesa y exporta una parte de la cosecha a tiendas de comercio justo y vende el resto a mercados locales."
+  ],
+  "product": {
+   "name": "Quinua orgánica lavada y envasada",
+   "description": "Bolsas de papel kraft de 500 g con una ilustración de la planta y el nombre de la comunidad, con un código QR para conocer a la familia productora.",
+   "icon": "food"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de producción",
+    "title": "Cosecha",
+    "from": "Jefe técnico",
+    "paras": [
+     "Los rendimientos bajaron un 15 % en la última campaña por heladas y sequía. El 40 % de los socios usa riego manual y solo el 25 % cuenta con almacén seco, lo que causa mermas del 8 %."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe comercial",
+    "title": "Precios",
+    "from": "Gerente comercial",
+    "paras": [
+     "El precio en tiendas de comercio justo es 35 % mayor que el del mercado local, pero esos clientes representan el 30 % de las ventas y exigen certificación anual, que cuesta US$ 6 000. Los intermediarios locales pagan al contado pero a precio menor."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Carta de socias",
+    "title": "Voz de las mujeres",
+    "from": "Comité de mujeres de la cooperativa",
+    "paras": [
+     "«Las mujeres hacemos la selección y lavado de la quinua, pero casi no participamos en las decisiones ni cobramos como los varones. Queremos capacitación y un puesto en la directiva.»"
+    ]
+   },
+   {
+    "id": "R4",
+    "kind": "Correo",
+    "title": "Dos opciones",
+    "from": "Presidente de la cooperativa",
+    "paras": [
+     "Opción A: invertir US$ 90 000 en una planta de procesamiento propia para vender más producto envasado. Opción B: firmar un contrato de cinco años con un importador de comercio justo que pagaría un precio fijo y financiaría mejoras de riego, a cambio de exclusividad en el 60 % de la producción."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "level": 3,
+  "questions": [
+   {
+    "id": "M3-13-a",
+    "n": 1,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 17,
+    "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Grano Altiplano mejorar los ingresos de las familias socias y asegurar su sostenibilidad. [17]",
+    "criteria": [
+     {
+      "id": "A",
+      "max": 4
+     },
+     {
+      "id": "B",
+      "max": 4
+     },
+     {
+      "id": "C",
+      "max": 6
+     },
+     {
+      "id": "D",
+      "max": 3
+     }
+    ],
+    "resourceUse": {
+     "R1": "Productividad y mermas: justifica riego y almacenes secos.",
+     "R2": "Diferencia de precios y costo de certificación: fundamenta el canal y la diversificación.",
+     "R3": "Motivación y participación de las mujeres: fundamenta liderazgo democrático, formación y roles directivos.",
+     "R4": "Las opciones y sus compensaciones (inversión propia frente a exclusividad)."
+    },
+    "toolsExpected": [
+     "Herzberg y Maslow (reconocimiento y estima en las socias).",
+     "Ansoff y estrategia de diferenciación (Porter, NS).",
+     "Fuentes de financiación y flujo de caja.",
+     "Partes interesadas y economías de escala."
+    ],
+    "modelPlan": {
+     "intro": "Se recomienda combinar de forma gradual: primero riego y almacenes, luego un acuerdo moderado con el importador y, solo después, una planta propia, siempre con participación de las mujeres en la dirección.",
+     "diagnosis": "Los rendimientos bajaron 15 %, solo el 25 % de los socios tiene almacén seco y las mermas son del 8 % (R1). El comercio justo paga 35 % más, pero es solo el 30 % de las ventas y exige una certificación anual de US$ 6 000 (R2). Las mujeres hacen la selección y el lavado sin voz en las decisiones ni pago equitativo (R3). La necesidad de las familias es seguridad económica y estima.",
+     "phases": [
+      {
+       "when": "Año 1",
+       "title": "Reducir mermas y mejorar el riego",
+       "actions": [
+        "Almacenes secos comunitarios y riego por goteo en las parcelas más afectadas con fondos propios; el resto del riego se financia con el importador al firmar el contrato del Año 3.",
+        "Capacitación técnica."
+       ],
+       "tool": "Economías de escala y financiación",
+       "resource": "R1, R4",
+       "justification": "R1: reducir mermas del 8 % equivale a vender más sin producir más, y el riego protege la cosecha frente a heladas y sequía. Se empieza por lo que los socios controlan, para dar seguridad a los ingresos (Maslow).",
+       "kpi": "Mermas de 8 % a 4 %; socios con almacén seco de 25 % a 60 %",
+       "risk": "El costo inicial de los almacenes; se financia por etapas."
+      },
+      {
+       "when": "Año 2",
+       "title": "Participación de las mujeres",
+       "actions": [
+        "Dos puestos en la directiva y capacitación en gestión.",
+        "Pago equitativo por la selección y el lavado."
+       ],
+       "tool": "Herzberg y Maslow",
+       "resource": "R3",
+       "justification": "R3: según Herzberg, el reconocimiento, la responsabilidad y el pago equitativo motivan y evitan la insatisfacción; un liderazgo más democrático incluye a quienes hacen el trabajo clave. Si el grupo que selecciona y lava la quinua se desmotiva, cae la calidad que sostiene el precio premium de R2.",
+       "kpi": "Dos mujeres en la directiva; brecha de pago eliminada",
+       "risk": "Resistencia en la directiva; se acompaña con diálogo y capacitación."
+      },
+      {
+       "when": "Año 3",
+       "title": "Contrato con el importador",
+       "actions": [
+        "Negociar el contrato con exclusividad del 40 % en lugar del 60 %.",
+        "Usar el pago fijo para estabilizar el flujo de caja."
+       ],
+       "tool": "Flujo de caja y partes interesadas",
+       "resource": "R2, R4",
+       "justification": "R2 y R4: el precio fijo estabiliza el flujo de caja y el importador financia el riego, pero la exclusividad del 60 % crea dependencia. Negociar el 40 % y cláusulas de salida conserva ventas a otros compradores y poder de negociación.",
+       "kpi": "Ingresos por familia estables; cláusula de salida firmada",
+       "risk": "El importador puede rechazar el 40 %; se mantiene la venta local y se busca certificación para otros compradores."
+      },
+      {
+       "when": "Año 4",
+       "title": "Planta de procesamiento",
+       "actions": [
+        "Construir la planta por etapas con fondos propios y crédito.",
+        "Marcar el producto con trazabilidad y QR."
+       ],
+       "tool": "Diferenciación (Porter) y Ansoff",
+       "resource": "R2, R4",
+       "justification": "La planta (opción A, US$ 90 000) agrega valor y margen, pero solo después de contar con el flujo estable del Año 3 y mejores volúmenes (R1). Construirla por etapas limita el endeudamiento. La trazabilidad con QR diferencia el producto (Porter, NS) y refuerza la venta directa.",
+       "kpi": "Porcentaje envasado de la cosecha; deuda menor al 40 % de los activos",
+       "risk": "Sobrecosto de la obra; se aprueba cada etapa con caja disponible."
+      },
+      {
+       "when": "Año 5",
+       "title": "Evaluar y ampliar",
+       "actions": [
+        "Medir ingresos por familia, mermas y participación de las mujeres.",
+        "Buscar nuevos compradores para no depender de uno."
+       ],
+       "tool": "FODA y evaluación de riesgos",
+       "resource": "R1, R2, R3",
+       "justification": "Con cuatro años de datos se decide con evidencia y se amplía la lista de compradores para no depender de uno solo (R2, R4), medida que también protege la participación y el ingreso de las socias.",
+       "kpi": "Ingreso medio por familia; participación de mujeres; número de compradores",
+       "risk": "Sequías o heladas pueden revertir mejoras; se mantiene un fondo de contingencia."
+      }
+     ],
+     "impact": "Operaciones: menos mermas y riego dan más quinua vendible. Finanzas: el precio fijo estabiliza la caja y la planta captura más valor, aunque exige inversión. RR. HH. y gobernanza: la participación y el pago equitativo de las mujeres elevan la motivación y la calidad. Marketing: trazabilidad y QR apoyan el precio premium. Cadena: menos mermas y mejor selección dan quinua de mayor calidad, se vende al precio del comercio justo, aumenta el ingreso por familia y se puede financiar la planta sin depender de un solo comprador.",
+     "risks": "Compensación: la exclusividad da seguridad y financiación pero reduce la libertad comercial; la planta propia da margen pero cuesta US$ 90 000 y riesgo de deuda. Por eso se combina de forma gradual. El plan supone que el importador acepte condiciones razonables y que el clima no vuelva a reducir la cosecha.",
+     "conclusion": "Con una secuencia gradual la cooperativa gana ingresos, reduce riesgos y fortalece la participación, sin quedar atada a un solo cliente."
+    },
+    "criteriaNotes": {
+     "A": "Usa los cuatro recursos con una función clara y relaciona R2 con R4.",
+     "B": "Aplica Herzberg/Maslow, flujo de caja y diferenciación con datos.",
+     "C": "Evalúa A y B en varias áreas y las relaciones (ingresos, personas, operaciones).",
+     "D": "Orden lógico y dependencias: primero productividad y después inversión."
+    },
+    "mistakes": [
+     "Elegir A sin valorar el costo de US$ 90 000.",
+     "Ignorar la participación de las mujeres.",
+     "Aceptar la exclusividad sin evaluar el riesgo de dependencia."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-14",
+  "focus": "plan",
+  "title": "Biodigestores para productores lecheros",
+  "organization": "Biogás Campesino",
+  "intro": [
+   "Biogás Campesino, fundada en 2020 en Boyacá, Colombia, instala biodigestores en pequeñas fincas lecheras para transformar el estiércol en gas de cocina y abono. Vende el equipo en cuotas y ofrece mantenimiento por suscripción."
+  ],
+  "product": {
+   "name": "Biodigestor familiar",
+   "description": "Una bolsa larga de plástico negro enterrada en una zanja, con tubos que conectan a la cocina y un depósito para el abono líquido.",
+   "icon": "stove"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe técnico",
+    "title": "Funcionamiento",
+    "from": "Jefe técnico",
+    "paras": [
+     "El 72 % de los biodigestores instalados funciona bien dos años después. Las fallas se deben a mal manejo, falta de estiércol en la temporada seca y roturas de la bolsa. Cada familia ahorra unos COP 45 000 al mes en gas."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Informe financiero",
+    "title": "Estructura",
+    "from": "Gerente financiero",
+    "paras": [
+     "El equipo cuesta COP 3,2 millones y el cliente paga 24 cuotas de COP 160 000. La empresa vende 60 equipos por año y financia el inventario con un crédito al 19 %. Los costos de visitas de mantenimiento dan pérdidas."
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Entrevista",
+    "title": "Usuario",
+    "from": "Entrevista a don Evelio, productor",
+    "paras": [
+     "«Dejé de cocinar con leña y ya no tengo humo en la casa. Pero cuando falla no sé a quién llamar, y mis vecinos dudan de comprarlo porque nadie les muestra cómo funciona.»"
+    ]
+   },
+   {
+    "id": "R4",
+    "kind": "Correo",
+    "title": "Opciones",
+    "from": "Gerente general",
+    "paras": [
+     "Opción A: vender a cooperativas lecheras que financien a sus socios, con ventas de 200 equipos al año pero a precio 20 % menor. Opción B: crear una red de promotores locales capacitados que vendan, enseñen y den mantenimiento a cambio de comisión, con crecimiento más lento."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "level": 3,
+  "questions": [
+   {
+    "id": "M3-14-a",
+    "n": 1,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 17,
+    "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Biogás Campesino ampliar el acceso a energía limpia en zonas rurales de manera rentable. [17]",
+    "criteria": [
+     {
+      "id": "A",
+      "max": 4
+     },
+     {
+      "id": "B",
+      "max": 4
+     },
+     {
+      "id": "C",
+      "max": 6
+     },
+     {
+      "id": "D",
+      "max": 3
+     }
+    ],
+    "resourceUse": {
+     "R1": "Confiabilidad: 72 % de funcionamiento y causas de fallas: justifica capacitación y calidad.",
+     "R2": "Costos, cuotas y déficit del mantenimiento: limita las opciones de volumen y precio.",
+     "R3": "Necesidad de seguridad y salud (sin humo) y la importancia de demostración y posventa.",
+     "R4": "Las opciones A y B y sus compensaciones."
+    },
+    "toolsExpected": [
+     "Maslow (seguridad, salud) como necesidad atendida.",
+     "4P y marketing de servicios (posventa, promoción).",
+     "Economías de escala y flujo de caja.",
+     "Ansoff y partes interesadas (cooperativas, promotores)."
+    ],
+    "modelPlan": {
+     "intro": "Se recomienda construir primero la red de promotores (B) para asegurar el servicio y, cuando funcione, vender a cooperativas con condiciones (A) para ganar escala.",
+     "diagnosis": "El 72 % de los biodigestores funciona bien a los dos años y las fallas se deben a mal manejo, falta de estiércol en la sequía y roturas (R1). Cada familia ahorra unos COP 45 000 al mes en gas, pero paga cuotas de COP 160 000 durante 24 meses, un esfuerzo grande si no valora el abono y la salud (R1, R2). La empresa vende 60 equipos por año con crédito al 19 % y las visitas de mantenimiento dan pérdidas (R2). Don Evelio no sabe a quién llamar cuando falla y sus vecinos dudan porque nadie les muestra el equipo (R3).",
+     "phases": [
+      {
+       "when": "Año 1",
+       "title": "Corregir calidad y posventa",
+       "actions": [
+        "Capacitar a los usuarios y reforzar la bolsa para reducir fallas.",
+        "Suscripción de mantenimiento con costo que cubra las visitas."
+       ],
+       "tool": "4P (servicio) y flujo de caja",
+       "resource": "R1, R2",
+       "justification": "R1 y R3: si el 28 % de los equipos falla, la confianza se rompe y el boca a boca se vuelve en contra; capacitar y reforzar la bolsa mejora el servicio. R2: una suscripción que cubra el costo de las visitas elimina la pérdida del mantenimiento.",
+       "kpi": "Equipos funcionando a los dos años de 72 % a 85 %; mantenimiento sin pérdidas",
+       "risk": "Familias de bajos ingresos pueden rechazar la suscripción; se ofrece un plan básico."
+      },
+      {
+       "when": "Año 2",
+       "title": "Formar la red de promotores",
+       "actions": [
+        "Seleccionar y formar 15 promotores locales con comisión.",
+        "Demostraciones en fincas modelo."
+       ],
+       "tool": "Herzberg (reconocimiento) y partes interesadas",
+       "resource": "R3, R4",
+       "justification": "R3 muestra que la gente confía cuando ve el equipo funcionando; los promotores locales venden, enseñan y dan mantenimiento (opción B de R4). Según Herzberg, la comisión y el reconocimiento los motivan. Las fincas modelo son promoción creíble y de bajo costo.",
+       "kpi": "15 promotores activos; ventas de 60 a 90 equipos",
+       "risk": "Promotores mal formados dañan la marca; se certifican y se supervisan."
+      },
+      {
+       "when": "Año 3",
+       "title": "Primeros acuerdos con cooperativas",
+       "actions": [
+        "Piloto con una cooperativa a un descuento máximo del 10 %.",
+        "Buscar crédito más barato (p. ej. de una entidad de microfinanzas) que el 19 % actual, sin exigir una tasa que el caso no da."
+       ],
+       "tool": "Fuentes de financiación y economías de escala",
+       "resource": "R4, R2",
+       "justification": "R4 (opción A) ofrece volumen (200 equipos) pero con precio 20 % menor; un piloto con descuento máximo del 10 % prueba el mercado sin comprometer el margen (R2). Buscar crédito más barato que el 19 % actual reduce el costo financiero del inventario.",
+       "kpi": "Margen por equipo positivo; 100 equipos vendidos por cooperativa",
+       "risk": "La cooperativa exige el 20 % de descuento; se rechaza o se compensa con volumen garantizado."
+      },
+      {
+       "when": "Año 4",
+       "title": "Escalar la producción",
+       "actions": [
+        "Comprar materiales en volumen para bajar el costo.",
+        "Estandarizar la instalación."
+       ],
+       "tool": "Economías de escala",
+       "resource": "R2",
+       "justification": "Con ventas mayores, comprar materiales en volumen reduce el costo medio (economías de escala) y estandarizar la instalación disminuye fallas y retrabajo (R1), lo que mejora el margen que R2 muestra ajustado.",
+       "kpi": "Costo por equipo -10 %; fallas menores del 15 %",
+       "risk": "Compras grandes inmovilizan caja; se compran por lotes."
+      },
+      {
+       "when": "Año 5",
+       "title": "Evaluar",
+       "actions": [
+        "Medir ahorro por familia, fallas y rentabilidad.",
+        "Decidir si ampliar a otra región."
+       ],
+       "tool": "Ansoff y evaluación",
+       "resource": "R1, R3",
+       "justification": "Con cuatro años de datos sobre ahorro, fallas y rentabilidad, se decide con evidencia si ampliar a otra región (Ansoff, desarrollo de mercado) o consolidar la red actual.",
+       "kpi": "Ahorro por familia; rentabilidad; fallas",
+       "risk": "Expandir antes de consolidar la posventa repetiría los problemas del Año 1."
+      }
+     ],
+     "impact": "Operaciones: mejor instalación y posventa elevan la tasa de equipos que funcionan. Marketing: demostraciones y promotores generan confianza y ventas. Finanzas: suscripción y compras por volumen mejoran el margen, aunque el crecimiento exige capital de trabajo. RR. HH.: los promotores ganan ingresos y reconocimiento. Impacto social: más familias sin humo ni leña. Cadena: equipos que funcionan generan usuarios satisfechos, que recomiendan a sus vecinos, lo que baja el costo de vender y financia el crecimiento.",
+     "risks": "Compensación: la opción B es más lenta pero protege la calidad y la posventa; la A da volumen pero con precio 20 % menor y fallas aún sin resolver. El plan supone que las familias puedan pagar la cuota de COP 160 000 y que haya estiércol suficiente en la sequía; si no, el ahorro de COP 45 000 al mes no compensa la cuota.",
+     "conclusion": "La red de promotores garantiza la posventa, y la venta a cooperativas aporta volumen: se combinan en el orden en que se reduce el riesgo."
+    },
+    "criteriaNotes": {
+     "A": "Usa los cuatro recursos con propósito y los relaciona (R1 con R3).",
+     "B": "Aplica Maslow, 4P, flujo de caja y economías de escala.",
+     "C": "Evalúa A y B en finanzas, operaciones, marketing y RR. HH., con riesgos y compensaciones.",
+     "D": "Secuencia lógica: calidad antes de volumen."
+    },
+    "mistakes": [
+     "Elegir A sin considerar el precio 20 % menor y las fallas actuales.",
+     "No explicar cómo se financia el crecimiento.",
+     "Ignorar la posventa."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "M3-15",
+  "focus": "plan",
+  "title": "Avistamiento de ballenas en un pueblo pesquero",
+  "organization": "Rutas del Mar",
+  "intro": [
+   "Rutas del Mar es una asociación de pescadores de un pueblo de la costa de Piura, Perú, que desde 2021 ofrece paseos en bote para ver ballenas jorobadas entre julio y octubre. Busca complementar el ingreso de la pesca, que se reduce cada año."
+  ],
+  "product": {
+   "name": "Paseo de avistamiento de ballenas",
+   "description": "Botes de madera con motor, chalecos salvavidas, guías con prismáticos y un puesto en la playa con un letrero pintado a mano.",
+   "icon": "bag"
+  },
+  "resources": [
+   {
+    "id": "R1",
+    "kind": "Informe de pesca",
+    "title": "Ingresos",
+    "from": "Presidente de la asociación",
+    "paras": [
+     "El ingreso medio mensual de la pesca bajó un 20 % en tres años. El turismo aporta ahora el 35 % del ingreso anual de los 40 socios, pero solo entre julio y octubre."
+    ]
+   },
+   {
+    "id": "R2",
+    "kind": "Comentario de turistas",
+    "title": "Reseñas",
+    "from": "Plataforma en línea",
+    "paras": [
+     "«Ver una ballena a cinco metros fue increíble, pero el bote iba muy cargado y no nos explicaron las normas de seguridad. No había baños ni dónde comer.»"
+    ]
+   },
+   {
+    "id": "R3",
+    "kind": "Informe de la capitanía",
+    "title": "Normas",
+    "from": "Autoridad marítima local",
+    "paras": [
+     "Desde 2026 se exigirá certificación de guías, seguros y un máximo de 12 pasajeros por bote. Hay multas por acercarse a las ballenas a menos de 100 metros."
+    ]
+   },
+   {
+    "id": "R4",
+    "kind": "Correo",
+    "title": "Opciones",
+    "from": "Junta directiva",
+    "paras": [
+     "Opción A: comprar dos botes nuevos de 12 plazas con crédito, para ampliar la temporada con paseos de pesca. Opción B: construir un centro de visitantes con baños, un restaurante local y talleres de cocina de mariscos, con ingresos todo el año."
+    ]
+   }
+  ],
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "level": 3,
+  "questions": [
+   {
+    "id": "M3-15-a",
+    "n": 1,
+    "term": "Recomendar",
+    "oe": "OE3",
+    "points": 17,
+    "text": "Utilizando todos los recursos y sus conocimientos de Gestión Empresarial, recomiende un plan de acción para los próximos cinco años que permita a Rutas del Mar diversificar sus ingresos y proteger el medio marino. [17]",
+    "criteria": [
+     {
+      "id": "A",
+      "max": 4
+     },
+     {
+      "id": "B",
+      "max": 4
+     },
+     {
+      "id": "C",
+      "max": 6
+     },
+     {
+      "id": "D",
+      "max": 3
+     }
+    ],
+    "resourceUse": {
+     "R1": "Necesidad de ingresos más estables y dependencia de la temporada.",
+     "R2": "Calidad y seguridad: servicio, explicaciones y servicios básicos.",
+     "R3": "Cumplimiento de normas: certificación, seguros y límites de pasajeros: condiciona los plazos.",
+     "R4": "Las opciones A y B y sus compensaciones (crédito, estacionalidad, impacto)."
+    },
+    "toolsExpected": [
+     "Maslow (seguridad e ingresos) y Herzberg.",
+     "7P (personas, procesos, evidencia física) y 4P.",
+     "FODA y partes interesadas.",
+     "Flujo de caja y fuentes de financiación."
+    ],
+    "modelPlan": {
+     "intro": "Se recomienda cumplir primero las normas y mejorar la experiencia, para luego abrir el centro de visitantes (B) y, solo si hay caja, incorporar botes.",
+     "diagnosis": "El ingreso de la pesca bajó 20 % en tres años y el turismo ya aporta el 35 % del ingreso anual de los 40 socios, pero solo entre julio y octubre (R1). Las reseñas elogian a las ballenas pero critican el bote cargado, la falta de normas de seguridad y de baños y comida (R2). Desde 2026 se exigirá certificación de guías, seguros, un máximo de 12 pasajeros y no acercarse a menos de 100 metros (R3).",
+     "phases": [
+      {
+       "when": "Año 1",
+       "title": "Cumplir las normas y la seguridad",
+       "actions": [
+        "Certificar a los guías, contratar seguros y respetar el límite de 12 pasajeros.",
+        "Charla de seguridad y normas de observación."
+       ],
+       "tool": "Partes interesadas y 7P",
+       "resource": "R3, R2",
+       "justification": "R3 fija plazos legales: sin certificación, seguro y límite de 12 pasajeros, la actividad puede ser multada o prohibida. R2 muestra que el bote cargado y la falta de normas ya generan quejas. Cumplir protege la seguridad (Maslow) y a las ballenas.",
+       "kpi": "100 % de guías certificados; ningún bote con más de 12 pasajeros",
+       "risk": "El límite de 12 pasajeros reduce ingresos por viaje en el corto plazo; se compensa con tarifas por experiencia."
+      },
+      {
+       "when": "Año 2",
+       "title": "Mejorar la experiencia",
+       "actions": [
+        "Mejorar las instalaciones: baños y refugio de sombra.",
+        "Guías con inglés básico y formación ambiental."
+       ],
+       "tool": "7P (personas, evidencia física)",
+       "resource": "R2",
+       "justification": "R2 pide baños, comida y explicaciones; en el marketing mix de servicios son evidencia física y personas. Guías con inglés y formación ambiental elevan la calidad, el precio y la fidelidad.",
+       "kpi": "Calificación media de reseñas; porcentaje de turistas que recomienda",
+       "risk": "La inversión se paga solo si el turismo crece; se hace por etapas."
+      },
+      {
+       "when": "Año 3",
+       "title": "Centro de visitantes",
+       "actions": [
+        "Construir el centro con financiamiento mixto: aporte propio, subsidio municipal y crédito.",
+        "Restaurante y talleres de cocina de la zona."
+       ],
+       "tool": "Fuentes de financiación y flujo de caja",
+       "resource": "R4, R1",
+       "justification": "La opción B (R4) da ingresos todo el año (talleres y restaurante) y reduce la dependencia de la temporada de julio a octubre (R1). El financiamiento mixto (aporte propio, subsidio y crédito) limita la deuda.",
+       "kpi": "Ingresos de noviembre a junio; cuota de crédito menor al 20 % de los ingresos turísticos",
+       "risk": "Si el centro no atrae público, los socios quedan endeudados; se prueba primero una versión pequeña."
+      },
+      {
+       "when": "Año 4",
+       "title": "Temporada extendida",
+       "actions": [
+        "Paquetes de aves, pesca artesanal y cocina entre noviembre y junio.",
+        "Promoción por redes y agencias de la región."
+       ],
+       "tool": "Ansoff y 4P",
+       "resource": "R1, R4",
+       "justification": "Con el centro funcionando, paquetes de aves, pesca artesanal y cocina extienden la oferta a los meses sin ballenas (Ansoff: desarrollo de producto) y la promoción en redes y agencias da visibilidad.",
+       "kpi": "Visitantes en temporada baja; ocupación de talleres",
+       "risk": "La demanda fuera de temporada puede ser menor a la esperada."
+      },
+      {
+       "when": "Año 5",
+       "title": "Evaluar y decidir los botes",
+       "actions": [
+        "Evaluar el efecto en el ingreso, el ambiente y el clima de la asociación.",
+        "Comprar botes solo con rentabilidad demostrada."
+       ],
+       "tool": "FODA y evaluación de riesgos",
+       "resource": "R4, R3",
+       "justification": "La opción A (R4) añade capacidad con deuda, pero R3 limita cada bote a 12 pasajeros y la presión sobre las ballenas es un riesgo ambiental; solo se compra con rentabilidad demostrada y límites de impacto.",
+       "kpi": "Ingreso por socio; impacto ambiental; clima de la asociación",
+       "risk": "Más botes pueden aumentar la presión sobre las ballenas y la deuda."
+      }
+     ],
+     "impact": "Operaciones y legal: cumplir las normas evita multas y mejora la seguridad. Marketing: mejor experiencia y paquetes de todo el año elevan la reputación. Finanzas: el centro diversifica el ingreso aunque exige crédito. RR. HH.: guías certificados y socios con empleo estable. Ambiente: límites de pasajeros y de distancia protegen a las ballenas. Cadena: servicios básicos y guías formados mejoran las reseñas, se atrae más turismo y paquetes de todo el año, el ingreso se vuelve estable y disminuye la dependencia de una pesca en caída.",
+     "risks": "Compensación: los botes nuevos (A) amplían la temporada con paseos de pesca pero aumentan la deuda y el impacto en el mar; el centro de visitantes (B) diversifica con más seguridad pero tarda en dar resultados. El plan supone que el subsidio municipal exista y que la demanda de turismo se mantenga.",
+     "conclusion": "Con esta secuencia la asociación aumenta sus ingresos con menos riesgo, cuidando la seguridad, el ambiente y la relación entre socios."
+    },
+    "criteriaNotes": {
+     "A": "Usa los cuatro recursos con funciones distintas y los relaciona (R3 con R4).",
+     "B": "Aplica 7P, financiación y FODA con datos.",
+     "C": "Evalúa A y B (crédito, estacionalidad, ambiente) en varias áreas.",
+     "D": "Secuencia lógica: normas y calidad antes de invertir."
+    },
+    "mistakes": [
+     "Elegir A sin valorar la deuda ni el impacto en las ballenas.",
+     "Olvidar la norma de la capitanía en el calendario.",
+     "Un plan solo de ventas."
+    ]
+   }
+  ]
+ }
+]

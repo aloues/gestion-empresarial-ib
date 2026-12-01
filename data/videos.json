@@ -1,0 +1,2081 @@
+[
+ {
+  "id": "V01",
+  "title": "Cómo funciona la Prueba 1",
+  "blocks": [
+   "P1-01",
+   "P1-02",
+   "P1-03",
+   "P1-04",
+   "P1-05",
+   "P1-06"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 387,
+  "slides": [
+   {
+    "id": "V01-1",
+    "title": "El examen de un vistazo",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "90 minutos más 5 de lectura",
+      "30 puntos en total",
+      "Un caso de 800 a 1000 palabras",
+      "Contenido común, sin ampliación NS"
+     ]
+    },
+    "narration": "¿Qué te espera el día de la Prueba uno? Noventa minutos de escritura, más cinco de lectura, y treinta puntos en juego. Todo gira alrededor de un caso de entre ochocientas y mil palabras sobre una empresa. Es contenido común, o sea, sin la ampliación de nivel superior.",
+    "captions": "¿Qué te espera el día de la Prueba uno? Noventa minutos de escritura, más cinco de lectura, y treinta puntos en juego. Todo gira alrededor de un caso de entre ochocientas y mil palabras sobre una empresa. Es contenido común, o sea, sin la ampliación de nivel superior."
+   },
+   {
+    "id": "V01-2",
+    "title": "El caso publicado antes",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Lista de temas a investigar",
+      "Unas 200 palabras iniciales del caso",
+      "Prepara definiciones y ejemplos"
+     ]
+    },
+    "narration": "Antes del examen te dan una pista valiosa: la lista de temas y unas doscientas palabras iniciales del caso. Aprovéchala. Si el tema es financiación, ensaya definiciones, ejemplos y cálculos con una empresa inventada. Llegar sin esa preparación es regalar puntos que ya estaban sobre la mesa.",
+    "captions": "Antes del examen te dan una pista valiosa: la lista de temas y unas doscientas palabras iniciales del caso. Aprovéchala. Si el tema es financiación, ensaya definiciones, ejemplos y cálculos con una empresa inventada. Llegar sin esa preparación es regalar puntos que ya estaban sobre la mesa."
+   },
+   {
+    "id": "V01-3",
+    "title": "Sección A: 20 puntos",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Todas las preguntas son obligatorias",
+      "Evalúa OE1, OE2 y OE4",
+      "Preguntas cortas de 2, 4 y 6 puntos"
+     ]
+    },
+    "narration": "La sección A vale veinte puntos y todas las preguntas son obligatorias. Empiezan fáciles, con verbos como definir o identificar, y suben de dificultad hasta explicar o aplicar, e incluyen algún cálculo. Evalúan conocimiento, aplicación y herramientas numéricas. Responde en orden y no dejes ninguna en blanco.",
+    "captions": "La sección A vale veinte puntos y todas las preguntas son obligatorias. Empiezan fáciles, con verbos como definir o identificar, y suben de dificultad hasta explicar o aplicar, e incluyen algún cálculo. Evalúan conocimiento, aplicación y herramientas numéricas. Responde en orden y no dejes ninguna en blanco."
+   },
+   {
+    "id": "V01-4",
+    "title": "Sección B: 10 puntos",
+    "visual": {
+     "type": "diagram",
+     "diagram": "bands"
+    },
+    "narration": "La sección B vale diez puntos, pero aquí eliges una de dos preguntas. Es la parte de evaluación, el objetivo tres, y se corrige por bandas, no por puntos sueltos. Las bandas van de cero, uno a dos, tres a cuatro, cinco a seis, siete a ocho, y nueve a diez.",
+    "captions": "La sección B vale diez puntos, pero aquí eliges una de dos preguntas. Es la parte de evaluación, el objetivo tres, y se corrige por bandas, no por puntos sueltos. Las bandas van de cero, uno a dos, tres a cuatro, cinco a seis, siete a ocho, y nueve a diez."
+   },
+   {
+    "id": "V01-5",
+    "title": "Cómo se reparten los puntos",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Pregunta",
+      "Cómo suma"
+     ],
+     "rows": [
+      [
+       "Definir [2]",
+       "1 + 1"
+      ],
+      [
+       "Un elemento [2]",
+       "1 identificar + 1 aplicar"
+      ],
+      [
+       "Dos elementos [4]",
+       "2 + 2"
+      ],
+      [
+       "Dos lados [6]",
+       "3 + 3"
+      ]
+     ]
+    },
+    "narration": "En la sección A los puntos siguen un patrón. Definir vale dos: uno por comprensión parcial y otro por la definición completa. Describir un elemento vale dos: uno por identificarlo y otro por aplicarlo al caso. Dos elementos valen cuatro, dos más dos, y dos lados valen seis, tres más tres.",
+    "captions": "En la sección A los puntos siguen un patrón. Definir vale dos: uno por comprensión parcial y otro por la definición completa. Describir un elemento vale dos: uno por identificarlo y otro por aplicarlo al caso. Dos elementos valen cuatro, dos más dos, y dos lados valen seis, tres más tres."
+   },
+   {
+    "id": "V01-6",
+    "title": "Tu reloj de examen",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Parte",
+      "Tiempo orientativo"
+     ],
+     "rows": [
+      [
+       "Lectura",
+       "5 min"
+      ],
+      [
+       "Sección A",
+       "unos 60 min"
+      ],
+      [
+       "Sección B",
+       "unos 30 min"
+      ]
+     ]
+    },
+    "narration": "Una regla sencilla: noventa minutos entre treinta puntos son tres minutos por punto. Así, la sección A pide unos sesenta minutos y la sección B unos treinta. Una pregunta de dos puntos no merece diez minutos. Si te atascas, avanza y vuelve después con la cabeza fría.",
+    "captions": "Una regla sencilla: noventa minutos entre treinta puntos son tres minutos por punto. Así, la sección A pide unos sesenta minutos y la sección B unos treinta. Una pregunta de dos puntos no merece diez minutos. Si te atascas, avanza y vuelve después con la cabeza fría."
+   },
+   {
+    "id": "V01-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Noventa minutos, treinta puntos: tres minutos por punto",
+      "A son 20 puntos obligatorios; B son 10 y eliges una",
+      "Usa los datos del caso en cada respuesta"
+     ]
+    },
+    "narration": "Repasemos tres ideas. Una: noventa minutos y treinta puntos, así que tres minutos por punto. Dos: la sección A son veinte puntos obligatorios y la B son diez, eligiendo una de dos. Tres: en cada respuesta usa datos del caso. Sin evidencia del caso, las respuestas se quedan cortas.",
+    "captions": "Repasemos tres ideas. Una: noventa minutos y treinta puntos, así que tres minutos por punto. Dos: la sección A son veinte puntos obligatorios y la B son diez, eligiendo una de dos. Tres: en cada respuesta usa datos del caso. Sin evidencia del caso, las respuestas se quedan cortas."
+   },
+   {
+    "id": "V01-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: lee el bloque que más te cueste",
+      "Cómo resolver: repasa los verbos de la sección A",
+      "Práctica: haz un minicaso de Prueba 1",
+      "Simulacros: cuando domines dos bloques, uno completo"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, repasa el bloque que más te cueste. En Cómo resolver, mira los verbos de la sección A. Luego haz un minicaso de la Prueba uno en Práctica. Cuando domines dos o tres bloques, pasa a Simulacros y cronométrate con tres minutos por punto.",
+    "captions": "Ahora practica. En Teoría, repasa el bloque que más te cueste. En Cómo resolver, mira los verbos de la sección A. Luego haz un minicaso de la Prueba uno en Práctica. Cuando domines dos o tres bloques, pasa a Simulacros y cronométrate con tres minutos por punto."
+   }
+  ]
+ },
+ {
+  "id": "V02",
+  "title": "Cómo funciona la Prueba 3",
+  "blocks": [
+   "P3-01",
+   "P3-02",
+   "P3-03",
+   "P3-04",
+   "P3-05"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 391,
+  "slides": [
+   {
+    "id": "V02-1",
+    "title": "La Prueba 3 de un vistazo",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Solo nivel superior (NS)",
+      "75 minutos más 5 de lectura",
+      "25 puntos",
+      "Caso con producto y 5 o 6 recursos"
+     ]
+    },
+    "narration": "La Prueba tres es solo para nivel superior. Dura setenta y cinco minutos más cinco de lectura y vale veinticinco puntos. Todo se apoya en un caso: una introducción, un producto y cinco o seis recursos, como correos, informes o comentarios, que llamamos R uno, R dos y así sucesivamente.",
+    "captions": "La Prueba tres es solo para nivel superior. Dura setenta y cinco minutos más cinco de lectura y vale veinticinco puntos. Todo se apoya en un caso: una introducción, un producto y cinco o seis recursos, como correos, informes o comentarios, que llamamos R uno, R dos y así sucesivamente."
+   },
+   {
+    "id": "V02-2",
+    "title": "Tres preguntas, 25 puntos",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Pregunta",
+      "Puntos",
+      "Tiempo orientativo"
+     ],
+     "rows": [
+      [
+       "P1: necesidad humana",
+       "2",
+       "6 min"
+      ],
+      [
+       "P2: dos desafíos",
+       "6",
+       "18 min"
+      ],
+      [
+       "P3: plan de acción",
+       "17",
+       "51 min"
+      ]
+     ]
+    },
+    "narration": "Son tres preguntas. La uno vale dos puntos, la dos vale seis, y la tres vale diecisiete. Dos más seis más diecisiete son veinticinco. Con tres minutos por punto, eso es unos seis minutos, dieciocho y cincuenta y uno. Fíjate dónde está el peso: la última pregunta es dos tercios del examen.",
+    "captions": "Son tres preguntas. La uno vale dos puntos, la dos vale seis, y la tres vale diecisiete. Dos más seis más diecisiete son veinticinco. Con tres minutos por punto, eso es unos seis minutos, dieciocho y cincuenta y uno. Fíjate dónde está el peso: la última pregunta es dos tercios del examen."
+   },
+   {
+    "id": "V02-3",
+    "title": "Pregunta 1: necesidad humana",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Elige una teoría de gestión adecuada",
+      "Describe una necesidad humana",
+      "Usa evidencia del caso"
+     ]
+    },
+    "narration": "La pregunta uno es breve. Un punto por usar una teoría de gestión adecuada, por ejemplo Maslow o Herzberg, y otro por describir una necesidad humana apoyándote en el caso. ¿Faltan alimentos, agua o seguridad en el barrio? Nombra la teoría y describe la necesidad con un dato del recurso.",
+    "captions": "La pregunta uno es breve. Un punto por usar una teoría de gestión adecuada, por ejemplo Maslow o Herzberg, y otro por describir una necesidad humana apoyándote en el caso. ¿Faltan alimentos, agua o seguridad en el barrio? Nombra la teoría y describe la necesidad con un dato del recurso."
+   },
+   {
+    "id": "V02-4",
+    "title": "Pregunta 2: dos desafíos",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Identifica el desafío",
+      "Explica causa y consecuencia",
+      "Aplica con evidencia del recurso"
+     ]
+    },
+    "narration": "La pregunta dos vale seis puntos, tres por cada desafío. Cada desafío pide tres movimientos: identificarlo, explicarlo y aplicarlo con evidencia del caso. Suele pedir dos áreas distintas, por ejemplo recursos humanos y marketing. Una respuesta sin cita de un recurso se queda en dos de tres.",
+    "captions": "La pregunta dos vale seis puntos, tres por cada desafío. Cada desafío pide tres movimientos: identificarlo, explicarlo y aplicarlo con evidencia del caso. Suele pedir dos áreas distintas, por ejemplo recursos humanos y marketing. Una respuesta sin cita de un recurso se queda en dos de tres."
+   },
+   {
+    "id": "V02-5",
+    "title": "Pregunta 3: el plan de 17 puntos",
+    "visual": {
+     "type": "diagram",
+     "diagram": "criteria"
+    },
+    "narration": "La pregunta tres pide recomendar un plan de acción a cinco años usando todos los recursos. Se corrige con cuatro criterios. A, uso del material, cuatro puntos. B, herramientas y teorías, cuatro. C, evaluación, seis. D, secuenciación, tres. Cuatro más cuatro más seis más tres suman diecisiete.",
+    "captions": "La pregunta tres pide recomendar un plan de acción a cinco años usando todos los recursos. Se corrige con cuatro criterios. A, uso del material, cuatro puntos. B, herramientas y teorías, cuatro. C, evaluación, seis. D, secuenciación, tres. Cuatro más cuatro más seis más tres suman diecisiete."
+   },
+   {
+    "id": "V02-6",
+    "title": "Qué premia la Prueba 3",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Usar todos los recursos, no solo uno",
+      "Herramientas bien aplicadas, no listadas",
+      "Relacionar áreas entre sí",
+      "Un plan con orden en el tiempo"
+     ]
+    },
+    "narration": "¿Qué gana puntos aquí? Usar todos los recursos, no solo el que más te gusta. Aplicar herramientas con datos del caso. Relacionar áreas, por ejemplo cómo una decisión de marketing afecta al flujo de caja. Y presentar un plan ordenado año por año. Memorizar teoría sin aplicarla no basta.",
+    "captions": "¿Qué gana puntos aquí? Usar todos los recursos, no solo el que más te gusta. Aplicar herramientas con datos del caso. Relacionar áreas, por ejemplo cómo una decisión de marketing afecta al flujo de caja. Y presentar un plan ordenado año por año. Memorizar teoría sin aplicarla no basta."
+   },
+   {
+    "id": "V02-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "25 puntos: 2 + 6 + 17",
+      "Cada respuesta se apoya en un recurso (R1…R6)",
+      "El plan de 17 puntos se gana con evaluación y orden"
+     ]
+    },
+    "narration": "Tres ideas para llevarte. Una: veinticinco puntos, dos más seis más diecisiete. Dos: cada respuesta se apoya en un recurso concreto del caso. Tres: el plan de diecisiete puntos se gana evaluando y secuenciando, no solo enumerando acciones. Es la pregunta donde más puedes ganar o perder.",
+    "captions": "Tres ideas para llevarte. Una: veinticinco puntos, dos más seis más diecisiete. Dos: cada respuesta se apoya en un recurso concreto del caso. Tres: el plan de diecisiete puntos se gana evaluando y secuenciando, no solo enumerando acciones. Es la pregunta donde más puedes ganar o perder."
+   },
+   {
+    "id": "V02-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloques de Prueba 3 sobre Maslow y Herzberg",
+      "Herramientas: repasa FODA y Ansoff",
+      "Práctica: un minicaso de Prueba 3 de necesidad",
+      "Simulacros: un caso completo con el reloj"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee los bloques de Prueba tres sobre Maslow y Herzberg. En Herramientas, repasa FODA y Ansoff. En Práctica, haz un minicaso de necesidad humana. Y cuando te sientas listo, entra a Simulacros y resuelve un caso completo con el reloj de setenta y cinco minutos.",
+    "captions": "Ahora practica. En Teoría, lee los bloques de Prueba tres sobre Maslow y Herzberg. En Herramientas, repasa FODA y Ansoff. En Práctica, haz un minicaso de necesidad humana. Y cuando te sientas listo, entra a Simulacros y resuelve un caso completo con el reloj de setenta y cinco minutos."
+   }
+  ]
+ },
+ {
+  "id": "V03",
+  "title": "Descifrar el verbo de la pregunta",
+  "blocks": [
+   "P1-01",
+   "P3-02"
+  ],
+  "audience": "principiante",
+  "minutes": 2,
+  "wordCount": 375,
+  "slides": [
+   {
+    "id": "V03-1",
+    "title": "El verbo manda",
+    "visual": {
+     "type": "quote",
+     "items": [
+      "El verbo de la pregunta decide cuánto y cómo debes escribir"
+     ]
+    },
+    "narration": "Dos estudiantes saben lo mismo, y uno saca más nota. ¿La diferencia? Leyó bien el verbo. Cada pregunta empieza con un término de instrucción del glosario oficial, y ese verbo te dice qué nivel de respuesta se espera. Escribir mucho con el verbo equivocado no da puntos.",
+    "captions": "Dos estudiantes saben lo mismo, y uno saca más nota. ¿La diferencia? Leyó bien el verbo. Cada pregunta empieza con un término de instrucción del glosario oficial, y ese verbo te dice qué nivel de respuesta se espera. Escribir mucho con el verbo equivocado no da puntos."
+   },
+   {
+    "id": "V03-2",
+    "title": "Los cuatro objetivos de evaluación",
+    "visual": {
+     "type": "table",
+     "head": [
+      "OE",
+      "Qué mide",
+      "Ejemplos"
+     ],
+     "rows": [
+      [
+       "OE1",
+       "Conocimiento",
+       "Definir, Describir"
+      ],
+      [
+       "OE2",
+       "Aplicación y análisis",
+       "Explicar, Aplicar"
+      ],
+      [
+       "OE3",
+       "Síntesis y evaluación",
+       "Discutir, Evaluar"
+      ],
+      [
+       "OE4",
+       "Uso de herramientas",
+       "Calcular, Completar"
+      ]
+     ]
+    },
+    "narration": "Los verbos se agrupan en cuatro objetivos de evaluación. Objetivo uno es conocimiento: definir, describir. Objetivo dos es aplicación y análisis: explicar, aplicar. Objetivo tres es síntesis y evaluación: discutir, evaluar. Y objetivo cuatro es usar herramientas, sobre todo calcular y completar.",
+    "captions": "Los verbos se agrupan en cuatro objetivos de evaluación. Objetivo uno es conocimiento: definir, describir. Objetivo dos es aplicación y análisis: explicar, aplicar. Objetivo tres es síntesis y evaluación: discutir, evaluar. Y objetivo cuatro es usar herramientas, sobre todo calcular y completar."
+   },
+   {
+    "id": "V03-3",
+    "title": "OE1: demostrar que sabes",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Definir: dar el significado exacto",
+      "Describir: contar las características",
+      "Identificar o indicar: nombrar, sin explicar",
+      "Enumerar: listar sin desarrollo"
+     ]
+    },
+    "narration": "Con los verbos de objetivo uno, solo muestras conocimiento. Definir es dar el significado exacto. Describir es contar las características. Identificar o indicar es nombrar sin explicar. Enumerar es hacer una lista. Aquí no hace falta argumentar, y alargarte es perder tiempo que necesitarás después.",
+    "captions": "Con los verbos de objetivo uno, solo muestras conocimiento. Definir es dar el significado exacto. Describir es contar las características. Identificar o indicar es nombrar sin explicar. Enumerar es hacer una lista. Aquí no hace falta argumentar, y alargarte es perder tiempo que necesitarás después."
+   },
+   {
+    "id": "V03-4",
+    "title": "OE2: explicar y aplicar",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Describir",
+      "items": [
+       "Qué es o cómo es",
+       "Sin causas ni efectos"
+      ]
+     },
+     "b": {
+      "title": "Explicar",
+      "items": [
+       "Por qué ocurre",
+       "Causa, consecuencia y dato del caso"
+      ]
+     }
+    },
+    "narration": "Aquí está la confusión más común: describir contra explicar. Describir cuenta cómo es algo. Explicar añade el porqué: una causa, una consecuencia y un dato del caso. Si una panadería sube precios, describir dice que sube. Explicar dice que sube por costos y puede perder clientes sensibles.",
+    "captions": "Aquí está la confusión más común: describir contra explicar. Describir cuenta cómo es algo. Explicar añade el porqué: una causa, una consecuencia y un dato del caso. Si una panadería sube precios, describir dice que sube. Explicar dice que sube por costos y puede perder clientes sensibles."
+   },
+   {
+    "id": "V03-5",
+    "title": "OE3: evaluar con equilibrio",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Presenta argumentos a favor",
+      "Presenta argumentos en contra",
+      "Evalúa con datos del caso",
+      "Concluye y justifica"
+     ]
+    },
+    "narration": "Con verbos como discutir, evaluar o recomendar, el examen pide juicio. Presenta argumentos a favor y en contra, evalúa con datos del caso, y concluye con una justificación. Recomendar sin justificar es solo sugerir, y evaluar no es enumerar ventajas. Se corrige por bandas, así que importa el equilibrio.",
+    "captions": "Con verbos como discutir, evaluar o recomendar, el examen pide juicio. Presenta argumentos a favor y en contra, evalúa con datos del caso, y concluye con una justificación. Recomendar sin justificar es solo sugerir, y evaluar no es enumerar ventajas. Se corrige por bandas, así que importa el equilibrio."
+   },
+   {
+    "id": "V03-6",
+    "title": "OE4: hacer el cálculo",
+    "visual": {
+     "type": "formula",
+     "formula": "Cuota de mercado = ventas de la empresa ÷ ventas del mercado × 100"
+    },
+    "narration": "Con el objetivo cuatro, calculas. Una empresa vende ciento veinte mil soles en un mercado de ochocientos mil. Cuota igual a ciento veinte mil dividido entre ochocientos mil, por cien: quince por ciento. Escribe la fórmula, sustituye y da la unidad. Un resultado sin pasos puede perder puntos.",
+    "captions": "Con el objetivo cuatro, calculas. Una empresa vende ciento veinte mil soles en un mercado de ochocientos mil. Cuota igual a ciento veinte mil dividido entre ochocientos mil, por cien: quince por ciento. Escribe la fórmula, sustituye y da la unidad. Un resultado sin pasos puede perder puntos."
+   },
+   {
+    "id": "V03-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Subraya el verbo y el número de puntos",
+      "Describir cuenta; explicar da el porqué",
+      "Evaluar y recomendar exigen juicio y justificación"
+     ]
+    },
+    "narration": "Tres ideas. Una: antes de escribir, subraya el verbo y mira los puntos. Dos: describir cuenta cómo es, explicar da el porqué con un dato del caso. Tres: evaluar y recomendar exigen juicio justificado. Con esto ya decides cuánto escribir y cómo organizarlo, sin dudar.",
+    "captions": "Tres ideas. Una: antes de escribir, subraya el verbo y mira los puntos. Dos: describir cuenta cómo es, explicar da el porqué con un dato del caso. Tres: evaluar y recomendar exigen juicio justificado. Con esto ya decides cuánto escribir y cómo organizarlo, sin dudar."
+   },
+   {
+    "id": "V03-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Cómo resolver: abre las fichas de términos",
+      "Cómo resolver: haz los ejercicios de decodificar",
+      "Glosario: busca los verbos que confundes",
+      "Práctica: responde una pregunta marcando el verbo"
+     ]
+    },
+    "narration": "Ahora practica. En Cómo resolver, abre las fichas de términos de instrucción y haz los ejercicios para decodificar la pregunta. Si dudas entre dos verbos, búscalos en Glosario. Luego ve a Práctica y, antes de responder cada pregunta, subraya el verbo, el número de puntos y el dato del caso que usarás.",
+    "captions": "Ahora practica. En Cómo resolver, abre las fichas de términos de instrucción y haz los ejercicios para decodificar la pregunta. Si dudas entre dos verbos, búscalos en Glosario. Luego ve a Práctica y, antes de responder cada pregunta, subraya el verbo, el número de puntos y el dato del caso que usarás."
+   }
+  ]
+ },
+ {
+  "id": "V04",
+  "title": "La respuesta de 10 puntos paso a paso",
+  "blocks": [
+   "P1-01",
+   "P1-03",
+   "P1-05"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 392,
+  "slides": [
+   {
+    "id": "V04-1",
+    "title": "La pregunta de la sección B",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "10 puntos, eliges una de dos",
+      "OE3: evaluación",
+      "Verbos: discutir, evaluar, recomendar, justificar"
+     ]
+    },
+    "narration": "La pregunta de diez puntos de la Prueba uno es donde más se nota quién entiende y quién solo memorizó. Eliges una de dos, y el verbo suele ser discutir, evaluar, recomendar o justificar. Se corrige por bandas, y la banda más alta exige juicio, no solo información.",
+    "captions": "La pregunta de diez puntos de la Prueba uno es donde más se nota quién entiende y quién solo memorizó. Eliges una de dos, y el verbo suele ser discutir, evaluar, recomendar o justificar. Se corrige por bandas, y la banda más alta exige juicio, no solo información."
+   },
+   {
+    "id": "V04-2",
+    "title": "El esquema en cinco pasos",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Introduce y define lo clave",
+      "Argumentos a favor con datos del caso",
+      "Argumentos en contra con datos del caso",
+      "Evalúa: qué pesa más y por qué",
+      "Concluye y justifica"
+     ]
+    },
+    "narration": "Usa un esquema de cinco pasos. Primero, una introducción breve que define lo clave. Segundo, argumentos a favor con datos del caso. Tercero, argumentos en contra. Cuarto, tu evaluación: qué pesa más y por qué. Quinto, una conclusión que responda directamente a la pregunta.",
+    "captions": "Usa un esquema de cinco pasos. Primero, una introducción breve que define lo clave. Segundo, argumentos a favor con datos del caso. Tercero, argumentos en contra. Cuarto, tu evaluación: qué pesa más y por qué. Quinto, una conclusión que responda directamente a la pregunta."
+   },
+   {
+    "id": "V04-3",
+    "title": "Un ejemplo con datos",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Dato del caso",
+      "Uso en la respuesta"
+     ],
+     "rows": [
+      [
+       "Panadería Sol Andino abre 2.ª tienda",
+       "Crecimiento interno"
+      ],
+      [
+       "Costo de 90 000 soles",
+       "Riesgo financiero"
+      ],
+      [
+       "Ventas actuales: 15 000 soles al mes",
+       "Capacidad de recuperar la inversión"
+      ]
+     ]
+    },
+    "narration": "Imagina que la panadería ficticia Sol Andino decide abrir una segunda tienda por noventa mil soles, con ventas actuales de quince mil soles al mes. A favor: más ventas y clientes. En contra: riesgo financiero alto. Los números del caso son tu evidencia. Sin ellos, el argumento queda en el aire.",
+    "captions": "Imagina que la panadería ficticia Sol Andino decide abrir una segunda tienda por noventa mil soles, con ventas actuales de quince mil soles al mes. A favor: más ventas y clientes. En contra: riesgo financiero alto. Los números del caso son tu evidencia. Sin ellos, el argumento queda en el aire."
+   },
+   {
+    "id": "V04-4",
+    "title": "Las bandas que miran los correctores",
+    "visual": {
+     "type": "diagram",
+     "diagram": "bands"
+    },
+    "narration": "En las bandas bajas hay conocimiento sin aplicación. En el medio aparece aplicación con argumentos de un solo lado. En las altas ves ambos lados, datos del caso, evaluación y una conclusión justificada. Para pasar de cinco a seis a siete u ocho, necesitas ponderar: decir qué argumento pesa más y por qué.",
+    "captions": "En las bandas bajas hay conocimiento sin aplicación. En el medio aparece aplicación con argumentos de un solo lado. En las altas ves ambos lados, datos del caso, evaluación y una conclusión justificada. Para pasar de cinco a seis a siete u ocho, necesitas ponderar: decir qué argumento pesa más y por qué."
+   },
+   {
+    "id": "V04-5",
+    "title": "Evaluar de verdad",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Evaluación débil",
+      "items": [
+       "Lista ventajas y desventajas",
+       "Concluye «depende»"
+      ]
+     },
+     "b": {
+      "title": "Evaluación fuerte",
+      "items": [
+       "Compara el peso de los argumentos",
+       "Concluye con criterio y límite"
+      ]
+     }
+    },
+    "narration": "Evaluar no es poner dos listas. Una evaluación débil enumera ventajas y desventajas y termina diciendo que depende. Una fuerte compara pesos: la inversión es alta, pero si las ventas cubren el préstamo en dos años, el riesgo es manejable. Y reconoce un límite: faltan datos de la competencia.",
+    "captions": "Evaluar no es poner dos listas. Una evaluación débil enumera ventajas y desventajas y termina diciendo que depende. Una fuerte compara pesos: la inversión es alta, pero si las ventas cubren el préstamo en dos años, el riesgo es manejable. Y reconoce un límite: faltan datos de la competencia."
+   },
+   {
+    "id": "V04-6",
+    "title": "La conclusión que gana banda",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Responde a la pregunta, en una frase",
+      "Justifica con tu argumento más fuerte",
+      "Menciona una condición o límite"
+     ]
+    },
+    "narration": "Cierra con una conclusión de tres movimientos. Responde la pregunta con claridad, por ejemplo: sí conviene abrir la tienda. Justifica con tu argumento más fuerte. Y menciona una condición, como mantener la caja positiva los primeros meses. Dos o tres frases, sin repetir toda la respuesta.",
+    "captions": "Cierra con una conclusión de tres movimientos. Responde la pregunta con claridad, por ejemplo: sí conviene abrir la tienda. Justifica con tu argumento más fuerte. Y menciona una condición, como mantener la caja positiva los primeros meses. Dos o tres frases, sin repetir toda la respuesta."
+   },
+   {
+    "id": "V04-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Esquema: introducción, a favor, en contra, evaluación, conclusión",
+      "Cada argumento lleva un dato del caso",
+      "Pondera: di qué pesa más y por qué"
+     ]
+    },
+    "narration": "Tres ideas. Una: sigue el esquema de cinco pasos. Dos: cada argumento lleva un dato del caso. Tres: pondera, es decir, di qué pesa más y por qué. Si haces esas tres cosas con orden, tu respuesta de diez puntos está construida con el criterio que miran los correctores.",
+    "captions": "Tres ideas. Una: sigue el esquema de cinco pasos. Dos: cada argumento lleva un dato del caso. Tres: pondera, es decir, di qué pesa más y por qué. Si haces esas tres cosas con orden, tu respuesta de diez puntos está construida con el criterio que miran los correctores."
+   },
+   {
+    "id": "V04-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: repasa el esquema de la pregunta de 10",
+      "Cómo resolver: ejemplos de bandas",
+      "Práctica: un minicaso, solo la pregunta larga",
+      "Simulacros: elige entre las dos preguntas B"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría y Cómo resolver, mira el esquema y las respuestas de ejemplo por banda. Luego, en Práctica, haz un minicaso y responde solo la pregunta larga, cronometrando unos treinta minutos. En Simulacros, entrena a elegir entre las dos preguntas de la sección B, según cuál tenga más datos útiles.",
+    "captions": "Ahora practica. En Teoría y Cómo resolver, mira el esquema y las respuestas de ejemplo por banda. Luego, en Práctica, haz un minicaso y responde solo la pregunta larga, cronometrando unos treinta minutos. En Simulacros, entrena a elegir entre las dos preguntas de la sección B, según cuál tenga más datos útiles."
+   }
+  ]
+ },
+ {
+  "id": "V05",
+  "title": "El plan de 17 puntos: criterios A a D",
+  "blocks": [
+   "P3-04",
+   "P3-05"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 399,
+  "slides": [
+   {
+    "id": "V05-1",
+    "title": "La gran pregunta",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Recomendar un plan de acción a cinco años",
+      "Usando todos los recursos",
+      "17 de los 25 puntos"
+     ]
+    },
+    "narration": "La pregunta tres de la Prueba tres vale diecisiete de veinticinco puntos. Te pide recomendar un plan de acción a cinco años usando todos los recursos del caso. No es un resumen de lo que dicen los recursos: es una propuesta con criterio, ordenada y justificada, que sirva a la organización.",
+    "captions": "La pregunta tres de la Prueba tres vale diecisiete de veinticinco puntos. Te pide recomendar un plan de acción a cinco años usando todos los recursos del caso. No es un resumen de lo que dicen los recursos: es una propuesta con criterio, ordenada y justificada, que sirva a la organización."
+   },
+   {
+    "id": "V05-2",
+    "title": "Los criterios y sus puntos",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Criterio",
+      "Qué mira",
+      "Puntos"
+     ],
+     "rows": [
+      [
+       "A",
+       "Uso del material",
+       "4"
+      ],
+      [
+       "B",
+       "Herramientas y teorías",
+       "4"
+      ],
+      [
+       "C",
+       "Evaluación",
+       "6"
+      ],
+      [
+       "D",
+       "Secuenciación",
+       "3"
+      ]
+     ]
+    },
+    "narration": "Se corrige con cuatro criterios. A, uso del material, cuatro puntos. B, herramientas y teorías, cuatro puntos. C, evaluación, el más pesado, seis puntos. D, secuenciación, tres puntos. Suman diecisiete. Observa que evaluar vale más que cualquier otro criterio. Más de un tercio de esta pregunta está ahí.",
+    "captions": "Se corrige con cuatro criterios. A, uso del material, cuatro puntos. B, herramientas y teorías, cuatro puntos. C, evaluación, el más pesado, seis puntos. D, secuenciación, tres puntos. Suman diecisiete. Observa que evaluar vale más que cualquier otro criterio. Más de un tercio de esta pregunta está ahí."
+   },
+   {
+    "id": "V05-3",
+    "title": "Criterio A: usar el material",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Cita datos de todos los recursos",
+      "Distingue hechos de opiniones",
+      "No inventes datos que no están"
+     ]
+    },
+    "narration": "Para el criterio A, usa el material de todos los recursos y cita datos. Distingue un hecho, como una cifra de ventas, de una opinión, como el comentario de un cliente enojado. Y no inventes datos. Si el caso no dice cuánto cuesta una máquina, tu plan debe funcionar sin esa cifra.",
+    "captions": "Para el criterio A, usa el material de todos los recursos y cita datos. Distingue un hecho, como una cifra de ventas, de una opinión, como el comentario de un cliente enojado. Y no inventes datos. Si el caso no dice cuánto cuesta una máquina, tu plan debe funcionar sin esa cifra."
+   },
+   {
+    "id": "V05-4",
+    "title": "Criterio B: herramientas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Elige pocas, pero pertinentes",
+      "Aplica con datos, no solo nombres",
+      "Maslow, Herzberg y Taylor son el núcleo"
+     ]
+    },
+    "narration": "Para el criterio B, no repartas herramientas como confeti. Elige pocas y pertinentes: un FODA para el diagnóstico, Ansoff para la dirección de crecimiento, o el flujo de caja para la viabilidad. Y aplícalas con datos del caso. Mencionar la matriz sin completarla con evidencia no suma.",
+    "captions": "Para el criterio B, no repartas herramientas como confeti. Elige pocas y pertinentes: un FODA para el diagnóstico, Ansoff para la dirección de crecimiento, o el flujo de caja para la viabilidad. Y aplícalas con datos del caso. Mencionar la matriz sin completarla con evidencia no suma."
+   },
+   {
+    "id": "V05-5",
+    "title": "Criterio C: evaluar y relacionar",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Plan que solo enumera",
+      "items": [
+       "Acción en marketing",
+       "Acción en finanzas",
+       "Sin conexión"
+      ]
+     },
+     "b": {
+      "title": "Plan que evalúa",
+      "items": [
+       "Más publicidad sube la demanda",
+       "Eso exige más producción y caja",
+       "Riesgos y compensaciones"
+      ]
+     }
+    },
+    "narration": "El criterio C premia la evaluación y las relaciones entre áreas. Un plan débil enumera acciones por separado. Uno fuerte conecta: más publicidad sube la demanda, eso exige más producción, y eso presiona la caja. Añade riesgos y compensaciones. Decir qué ganas y qué pierdes con cada decisión es evaluar.",
+    "captions": "El criterio C premia la evaluación y las relaciones entre áreas. Un plan débil enumera acciones por separado. Uno fuerte conecta: más publicidad sube la demanda, eso exige más producción, y eso presiona la caja. Añade riesgos y compensaciones. Decir qué ganas y qué pierdes con cada decisión es evaluar."
+   },
+   {
+    "id": "V05-6",
+    "title": "Criterio D: secuenciar",
+    "visual": {
+     "type": "diagram",
+     "diagram": "timeline5"
+    },
+    "narration": "El criterio D premia el orden en el tiempo. Divide el plan en cinco años o fases. Primero lo urgente y barato, como estabilizar la caja. Después, lo que depende de lo anterior, como ampliar la producción. Cada fase debe tener una acción, una razón y una forma de medir si funcionó.",
+    "captions": "El criterio D premia el orden en el tiempo. Divide el plan en cinco años o fases. Primero lo urgente y barato, como estabilizar la caja. Después, lo que depende de lo anterior, como ampliar la producción. Cada fase debe tener una acción, una razón y una forma de medir si funcionó."
+   },
+   {
+    "id": "V05-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "A y B: usa todos los recursos con pocas herramientas bien aplicadas",
+      "C pesa 6: evalúa y relaciona áreas",
+      "D: orden por años con indicadores"
+     ]
+    },
+    "narration": "Tres ideas. Una: usa todos los recursos y pocas herramientas, pero bien aplicadas. Dos: el criterio C pesa seis puntos, así que evalúa y conecta áreas, con riesgos. Tres: ordena el plan por años, con indicadores. Un plan con estas tres cualidades cubre los diecisiete puntos de manera natural.",
+    "captions": "Tres ideas. Una: usa todos los recursos y pocas herramientas, pero bien aplicadas. Dos: el criterio C pesa seis puntos, así que evalúa y conecta áreas, con riesgos. Tres: ordena el plan por años, con indicadores. Un plan con estas tres cualidades cubre los diecisiete puntos de manera natural."
+   },
+   {
+    "id": "V05-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de plan de acción a cinco años",
+      "Herramientas: elige dos y practica",
+      "Práctica: un minicaso de plan con criterios",
+      "Simulacros: plan completo y autoevalúa A, B, C, D"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, estudia el bloque del plan a cinco años. En Herramientas, elige dos y aplícalas a un caso. En Práctica, resuelve un minicaso de plan y compáralo con el modelo. Después, en Simulacros, escribe un plan completo y autoevalúate con los criterios A, B, C y D.",
+    "captions": "Ahora practica. En Teoría, estudia el bloque del plan a cinco años. En Herramientas, elige dos y aplícalas a un caso. En Práctica, resuelve un minicaso de plan y compáralo con el modelo. Después, en Simulacros, escribe un plan completo y autoevalúate con los criterios A, B, C y D."
+   }
+  ]
+ },
+ {
+  "id": "V06",
+  "title": "Flujo de caja: entradas, salidas y saldo",
+  "blocks": [
+   "P1-01"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 405,
+  "slides": [
+   {
+    "id": "V06-1",
+    "title": "¿Qué es el flujo de caja?",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Dinero que entra y sale de la empresa",
+      "Se mide por periodos, normalmente al mes",
+      "Muestra si hay efectivo para pagar"
+     ]
+    },
+    "narration": "¿Por qué quiebran empresas que venden mucho? Porque se quedan sin efectivo. El flujo de caja registra el dinero que realmente entra y sale en un periodo, normalmente un mes. Responde una pregunta sencilla pero vital: ¿tendré dinero disponible para pagar mis cuentas cuando llegue el momento?",
+    "captions": "¿Por qué quiebran empresas que venden mucho? Porque se quedan sin efectivo. El flujo de caja registra el dinero que realmente entra y sale en un periodo, normalmente un mes. Responde una pregunta sencilla pero vital: ¿tendré dinero disponible para pagar mis cuentas cuando llegue el momento?"
+   },
+   {
+    "id": "V06-2",
+    "title": "Entradas y salidas",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Entradas",
+      "items": [
+       "Ventas al contado",
+       "Cobros a clientes",
+       "Préstamos recibidos"
+      ]
+     },
+     "b": {
+      "title": "Salidas",
+      "items": [
+       "Pago a proveedores",
+       "Sueldos y alquiler",
+       "Compra de maquinaria"
+      ]
+     }
+    },
+    "narration": "Las entradas son el dinero que recibes: ventas al contado, cobros a clientes que antes compraron a crédito, o un préstamo. Las salidas son lo que pagas: proveedores, sueldos, alquiler, o una máquina nueva. Lo importante es el momento: cuenta cuando el dinero se mueve, no cuando se firma la venta.",
+    "captions": "Las entradas son el dinero que recibes: ventas al contado, cobros a clientes que antes compraron a crédito, o un préstamo. Las salidas son lo que pagas: proveedores, sueldos, alquiler, o una máquina nueva. Lo importante es el momento: cuenta cuando el dinero se mueve, no cuando se firma la venta."
+   },
+   {
+    "id": "V06-3",
+    "title": "Cómo se calcula",
+    "visual": {
+     "type": "formula",
+     "formula": "Flujo neto = entradas − salidas      Saldo final = saldo inicial + flujo neto"
+    },
+    "narration": "La mecánica es simple. Flujo neto es entradas menos salidas. Saldo final es saldo inicial más flujo neto. Y el saldo final de un mes se convierte en el saldo inicial del siguiente. Esa cadena es lo que verás en las tablas de examen. Cuidado con restar al revés: mira bien qué columna es cuál.",
+    "captions": "La mecánica es simple. Flujo neto es entradas menos salidas. Saldo final es saldo inicial más flujo neto. Y el saldo final de un mes se convierte en el saldo inicial del siguiente. Esa cadena es lo que verás en las tablas de examen. Cuidado con restar al revés: mira bien qué columna es cuál."
+   },
+   {
+    "id": "V06-4",
+    "title": "Ejemplo: Ferretería Los Andes",
+    "visual": {
+     "type": "diagram",
+     "diagram": "cashflow"
+    },
+    "narration": "Ferretería Los Andes empieza el mes con ocho mil soles. Recibe treinta mil en entradas y paga treinta y cuatro mil en salidas. Flujo neto: treinta mil menos treinta y cuatro mil, igual a menos cuatro mil. Saldo final: ocho mil menos cuatro mil, igual a cuatro mil soles. Todavía positivo.",
+    "captions": "Ferretería Los Andes empieza el mes con ocho mil soles. Recibe treinta mil en entradas y paga treinta y cuatro mil en salidas. Flujo neto: treinta mil menos treinta y cuatro mil, igual a menos cuatro mil. Saldo final: ocho mil menos cuatro mil, igual a cuatro mil soles. Todavía positivo."
+   },
+   {
+    "id": "V06-5",
+    "title": "Mes siguiente: aparece el déficit",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Mes",
+      "Saldo inicial",
+      "Entradas",
+      "Salidas",
+      "Flujo neto",
+      "Saldo final"
+     ],
+     "rows": [
+      [
+       "1",
+       "8 000",
+       "30 000",
+       "34 000",
+       "−4 000",
+       "4 000"
+      ],
+      [
+       "2",
+       "4 000",
+       "26 000",
+       "31 000",
+       "−5 000",
+       "−1 000"
+      ]
+     ]
+    },
+    "narration": "En el mes dos, el saldo inicial es cuatro mil. Entran veintiséis mil y salen treinta y un mil: flujo neto de menos cinco mil. Saldo final: cuatro mil menos cinco mil, igual a menos mil soles. Hay un déficit. La ferretería necesita financiación a corto plazo o debe cobrar antes o pagar después.",
+    "captions": "En el mes dos, el saldo inicial es cuatro mil. Entran veintiséis mil y salen treinta y un mil: flujo neto de menos cinco mil. Saldo final: cuatro mil menos cinco mil, igual a menos mil soles. Hay un déficit. La ferretería necesita financiación a corto plazo o debe cobrar antes o pagar después."
+   },
+   {
+    "id": "V06-6",
+    "title": "Liquidez no es beneficio",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Beneficio",
+      "items": [
+       "Ventas menos costos",
+       "Puede incluir ventas a crédito aún no cobradas"
+      ]
+     },
+     "b": {
+      "title": "Liquidez / flujo de caja",
+      "items": [
+       "Dinero disponible hoy",
+       "Solo cuenta lo cobrado y pagado"
+      ]
+     }
+    },
+    "narration": "Y la confusión clásica: liquidez no es beneficio. Si vendes cuarenta mil soles a crédito, tu beneficio puede subir, pero tu caja no recibe nada hasta que el cliente pague. Una empresa rentable puede quedarse sin efectivo. En el examen, si piden diferenciarlos, usa justo este ejemplo de venta a crédito.",
+    "captions": "Y la confusión clásica: liquidez no es beneficio. Si vendes cuarenta mil soles a crédito, tu beneficio puede subir, pero tu caja no recibe nada hasta que el cliente pague. Una empresa rentable puede quedarse sin efectivo. En el examen, si piden diferenciarlos, usa justo este ejemplo de venta a crédito."
+   },
+   {
+    "id": "V06-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Flujo neto = entradas − salidas",
+      "Saldo final = saldo inicial + flujo neto",
+      "Liquidez ≠ beneficio"
+     ]
+    },
+    "narration": "Tres ideas. Una: flujo neto es entradas menos salidas. Dos: saldo final es saldo inicial más flujo neto, y pasa al mes siguiente. Tres: liquidez no es beneficio, porque una empresa puede ganar en papel y quedarse sin efectivo. Domina esto y los cálculos de caja serán puntos seguros.",
+    "captions": "Tres ideas. Una: flujo neto es entradas menos salidas. Dos: saldo final es saldo inicial más flujo neto, y pasa al mes siguiente. Tres: liquidez no es beneficio, porque una empresa puede ganar en papel y quedarse sin efectivo. Domina esto y los cálculos de caja serán puntos seguros."
+   },
+   {
+    "id": "V06-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de financiación y flujo de caja",
+      "Glosario: flujo neto, liquidez, déficit",
+      "Herramientas: ejercicio de flujo de caja",
+      "Práctica: preguntas de cálculo del bloque uno"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de financiación y flujo de caja. En Glosario, repasa flujo neto, liquidez y déficit. Haz en Herramientas el ejercicio de interpretar un déficit y proponer financiación. Y en Práctica, resuelve las preguntas de cálculo, escribiendo siempre fórmula, sustitución y resultado.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de financiación y flujo de caja. En Glosario, repasa flujo neto, liquidez y déficit. Haz en Herramientas el ejercicio de interpretar un déficit y proponer financiación. Y en Práctica, resuelve las preguntas de cálculo, escribiendo siempre fórmula, sustitución y resultado."
+   }
+  ]
+ },
+ {
+  "id": "V07",
+  "title": "Fuentes de financiación",
+  "blocks": [
+   "P1-01"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 394,
+  "slides": [
+   {
+    "id": "V07-1",
+    "title": "¿Para qué financiarse?",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Para abrir o crecer",
+      "Para cubrir déficits de caja",
+      "Para comprar activos"
+     ]
+    },
+    "narration": "Toda empresa necesita dinero para empezar, para crecer o para sobrevivir a un mes malo. La pregunta es de dónde sale. Las fuentes de financiación son las vías para conseguir ese dinero, y elegir mal puede significar pagar intereses altos o perder parte del control de la empresa.",
+    "captions": "Toda empresa necesita dinero para empezar, para crecer o para sobrevivir a un mes malo. La pregunta es de dónde sale. Las fuentes de financiación son las vías para conseguir ese dinero, y elegir mal puede significar pagar intereses altos o perder parte del control de la empresa."
+   },
+   {
+    "id": "V07-2",
+    "title": "El mapa de fuentes",
+    "visual": {
+     "type": "diagram",
+     "diagram": "finance-sources"
+    },
+    "narration": "Usa un mapa de dos ejes. Primero, interna o externa: ¿el dinero sale de la propia empresa o de fuera? Segundo, corto o largo plazo: ¿hay que devolverlo en menos de un año, o más? Con estos dos ejes puedes clasificar casi cualquier fuente que aparezca en el examen.",
+    "captions": "Usa un mapa de dos ejes. Primero, interna o externa: ¿el dinero sale de la propia empresa o de fuera? Segundo, corto o largo plazo: ¿hay que devolverlo en menos de un año, o más? Con estos dos ejes puedes clasificar casi cualquier fuente que aparezca en el examen."
+   },
+   {
+    "id": "V07-3",
+    "title": "Fuentes internas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Beneficios retenidos",
+      "Venta de activos",
+      "Capital aportado por el dueño"
+     ]
+    },
+    "narration": "Las fuentes internas salen de la propia empresa. Los beneficios retenidos son ganancias que no se reparten. La venta de activos, como un camión que ya no se usa, genera efectivo rápido. Son baratas porque no pagan intereses, pero pueden ser insuficientes para un proyecto grande.",
+    "captions": "Las fuentes internas salen de la propia empresa. Los beneficios retenidos son ganancias que no se reparten. La venta de activos, como un camión que ya no se usa, genera efectivo rápido. Son baratas porque no pagan intereses, pero pueden ser insuficientes para un proyecto grande."
+   },
+   {
+    "id": "V07-4",
+    "title": "Fuentes externas",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Corto plazo",
+      "items": [
+       "Sobregiro bancario",
+       "Crédito de proveedores"
+      ]
+     },
+     "b": {
+      "title": "Largo plazo",
+      "items": [
+       "Préstamo bancario",
+       "Emisión de acciones o nuevos socios"
+      ]
+     }
+    },
+    "narration": "Las externas vienen de afuera. A corto plazo: el sobregiro y el crédito de proveedores, útiles para cubrir un déficit pasajero. A largo plazo: un préstamo bancario o nuevos socios que aportan capital. Los préstamos cobran intereses, y los socios te piden participación. Cada opción tiene un costo distinto.",
+    "captions": "Las externas vienen de afuera. A corto plazo: el sobregiro y el crédito de proveedores, útiles para cubrir un déficit pasajero. A largo plazo: un préstamo bancario o nuevos socios que aportan capital. Los préstamos cobran intereses, y los socios te piden participación. Cada opción tiene un costo distinto."
+   },
+   {
+    "id": "V07-5",
+    "title": "Emparejar necesidad y fuente",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Necesidad",
+      "Fuente más adecuada",
+      "Por qué"
+     ],
+     "rows": [
+      [
+       "Déficit de 1 mes en caja",
+       "Sobregiro o crédito de proveedores",
+       "Corto plazo y rápida"
+      ],
+      [
+       "Comprar un horno de 80 000 soles",
+       "Préstamo a largo plazo",
+       "Plazo parecido a la vida del activo"
+      ],
+      [
+       "Crecer sin deuda",
+       "Beneficios retenidos o socios",
+       "Evita intereses"
+      ]
+     ]
+    },
+    "narration": "La regla de oro: emparejar la necesidad con la fuente. Un déficit de un mes se cubre con sobregiro o crédito de proveedores. Comprar un horno de ochenta mil soles que durará años pide un préstamo largo. Financiar una máquina con sobregiro sería peligroso, porque el plazo corto no coincide con el uso.",
+    "captions": "La regla de oro: emparejar la necesidad con la fuente. Un déficit de un mes se cubre con sobregiro o crédito de proveedores. Comprar un horno de ochenta mil soles que durará años pide un préstamo largo. Financiar una máquina con sobregiro sería peligroso, porque el plazo corto no coincide con el uso."
+   },
+   {
+    "id": "V07-6",
+    "title": "Cómo evaluar en el examen",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Costo: intereses o pérdida de control",
+      "Plazo y riesgo para la caja",
+      "Disponibilidad para esa empresa"
+     ]
+    },
+    "narration": "Si el examen pide recomendar una fuente, evalúa tres cosas. El costo, sea interés o pérdida de control. El plazo y su efecto en la caja. Y si la empresa realmente puede acceder: un negocio pequeño sin historial quizá no consigue un préstamo grande. Termina con una recomendación justificada, no solo una lista.",
+    "captions": "Si el examen pide recomendar una fuente, evalúa tres cosas. El costo, sea interés o pérdida de control. El plazo y su efecto en la caja. Y si la empresa realmente puede acceder: un negocio pequeño sin historial quizá no consigue un préstamo grande. Termina con una recomendación justificada, no solo una lista."
+   },
+   {
+    "id": "V07-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Clasifica: interna o externa, corto o largo plazo",
+      "Empareja la fuente con la necesidad",
+      "Evalúa costo, plazo y acceso"
+     ]
+    },
+    "narration": "Tres ideas. Una: clasifica toda fuente en interna o externa, y corto o largo plazo. Dos: empareja la fuente con la necesidad, déficit pasajero con corto plazo, activo duradero con largo plazo. Tres: al recomendar, evalúa costo, plazo y acceso, y justifica tu elección con datos del caso.",
+    "captions": "Tres ideas. Una: clasifica toda fuente en interna o externa, y corto o largo plazo. Dos: empareja la fuente con la necesidad, déficit pasajero con corto plazo, activo duradero con largo plazo. Tres: al recomendar, evalúa costo, plazo y acceso, y justifica tu elección con datos del caso."
+   },
+   {
+    "id": "V07-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: mapa de fuentes de financiación",
+      "Glosario: sobregiro, beneficios retenidos, capital",
+      "Herramientas: ejercicios de financiación",
+      "Práctica: pregunta de recomendar una fuente"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, revisa el mapa de fuentes. En Glosario, aclara sobregiro, beneficios retenidos y capital. Luego haz en Herramientas los ejercicios de financiación, que te piden elegir la fuente adecuada. Y en Práctica, responde una pregunta de recomendar una fuente, justificando con costo, plazo y acceso.",
+    "captions": "Ahora practica. En Teoría, revisa el mapa de fuentes. En Glosario, aclara sobregiro, beneficios retenidos y capital. Luego haz en Herramientas los ejercicios de financiación, que te piden elegir la fuente adecuada. Y en Práctica, responde una pregunta de recomendar una fuente, justificando con costo, plazo y acceso."
+   }
+  ]
+ },
+ {
+  "id": "V08",
+  "title": "Liderazgo y motivación: Taylor, Maslow y Herzberg",
+  "blocks": [
+   "P1-02",
+   "P3-01"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 395,
+  "slides": [
+   {
+    "id": "V08-1",
+    "title": "Liderar y motivar",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "El liderazgo orienta al equipo",
+      "La motivación explica por qué se esfuerzan",
+      "Ambos influyen en la productividad y la rotación"
+     ]
+    },
+    "narration": "¿Por qué una fábrica tiene empleados entusiasmados y otra pierde gente cada mes? Dos ideas ayudan a responder: cómo lidera el jefe y qué motiva a los trabajadores. En este vídeo repasamos los estilos de liderazgo y tres teorías clásicas de motivación que aparecen en la Prueba uno y en la Prueba tres.",
+    "captions": "¿Por qué una fábrica tiene empleados entusiasmados y otra pierde gente cada mes? Dos ideas ayudan a responder: cómo lidera el jefe y qué motiva a los trabajadores. En este vídeo repasamos los estilos de liderazgo y tres teorías clásicas de motivación que aparecen en la Prueba uno y en la Prueba tres."
+   },
+   {
+    "id": "V08-2",
+    "title": "Cuatro estilos de liderazgo",
+    "visual": {
+     "type": "diagram",
+     "diagram": "leadership"
+    },
+    "narration": "Hay un espectro de cuatro estilos. Autocrático: el jefe decide solo. Paternalista: decide pensando en el bien del equipo, y explica. Democrático: consulta y decide con el grupo. Laissez-faire: deja libertad casi total. No hay un estilo siempre mejor: depende de la urgencia, de la experiencia del equipo y del tipo de tarea.",
+    "captions": "Hay un espectro de cuatro estilos. Autocrático: el jefe decide solo. Paternalista: decide pensando en el bien del equipo, y explica. Democrático: consulta y decide con el grupo. Laissez-faire: deja libertad casi total. No hay un estilo siempre mejor: depende de la urgencia, de la experiencia del equipo y del tipo de tarea."
+   },
+   {
+    "id": "V08-3",
+    "title": "Taylor: el dinero motiva",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Administración científica",
+      "Tareas simples y medidas",
+      "Pago por pieza o destajo"
+     ]
+    },
+    "narration": "Taylor creía que el dinero es el gran motivador. Por eso propuso dividir el trabajo en tareas simples, medir tiempos y pagar según lo producido, lo que llamamos pago por destajo. Funciona en trabajo repetitivo, como coser camisas. Su límite: ignora necesidades sociales y puede generar monotonía y baja calidad.",
+    "captions": "Taylor creía que el dinero es el gran motivador. Por eso propuso dividir el trabajo en tareas simples, medir tiempos y pagar según lo producido, lo que llamamos pago por destajo. Funciona en trabajo repetitivo, como coser camisas. Su límite: ignora necesidades sociales y puede generar monotonía y baja calidad."
+   },
+   {
+    "id": "V08-4",
+    "title": "Maslow: una pirámide de necesidades",
+    "visual": {
+     "type": "diagram",
+     "diagram": "maslow"
+    },
+    "narration": "Maslow ordena las necesidades en una pirámide. Abajo, fisiológicas y de seguridad. En el medio, sociales. Arriba, estima y autorrealización. Una necesidad cubierta deja de motivar y aparece la siguiente. Si pagas bien pero el ambiente es hostil, quizá falla el nivel social. Ese razonamiento sirve para aplicar la teoría al caso.",
+    "captions": "Maslow ordena las necesidades en una pirámide. Abajo, fisiológicas y de seguridad. En el medio, sociales. Arriba, estima y autorrealización. Una necesidad cubierta deja de motivar y aparece la siguiente. Si pagas bien pero el ambiente es hostil, quizá falla el nivel social. Ese razonamiento sirve para aplicar la teoría al caso."
+   },
+   {
+    "id": "V08-5",
+    "title": "Herzberg: higiene y motivadores",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Factores de higiene",
+      "items": [
+       "Salario, condiciones, seguridad",
+       "Evitan la insatisfacción",
+       "No motivan por sí solos"
+      ]
+     },
+     "b": {
+      "title": "Motivadores",
+      "items": [
+       "Logro, reconocimiento, responsabilidad",
+       "Aumentan la satisfacción",
+       "Trabajo con sentido"
+      ]
+     }
+    },
+    "narration": "Herzberg separa dos tipos de factores. Los de higiene, como salario y condiciones, evitan la insatisfacción, pero no motivan por sí solos. Los motivadores, como reconocimiento y responsabilidad, sí elevan la satisfacción. Subir sueldos puede apagar quejas, pero no genera entusiasmo duradero. Para eso necesitas logro y crecimiento.",
+    "captions": "Herzberg separa dos tipos de factores. Los de higiene, como salario y condiciones, evitan la insatisfacción, pero no motivan por sí solos. Los motivadores, como reconocimiento y responsabilidad, sí elevan la satisfacción. Subir sueldos puede apagar quejas, pero no genera entusiasmo duradero. Para eso necesitas logro y crecimiento."
+   },
+   {
+    "id": "V08-6",
+    "title": "Cómo aplicarlas en el examen",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Identifica el problema de personal",
+      "Elige la teoría que lo explica",
+      "Cita el dato del caso",
+      "Propón una medida y evalúala"
+     ]
+    },
+    "narration": "Para aplicar estas teorías, sigue cuatro pasos. Identifica el problema, por ejemplo alta rotación. Elige la teoría que lo explica, digamos Herzberg. Cita el dato del caso, como que los operarios se quejan de no recibir reconocimiento. Y propón una medida, evaluando su costo y su efecto probable.",
+    "captions": "Para aplicar estas teorías, sigue cuatro pasos. Identifica el problema, por ejemplo alta rotación. Elige la teoría que lo explica, digamos Herzberg. Cita el dato del caso, como que los operarios se quejan de no recibir reconocimiento. Y propón una medida, evaluando su costo y su efecto probable."
+   },
+   {
+    "id": "V08-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Cuatro estilos: autocrático, paternalista, democrático y laissez-faire",
+      "Taylor: dinero; Maslow: necesidades; Herzberg: higiene y motivadores",
+      "Siempre aplica con un dato del caso"
+     ]
+    },
+    "narration": "Tres ideas. Una: hay cuatro estilos de liderazgo y ninguno sirve en todas las situaciones. Dos: Taylor mira el dinero, Maslow mira las necesidades por niveles y Herzberg separa higiene de motivadores. Tres: nunca describas la teoría sola. Aplícala siempre con un dato del caso.",
+    "captions": "Tres ideas. Una: hay cuatro estilos de liderazgo y ninguno sirve en todas las situaciones. Dos: Taylor mira el dinero, Maslow mira las necesidades por niveles y Herzberg separa higiene de motivadores. Tres: nunca describas la teoría sola. Aplícala siempre con un dato del caso."
+   },
+   {
+    "id": "V08-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de liderazgo y motivación",
+      "Herramientas: ejercicios de motivación y liderazgo",
+      "Práctica: preguntas de explicar con Maslow o Herzberg",
+      "Simulacros: pregunta uno de Prueba tres"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de liderazgo y motivación. En Herramientas, haz los ejercicios de clasificar estilos y teorías. En Práctica, resuelve preguntas de explicar con Maslow o Herzberg. Y para la Prueba tres, entrena la pregunta uno en un minicaso de necesidad humana.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de liderazgo y motivación. En Herramientas, haz los ejercicios de clasificar estilos y teorías. En Práctica, resuelve preguntas de explicar con Maslow o Herzberg. Y para la Prueba tres, entrena la pregunta uno en un minicaso de necesidad humana."
+   }
+  ]
+ },
+ {
+  "id": "V09",
+  "title": "Marketing: las 4P y la segmentación",
+  "blocks": [
+   "P1-03"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 401,
+  "slides": [
+   {
+    "id": "V09-1",
+    "title": "Marketing en una frase",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Identificar y satisfacer necesidades del cliente",
+      "Con beneficio para la empresa",
+      "Herramientas: segmentación y mezcla de marketing"
+     ]
+    },
+    "narration": "¿Cómo logra una empresa que sus productos se vendan? Entendiendo qué necesita el cliente y ofreciéndolo bien. Marketing es eso: identificar y satisfacer necesidades con beneficio. Para hacerlo, usamos dos herramientas centrales: la segmentación, que decide a quién nos dirigimos, y la mezcla de marketing, que decide cómo.",
+    "captions": "¿Cómo logra una empresa que sus productos se vendan? Entendiendo qué necesita el cliente y ofreciéndolo bien. Marketing es eso: identificar y satisfacer necesidades con beneficio. Para hacerlo, usamos dos herramientas centrales: la segmentación, que decide a quién nos dirigimos, y la mezcla de marketing, que decide cómo."
+   },
+   {
+    "id": "V09-2",
+    "title": "Segmentar el mercado",
+    "visual": {
+     "type": "diagram",
+     "diagram": "segmentation"
+    },
+    "narration": "Segmentar es dividir el mercado en grupos con características parecidas. Se puede por edad o ingresos, por zona geográfica, por estilo de vida, o por comportamiento de compra. Imagina que la empresa ficticia Jugos Andinos distingue deportistas de oficinistas: les ofrecerá productos distintos. Elegir un segmento claro se llama definir el mercado objetivo.",
+    "captions": "Segmentar es dividir el mercado en grupos con características parecidas. Se puede por edad o ingresos, por zona geográfica, por estilo de vida, o por comportamiento de compra. Imagina que la empresa ficticia Jugos Andinos distingue deportistas de oficinistas: les ofrecerá productos distintos. Elegir un segmento claro se llama definir el mercado objetivo."
+   },
+   {
+    "id": "V09-3",
+    "title": "Ejemplo: cuota de mercado",
+    "visual": {
+     "type": "formula",
+     "formula": "Cuota de mercado = ventas de la empresa ÷ ventas totales del mercado × 100"
+    },
+    "narration": "Para medir cuánto del mercado tienes, calcula la cuota. Jugos Andinos vende ciento veinte mil soles al año y todo el mercado vende ochocientos mil. Ciento veinte mil dividido entre ochocientos mil, por cien, da quince por ciento. Si el mercado crece pero tu cuota baja, tus rivales están creciendo más rápido.",
+    "captions": "Para medir cuánto del mercado tienes, calcula la cuota. Jugos Andinos vende ciento veinte mil soles al año y todo el mercado vende ochocientos mil. Ciento veinte mil dividido entre ochocientos mil, por cien, da quince por ciento. Si el mercado crece pero tu cuota baja, tus rivales están creciendo más rápido."
+   },
+   {
+    "id": "V09-4",
+    "title": "Las 4P",
+    "visual": {
+     "type": "diagram",
+     "diagram": "mix4p"
+    },
+    "narration": "La mezcla de marketing son las cuatro pes. Producto: qué ofreces. Precio: cuánto cobras. Plaza: dónde y cómo lo vendes. Promoción: cómo lo das a conocer. Lo clave es que las cuatro encajen con el segmento. Un jugo premium con precio bajo y venta en puestos callejeros envía un mensaje confuso.",
+    "captions": "La mezcla de marketing son las cuatro pes. Producto: qué ofreces. Precio: cuánto cobras. Plaza: dónde y cómo lo vendes. Promoción: cómo lo das a conocer. Lo clave es que las cuatro encajen con el segmento. Un jugo premium con precio bajo y venta en puestos callejeros envía un mensaje confuso."
+   },
+   {
+    "id": "V09-5",
+    "title": "Decisiones de cada P",
+    "visual": {
+     "type": "table",
+     "head": [
+      "P",
+      "Ejemplo de decisión"
+     ],
+     "rows": [
+      [
+       "Producto",
+       "Sabores, envase, calidad"
+      ],
+      [
+       "Precio",
+       "Descuento de lanzamiento o precio premium"
+      ],
+      [
+       "Plaza",
+       "Tiendas, quioscos o en línea"
+      ],
+      [
+       "Promoción",
+       "Redes sociales, degustaciones, publicidad"
+      ]
+     ]
+    },
+    "narration": "Veamos decisiones concretas. En producto: sabores, envase y calidad. En precio: descuento de lanzamiento o precio premium. En plaza: tiendas, quioscos o venta en línea. En promoción: redes sociales, degustaciones o publicidad. Cuando una pregunta pide aplicar las cuatro pes, vincula cada decisión con el segmento y justifícala.",
+    "captions": "Veamos decisiones concretas. En producto: sabores, envase y calidad. En precio: descuento de lanzamiento o precio premium. En plaza: tiendas, quioscos o venta en línea. En promoción: redes sociales, degustaciones o publicidad. Cuando una pregunta pide aplicar las cuatro pes, vincula cada decisión con el segmento y justifícala."
+   },
+   {
+    "id": "V09-6",
+    "title": "Coherencia con el segmento",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Segmento: deportistas jóvenes",
+      "items": [
+       "Envase práctico",
+       "Precio medio",
+       "Gimnasios y redes",
+       "Influencers deportivos"
+      ]
+     },
+     "b": {
+      "title": "Segmento: familias",
+      "items": [
+       "Envase familiar",
+       "Precio por volumen",
+       "Supermercados",
+       "Promociones y cupones"
+      ]
+     }
+    },
+    "narration": "Compara dos segmentos. Para deportistas jóvenes: envase práctico, precio medio, venta en gimnasios y promoción por redes. Para familias: envase grande, precio por volumen, supermercados y cupones. Misma empresa, mezclas distintas. En el examen, esa coherencia entre segmento y las cuatro pes es lo que diferencia una respuesta buena de una genérica.",
+    "captions": "Compara dos segmentos. Para deportistas jóvenes: envase práctico, precio medio, venta en gimnasios y promoción por redes. Para familias: envase grande, precio por volumen, supermercados y cupones. Misma empresa, mezclas distintas. En el examen, esa coherencia entre segmento y las cuatro pes es lo que diferencia una respuesta buena de una genérica."
+   },
+   {
+    "id": "V09-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Segmentar = dividir el mercado y elegir un objetivo",
+      "4P: producto, precio, plaza y promoción",
+      "La mezcla debe encajar con el segmento"
+     ]
+    },
+    "narration": "Tres ideas. Una: segmentar es dividir el mercado en grupos y elegir un mercado objetivo. Dos: la mezcla son cuatro pes: producto, precio, plaza y promoción. Tres: las cuatro deben encajar con el segmento elegido. Y si hay cálculo, cuota de mercado es ventas de la empresa entre ventas del mercado.",
+    "captions": "Tres ideas. Una: segmentar es dividir el mercado en grupos y elegir un mercado objetivo. Dos: la mezcla son cuatro pes: producto, precio, plaza y promoción. Tres: las cuatro deben encajar con el segmento elegido. Y si hay cálculo, cuota de mercado es ventas de la empresa entre ventas del mercado."
+   },
+   {
+    "id": "V09-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de marketing",
+      "Herramientas: ejercicios de 4P y segmentación",
+      "Glosario: mercado objetivo y cuota de mercado",
+      "Práctica: preguntas de explicar una decisión de marketing"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de marketing. En Herramientas, haz los tres ejercicios de cuatro pes y segmentación. Aclara en Glosario mercado objetivo y cuota de mercado. Y en Práctica, responde preguntas donde expliques una decisión de marketing, siempre ligándola al segmento del caso.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de marketing. En Herramientas, haz los tres ejercicios de cuatro pes y segmentación. Aclara en Glosario mercado objetivo y cuota de mercado. Y en Práctica, responde preguntas donde expliques una decisión de marketing, siempre ligándola al segmento del caso."
+   }
+  ]
+ },
+ {
+  "id": "V10",
+  "title": "FODA y STEEPLE",
+  "blocks": [
+   "P1-04"
+  ],
+  "audience": "principiante",
+  "minutes": 2,
+  "wordCount": 376,
+  "slides": [
+   {
+    "id": "V10-1",
+    "title": "Dos herramientas de diagnóstico",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "FODA: mira dentro y fuera de la empresa",
+      "STEEPLE: mira el entorno externo",
+      "Sirven para decidir con información"
+     ]
+    },
+    "narration": "Antes de decidir, conviene diagnosticar. Dos herramientas te ayudan. El FODA mira la empresa por dentro y por fuera. STEEPLE mira solo el entorno externo, en siete dimensiones. No son fines en sí mismas: son la base para decidir hacia dónde ir y qué riesgos cuidar.",
+    "captions": "Antes de decidir, conviene diagnosticar. Dos herramientas te ayudan. El FODA mira la empresa por dentro y por fuera. STEEPLE mira solo el entorno externo, en siete dimensiones. No son fines en sí mismas: son la base para decidir hacia dónde ir y qué riesgos cuidar."
+   },
+   {
+    "id": "V10-2",
+    "title": "La matriz FODA",
+    "visual": {
+     "type": "diagram",
+     "diagram": "swot"
+    },
+    "narration": "FODA son cuatro cuadros. Fortalezas y debilidades son internas: lo que la empresa tiene y controla. Oportunidades y amenazas son externas: lo que ocurre afuera y no controla. Esta distinción es el error más frecuente. Si un competidor baja precios, es una amenaza, no una debilidad.",
+    "captions": "FODA son cuatro cuadros. Fortalezas y debilidades son internas: lo que la empresa tiene y controla. Oportunidades y amenazas son externas: lo que ocurre afuera y no controla. Esta distinción es el error más frecuente. Si un competidor baja precios, es una amenaza, no una debilidad."
+   },
+   {
+    "id": "V10-3",
+    "title": "Ejemplo: Taller Mecánico Rivera",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Tipo",
+      "Ejemplo"
+     ],
+     "rows": [
+      [
+       "Fortaleza",
+       "Mecánicos con 15 años de experiencia"
+      ],
+      [
+       "Debilidad",
+       "Un solo local y sin presencia en línea"
+      ],
+      [
+       "Oportunidad",
+       "Crece el número de autos en la ciudad"
+      ],
+      [
+       "Amenaza",
+       "Entra una cadena con precios bajos"
+      ]
+     ]
+    },
+    "narration": "Tomemos Taller Mecánico Rivera, ficticio. Fortaleza: mecánicos con quince años de experiencia. Debilidad: un solo local, sin presencia en línea. Oportunidad: crece el número de autos en la ciudad. Amenaza: entra una cadena con precios bajos. Observa que las dos primeras son internas, y las otras dos, externas.",
+    "captions": "Tomemos Taller Mecánico Rivera, ficticio. Fortaleza: mecánicos con quince años de experiencia. Debilidad: un solo local, sin presencia en línea. Oportunidad: crece el número de autos en la ciudad. Amenaza: entra una cadena con precios bajos. Observa que las dos primeras son internas, y las otras dos, externas."
+   },
+   {
+    "id": "V10-4",
+    "title": "STEEPLE: siete dimensiones",
+    "visual": {
+     "type": "diagram",
+     "diagram": "steeple"
+    },
+    "narration": "STEEPLE son siete dimensiones del entorno. Social, tecnológico, económico y ecológico. Y luego político, legal y ético. Para cada una te preguntas: ¿qué cambio externo afecta a mi empresa? Una nueva ley de empaques es legal. Una moda saludable es social. La inflación es económica. Elige solo las dimensiones realmente relevantes.",
+    "captions": "STEEPLE son siete dimensiones del entorno. Social, tecnológico, económico y ecológico. Y luego político, legal y ético. Para cada una te preguntas: ¿qué cambio externo afecta a mi empresa? Una nueva ley de empaques es legal. Una moda saludable es social. La inflación es económica. Elige solo las dimensiones realmente relevantes."
+   },
+   {
+    "id": "V10-5",
+    "title": "Del diagnóstico a la decisión",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Haz el FODA o STEEPLE con datos del caso",
+      "Prioriza lo más importante",
+      "Cruza internos con externos",
+      "Propón y justifica una decisión"
+     ]
+    },
+    "narration": "El diagnóstico solo vale si lleva a una decisión. Primero, completa la herramienta con datos del caso. Segundo, prioriza lo que más pesa. Tercero, cruza: ¿una fortaleza permite aprovechar una oportunidad? Cuarto, propón una decisión y justifícala. Por ejemplo, usar la experiencia del taller para ofrecer un servicio premium a domicilio.",
+    "captions": "El diagnóstico solo vale si lleva a una decisión. Primero, completa la herramienta con datos del caso. Segundo, prioriza lo que más pesa. Tercero, cruza: ¿una fortaleza permite aprovechar una oportunidad? Cuarto, propón una decisión y justifícala. Por ejemplo, usar la experiencia del taller para ofrecer un servicio premium a domicilio."
+   },
+   {
+    "id": "V10-6",
+    "title": "Límites de las herramientas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Son fotografías de un momento",
+      "Las listas no priorizan por sí solas",
+      "Dependen de quién las completa"
+     ]
+    },
+    "narration": "También conviene conocer sus límites, porque el examen los pide al evaluar. El FODA es una fotografía de un momento. Una lista no prioriza sola, y dos personas pueden llenarla distinto. STEEPLE puede ser demasiado amplio. Por eso, comenta siempre qué decisión apoya la herramienta, y qué datos adicionales faltan.",
+    "captions": "También conviene conocer sus límites, porque el examen los pide al evaluar. El FODA es una fotografía de un momento. Una lista no prioriza sola, y dos personas pueden llenarla distinto. STEEPLE puede ser demasiado amplio. Por eso, comenta siempre qué decisión apoya la herramienta, y qué datos adicionales faltan."
+   },
+   {
+    "id": "V10-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "FODA: F y D internas; O y A externas",
+      "STEEPLE: entorno externo en siete dimensiones",
+      "Úsalas para fundamentar una decisión"
+     ]
+    },
+    "narration": "Tres ideas. Una: en el FODA, fortalezas y debilidades son internas; oportunidades y amenazas, externas. Dos: STEEPLE analiza el entorno externo en siete dimensiones. Tres: ninguna herramienta termina en una lista; sirve para fundamentar una decisión, con un límite reconocido.",
+    "captions": "Tres ideas. Una: en el FODA, fortalezas y debilidades son internas; oportunidades y amenazas, externas. Dos: STEEPLE analiza el entorno externo en siete dimensiones. Tres: ninguna herramienta termina en una lista; sirve para fundamentar una decisión, con un límite reconocido."
+   },
+   {
+    "id": "V10-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de FODA, STEEPLE y Ansoff",
+      "Herramientas: los ejercicios de FODA y STEEPLE",
+      "Glosario: fortaleza, amenaza, entorno externo",
+      "Práctica: preguntas de identificar y aplicar"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, estudia el bloque de FODA y STEEPLE. En Herramientas, haz los ejercicios de clasificar elementos en cada casilla. Aclara términos en Glosario. En Práctica, resuelve preguntas de identificar y aplicar. Antes de cada respuesta, pregúntate: ¿esto es interno o externo?",
+    "captions": "Ahora practica. En Teoría, estudia el bloque de FODA y STEEPLE. En Herramientas, haz los ejercicios de clasificar elementos en cada casilla. Aclara términos en Glosario. En Práctica, resuelve preguntas de identificar y aplicar. Antes de cada respuesta, pregúntate: ¿esto es interno o externo?"
+   }
+  ]
+ },
+ {
+  "id": "V11",
+  "title": "Ansoff y estrategias genéricas de Porter",
+  "blocks": [
+   "P1-04",
+   "P3-03"
+  ],
+  "audience": "intermedio",
+  "minutes": 3,
+  "wordCount": 400,
+  "slides": [
+   {
+    "id": "V11-1",
+    "title": "Dos formas de elegir una estrategia",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Ansoff: hacia dónde crecer",
+      "Porter genéricas: cómo competir",
+      "Porter es contenido solo NS"
+     ]
+    },
+    "narration": "¿Hacia dónde crece una empresa y cómo compite? Ansoff responde lo primero, con productos y mercados. Las estrategias genéricas de Porter responden lo segundo. Atención: Porter es contenido de nivel superior, así que aparece en la Prueba tres y, si tu profesor lo incluyó, en el modo escolar de la Prueba uno.",
+    "captions": "¿Hacia dónde crece una empresa y cómo compite? Ansoff responde lo primero, con productos y mercados. Las estrategias genéricas de Porter responden lo segundo. Atención: Porter es contenido de nivel superior, así que aparece en la Prueba tres y, si tu profesor lo incluyó, en el modo escolar de la Prueba uno."
+   },
+   {
+    "id": "V11-2",
+    "title": "La matriz de Ansoff",
+    "visual": {
+     "type": "diagram",
+     "diagram": "ansoff"
+    },
+    "narration": "Ansoff cruza producto y mercado, existentes o nuevos. Producto actual en mercado actual: penetración de mercado. Producto actual en mercado nuevo: desarrollo de mercado. Producto nuevo en mercado actual: desarrollo de producto. Producto nuevo en mercado nuevo: diversificación. El riesgo aumenta a medida que te alejas de lo conocido.",
+    "captions": "Ansoff cruza producto y mercado, existentes o nuevos. Producto actual en mercado actual: penetración de mercado. Producto actual en mercado nuevo: desarrollo de mercado. Producto nuevo en mercado actual: desarrollo de producto. Producto nuevo en mercado nuevo: diversificación. El riesgo aumenta a medida que te alejas de lo conocido."
+   },
+   {
+    "id": "V11-3",
+    "title": "Ejemplo con Ansoff",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Decisión de Dulces Marea",
+      "Cuadrante"
+     ],
+     "rows": [
+      [
+       "Vender más del mismo dulce en la misma ciudad",
+       "Penetración de mercado"
+      ],
+      [
+       "Vender el mismo dulce en otra ciudad",
+       "Desarrollo de mercado"
+      ],
+      [
+       "Lanzar dulce sin azúcar en la misma ciudad",
+       "Desarrollo de producto"
+      ],
+      [
+       "Abrir una cafetería en otro país",
+       "Diversificación"
+      ]
+     ]
+    },
+    "narration": "Con la empresa ficticia Dulces Marea. Vender más del mismo dulce en su ciudad: penetración. Venderlo en otra ciudad: desarrollo de mercado. Lanzar un dulce sin azúcar para sus clientes actuales: desarrollo de producto. Abrir una cafetería en otro país: diversificación, la opción más arriesgada. Justifica siempre por qué cabe ese cuadrante.",
+    "captions": "Con la empresa ficticia Dulces Marea. Vender más del mismo dulce en su ciudad: penetración. Venderlo en otra ciudad: desarrollo de mercado. Lanzar un dulce sin azúcar para sus clientes actuales: desarrollo de producto. Abrir una cafetería en otro país: diversificación, la opción más arriesgada. Justifica siempre por qué cabe ese cuadrante."
+   },
+   {
+    "id": "V11-4",
+    "title": "Estrategias genéricas de Porter",
+    "visual": {
+     "type": "diagram",
+     "diagram": "porter"
+    },
+    "narration": "Porter propone cuatro estrategias genéricas, según compitas en todo el mercado o en un nicho, y por costos o por diferenciación. Liderazgo en costos, diferenciación, enfoque en costos y enfoque de diferenciación. Es una matriz de dos por dos, y la clave es elegir una y mantenerla coherente.",
+    "captions": "Porter propone cuatro estrategias genéricas, según compitas en todo el mercado o en un nicho, y por costos o por diferenciación. Liderazgo en costos, diferenciación, enfoque en costos y enfoque de diferenciación. Es una matriz de dos por dos, y la clave es elegir una y mantenerla coherente."
+   },
+   {
+    "id": "V11-5",
+    "title": "Cuatro estrategias, cuatro ejemplos",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Estrategia",
+      "Idea",
+      "Ejemplo ficticio"
+     ],
+     "rows": [
+      [
+       "Liderazgo en costos",
+       "Precio bajo en todo el mercado",
+       "Cadena Todomás"
+      ],
+      [
+       "Diferenciación",
+       "Producto único en todo el mercado",
+       "Relojes Alba"
+      ],
+      [
+       "Enfoque en costos",
+       "Precio bajo en un nicho",
+       "Taller Barato Moto"
+      ],
+      [
+       "Enfoque de diferenciación",
+       "Producto exclusivo para un nicho",
+       "Chocolates Selva"
+      ]
+     ]
+    },
+    "narration": "Veamos ejemplos ficticios. Liderazgo en costos: cadena Todomás, precios bajos para todos. Diferenciación: Relojes Alba, producto único para todo el mercado. Enfoque en costos: un taller de motos barato para un nicho. Enfoque de diferenciación: chocolates artesanales exclusivos para un nicho gourmet. Cada una exige decisiones coherentes en las cuatro pes.",
+    "captions": "Veamos ejemplos ficticios. Liderazgo en costos: cadena Todomás, precios bajos para todos. Diferenciación: Relojes Alba, producto único para todo el mercado. Enfoque en costos: un taller de motos barato para un nicho. Enfoque de diferenciación: chocolates artesanales exclusivos para un nicho gourmet. Cada una exige decisiones coherentes en las cuatro pes."
+   },
+   {
+    "id": "V11-6",
+    "title": "Atrapado en el medio",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Estrategia clara",
+      "items": [
+       "Costos bajos o diferenciación",
+       "Mensaje coherente",
+       "Ventaja defendible"
+      ]
+     },
+     "b": {
+      "title": "Atrapado en el medio",
+      "items": [
+       "Quiere precio bajo y calidad premium",
+       "Mensaje confuso",
+       "Sin ventaja clara"
+      ]
+     }
+    },
+    "narration": "El peligro es quedar atrapado en el medio. Una empresa que quiere precios bajos y calidad premium a la vez suele hacer ambas cosas a medias: gasta mucho para diferenciarse y no logra el costo del líder. En el examen, si el caso muestra mensajes contradictorios, señala ese riesgo y recomienda definir una estrategia clara.",
+    "captions": "El peligro es quedar atrapado en el medio. Una empresa que quiere precios bajos y calidad premium a la vez suele hacer ambas cosas a medias: gasta mucho para diferenciarse y no logra el costo del líder. En el examen, si el caso muestra mensajes contradictorios, señala ese riesgo y recomienda definir una estrategia clara."
+   },
+   {
+    "id": "V11-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Ansoff: penetración, desarrollo de mercado, desarrollo de producto, diversificación",
+      "Porter genéricas: costos, diferenciación y sus dos enfoques",
+      "Atrapado en el medio = sin estrategia clara"
+     ]
+    },
+    "narration": "Tres ideas. Una: Ansoff tiene cuatro cuadrantes y el riesgo crece con la diversificación. Dos: Porter, en este curso, son las cuatro estrategias genéricas, no las cinco fuerzas. Tres: atrapado en el medio es no elegir una estrategia clara. Y recuerda que Porter es solo nivel superior.",
+    "captions": "Tres ideas. Una: Ansoff tiene cuatro cuadrantes y el riesgo crece con la diversificación. Dos: Porter, en este curso, son las cuatro estrategias genéricas, no las cinco fuerzas. Tres: atrapado en el medio es no elegir una estrategia clara. Y recuerda que Porter es solo nivel superior."
+   },
+   {
+    "id": "V11-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de FODA, STEEPLE, Ansoff y Porter",
+      "Herramientas: ejercicios de Ansoff y Porter",
+      "Práctica: pregunta de elegir y justificar una estrategia",
+      "Simulacros: usa estas herramientas en el plan de Prueba tres"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de Ansoff y Porter. En Herramientas, haz los ejercicios de clasificar decisiones por cuadrante y estrategia. En Práctica, elige y justifica una estrategia. Y en Simulacros de Prueba tres, úsalas dentro del plan, conectando con costos, mercado y recursos.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de Ansoff y Porter. En Herramientas, haz los ejercicios de clasificar decisiones por cuadrante y estrategia. En Práctica, elige y justifica una estrategia. Y en Simulacros de Prueba tres, úsalas dentro del plan, conectando con costos, mercado y recursos."
+   }
+  ]
+ },
+ {
+  "id": "V12",
+  "title": "Crecimiento, adquisiciones y economías de escala",
+  "blocks": [
+   "P1-05"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 407,
+  "slides": [
+   {
+    "id": "V12-1",
+    "title": "¿Cómo crece una empresa?",
+    "visual": {
+     "type": "diagram",
+     "diagram": "growth"
+    },
+    "narration": "Una empresa puede crecer de dos maneras. Interna u orgánica: con sus propios recursos, abriendo tiendas o ampliando producción. O externa: uniéndose con otras mediante fusiones, adquisiciones, joint ventures o franquicias. Lo interno es más lento y más controlado. Lo externo es más rápido, pero arriesgado y complejo de integrar.",
+    "captions": "Una empresa puede crecer de dos maneras. Interna u orgánica: con sus propios recursos, abriendo tiendas o ampliando producción. O externa: uniéndose con otras mediante fusiones, adquisiciones, joint ventures o franquicias. Lo interno es más lento y más controlado. Lo externo es más rápido, pero arriesgado y complejo de integrar."
+   },
+   {
+    "id": "V12-2",
+    "title": "Fusión y adquisición",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Fusión",
+      "items": [
+       "Dos empresas se unen",
+       "Nace una nueva entidad",
+       "Suele ser acuerdo mutuo"
+      ]
+     },
+     "b": {
+      "title": "Adquisición",
+      "items": [
+       "Una compra a otra",
+       "La comprada pasa al control del comprador",
+       "Puede ser amistosa u hostil"
+      ]
+     }
+    },
+    "narration": "No confundas fusión con adquisición. En una fusión, dos empresas se unen y forman una entidad nueva, normalmente por acuerdo. En una adquisición, una empresa compra a otra y pasa a controlarla. Puede ser amistosa u hostil. Unir culturas de trabajo distintas es un riesgo típico de la integración.",
+    "captions": "No confundas fusión con adquisición. En una fusión, dos empresas se unen y forman una entidad nueva, normalmente por acuerdo. En una adquisición, una empresa compra a otra y pasa a controlarla. Puede ser amistosa u hostil. Unir culturas de trabajo distintas es un riesgo típico de la integración."
+   },
+   {
+    "id": "V12-3",
+    "title": "Joint venture y franquicia",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Joint venture: dos empresas crean un proyecto común",
+      "Franquicia: otro usa tu marca y modelo a cambio de pago",
+      "Ambas crecen compartiendo riesgo"
+     ]
+    },
+    "narration": "Otras dos vías externas. En una joint venture, dos empresas crean juntas un proyecto, compartiendo costos y riesgos, útil para entrar a un país nuevo. En una franquicia, un tercero usa tu marca y tu modelo a cambio de pagos. Así crece una cadena de pizzerías sin invertir en cada local.",
+    "captions": "Otras dos vías externas. En una joint venture, dos empresas crean juntas un proyecto, compartiendo costos y riesgos, útil para entrar a un país nuevo. En una franquicia, un tercero usa tu marca y tu modelo a cambio de pagos. Así crece una cadena de pizzerías sin invertir en cada local."
+   },
+   {
+    "id": "V12-4",
+    "title": "Economías de escala",
+    "visual": {
+     "type": "diagram",
+     "diagram": "scale"
+    },
+    "narration": "Cuando una empresa crece, el costo medio por unidad puede bajar. Son las economías de escala. Se producen porque compras más barato por volumen, usas mejor tu maquinaria o repartes costos fijos entre más unidades. Pero si creces demasiado, la coordinación se complica y el costo medio sube. Son las deseconomías.",
+    "captions": "Cuando una empresa crece, el costo medio por unidad puede bajar. Son las economías de escala. Se producen porque compras más barato por volumen, usas mejor tu maquinaria o repartes costos fijos entre más unidades. Pero si creces demasiado, la coordinación se complica y el costo medio sube. Son las deseconomías."
+   },
+   {
+    "id": "V12-5",
+    "title": "Ejemplo con números",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Producción",
+      "Costo total",
+      "Costo medio"
+     ],
+     "rows": [
+      [
+       "3 000 unidades",
+       "90 000 soles",
+       "30 soles"
+      ],
+      [
+       "6 000 unidades",
+       "150 000 soles",
+       "25 soles"
+      ]
+     ]
+    },
+    "narration": "Una fábrica ficticia produce tres mil cuadernos con costo total de noventa mil soles: costo medio de treinta soles. Al duplicar a seis mil cuadernos, el costo total es ciento cincuenta mil: costo medio de veinticinco soles. Bajó cinco soles por unidad. Eso es una economía de escala, y se calcula dividiendo costo total entre unidades.",
+    "captions": "Una fábrica ficticia produce tres mil cuadernos con costo total de noventa mil soles: costo medio de treinta soles. Al duplicar a seis mil cuadernos, el costo total es ciento cincuenta mil: costo medio de veinticinco soles. Bajó cinco soles por unidad. Eso es una economía de escala, y se calcula dividiendo costo total entre unidades."
+   },
+   {
+    "id": "V12-6",
+    "title": "Cuando crecer sale caro",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Economías de escala",
+      "items": [
+       "Compras por volumen",
+       "Mejor uso de maquinaria",
+       "Costos fijos repartidos"
+      ]
+     },
+     "b": {
+      "title": "Deseconomías de escala",
+      "items": [
+       "Comunicación lenta",
+       "Menor motivación",
+       "Coordinación compleja"
+      ]
+     }
+    },
+    "narration": "Las deseconomías ocurren cuando la empresa se vuelve demasiado grande. La comunicación se hace lenta, la motivación baja porque cada trabajador se siente anónimo, y coordinar áreas cuesta más. En el examen, si piden evaluar el crecimiento, menciona ambos lados: ahorro por escala y el riesgo de perder control.",
+    "captions": "Las deseconomías ocurren cuando la empresa se vuelve demasiado grande. La comunicación se hace lenta, la motivación baja porque cada trabajador se siente anónimo, y coordinar áreas cuesta más. En el examen, si piden evaluar el crecimiento, menciona ambos lados: ahorro por escala y el riesgo de perder control."
+   },
+   {
+    "id": "V12-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Crecimiento interno vs externo",
+      "Fusión = unión; adquisición = compra",
+      "Costo medio = costo total ÷ unidades"
+     ]
+    },
+    "narration": "Tres ideas. Una: el crecimiento puede ser interno, lento y controlado, o externo, rápido y arriesgado. Dos: fusión es unión de dos empresas; adquisición es compra de una por otra. Tres: las economías de escala bajan el costo medio, y las deseconomías lo suben. Para cuantificar, divide el costo total entre las unidades.",
+    "captions": "Tres ideas. Una: el crecimiento puede ser interno, lento y controlado, o externo, rápido y arriesgado. Dos: fusión es unión de dos empresas; adquisición es compra de una por otra. Tres: las economías de escala bajan el costo medio, y las deseconomías lo suben. Para cuantificar, divide el costo total entre las unidades."
+   },
+   {
+    "id": "V12-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de crecimiento y escala",
+      "Glosario: fusión, adquisición, joint venture, franquicia",
+      "Herramientas: ejercicios de crecimiento y escala",
+      "Práctica: pregunta de evaluar el crecimiento"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de crecimiento y economías de escala. En Glosario, aclara fusión, adquisición, joint venture y franquicia. Haz los ejercicios de Herramientas sobre crecimiento y escala. Y en Práctica, responde una pregunta de evaluar el crecimiento, con argumentos a favor y en contra.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de crecimiento y economías de escala. En Glosario, aclara fusión, adquisición, joint venture y franquicia. Haz los ejercicios de Herramientas sobre crecimiento y escala. Y en Práctica, responde una pregunta de evaluar el crecimiento, con argumentos a favor y en contra."
+   }
+  ]
+ },
+ {
+  "id": "V13",
+  "title": "Partes interesadas, ética y RSE",
+  "blocks": [
+   "P1-06"
+  ],
+  "audience": "principiante",
+  "minutes": 3,
+  "wordCount": 393,
+  "slides": [
+   {
+    "id": "V13-1",
+    "title": "Quién se ve afectado",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Internas: dueños, empleados, directivos",
+      "Externas: clientes, proveedores, comunidad, Estado",
+      "Todas tienen intereses distintos"
+     ]
+    },
+    "narration": "Cuando una empresa decide cerrar una fábrica, ¿a quién afecta? A mucha más gente que a los dueños. Las partes interesadas son personas o grupos con interés en la empresa. Las internas incluyen dueños, empleados y directivos. Las externas, clientes, proveedores, comunidad y gobierno. Cada una quiere algo distinto.",
+    "captions": "Cuando una empresa decide cerrar una fábrica, ¿a quién afecta? A mucha más gente que a los dueños. Las partes interesadas son personas o grupos con interés en la empresa. Las internas incluyen dueños, empleados y directivos. Las externas, clientes, proveedores, comunidad y gobierno. Cada una quiere algo distinto."
+   },
+   {
+    "id": "V13-2",
+    "title": "Mapa de interés e influencia",
+    "visual": {
+     "type": "diagram",
+     "diagram": "stakeholders"
+    },
+    "narration": "Un mapa ayuda a priorizar. En un eje, el interés. En otro, la influencia. Quien tiene mucha influencia y mucho interés, como los dueños o un cliente grande, requiere gestión cercana. Quien tiene poca influencia y poco interés, basta con monitorearlo. Así decides dónde poner energía al comunicar un cambio.",
+    "captions": "Un mapa ayuda a priorizar. En un eje, el interés. En otro, la influencia. Quien tiene mucha influencia y mucho interés, como los dueños o un cliente grande, requiere gestión cercana. Quien tiene poca influencia y poco interés, basta con monitorearlo. Así decides dónde poner energía al comunicar un cambio."
+   },
+   {
+    "id": "V13-3",
+    "title": "Conflictos entre partes",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Decisión",
+      "Gana",
+      "Pierde o se preocupa"
+     ],
+     "rows": [
+      [
+       "Automatizar la fábrica",
+       "Dueños, clientes por precio",
+       "Empleados por empleo"
+      ],
+      [
+       "Subir el precio",
+       "Dueños por margen",
+       "Clientes"
+      ],
+      [
+       "Pagar a proveedores en 60 días",
+       "Empresa por caja",
+       "Proveedores"
+      ]
+     ]
+    },
+    "narration": "Las partes interesadas chocan. Automatizar una fábrica favorece a los dueños y quizá a los clientes con precios menores, pero preocupa a los empleados por su empleo. Subir precios mejora margen, pero afecta a clientes. En el examen, no digas solo que hay conflicto: explica quién gana, quién pierde y por qué.",
+    "captions": "Las partes interesadas chocan. Automatizar una fábrica favorece a los dueños y quizá a los clientes con precios menores, pero preocupa a los empleados por su empleo. Subir precios mejora margen, pero afecta a clientes. En el examen, no digas solo que hay conflicto: explica quién gana, quién pierde y por qué."
+   },
+   {
+    "id": "V13-4",
+    "title": "Ética empresarial",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Decidir según lo que es correcto, no solo legal",
+      "Puede costar dinero a corto plazo",
+      "Genera confianza y reputación"
+     ]
+    },
+    "narration": "La ética empresarial es actuar según lo que se considera correcto, aunque la ley no lo exija. Ejemplo: una empresa descubre un defecto leve en un producto. Retirarlo cuesta dinero, pero ocultarlo daña la confianza si se sabe. La decisión ética puede costar hoy y proteger la reputación mañana.",
+    "captions": "La ética empresarial es actuar según lo que se considera correcto, aunque la ley no lo exija. Ejemplo: una empresa descubre un defecto leve en un producto. Retirarlo cuesta dinero, pero ocultarlo daña la confianza si se sabe. La decisión ética puede costar hoy y proteger la reputación mañana."
+   },
+   {
+    "id": "V13-5",
+    "title": "Responsabilidad social empresarial",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "A favor de la RSE",
+      "items": [
+       "Mejor reputación",
+       "Clientes y talento leales",
+       "Menos riesgo de sanciones"
+      ]
+     },
+     "b": {
+      "title": "Dificultades de la RSE",
+      "items": [
+       "Costos adicionales",
+       "Beneficios lentos",
+       "Riesgo de solo hacer propaganda"
+      ]
+     }
+    },
+    "narration": "La responsabilidad social empresarial, RSE, es la forma en que una empresa asume impacto social y ambiental más allá de lo obligatorio. A favor: mejor reputación, clientes y empleados leales. En contra: costos y resultados lentos, además del riesgo de convertirlo en simple publicidad. Evalúa ambos lados con el caso.",
+    "captions": "La responsabilidad social empresarial, RSE, es la forma en que una empresa asume impacto social y ambiental más allá de lo obligatorio. A favor: mejor reputación, clientes y empleados leales. En contra: costos y resultados lentos, además del riesgo de convertirlo en simple publicidad. Evalúa ambos lados con el caso."
+   },
+   {
+    "id": "V13-6",
+    "title": "Cómo responder preguntas del bloque",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Identifica las partes afectadas",
+      "Explica el interés de cada una",
+      "Señala el conflicto o la ventaja",
+      "Concluye con una recomendación justificada"
+     ]
+    },
+    "narration": "Para responder, sigue cuatro pasos. Identifica las partes afectadas. Explica qué quiere cada una. Señala el conflicto o la ventaja de cada decisión. Concluye con una recomendación justificada. En una evaluación, equilibra a corto y largo plazo: lo ético y responsable puede cubrir un costo ahora y generar valor después.",
+    "captions": "Para responder, sigue cuatro pasos. Identifica las partes afectadas. Explica qué quiere cada una. Señala el conflicto o la ventaja de cada decisión. Concluye con una recomendación justificada. En una evaluación, equilibra a corto y largo plazo: lo ético y responsable puede cubrir un costo ahora y generar valor después."
+   },
+   {
+    "id": "V13-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Partes interesadas internas y externas",
+      "Los intereses chocan: explica quién gana y quién pierde",
+      "Ética y RSE: costo hoy, reputación mañana"
+     ]
+    },
+    "narration": "Tres ideas. Una: distingue partes interesadas internas y externas. Dos: sus intereses chocan, así que explica siempre quién gana y quién pierde. Tres: ética y RSE tienen un costo hoy, pero pueden dar reputación y lealtad mañana. Evalúa los dos lados, con datos del caso.",
+    "captions": "Tres ideas. Una: distingue partes interesadas internas y externas. Dos: sus intereses chocan, así que explica siempre quién gana y quién pierde. Tres: ética y RSE tienen un costo hoy, pero pueden dar reputación y lealtad mañana. Evalúa los dos lados, con datos del caso."
+   },
+   {
+    "id": "V13-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloque de ética, partes interesadas y RSE",
+      "Herramientas: ejercicios de partes interesadas",
+      "Glosario: ética, RSE, interés, influencia",
+      "Práctica: pregunta de explicar un conflicto"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, lee el bloque de ética, partes interesadas y RSE. En Herramientas, haz los ejercicios de clasificar partes por interés e influencia. Revisa los términos en Glosario. Y en Práctica, responde una pregunta de explicar un conflicto entre dos partes, citando el dato del caso.",
+    "captions": "Ahora practica. En Teoría, lee el bloque de ética, partes interesadas y RSE. En Herramientas, haz los ejercicios de clasificar partes por interés e influencia. Revisa los términos en Glosario. Y en Práctica, responde una pregunta de explicar un conflicto entre dos partes, citando el dato del caso."
+   }
+  ]
+ },
+ {
+  "id": "V14",
+  "title": "Prueba 3: necesidad humana, dos desafíos y cadena causa-efecto",
+  "blocks": [
+   "P3-01",
+   "P3-02"
+  ],
+  "audience": "intermedio",
+  "minutes": 3,
+  "wordCount": 401,
+  "slides": [
+   {
+    "id": "V14-1",
+    "title": "Un caso de ejemplo",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Cocinas Inti, empresa social ficticia",
+      "Producto: cocina solar de bajo costo",
+      "Necesidad: cocinar sin humo ni leña"
+     ]
+    },
+    "narration": "Imagina el caso ficticio de Cocinas Inti, una empresa social que fabrica cocinas solares para familias rurales. Hasta hoy, esas familias cocinan con leña, respiran humo y gastan horas buscándola. Con este caso practicaremos las preguntas uno y dos de la Prueba tres, que suman ocho puntos.",
+    "captions": "Imagina el caso ficticio de Cocinas Inti, una empresa social que fabrica cocinas solares para familias rurales. Hasta hoy, esas familias cocinan con leña, respiran humo y gastan horas buscándola. Con este caso practicaremos las preguntas uno y dos de la Prueba tres, que suman ocho puntos."
+   },
+   {
+    "id": "V14-2",
+    "title": "Pregunta 1: la necesidad humana",
+    "visual": {
+     "type": "diagram",
+     "diagram": "maslow"
+    },
+    "narration": "Pregunta uno, dos puntos. Elige una teoría, como Maslow. Describe una necesidad: la seguridad. Respirar humo daña la salud y la energía sin leña da estabilidad. Dato del recurso: tres de cada diez niños sufren tos crónica. Primer punto, por la teoría adecuada. Segundo, por describir la necesidad con evidencia del caso.",
+    "captions": "Pregunta uno, dos puntos. Elige una teoría, como Maslow. Describe una necesidad: la seguridad. Respirar humo daña la salud y la energía sin leña da estabilidad. Dato del recurso: tres de cada diez niños sufren tos crónica. Primer punto, por la teoría adecuada. Segundo, por describir la necesidad con evidencia del caso."
+   },
+   {
+    "id": "V14-3",
+    "title": "Pregunta 2: dos desafíos",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "Dos áreas distintas, por ejemplo RR. HH. y marketing",
+      "Tres puntos por desafío",
+      "Identificar, explicar y aplicar"
+     ]
+    },
+    "narration": "Pregunta dos, seis puntos. Piden dos desafíos de áreas distintas, por ejemplo recursos humanos y marketing. Cada desafío vale tres: uno por identificarlo, uno por explicarlo y uno por aplicarlo con evidencia del recurso. Si escoges dos desafíos del mismo tipo, o no nombras el recurso, pierdes puntos fáciles.",
+    "captions": "Pregunta dos, seis puntos. Piden dos desafíos de áreas distintas, por ejemplo recursos humanos y marketing. Cada desafío vale tres: uno por identificarlo, uno por explicarlo y uno por aplicarlo con evidencia del recurso. Si escoges dos desafíos del mismo tipo, o no nombras el recurso, pierdes puntos fáciles."
+   },
+   {
+    "id": "V14-4",
+    "title": "La cadena causa y efecto",
+    "visual": {
+     "type": "diagram",
+     "diagram": "cause-effect"
+    },
+    "narration": "Para explicar, construye una cadena. Desafío, evidencia, causa, consecuencia. Ejemplo en marketing: pocas familias conocen la cocina. Evidencia: el recurso dice que solo se vende por boca a boca. Causa: no hay publicidad ni puntos de venta. Consecuencia: las ventas son bajas y la caja no alcanza para producir más.",
+    "captions": "Para explicar, construye una cadena. Desafío, evidencia, causa, consecuencia. Ejemplo en marketing: pocas familias conocen la cocina. Evidencia: el recurso dice que solo se vende por boca a boca. Causa: no hay publicidad ni puntos de venta. Consecuencia: las ventas son bajas y la caja no alcanza para producir más."
+   },
+   {
+    "id": "V14-5",
+    "title": "Ejemplo completo de un desafío",
+    "visual": {
+     "type": "table",
+     "head": [
+      "Paso",
+      "Contenido"
+     ],
+     "rows": [
+      [
+       "Identifica",
+       "Alta rotación de técnicos"
+      ],
+      [
+       "Explica",
+       "Salarios bajos y sin reconocimiento llevan a renuncias y capacitar de nuevo"
+      ],
+      [
+       "Aplica",
+       "R2: tres técnicos renunciaron en seis meses"
+      ]
+     ]
+    },
+    "narration": "Veamos un desafío de recursos humanos. Identifica: alta rotación de técnicos. Explica: el salario bajo y la falta de reconocimiento llevan a renuncias, y capacitar de nuevo cuesta tiempo y dinero. Aplica: en el recurso dos, tres técnicos renunciaron en seis meses. Esa estructura de tres movimientos asegura los tres puntos.",
+    "captions": "Veamos un desafío de recursos humanos. Identifica: alta rotación de técnicos. Explica: el salario bajo y la falta de reconocimiento llevan a renuncias, y capacitar de nuevo cuesta tiempo y dinero. Aplica: en el recurso dos, tres técnicos renunciaron en seis meses. Esa estructura de tres movimientos asegura los tres puntos."
+   },
+   {
+    "id": "V14-6",
+    "title": "Conectar áreas",
+    "visual": {
+     "type": "compare",
+     "a": {
+      "title": "Desafío aislado",
+      "items": [
+       "Pocos técnicos",
+       "Poca producción"
+      ]
+     },
+     "b": {
+      "title": "Desafío conectado",
+      "items": [
+       "Rotación de técnicos",
+       "Baja producción",
+       "Entregas tardías y pérdida de clientes"
+      ]
+     }
+    },
+    "narration": "Y un truco para destacar: conecta áreas. Una rotación alta reduce la producción, eso retrasa entregas, y los clientes pierden confianza, lo que baja las ventas. Estas cadenas entre áreas también son la base del criterio C de la pregunta de diecisiete puntos, así que practicarlas aquí te ayuda más tarde.",
+    "captions": "Y un truco para destacar: conecta áreas. Una rotación alta reduce la producción, eso retrasa entregas, y los clientes pierden confianza, lo que baja las ventas. Estas cadenas entre áreas también son la base del criterio C de la pregunta de diecisiete puntos, así que practicarlas aquí te ayuda más tarde."
+   },
+   {
+    "id": "V14-7",
+    "title": "Lo esencial en 3 ideas",
+    "visual": {
+     "type": "bullets",
+     "items": [
+      "P1: teoría adecuada + necesidad con evidencia",
+      "P2: dos áreas, cada una con identificar, explicar y aplicar",
+      "Usa cadenas causa-efecto y cita el recurso (R1…R6)"
+     ]
+    },
+    "narration": "Tres ideas. Una: en la pregunta uno nombra la teoría y describe la necesidad con evidencia. Dos: en la dos, elige dos áreas distintas y haz identificar, explicar y aplicar en cada una. Tres: usa cadenas de causa y efecto y cita siempre el recurso del que sacas el dato.",
+    "captions": "Tres ideas. Una: en la pregunta uno nombra la teoría y describe la necesidad con evidencia. Dos: en la dos, elige dos áreas distintas y haz identificar, explicar y aplicar en cada una. Tres: usa cadenas de causa y efecto y cita siempre el recurso del que sacas el dato."
+   },
+   {
+    "id": "V14-8",
+    "title": "Ahora practica",
+    "visual": {
+     "type": "steps",
+     "items": [
+      "Teoría: bloques de Maslow, Herzberg, Taylor y desafíos",
+      "Cómo resolver: revisa verbos de describir y explicar",
+      "Práctica: minicasos de necesidad y de desafíos",
+      "Simulacros: preguntas uno y dos de un caso completo"
+     ]
+    },
+    "narration": "Ahora practica. En Teoría, repasa Maslow, Herzberg, Taylor y el bloque de desafíos. En Cómo resolver, revisa describir y explicar. En Práctica, haz minicasos de necesidad y de desafíos, y compara con el modelo. Después, en Simulacros, resuelve las preguntas uno y dos de un caso completo en unos veinticuatro minutos.",
+    "captions": "Ahora practica. En Teoría, repasa Maslow, Herzberg, Taylor y el bloque de desafíos. En Cómo resolver, revisa describir y explicar. En Práctica, haz minicasos de necesidad y de desafíos, y compara con el modelo. Después, en Simulacros, resuelve las preguntas uno y dos de un caso completo en unos veinticuatro minutos."
+   }
+  ]
+ }
+]
